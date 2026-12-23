@@ -398,6 +398,10 @@ export class Stage {
     if (this.tween) { if (!this.tween(now)) this.tween = undefined; this.invalidate() }
     const more = this.controls.update(); if ((more && this.controls.enableDamping) || this.moving) this.invalidate()
     if (this.glide(now)) this.invalidate()
+    // Animations step first, so their frames count as movement and the picture is posed before it is drawn.
+    if (this.overlay.children.length) { let more = false; for (const t of this.ticks.values()) more = t(now) || more; if (more) this.invalidate() }
+    // While animating, wait for the last picture to finish: some graphics drivers otherwise queue frames up and then stall for a quarter second.
+    if (this.frame) this.renderer.getContext().finish()
     this.pace(now)
     const d = this.camera.position.distanceTo(this.controls.target), u = this.unit
     this.camera.near = MathUtils.clamp(d * .04, .002 * u, Math.max(.08 * u, d * .01)); this.camera.far = d + 4 * u; this.camera.updateProjectionMatrix()
@@ -426,7 +430,7 @@ export class Stage {
       for (const l of shell) mode(l, true, alpha(l))
       only(shell, false)
     }
-    if (this.overlay.children.length) { let more = false; for (const t of this.ticks.values()) more = t(now) || more; if (more) this.invalidate(); this.renderer.render(this.overlay, this.camera) }
+    if (this.overlay.children.length) this.renderer.render(this.overlay, this.camera)
   }
 
   // ---------- input ----------

@@ -18,6 +18,7 @@ export const v = (a: number[], i: number) => new Vector3(a[i * 3]! / 1000, a[i *
 
 export class Pain {
   readonly group = new Group()
+  private said = -1
   private run?: { up: Vector3[]; out: Vector3[]; cum: number[]; outCum: number[]; t0: number; prick: Prick; at: Vector3; brain: Vector3 }
   private head = dots('#ffd34d', 12); private back = dots('#3ccf7a', 10)
   private ring = new Mesh(new IcosahedronGeometry(1, 2), new MeshBasicMaterial({ color: '#ff4b3a', transparent: true, depthTest: false }))
@@ -53,7 +54,7 @@ export class Pain {
       dull: periph / SPEEDS.dull + 2 * SYNAPSE + central / SPEEDS.sharp, nerve, length: periph,
     }
     this.trail.geometry.dispose(); this.trail.geometry = new BufferGeometry().setFromPoints(up)
-    this.run = { up, out, cum, outCum, t0: now, prick, at: at.clone(), brain }
+    this.run = { up, out, cum, outCum, t0: now, prick, at: at.clone(), brain }; this.said = -1
     this.group.visible = true; this.ring.position.copy(at); this.glow.position.copy(brain)
     return prick
   }
@@ -73,7 +74,8 @@ export class Pain {
     this.back.visible = back >= 0 && back <= r.outCum.at(-1)!; if (this.back.visible) place(this.back, out, r.outCum, back)
     const ring = Math.min(1, t / .03); this.ring.scale.setScalar(.004 + .02 * ring); (this.ring.material as MeshBasicMaterial).opacity = 1 - ring * .8
     const lit = t >= p.brain; this.glow.visible = lit; (this.glow.material as MeshBasicMaterial).opacity = lit ? .45 + .35 * Math.sin(now / 150) : 0
-    this.onStep((['cord', 'reflex', 'brain', 'dull'] as const).filter(k => t >= p[k]))
+    const passed = (['cord', 'reflex', 'brain', 'dull'] as const).filter(k => t >= p[k])
+    if (passed.length !== this.said) { this.said = passed.length; this.onStep(passed) }
     return t < p.dull + .2
   }
 }

@@ -39,21 +39,22 @@ export const cutting = { value: 0 }
  * Every point of every layer follows the segments it lies nearest, blended, so skin, muscle, vessel and nerve bend together. */
 export const SEGMENTS = 14
 export const moving = {
-  on: { value: 0 }, seg: { value: Array.from({ length: SEGMENTS }, () => new Matrix4()) },
+  on: { value: 0 }, zone: { value: new Vector4() }, count: { value: 0 }, list: { value: new Int32Array(SEGMENTS) }, seg: { value: Array.from({ length: SEGMENTS }, () => new Matrix4()) },
   capA: { value: Array.from({ length: SEGMENTS }, () => new Vector4()) }, capB: { value: Array.from({ length: SEGMENTS }, () => new Vector3()) },
 }
 const BEND = `vec4 mvPosition = vec4(transformed, 1.);
 #ifdef USE_BATCHING
 mvPosition = batchingMatrix * mvPosition;
 #endif
-if (uMove > .5) {
+if (uMove > .5 && distance(mvPosition.xyz, uZone.xyz) < uZone.w) {
+  // Only the segments that reach the zone take part.
   float d[${SEGMENTS}]; float near = 1e3;
-  for (int i = 0; i < ${SEGMENTS}; i++) {
-    vec3 a = uCapA[i].xyz, ab = uCapB[i] - a; float t = clamp(dot(mvPosition.xyz - a, ab) / dot(ab, ab), 0., 1.);
-    d[i] = length(mvPosition.xyz - a - ab * t) - uCapA[i].w; near = min(near, d[i]);
+  for (int k = 0; k < uCount; k++) {
+    int i = uList[k]; vec3 a = uCapA[i].xyz, ab = uCapB[i] - a; float t = clamp(dot(mvPosition.xyz - a, ab) / dot(ab, ab), 0., 1.);
+    d[k] = length(mvPosition.xyz - a - ab * t) - uCapA[i].w; near = min(near, d[k]);
   }
   vec3 p = vec3(0.); mat3 r = mat3(0.); float sum = 0.;
-  for (int i = 0; i < ${SEGMENTS}; i++) { float w = exp((near - d[i]) / .015); if (w < .01) continue; sum += w; p += w * (uSeg[i] * mvPosition).xyz; r += w * mat3(uSeg[i]); }
+  for (int k = 0; k < uCount; k++) { float w = exp((near - d[k]) / .015); if (w < .01) continue; int i = uList[k]; sum += w; p += w * (uSeg[i] * mvPosition).xyz; r += w * mat3(uSeg[i]); }
   mvPosition.xyz = p / sum;
 #ifndef FLAT_SHADED
   vNormal = normalize(mat3(viewMatrix) * (r / sum * (transpose(mat3(viewMatrix)) * vNormal)));
@@ -65,8 +66,8 @@ export function tissue(id: ViewLayer): MeshStandardMaterial {
   const m = new MeshStandardMaterial({ roughness: ROUGH[id], metalness: 0, side: DoubleSide })
   m.forceSinglePass = true
   m.onBeforeCompile = s => {
-    s.uniforms['uMove'] = moving.on; s.uniforms['uSeg'] = moving.seg; s.uniforms['uCapA'] = moving.capA; s.uniforms['uCapB'] = moving.capB
-    s.vertexShader = `uniform float uMove; uniform mat4 uSeg[${SEGMENTS}]; uniform vec4 uCapA[${SEGMENTS}]; uniform vec3 uCapB[${SEGMENTS}];\n` + s.vertexShader.replace('#include <project_vertex>', BEND)
+    s.uniforms['uMove'] = moving.on; s.uniforms['uZone'] = moving.zone; s.uniforms['uCount'] = moving.count; s.uniforms['uList'] = moving.list; s.uniforms['uSeg'] = moving.seg; s.uniforms['uCapA'] = moving.capA; s.uniforms['uCapB'] = moving.capB
+    s.vertexShader = `uniform float uMove; uniform vec4 uZone; uniform int uCount; uniform int uList[${SEGMENTS}]; uniform mat4 uSeg[${SEGMENTS}]; uniform vec4 uCapA[${SEGMENTS}]; uniform vec3 uCapB[${SEGMENTS}];\n` + s.vertexShader.replace('#include <project_vertex>', BEND)
     s.uniforms['uCut'] = cutting; s.fragmentShader = 'uniform float uCut;\n' + s.fragmentShader
     s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', id === 'outline'
       // Like blown glass: clear where it faces the viewer, visible at its edge.

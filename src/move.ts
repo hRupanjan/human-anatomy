@@ -1,4 +1,4 @@
-import { BufferGeometry, Color, Group, Line, LineBasicMaterial, Matrix4, Quaternion, Vector3 } from 'three'
+import { BufferAttribute, BufferGeometry, Color, Group, Line, LineBasicMaterial, Matrix4, Quaternion, Vector3 } from 'three'
 import { moving, SEGMENTS, type Body, type LoadedPart } from './body'
 import type { Sex } from './data'
 import { dots, place, SLOW, SPEEDS, v, type Nerves } from './pain'
@@ -40,6 +40,8 @@ const FORWARD = new Vector3(0, 0, 1)
 export class Skeleton {
   readonly segs: Seg[] = []
   private local: Matrix4[]
+  /** The segments that reach the moving zone; the rest cannot change what is in it. */
+  private near: number[] = []
   constructor(j: Record<string, number[]>) {
     const at = (k: string) => new Vector3().fromArray(j[k]!), add = (name: string, a: string, b: string, r: number, parent = '') =>
       this.segs.push({ name, a: at(a), b: at(b), r, parent: this.segs.findIndex(s => s.name === parent) })
@@ -65,6 +67,12 @@ export class Skeleton {
       const q = new Quaternion().setFromAxisAngle(axis, deg * k * Math.PI / 180)
       this.local[i]!.makeTranslation(s.a.x, s.a.y, s.a.z).multiply(new Matrix4().makeRotationFromQuaternion(q)).multiply(new Matrix4().makeTranslation(-s.a.x, -s.a.y, -s.a.z))
     }
+    // Only points near the moving segments can change: a sphere round them, with room for the blend into the parent.
+    const moved = new Set<number>(); this.segs.forEach((s, i) => { if (this.local[i]!.elements.some((e, j) => e !== (j % 5 ? 0 : 1)) || moved.has(s.parent)) moved.add(i) })
+    const pts = [...moved].flatMap(i => [this.segs[i]!.a, this.segs[i]!.b]), c = pts.reduce((a, p) => a.add(p), new Vector3()).divideScalar(Math.max(1, pts.length))
+    const z = moving.zone.value.set(c.x, c.y, c.z, Math.max(0, ...pts.map(p => p.distanceTo(c))) + .12)
+    this.near = this.segs.map((_, i) => i).filter(i => { const s = this.segs[i]!; AB.subVectors(s.b, s.a); const t = Math.min(1, Math.max(0, AP.subVectors(c, s.a).dot(AB) / AB.lengthSq())); return AP.sub(AB.multiplyScalar(t)).length() - s.r < z.w + .1 })
+    this.near.forEach((i, k) => { moving.list.value[k] = i }); moving.count.value = this.near.length
     // Parents come first in the list, so each segment can build on its parent.
     this.segs.forEach((s, i) => { const w = moving.seg.value[i]!; w.copy(this.local[i]!); if (s.parent >= 0) w.premultiply(moving.seg.value[s.parent]!) })
     moving.on.value = k > 0 ? 1 : 0
@@ -72,16 +80,17 @@ export class Skeleton {
   rest() { for (const m of moving.seg.value) m.identity(); moving.on.value = 0 }
   dir(i: number) { const s = this.segs[i]!; return s.b.clone().sub(s.a).normalize() }
   /** How far a point is outside each segment, as the shader works it out. */
-  private dist(p: Vector3, out: number[]) {
+  private dist(p: Vector3, out: number[], only?: number[]) {
     let near = Infinity
-    this.segs.forEach((s, i) => { AB.subVectors(s.b, s.a); const t = Math.min(1, Math.max(0, AP.subVectors(p, s.a).dot(AB) / AB.lengthSq())); out[i] = AP.sub(AB.multiplyScalar(t)).length() - s.r; near = Math.min(near, out[i]!) })
+    this.segs.forEach((s, i) => { if (only && !only.includes(i)) { out[i] = Infinity; return } AB.subVectors(s.b, s.a); const t = Math.min(1, Math.max(0, AP.subVectors(p, s.a).dot(AB) / AB.lengthSq())); out[i] = AP.sub(AB.multiplyScalar(t)).length() - s.r; near = Math.min(near, out[i]!) })
     return near
   }
   nearest(p: Vector3) { const d: number[] = []; const near = this.dist(p, d); return this.segs[d.indexOf(near)]!.name }
   /** Where a point of the resting body is now: the same blend as in the shader. */
   warp = (p: Vector3, out = new Vector3()): Vector3 => {
-    if (!moving.on.value) return out.copy(p)
-    const d = D, near = this.dist(p, d); let sum = 0; ACC.set(0, 0, 0)
+    const z = moving.zone.value
+    if (!moving.on.value || (p.x - z.x) ** 2 + (p.y - z.y) ** 2 + (p.z - z.z) ** 2 > z.w * z.w) return out.copy(p)
+    const d = D, near = this.dist(p, d, this.near); let sum = 0; ACC.set(0, 0, 0)
     for (let i = 0; i < SEGMENTS; i++) { const w = Math.exp((near - d[i]!) / .015); if (w < .01) continue; sum += w; ACC.addScaledVector(T.copy(p).applyMatrix4(moving.seg.value[i]!), w) }
     return out.copy(ACC).divideScalar(sum)
   }
@@ -103,7 +112,7 @@ export class Mover {
   onStep: (passed: Step[]) => void = () => {}
   private pulse = dots('#7ad7ff', 12)
   private trail = new Line(new BufferGeometry(), new LineBasicMaterial({ color: '#6cc8f0', transparent: true, opacity: .5, depthTest: false }))
-  private run?: MoveRun & { t0: number; delay: number; loop: boolean; signal: boolean; paths: { go: Path; back: Path }; muscles: Map<LoadedPart, { c: Vector3; u: Vector3; agonist: boolean }> }
+  private run?: MoveRun & { t0: number; delay: number; loop: boolean; signal: boolean; said?: string; paths: { go: Path; back: Path }; muscles: Map<LoadedPart, { c: Vector3; u: Vector3; agonist: boolean }> }
   private constructor(readonly skel: Skeleton, private n: Nerves, private body: Body) {
     for (const o of [this.trail, this.pulse]) { o.renderOrder = 12; this.group.add(o) }
     this.group.visible = false
@@ -189,12 +198,17 @@ export class Mover {
     if (sig) {
       const pts = sig.p.pts.map(p => this.skel.warp(p)), s = sig.x / 1000 / SLOW, c = sig.p.central, sg = sig.p.signal
       const d = s < c / CENTRAL ? s * CENTRAL : s < sg.cord ? c : Math.min(sig.p.cum.at(-1)!, c + (s - sg.cord) * SPEEDS.motor)
-      this.trail.geometry.dispose(); this.trail.geometry = new BufferGeometry().setFromPoints(pts); place(this.pulse, pts, sig.p.cum, d)
+      // One buffer per path, filled in place: making a new one every frame stalls some graphics drivers.
+      let pos = this.trail.geometry.getAttribute('position') as BufferAttribute | undefined
+      if (!pos || pos.count !== pts.length) { this.trail.geometry.dispose(); this.trail.geometry = new BufferGeometry(); pos = new BufferAttribute(new Float32Array(pts.length * 3), 3); this.trail.geometry.setAttribute('position', pos) }
+      pts.forEach((q, i) => pos!.setXYZ(i, q.x, q.y, q.z)); pos.needsUpdate = true; this.trail.geometry.computeBoundingSphere()
+      place(this.pulse, pts, sig.p.cum, d)
     }
     const s = t / 1000 / SLOW, steps: Step[] = r.signal ? ['brain'] : []
     if (r.signal) for (const key of ['cross', 'cord', 'muscle'] as const) if (s >= r.go[key]) steps.push(key)
     if (returning || (r.signal && t >= go + contract + HOLD)) steps.push('back')
-    this.onStep(steps)
+    // Tell the page only when a step is passed: rebuilding the list every frame costs a layout each time.
+    const key = steps.join(); if (key !== r.said) { r.said = key; this.onStep(steps) }
     return true
   }
 }
