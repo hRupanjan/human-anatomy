@@ -230,7 +230,7 @@ def landmarks(sex, skin, nerves, v, eyes):
         sign = 1 if i == 0 else -1
         tragus = centre(skin['tragus.' + s][0])
         A.extend([origins + [sign * 69, -18, -79], origins + [sign * 52, -74, -49]])
-        jaw = [sign * 55, -74, -48] if sex == 'male' else [sign * 47, -82, -48]
+        jaw = [sign * 55, -74, -48] if sex == 'male' else [sign * 42, -78, -48]
         B.extend([tragus, mid + jaw])
         # Stabilise the lid frame so the nose and forehead cannot drag it along.
         for delta in ([0, 0, 13], [sign * 12, 0, 7], [-sign * 10, 0, 9]):
@@ -282,7 +282,10 @@ def landmarks(sex, skin, nerves, v, eyes):
         # Round the malar region above a narrower, gently tapering jaw.
         malar = np.exp(-0.5 * (((abs(x) - 40) / 17)**2 + ((y + 25) / 14)**2))
         out[:, 2] += 3.4 * malar * smooth((z + 19) / 25)
-        out[:, 0] -= 3.8 * np.sign(x) * side * jaw * smooth((y + 139) / 55)
+        out[:, 0] -= 4.6 * np.sign(x) * side * jaw * smooth((y + 139) / 55)
+        chin_tip = np.exp(-0.5 * ((y + 103) / 19)**2) * smooth((z + 10) / 35)
+        out[:, 0] -= 0.078 * x * chin_tip
+        out[:, 1] += 2.3 * chin_tip * smooth((abs(x) - 7) / 27)
         # Compress both lips towards the closed seam, with the strongest
         # falloff below the centre. Leave room for the incisors behind it.
         dy = out[:, 1] - B[6, 1]
@@ -593,18 +596,29 @@ def soften_jaw(pieces, v, g, mid, z):
     front = smooth((depth + 96) / 45)
     band = smooth((h + 38) / 38) * smooth((77 - h) / 38) * front
     band *= smooth((80 - abs(x)) / 22) * (1 - smooth((depth - 4) / 24) * smooth((h - 9) / 22))
-    active = np.flatnonzero(band > 0)
     # Let the under-chin plane recede gradually into the throat. Leave
     # extra space laterally for the platysma and the angle of the mandible.
     throat = band * smooth((38 - h) / 38) * smooth((40 - abs(x)) / 25)
     p[:, 2] -= 6.5 * throat
     p[:, 0] -= np.sign(x) * smooth((abs(x) - 15) / 30) * band * 1.5
+    # The angle of the ramus is already narrow. Reduce the soft tissue
+    # over it with a long falloff into the neck and up to the masseter.
+    angle = np.exp(-0.5 * (((h - 45) / 22)**2 + ((depth + 45) / 26)**2))
+    p[:, 0] -= 4.7 * np.sign(x) * smooth((abs(x) - 23) / 29) * angle * band
+    # Fair the vertical furrow between the cheek and the masseter on the
+    # connected surface, before splitting it into named regions.
+    cheek = smooth((abs(x) - 18) / 18) * smooth((70 - abs(x)) / 14)
+    cheek *= smooth((depth + 34) / 39) * smooth((-y - 9) / 15) * smooth((y + 115) / 28)
+    # Smooth the temples and occiput into the crown. Stay off the pinna.
+    crown = smooth((y - 8) / 38) * smooth((20 - depth) / 40)
+    band = np.maximum.reduce([band, cheek, 0.52 * crown])
+    active = np.flatnonzero(band > 0)
 
     # Normal component of the surface Laplacian. Integrate over triangle
     # area so the dense scan and sparse hm08 edges have equal influence.
     # Keep the cut on its original plane while relaxing across it.
     mobility = smooth(np.abs(h[active]) / 12)
-    f = f[(h[f].max(1) > -65) & (h[f].min(1) < 102)]
+    f = f[h[f].max(1) > -65]
     for radius in (9, 7, 5, 4):
         a, b, c = p[f].transpose(1, 0, 2)
         centres = (a + b + c) / 3
@@ -740,7 +754,12 @@ def atlas(sex, tex, g):
         if key in CARDS:
             from PIL import ImageFilter
 
-            image.putalpha(image.getchannel('A').filter(ImageFilter.GaussianBlur(1.25 if key == 'eyebrow' else 0.7)))
+            alpha = image.getchannel('A')
+            blur = 1.25 if key == 'eyebrow' else 0.7
+            if sex == 'female' and key == 'eyebrow':
+                alpha = alpha.point(lambda x: min(255, 1.22 * x))
+                blur = 0.55
+            image.putalpha(alpha.filter(ImageFilter.GaussianBlur(blur)))
         x, y, width, height = rects[key]
         out.paste(image.resize((width, height), Image.Resampling.LANCZOS), (x, y))
 
@@ -828,7 +847,7 @@ def accessory(folder, w, before, v, faces, sex):
                 if side < 0:
                     t = 1 - t
                 arc = 4 * t * (1 - t)
-                a[sel, 1] = y.mean() + 4.2 + 2.2 * arc - 5 * t**4 + (y - arch) * (0.80 - 0.14 * inner)
+                a[sel, 1] = y.mean() + 3.5 + 4.2 * arc - 4 * t**4 + (y - arch) * (0.77 - 0.14 * inner)
             else:
                 tail = smooth(((x - x.mean()) * side - 8) / 15)
                 a[sel, 1] = arch + (y - arch) * (0.50 - 0.12 * tail) + 2.8 * inner
@@ -897,23 +916,26 @@ def export(sex, skin, pieces, v, g, tex, before, w, old, mid):
     # Spatial projection can cross the narrow gap behind the pinna.
     ear = np.array([bool(re.search('auricl|helix|tragus|concha', key)) for key in ids])
     if sex == 'female':
-        # Ease the hairline down towards one temple. Allow a little lift
-        # over the forehead without moving the nape or the ponytail.
+        # Two shallow frontal arches meet at a soft central dip.
+        a, b, t = refine(a, b, t)
         x, y, depth = (a - mid).T
         sweep = smooth((depth + 50) / 60) * smooth((y - 2) / 40)
-        a[:, 1] -= sweep * (7 + 6 * np.exp(-0.5 * ((x + 30) / 23)**2))
+        centre_dip = 10 * np.exp(-0.5 * (x / 13)**2)
+        temples = 12 * smooth((abs(x) - 26) / 26)
+        a[:, 1] -= sweep * (2 + centre_dip + temples)
         a[:, 2] += sweep * 11
         ds, idx, pt = igl.point_mesh_squared_distance(a, v, g)
         height = a[:, 1] - JOIN[sex]
         front = smooth((a[:, 2] + 55) / 50) * smooth((height - 130) / 35)
         crown = smooth((height - 185) / 30) * smooth((a[:, 2] + 150) / 50)
-        a += (pt - a) * (np.maximum(front, crown) * np.maximum(0, 1 - 1.1 / np.sqrt(ds + 1e-8)))[:, None]
+        cap = smooth((height - 113) / 50) * smooth((a[:, 2] + 155) / 60)
+        a += (pt - a) * (np.maximum.reduce([front, crown, cap]) * np.maximum(0, 1 - 1.1 / np.sqrt(ds + 1e-8)))[:, None]
         # The lower hairline crosses the forehead more obliquely. Seat
         # these cards on the outside even when a root started inside.
         p, q, r = v[g[idx]].transpose(1, 0, 2)
         normal = np.cross(q - p, r - p)
         normal /= np.maximum(1e-10, np.linalg.norm(normal, axis=1, keepdims=True))
-        a += (pt + normal * (2.1 + 0.14 * np.sqrt(ds))[:, None] - a) * sweep[:, None]
+        a += (pt + normal * (1.6 + 0.10 * np.sqrt(ds))[:, None] - a) * sweep[:, None]
     # Sample all strands before clipping cards against the ears. This
     # leaves continuous colour beneath the cut triangles above the helix.
     scalp, fringe = roots(v, g, a, b, coords('hairs-of-head', t), alpha)

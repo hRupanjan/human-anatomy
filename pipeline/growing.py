@@ -25,7 +25,7 @@ def milk(m, a):
 
 def fit(sex, bones, heads):
     """trunk skeleton -> scanned bones: scale per axis, nod, shift. Robust, both ways, so a rib cannot slide past its neighbour unnoticed."""
-    P, J = adult(sex); rng = np.random.default_rng(0)
+    P, J = adult(sex, growth=True); rng = np.random.default_rng(0)
     A = np.concatenate([v[rng.choice(len(v), min(len(v), 260), 0)] for i, (m, v, _) in P.items() if seg(m) == 'trunk' and not re.search('clavicle|scapula|cartilage', i)]); B = bones[rng.choice(len(bones), 6000, 0)]
     h = np.array(heads); o = h.mean(0); w = np.linalg.norm(h[0]-h[1])/np.linalg.norm(J['hip.l']-J['hip.r']); top, bot = B[:, 1].max()-.01, B[:, 1].min()+.01; tb = cKDTree(B)
     f = lambda p, a: (a*p[:3])@rot(p[3]).T+o+p[4:7]*.1
@@ -53,11 +53,11 @@ def scan(st):
     return G, sorted(heads.values(), key=lambda h: -h[0])
 
 def build(st):
-    a, x = st.split('-'); sex = {'m': 'male', 'f': 'female'}[x]; G, heads = scan(st); P, J = adult(sex); p, o, err, tw = fit(sex, G['Bones'][0], heads); D = np.array(p[:3]); H, shr, hc, small = NORM[st]; hs = hc/HC[x]; late = re.compile(LATE[a])
+    a, x = st.split('-'); sex = {'m': 'male', 'f': 'female'}[x]; G, heads = scan(st); P, J = adult(sex, growth=True); p, o, err, tw = fit(sex, G['Bones'][0], heads); D = np.array(p[:3]); H, shr, hc, small = NORM[st]; hs = hc/HC[x]; late = re.compile(LATE[a])
     lows = lambda Q, pat: min(v[:, 1].min() for i, (m, v, _) in Q.items() if re.search(pat, i)); tops = lambda Q: max(v[:, 1].max() for i, (m, v, _) in Q.items() if 'parietal' in i)
     def body(k, leg, arm):
         T = D*k; t = k*D.mean(); th = 1.08; n = (T+hs)/2
-        return pose(sex, dict(trunk=T, neck=(n[0], n[1]*.9, n[2]), head=(hs,)*3, arm=(arm*th, arm, arm*th), fore=(arm*th, arm, arm*th), hand=(arm,)*3, thigh=(leg*th, leg, leg*th), shank=(leg*th, leg, leg*th), foot=(leg,)*3), R=SPREAD, c=small, drop=lambda m: bool(late.search(m['slug'])), tw=tw)[0]
+        return pose(sex, dict(trunk=T, neck=(n[0], n[1]*.9, n[2]), head=(hs,)*3, arm=(arm*th, arm, arm*th), fore=(arm*th, arm, arm*th), hand=(arm,)*3, thigh=(leg*th, leg, leg*th), shank=(leg*th, leg, leg*th), foot=(leg,)*3), R=SPREAD, c=small, drop=lambda m: bool(late.search(m['slug'])), tw=tw, growth=True)[0]
     sit = lambda k: (lambda Q: tops(Q)-lows(Q, 'hip-bone'))(body(k, 1, 1))-H*shr; k0, k1 = sit(.5), sit(1.5); k = .5-k0/(k1-k0); Q1 = body(k, 1., 1.); hip = tops(Q1)-H; leg = hip/lows(Q1, 'calcaneus'); arm = ARM[a]*H/(tops(P)-lows(P, 'calcaneus'))
     Q = body(k, leg, arm); b = Body(); R = rot(p[3]); O = {n: (((v-o-p[4:7]*.1)@R)*k, f) for n, (v, f) in G.items() if n != 'Bones'}
     top = tops(Q)-H

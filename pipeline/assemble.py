@@ -175,3 +175,9 @@ if __name__ == '__main__':
         kidneys(b, Src('m'), fit); add_ears(b, z)
     for x, n in (('l', 'left'), ('r', 'right')): join(b, n+'-renal-vein', 'renal-pelvis.'+x, .055); join(b, 'ureter.'+x, 'renal-pelvis.'+x, .09)
     b.write(sex)
+    if sex == 'female':
+        from pathlib import Path
+        from headshape import fit
+
+        directory = Path(ROOT) / 'raw/build/female'
+        fit(directory, directory)

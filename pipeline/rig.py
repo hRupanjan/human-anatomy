@@ -7,11 +7,14 @@ from skimage.measure import marching_cubes, label
 from assemble import *
 
 @lru_cache(None)
-def adult(sex):
+def adult(sex, growth=False):
     """bones + brain as {id: (meta, vertices, faces)}"""
     d = f'{ROOT}/raw/build/{sex}/'; man = {p['id']: p for p in json.load(open(f'{ROOT}/public/data/{sex}/manifest.json', encoding='utf8'))['parts']}; P = {}
     for layer in ('bones', 'nerves'):
-        V, Fc = np.fromfile(d+layer+'.v', '<f4').reshape(-1, 3), np.fromfile(d+layer+'.f', '<u4').reshape(-1, 3)
+        # Keep the child template independent of adult head adjustments.
+        template = d+layer+'-growth.v'
+        path = template if growth and sex == 'female' and os.path.exists(template) else d+layer+'.v'
+        V, Fc = np.fromfile(path, '<f4').reshape(-1, 3), np.fromfile(d+layer+'.f', '<u4').reshape(-1, 3)
         for q in json.load(open(d+layer+'.json')):
             m = man[q['id']]
             if layer == 'nerves' and not brain(m): continue
@@ -57,9 +60,9 @@ def face(v, J, c):
     v = v.copy(); y0 = J['skull'][1]+.035; t = np.clip((y0+.025-v[:, 1])/.05, 0, 1); t = t*t*(3-2*t); front = np.clip((v[:, 2]-J['skull'][2])/.04+.5, 0, 1); w = t*front
     v[:, 1] = np.where(v[:, 1] < y0, y0+(v[:, 1]-y0)*(1-(1-c)*w), v[:, 1]); v[:, 0] *= 1-(1-c)*.5*w; v[:, 2] = J['skull'][2]+(v[:, 2]-J['skull'][2])*(1-(1-c)*.6*w); return v
 
-def pose(sex, S, R={}, c=1., drop=lambda m: False, bend=None, tw=lambda v: v):
+def pose(sex, S, R={}, c=1., drop=lambda m: False, bend=None, tw=lambda v: v, growth=False):
     """S: segment kind -> (sx, sy, sz); R: segment -> rotation relative to its parent; bend: curls the trunk forward (degrees over its length); tw: reshapes the trunk first."""
-    P, J = adult(sex); sc = lambda s: np.array(S[s.split('.')[0]]); T = {'trunk': (np.eye(3), np.zeros(3), np.zeros(3))}; L = J['neck'][1]*S['trunk'][1]
+    P, J = adult(sex, growth=growth); sc = lambda s: np.array(S[s.split('.')[0]]); T = {'trunk': (np.eye(3), np.zeros(3), np.zeros(3))}; L = J['neck'][1]*S['trunk'][1]
     def curl(p):
         """trunk points onto an arc, spine length preserved"""
         if not bend: return p, np.eye(3)[None].repeat(len(p), 0)

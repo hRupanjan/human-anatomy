@@ -53,6 +53,22 @@ for (const layer of only ? [only] : readdirSync(dir).filter(f => /^[a-z]+\.v$/.t
     let [s] = head ? [idx] : MeshoptSimplifier.simplify(idx, pos, 3, 0, e, flags);
     if (s.length / 3 > cap) [s] = MeshoptSimplifier.simplify(idx, pos, 3, cap * 3, e * 4, flags);
     if (s.length < 12) s = idx;
+    // A thin terminal branch can disappear even at low simplification
+    // error. Keep the original triangles if a cranial nerve loses an end.
+    if (sex === 'female' && layer === 'nerves' && s.length < idx.length &&
+        pos.some((x, i) => i % 3 === 1 && x > .590)) {
+      const bounds = indices => {
+        const box = [Infinity, Infinity, Infinity, -Infinity, -Infinity, -Infinity];
+        for (const i of indices) for (let k = 0; k < 3; k++) {
+          const x = pos[3 * i + k];
+          box[k] = Math.min(box[k], x);
+          box[k + 3] = Math.max(box[k + 3], x);
+        }
+        return box;
+      };
+      const simplified = bounds(s);
+      if (bounds(idx).some((x, i) => Math.abs(x - simplified[i]) > .001)) s = idx;
+    }
     const [remap, n] = MeshoptSimplifier.compactMesh(s), P = new Float32Array(n * 3);
     for (let i = 0; i < remap.length; i++) if (remap[i] !== 0xffffffff) P.set(pos.subarray(i * 3, i * 3 + 3), remap[i] * 3);
     const tex = uv && new Float32Array(n * 2);
