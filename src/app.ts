@@ -1,7 +1,7 @@
 import { Matrix4, Vector3 } from 'three'
-import { Body } from './body'
+import { Body, type Growth } from './body'
 import { ALL_STOPS, ContentStore, DEPTH_STOPS, MAX_DEPTH, depthOf, depthOpacity, download, fullName, loadManifest, stopsOf, toDepth, toLocal, type LayerId, type LayerInfo, type ViewLayer, type Manifest, type Part, type Sex } from './data'
-import { PLACES, between, folderOf, isAdult, loadLife, type LifeStage, type Place, type Step } from './life'
+import { PLACES, amid, between, folderOf, isAdult, loadLife, type LifeStage, type Place, type Step } from './life'
 import { Stage, type LayerMode } from './stage'
 import { TOURS } from './tours'
 import { aboutDialog } from './ui/about'
@@ -10,6 +10,7 @@ import { caption } from './ui/caption'
 import { depthControl } from './ui/depth'
 import { detailsPanel, type Elsewhere } from './ui/details'
 import { el, icon } from './ui/dom'
+import { fatControl, loadFat, shapeWeight, type FatInfo } from './ui/fat'
 import { layersPanel } from './ui/layers'
 import { searchBox } from './ui/search'
 import { stagePanel } from './ui/stage-panel'
@@ -19,11 +20,11 @@ import { scaleBar, viewControls } from './ui/views'
 
 interface Peel { hidden: Set<string>; isolated?: Set<string> }
 /** Where the visitor is. `stage` is missing in Body, and in the other places until it is known. */
-interface Target { place: Place; stage?: string; sex: Sex }
+interface Target { place: Place; stage?: string; sex: Sex; /** How far on the way to the next stage, 0 to 1. */ on?: number }
 type Tab = 'browse' | 'tours' | 'layers'
 type Sheet = 'explore' | 'details' | 'tour' | 'stage'
 type How = 'push' | 'replace' | 'none'
-const ADULTS = new Set(['male', 'female']), DWELL = 2800
+const ADULTS = new Set(['male', 'female']), DWELL = 2800, /** Milliseconds from one stage to the next while playing. */ GROW = 3600
 const phone = matchMedia('(max-width: 760px)'), dark = matchMedia('(prefers-color-scheme: dark)'), still = matchMedia('(prefers-reduced-motion: reduce)')
 
 export class App {
@@ -48,6 +49,9 @@ export class App {
   private step = 0
   private sameScale = false
   private playing = false
+  /** Share of body fat, percent; undefined means as modelled. */
+  private fat: { [S in Sex]?: number } = {}
+  private fatInfo: { [S in Sex]?: FatInfo } = {}
 
   private life?: LifeStage[]
   private stageInfo?: LifeStage
@@ -60,13 +64,16 @@ export class App {
   private content = new ContentStore()
   private loading?: AbortController
   private failed = new Set<LayerId>()
-  private young = new Map<string, Promise<ArrayBuffer>>()
+  /** Bodies before adulthood are small, so they stay at hand once built. */
+  private young = new Map<string, Promise<Body>>()
   /** Camera move waiting for a layer that is still downloading. */
   private pending?: () => void
   private depthAnim = 0
   private stepAnim = 0
   private commitTimer = 0
   private playTimer = 0
+  private ageAnim = 0
+  private settleTimer = 0
 
   // interface
   private canvas = el('canvas', { tabindex: 0, role: 'application', 'aria-label': 'The body in 3D. Arrow keys turn it, plus and minus zoom. Use Search or Explore to reach every structure without it.' })
@@ -87,7 +94,8 @@ export class App {
   private stageUi = stagePanel({ step: n => this.goStep(n), choose: id => this.reveal(id) })
   private views = viewControls({ view: v => { this.touched(); this.stage?.view(v) }, zoom: f => { this.touched(); this.stage?.zoom(f) }, home: () => this.stage?.home() })
   private scale = scaleBar({ same: yes => { this.sameScale = yes; void this.frameStage().then(() => this.stage?.home()) } })
-  private time = timeline({ stage: i => { this.stopPlay(); this.goStage(i) }, play: () => (this.playing ? this.stopPlay() : this.play()) })
+  private fatUi = fatControl({ fat: p => { this.touched(); this.setFat(p) }, peek: () => { this.touched(); this.glideTo(this.peeking ? 0 : .5) } })
+  private time = timeline({ age: v => { this.touched(); this.stopPlay(); this.setAge(v); this.commit() }, stage: i => { this.touched(); this.stopPlay(); this.growTo(i) }, play: () => (this.playing ? this.stopPlay() : this.play()) })
   private captionUi = caption({
     sex: s => this.go({ ...this.target, sex: s }), more: () => this.openStage(),
     ways: [['Heart', () => this.goTour(1, 0)], ['Brain', () => this.goTour(4, 0)], ['Lungs', () => this.goTour(2, 4)], ['Skeleton', () => { this.touched(); this.glideTo(MAX_DEPTH) }], ['Tours', () => this.openDrawer('tours')]],
@@ -124,7 +132,7 @@ export class App {
     root.append(
       el('header', { class: 'top' }, el('h1', { text: 'Human anatomy' }), el('nav', { class: 'places', 'aria-label': 'Places' }, ...this.places), tools),
       el('main', { class: 'stage' }, this.canvas, this.tip, this.status, this.notice, this.strip),
-      this.captionUi.who, this.captionUi.root, this.depthUi.root, this.views.root, this.scale.root, this.time.root, this.sheet, this.live, this.about)
+      this.captionUi.who, this.captionUi.root, this.depthUi.root, this.views.root, this.scale.root, this.fatUi.root, this.time.root, this.sheet, this.live, this.about)
     this.search.input.placeholder = 'Search'
     root.classList.add('fresh')
     if (import.meta.env.DEV) Object.assign(window, { viewer: this })
@@ -165,31 +173,75 @@ export class App {
   }
   private goStage(i: number) {
     const s = this.stagesHere[i]
-    if (s && s.id !== this.target.stage) { this.touched(); void this.load({ ...this.target, stage: s.id }, undefined, this.playing ? 'replace' : 'push') }
+    if (s && s.id !== this.target.stage) { this.touched(); void this.load({ ...this.target, stage: s.id, on: 0 }, undefined, this.playing ? 'replace' : 'push') }
+  }
+  private get age() { return Math.max(0, this.stagesHere.findIndex(s => s.id === this.target.stage)) + (this.target.on ?? 0) }
+  /** Any point along the timeline. Within a stage the body on screen changes shape; past its end the next one takes over. */
+  private setAge(v: number) {
+    const here = this.stagesHere, i = Math.floor(v), s = here[i]; if (!s) return
+    const on = s.grows ? v - i : 0
+    if (s.id !== this.target.stage) return void this.load({ ...this.target, stage: s.id, on }, undefined, this.playing || this.ageAnim ? 'none' : 'replace')
+    this.target.on = on
+    if (this.shown?.place === this.target.place && this.shown.stage === s.id) { this.shown.on = on; this.applyAge(); this.update() }
+  }
+  private applyAge() {
+    const here = this.stagesHere, i = here.findIndex(s => s.id === this.shown?.stage), a = here[i], b = here[i + 1], on = this.shown?.on ?? 0
+    if (!a?.grows || !b || !this.body?.growth) return
+    this.body.grow(on && amid(a, b, on, this.shown!.sex).shape); this.stage?.posed(); if (!this.sameScale) this.stage?.refit()
+    this.settle()
+  }
+  /** Let the years pass until a stage is reached; stages that do not grow into each other simply follow. */
+  private growTo(to: number, ms?: number) {
+    cancelAnimationFrame(this.ageAnim)
+    const from = this.age, here = this.stagesHere, way = here.slice(Math.floor(Math.min(from, to)), Math.max(from, to))
+    if (still.matches || !way.length || !way.every(s => s.grows)) { if (this.target.on) { this.target.on = 0; if (this.stagesHere[to]?.id === this.target.stage) this.setAge(to) } this.goStage(to); return }
+    const total = ms ?? Math.min(3200, 700 + 700 * Math.abs(to - from)); let last = performance.now(), v = from
+    const step = (now: number) => {
+      // Time stands still while a stage is being fetched.
+      const ready = this.shown?.stage === this.target.stage && !!this.body?.growth || v === from
+      if (ready) v += (to - from) * Math.min(50, now - last) / total
+      last = now
+      if ((to - from) * (to - v) <= 0) { this.ageAnim = 0; this.setAge(to); if (!this.playing) this.commit('push', true); else if (this.shown?.stage === this.target.stage) this.playOn(); return }
+      if (ready) this.setAge(v)
+      this.ageAnim = requestAnimationFrame(step)
+    }
+    this.ageAnim = requestAnimationFrame(step)
   }
   private play() {
-    const i = this.stagesHere.findIndex(s => s.id === this.target.stage)
     this.playing = true; this.update()
-    if (i === this.stagesHere.length - 1) this.goStage(0); else this.goStage(i + 1)
+    if (this.age >= this.stagesHere.length - 1) this.goStage(0); else this.playNext()
   }
+  private playNext() { const i = Math.floor(this.age); if (this.stagesHere[i]?.grows && !still.matches) this.growTo(i + 1, GROW * (1 - (this.target.on ?? 0))); else this.goStage(i + 1) }
+
+  // ---------- body fat ----------
+  private get peeking() { return this.depth > .2 && this.depth < .8 }
+  private setFat(p: number) { this.fat[this.target.sex] = p; this.applyFat(); this.update(); this.commit() }
+  private applyFat(ids: ViewLayer[] = ['skin', 'fat']) {
+    const sex = this.shown?.sex, info = sex && this.fatInfo[sex], p = sex && this.fat[sex]
+    if (!info || !this.body || !ADULTS.has(this.folder ?? '')) return
+    const w = p === undefined || this.shown!.place !== 'body' ? 0 : shapeWeight(info, p)
+    this.body.shape(ids, [Math.max(0, w), Math.max(0, -w)]); this.stage?.posed()
+    this.settle()
+  }
+  private settle() { clearTimeout(this.settleTimer); this.settleTimer = window.setTimeout(() => this.body?.settle(), 160) }
   private playOn() {
     clearTimeout(this.playTimer); if (!this.playing) return
-    const i = this.stagesHere.findIndex(s => s.id === this.target.stage)
+    const i = Math.floor(this.age), s = this.stagesHere[i]
     if (i >= this.stagesHere.length - 1) return this.stopPlay()
-    this.playTimer = window.setTimeout(() => this.goStage(i + 1), DWELL)
+    this.playTimer = window.setTimeout(() => this.playNext(), s?.grows ? 500 : DWELL)
   }
-  private stopPlay() { clearTimeout(this.playTimer); if (this.playing) { this.playing = false; this.update() } }
+  private stopPlay() { clearTimeout(this.playTimer); cancelAnimationFrame(this.ageAnim); this.ageAnim = 0; if (this.playing) { this.playing = false; this.update() } }
 
   // ---------- loading ----------
   private async load(t: Target, wanted?: string, record: How = 'push') {
     this.loading?.abort(); clearTimeout(this.playTimer)
     const ctl = this.loading = new AbortController(), { signal } = ctl, first = !this.manifest
-    this.target = t; this.notice.hidden = !!this.stage
+    this.target = t; this.notice.hidden = !!this.stage; clearTimeout(this.settleTimer)
     let name = `the ${t.sex} body`, info: LifeStage | undefined
     this.captionUi.busy(this.shown && this.shown.sex !== t.sex ? t.sex : undefined)
     this.markPlace()
     this.say(first ? 'Loading the body…' : 'Loading…', 0)
-    let manifest: Manifest, order: LayerInfo[], ready: ArrayBuffer[] = [], folder: string = t.sex, same = false
+    let manifest: Manifest, order: LayerInfo[], ready: ArrayBuffer[] = [], built: Body | undefined, folder: string = t.sex, same = false
     try {
       if (t.place !== 'body') {
         const place = PLACES.find(p => p[0] === t.place)![1]
@@ -199,19 +251,20 @@ export class App {
         const here = this.stagesHere
         info = here.find(s => s.id === t.stage) ?? here[0]
         if (!info) return this.unavailable(place, record)
-        t.stage = info.id; name = info.label; folder = folderOf(info, t.sex)
+        t.stage = info.id; if (!info.grows) t.on = 0; name = info.label; folder = folderOf(info, t.sex)
         this.time.build(here); this.time.root.hidden = false; this.update()
       }
       same = folder === this.folder && this.complete
       const grown = ADULTS.has(folder), depth = this.depths[t.place]
       const guess: LayerId = depth < 1 && t.place === 'body' ? 'skin' : t.place === 'body' ? 'bones' : 'organs'
       const early = grown && !same ? download(`data/${folder}/${guess}.glb`, undefined, signal) : undefined; early?.catch(() => {})
+      if (grown && !this.fatInfo[t.sex]) this.fatInfo[t.sex] = await loadFat(t.sex).catch(() => undefined)
       manifest = await loadManifest(folder, signal)
       order = [...manifest.layers].sort((a, b) => +(b.id === guess) - +(a.id === guess) || +(depthOf(a.id) < Math.floor(depth)) - +(depthOf(b.id) < Math.floor(depth)))
       // An adult is large, so it appears layer by layer. Earlier stages are small and arrive whole.
       if (same) order = []
       else if (early) { ready = [await early]; order.shift() }
-      else { ready = await Promise.all(order.map(l => this.fetchYoung(`data/${folder}/${l.file}`))); order = [] }
+      else { built = await this.fetchYoung(folder, info?.grows); order = [] }
       if (signal.aborted) return
     } catch (e) {
       if (signal.aborted) return
@@ -231,7 +284,8 @@ export class App {
     this.shown = { ...t }; this.stageInfo = info; this.manifest = manifest; this.folder = folder
     this.content.young = t.place !== 'body'
     cancelAnimationFrame(this.stepAnim); this.step = 0
-    if (!same) { this.complete = false; this.body?.dispose(); this.stage?.setBody(undefined); this.body = new Body(manifest) }
+    if (moved) this.sameScale = t.place === 'growing-up'
+    if (!same) { this.complete = false; this.stage?.setBody(undefined); this.letGo(); this.body = built ?? new Body(manifest) }
     const body = this.body!, parts = manifest.parts.filter(p => p.layer !== 'outline')
     for (const s of info?.steps ?? []) body.reserve(new Map(Object.entries(s.pose).map(([k, m]) => [k, new Matrix4().fromArray(m)])))
     if (!first) { this.peel = { hidden: new Set([...this.peel.hidden].filter(id => body.byId.has(id))) }; this.history = [] }
@@ -244,6 +298,7 @@ export class App {
       for (const data of ready) await body.addLayer(data)
       if (signal.aborted) { thaw?.(); return }
       if (!same) this.stage.setBody(body)
+      this.applyFat(); this.applyAge()
       if (info?.steps?.length) { body.pose(between(info.steps[0]!, info.steps[0]!, 0)); this.stage.posed() }
       await this.frameStage()
       if (signal.aborted) { thaw?.(); return }
@@ -257,25 +312,36 @@ export class App {
     if (this.tour) this.goTour(this.tour.t, this.tour.s, false)
     thaw?.(); this.root.classList.add('ready')
     this.update(); this.commit(record, true)
-    if (moved || info) this.announce(info ? `${info.label}. ${info.summary}` : 'The adult body')
+    if (moved || info && !this.shown.on) this.announce(info ? `${info.label}. ${info.summary}` : 'The adult body')
     if (this.stage && order.length) await this.loadLayers(body, order, signal); else { this.status.hidden = true; if (!order.length) this.complete = true }
     if (signal.aborted) return
     if (info) void this.content.load('life').then(() => this.refreshText(), () => {})
     if (ADULTS.has(folder)) for (const l of manifest.layers) void this.content.load(l.id).then(() => this.refreshText(), () => {})
-    if (info) { this.fetchNext(); this.playOn() } else void loadLife().then(l => { this.life = l; this.refreshAges() }, () => {})
+    if (info) { this.fetchNear(); if (!this.ageAnim) this.playOn() } else void loadLife().then(l => { this.life = l; this.refreshAges() }, () => {})
     performance.mark('body-ready')
   }
-  private fetchYoung(url: string) {
-    let p = this.young.get(url)
-    if (!p) { this.young.set(url, p = download(url)); p.catch(() => this.young.delete(url)) }
+  private fetchYoung(folder: string, grows = false) {
+    let p = this.young.get(folder)
+    if (!p) {
+      this.young.set(folder, p = (async () => {
+        const m = await loadManifest(folder), files = Promise.all(m.layers.map(l => download(`data/${folder}/${l.file}`)))
+        const growth = grows ? fetch(`data/${folder}/morph.json`).then(r => r.json() as Promise<Growth>) : undefined; growth?.catch(() => {})
+        const body = new Body(m)
+        if (this.stage) for (const data of await files) await body.addLayer(data)
+        if (growth) { const g = await growth; body.setGrowth(g, new Body(await loadManifest(g.to)).bounds) }
+        return body
+      })())
+      p.catch(() => this.young.delete(folder))
+    }
     return p
   }
-  /** Have the next stage at hand, so that moving on is immediate. */
-  private fetchNext() {
-    const here = this.stagesHere, next = here[here.findIndex(s => s.id === this.target.stage) + 1]; if (!next) return
-    const folder = folderOf(next, this.target.sex); if (ADULTS.has(folder)) return
-    loadManifest(folder).then(m => Promise.all(m.layers.map(l => this.fetchYoung(`data/${folder}/${l.file}`)))).catch(() => {})
+  /** Have the stages on either side at hand, so that moving along is immediate. */
+  private fetchNear() {
+    const here = this.stagesHere, i = here.findIndex(s => s.id === this.target.stage)
+    for (const s of [here[i + 1], here[i - 1]]) if (s && !ADULTS.has(folderOf(s, this.target.sex))) void this.fetchYoung(folderOf(s, this.target.sex), s.grows).catch(() => {})
   }
+  /** An adult body is large and goes when it is left; the young ones are kept. */
+  private letGo() { const b = this.body; if (b && ADULTS.has(b.manifest.sex ?? '')) b.dispose() }
   private setStops(stops: number[]) {
     this.stops = stops; this.depthUi.build(stops)
     // Land on a whole stop when the one the visitor was at does not exist here.
@@ -295,7 +361,7 @@ export class App {
     if (info === this.stageInfo) this.stage?.setFrame({ size, floor: info.place === 'growing-up' })
   }
   private unavailable(place: string, record: How) {
-    this.body?.dispose(); this.stage?.setBody(undefined)
+    this.stage?.setBody(undefined); this.letGo()
     this.body = undefined; this.manifest = undefined; this.folder = undefined; this.complete = false; this.shown = undefined; this.stageInfo = undefined
     this.selected = undefined; this.tour = undefined; this.stageOpen = false; this.drawer = undefined
     this.status.hidden = true; this.setStops([]); this.search.build([], []); this.update(); this.commit(record, true)
@@ -315,7 +381,7 @@ export class App {
           if (signal.aborted) return
           const made = await body.addLayer(buf)
           if (signal.aborted) return
-          this.failed.delete(l.id); this.stage?.layersAdded(made); done++; this.update(); show()
+          this.failed.delete(l.id); this.stage?.layersAdded(made); if (made.some(x => x.soft)) this.applyFat(made.map(x => x.id)); done++; this.update(); show()
           this.flush(l.id)
         } catch (e) {
           if (signal.aborted) return
@@ -528,6 +594,7 @@ export class App {
   }
   private update() {
     const focus = new Set<string>(), t = this.target, info = this.shown?.place === t.place ? this.stageInfo : undefined
+    const next = this.stagesHere[Math.floor(this.age) + 1], mid = info && next && t.on && this.shown?.stage === t.stage ? { ...amid(info, next, t.on, t.sex), ends: `Worked out from the models before and after it, ${info.label.toLowerCase()} and ${next.label.toLowerCase()}.` } : undefined
     if (this.selected) focus.add(this.selected.id)
     if (this.tour) for (const id of TOURS[this.tour.t]!.stops[this.tour.s]!.ids) focus.add(id)
     this.stage?.setLook({ depth: this.depth, stops: this.stops, overrides: this.overrides, hidden: this.peel.hidden, isolated: this.peel.isolated, focus, selected: this.selected?.id, fade: this.fade && focus.size > 0 })
@@ -535,9 +602,12 @@ export class App {
     this.layersUi.sync(l => { const m = this.overrides.get(l); return m === 'show' ? 1 : m === 'hide' ? 0 : m ? .3 : depthOpacity(l, this.depth, this.stops) }, this.overrides)
     this.browse.sync(this.selected?.id)
     this.details.sync({ fade: this.fade, isolated: !!this.peel.isolated })
-    this.captionUi.sync(t.place, t.sex, info, t.place === 'body' || this.stagesHere.some(s => typeof s.data !== 'string'))
+    this.captionUi.sync(t.place, t.sex, info, t.place === 'body' || this.stagesHere.some(s => typeof s.data !== 'string'), mid)
     this.time.root.hidden = t.place === 'body' || !this.stagesHere.length
-    this.time.sync(Math.max(0, this.stagesHere.findIndex(s => s.id === t.stage)), this.playing)
+    this.time.sync(this.age, this.playing, mid && `${mid.label}, ${mid.measures}`)
+    const fat = t.place === 'body' && this.shown?.place === 'body' && this.shown.sex === t.sex ? this.fatInfo[t.sex] : undefined
+    if (this.fatUi.root.hidden !== !fat) queueMicrotask(() => this.measure())
+    this.fatUi.root.hidden = !fat; this.fatUi.build(fat); this.fatUi.sync(this.fat[t.sex], t.sex, this.peeking)
     this.scale.root.hidden = !info; this.scale.sync(this.sameScale); this.scale.root.classList.toggle('alone', !!info?.steps)
     const n = this.peel.hidden.size, iso = !!this.peel.isolated
     const key = `${n}/${iso}/${this.history.length > 0}`
@@ -569,7 +639,8 @@ export class App {
     if (phone.matches) {
       // The drawer covers the body on a phone; the rest shares the screen with it.
       const over = view && view !== 'explore' ? Math.max(0, this.canvas.parentElement!.getBoundingClientRect().bottom - this.sheet.getBoundingClientRect().top) : 0
-      this.stage.setInset({ left: 0, right: 0, top: life && !view ? 56 : 8, bottom: over + (life && !view ? 40 : 8) })
+      const fat = !view && !this.fatUi.root.hidden ? this.fatUi.root.offsetHeight + 12 : 0
+      this.stage.setInset({ left: 0, right: 0, top: life && !view ? 56 : 8, bottom: over + (life && !view ? 40 : 8) + fat })
     } else this.stage.setInset({ left: life && !view && innerWidth < 1300 ? 250 : 0, right: view ? this.sheet.offsetWidth : 0, top: 6, bottom: life ? 12 : 26 })
   }
 
@@ -590,16 +661,19 @@ export class App {
 
   // ---------- address bar ----------
   private readHash(): { target: Target; depth: number; part?: string } {
-    const q = new URLSearchParams(location.hash.slice(1)), named = DEPTH_STOPS.findIndex(s => s.toLowerCase() === q.get('depth')?.toLowerCase())
+    const q = new URLSearchParams(location.hash.slice(1)), fat = Number.parseFloat(q.get('fat') ?? '')
+    if (!q.has('stage')) this.fat[q.get('sex') === 'female' ? 'female' : 'male'] = Number.isFinite(fat) ? Math.min(60, Math.max(3, fat)) : undefined
+    const named = DEPTH_STOPS.findIndex(s => s.toLowerCase() === q.get('depth')?.toLowerCase())
     const n = named >= 0 ? named : Number.parseFloat(q.get('depth') ?? '0'), place = PLACES.find(p => p[0] === q.get('place'))?.[0] ?? 'body'
     return {
-      target: { place, sex: q.get('sex') === 'female' ? 'female' : 'male', stage: place === 'body' ? undefined : q.get('stage') ?? undefined },
+      target: { place, sex: q.get('sex') === 'female' ? 'female' : 'male', stage: place === 'body' ? undefined : q.get('stage') ?? undefined, on: Math.min(.99, Math.max(0, +(q.get('on') ?? 0) || 0)) },
       depth: Number.isFinite(n) ? Math.min(MAX_DEPTH, Math.max(0, n)) : 0, part: q.get('part') ?? undefined,
     }
   }
   private hash() {
     const { place, stage, sex } = this.target, q = new URLSearchParams()
-    if (place !== 'body') { q.set('place', place); if (stage) q.set('stage', stage) }
+    if (place !== 'body') { q.set('place', place); if (stage) q.set('stage', stage); if (this.target.on) q.set('on', this.target.on.toFixed(2)) }
+    else if (this.fat[sex] !== undefined) q.set('fat', String(Math.round(this.fat[sex])))
     q.set('sex', sex); q.set('depth', String(+this.depths[place].toFixed(2)))
     if (this.selected) q.set('part', this.selected.id)
     return `#${q}`
@@ -616,10 +690,11 @@ export class App {
   private fromUrl() {
     clearTimeout(this.commitTimer); this.stopPlay()
     const h = this.readHash(), t = this.target
-    if (h.target.place !== t.place || h.target.sex !== t.sex || (h.target.stage && h.target.stage !== t.stage)) {
+    if (h.target.place !== t.place || h.target.sex !== t.sex || (h.target.stage && (h.target.stage !== t.stage || h.target.on !== (t.on ?? 0)))) {
       this.stopDepthAnim(); this.depths[h.target.place] = h.depth; this.selected = undefined
       void this.load(h.target, h.part, 'none'); return
     }
+    this.applyFat(); this.update()
     // Set at once, not eased: choosing the camera angle below depends on what is already stripped.
     if (h.depth !== this.depth) { this.stopDepthAnim(); this.depth = h.depth; this.update() }
     const p = this.resolve(h.part)

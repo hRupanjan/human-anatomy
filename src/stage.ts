@@ -96,6 +96,8 @@ export class Stage {
 
   // ---------- content ----------
   setBody(body: Body | undefined) {
+    this.setHover(undefined)
+    for (const l of this.body?.layers.values() ?? []) l.mesh.removeFromParent()
     for (const m of this.solid.values()) this.dropSolid(m)
     for (const m of this.glass.values()) this.dropSolid(m)
     this.solid.clear(); this.glass.clear(); this.hover = undefined
@@ -111,6 +113,8 @@ export class Stage {
     for (const set of [this.solid, this.glass]) for (const [id, m] of set) m.matrix.copy(this.body!.loaded.get(id)!.matrix)
     this.invalidate()
   }
+  /** The body changed size: keep all of it in frame, unless the visitor is looking at something closer. */
+  refit() { if (this.framed && !this.moving && this.body) this.home(undefined, false) }
   /** Hold the present picture over the canvas, and fade it out once the returned function is called. */
   freeze(): () => void {
     if (reduced.matches || !this.body) return () => {}
@@ -134,6 +138,8 @@ export class Stage {
       const mode = look.overrides.get(id)
       this.opacity.set(id, mode === 'show' ? 1 : mode === 'faint' ? FAINT : mode === 'hide' ? 0 : depthOpacity(id, look.depth, look.stops))
     }
+    // Whole skin covers these, so they need no drawing. Eyes and genitals belong to other layers and stay.
+    if (this.opacity.get('skin') === 1 && body.layers.has('skin') && body.layers.has('fat') && !look.isolated && !look.hidden.size) for (const id of ['fat', 'fascia', 'muscles', 'vessels', 'lymph', 'joints', 'bones'] as const) this.opacity.set(id, 0)
     this.opacity.set('outline', GLASS)
     const want = new Set([...look.focus, ...(look.isolated ?? [])].filter(id => body.loaded.has(id) && !look.hidden.has(id)))
     if (look.isolated) for (const id of want) if (!look.isolated.has(id) && !look.focus.has(id)) want.delete(id)

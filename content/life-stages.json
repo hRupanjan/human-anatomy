@@ -3,7 +3,7 @@
   "id": "d1",
   "place": "before-birth",
   "label": "Day 1",
-  "age": "Day 1 after fertilisation, week 2 of pregnancy",
+  "age": "Day 1 after fertilisation, week 3 of pregnancy",
   "data": "d1",
   "size": {
    "label": "Across",
@@ -13,7 +13,7 @@
   "changes": [
    [
     "Zona pellucida",
-    "The clear shell around the egg; it lets only one sperm in"
+    "The clear coat around the egg. After one sperm fuses with the egg, changes in the coat help prevent other sperm entering"
    ],
    [
     "Pronuclei",
@@ -56,7 +56,7 @@
    ],
    [
     "Where",
-    "Travelling down the uterine tube towards the uterus"
+    "Near the end of the uterine tube or entering the uterus"
    ]
   ],
   "basis": "A diagram built from published sizes, not a scan. Colours are chosen for clarity; real cells are nearly transparent."
@@ -103,7 +103,7 @@
    "mm": 54
   },
   "weight": "about 14 g",
-  "summary": "Every organ has formed. From here on the work is mostly growth and maturing.",
+  "summary": "The major organ systems have begun to form. They continue to develop as the fetus grows.",
   "changes": [
    [
     "Name",
@@ -256,18 +256,18 @@
   "id": "birth",
   "place": "before-birth",
   "label": "Birth",
-  "age": "About 38 weeks after fertilisation, week 40 of pregnancy",
+  "age": "Shown at the due date, week 40 of pregnancy, about 38 weeks after fertilisation. Many births come earlier or later",
   "data": "birth",
   "size": {
    "label": "Crown to heel",
    "mm": 495
   },
   "weight": "about 3.3 kg",
-  "summary": "The baby moves down through the mother's pelvis, turning as it goes so that the widest part of the head always meets the widest part of the passage.",
+  "summary": "In a typical head-first vaginal birth, the baby moves down through the pelvis, tucks its chin to present a smaller head diameter, and turns as it descends.",
   "changes": [
    [
     "Labour",
-    "Usually 8 to 18 hours for a first baby, shorter for later ones"
+    "The established first stage averages about 8 hours for a first birth and about 5 hours for later births. The full length of labour varies"
    ],
    [
     "Pelvis",
@@ -286,7 +286,7 @@
   "steps": [
    {
     "title": "Before labour",
-    "text": "The baby lies head down with the chin on the chest. The head is entering the pelvis, usually facing one of the mother's sides. The cervix is closed."
+    "text": "In this example the baby is head down, with chin tucked and head facing one side as it enters the pelvis. The cervix may still be closed or may already have begun to open."
    },
    {
     "title": "The cervix opens",
@@ -294,7 +294,7 @@
    },
    {
     "title": "Down and round",
-    "text": "The second stage begins. With each push the head moves down. When it meets the muscles of the pelvic floor it turns, so the baby now faces the mother's back."
+    "text": "The second stage begins once the cervix is fully open. As the head comes down it usually turns, so the baby faces the mother's back. The turn can begin earlier, and pushing may start later."
    },
    {
     "title": "The head is born",
@@ -302,15 +302,15 @@
    },
    {
     "title": "The shoulders turn",
-    "text": "The head turns to the side again, in line with the shoulders. The shoulders turn inside the pelvis; the front one comes out under the pubic bone first, then the other."
+    "text": "After the head is born, it turns slightly to line up with the shoulders. It turns further as the shoulders rotate in the pelvis. The front shoulder usually comes out under the pubic bone, followed by the back shoulder."
    },
    {
     "title": "The baby is born",
-    "text": "The rest of the body follows quickly. With the first breaths the lungs fill with air and blood begins to flow through them. The cord is clamped, often after a minute or more."
+    "text": "The rest of the body follows. As the first breaths fill the lungs with air, blood flow through them increases. The cord is often clamped after a minute or more."
    },
    {
     "title": "The placenta follows",
-    "text": "In the third stage the uterus shrinks and the placenta peels off its wall, usually within half an hour. The uterus stays tightly contracted, which stops the bleeding."
+    "text": "In the third stage the uterus contracts and the placenta peels off its wall and is delivered, often within half an hour and usually within an hour. The tight uterus limits the bleeding."
    }
   ]
  },
@@ -336,7 +336,7 @@
    ],
    [
     "Wrists and kneecaps",
-    "Still cartilage, so they would not show on an X-ray"
+    "The small carpal bones and the kneecaps are still cartilage, so their bony centres are not yet visible on a routine X-ray"
    ],
    [
     "Heart and lungs",
@@ -344,7 +344,7 @@
    ],
    [
     "Teeth",
-    "Already forming inside the jaws, none through the gum"
+    "The teeth are forming inside the jaws. Most newborns have no teeth through the gums"
    ]
   ],
   "basis": "No openly licensed scan of a newborn with complete organs was found. The organs here are a one year old's, resized to a newborn, so the liver, adrenal glands and thymus look smaller for the body than they really are. The skeleton is an adult one resized segment by segment to typical newborn proportions: the fontanelles, growth plates and cartilage ends are not modelled. Length and weight are WHO medians, averaged for boys and girls."
@@ -398,11 +398,11 @@
    "mm": 1097
   },
   "weight": "about 18 kg",
-  "summary": "The brain is close to adult size while the body is barely a quarter of its final weight.",
+  "summary": "The brain is close to adult size, while the rest of the body still has years of growth ahead.",
   "changes": [
    [
     "Teeth",
-    "All 20 milk teeth are in place, with the adult teeth waiting behind them"
+    "Most five-year-olds have all 20 milk teeth. The permanent teeth are developing in the jaws, and the first can start to come through around this age"
    ],
    [
     "Kneecaps",
@@ -433,7 +433,7 @@
    "mm": 1382
   },
   "weight": "about 32 kg",
-  "summary": "The last calm years before puberty, with steady growth of about 5 to 6 cm a year.",
+  "summary": "Many children are still growing steadily at about 5 to 6 cm a year. Some have already started puberty and may be approaching or entering their growth spurt.",
   "changes": [
    [
     "Teeth",
@@ -480,7 +480,7 @@
    ],
    [
     "Growth plates",
-    "Closing from the elbow outwards, usually a year or two earlier in girls"
+    "Growth plates close at different times in different bones as puberty progresses. They tend to close earlier in girls than in boys"
    ],
    [
     "Brain",

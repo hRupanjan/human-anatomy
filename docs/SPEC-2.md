@@ -47,5 +47,12 @@ Layer `skin` in Before birth is the embryo's surface. In Growing up the child ha
 - Birth: previous/next through `steps`, animated, reduced-motion safe.
 - Deep links: `#place=growing-up&stage=5y&sex=female&part=liver`.
 
+## Growth and body fat (added 2026-12-23)
+- The timeline is continuous. Between two stages that both have a `morph.json` (newborn to adult, 12 to 36 weeks) the body changes shape gradually: bones and brain by a fitted affine map each (they are the same adult meshes resized, mean error about 0.1 mm), organs by matching size and place, the outline or fetal skin by stored targets per point. Caption and slider name the age between and typical height and weight (WHO, CDC medians). Growth follows height, not time, so it is quick at first. Play glides through the ages. Birth and the first cells only step.
+- `#…&on=0.40` keeps a place between stages.
+- Body fat, adults only, in Body: one bar at the lower left from leanest to most fat the model allows (men about 13 to 40%, women about 26 to 48%), with weight and the healthy range. The skin moves along smoothed directions by a sex-specific pattern, scaled so that the added volume weighs what it should. A yellow layer of fat under the skin shows when the skin is peeled (See the fat). `#…&fat=32`.
+- Never for children: their body is only the plain outline.
+- Built by `pipeline/morph.py` and `pipeline/fat.py`; the packer stores targets as extra attributes (`_P1`, `_N1`, `_P2`, `_N2`).
+
 ## Done means
 Everything in SPEC.md's quality bar, plus: no more than one panel over the body at 1440x900; at 390x844 the body gets at least half the height with nothing selected; dev and build work; `npx tsc --noEmit` clean; checked in a real browser in light and dark.

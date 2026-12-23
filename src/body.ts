@@ -7,12 +7,18 @@ import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.j
 import { MeshBVH } from 'three-mesh-bvh'
 import { viewLayer, type Manifest, type Part, type ViewLayer } from './data'
 
-const ROUGH: Record<ViewLayer, number> = { outline: .5, fascia: .6, skin: .72, muscles: .58, organs: .46, vessels: .5, nerves: .6, lymph: .55, joints: .5, bones: .68 }
+const ROUGH: Record<ViewLayer, number> = { outline: .5, fascia: .6, skin: .72, fat: .5, muscles: .58, organs: .46, vessels: .5, nerves: .6, lymph: .55, joints: .5, bones: .68 }
 
 export interface LoadedPart { part: Part; layer: Layer; instance: number; box: Box3; bvh?: MeshBVH; matrix: Matrix4; inverse: Matrix4 }
 
+/** Points of a surface that changes shape: where they rest, and how far each goal is from there. */
+interface Soft { at: Float32Array; facing: Int8Array; goals: { by: Float32Array; facing: Int8Array }[] }
+/** How a stage becomes the next one: `parts` holds a 3 by 4 matrix, row by row, for each part. */
+export interface Growth { to: string; parts: Record<string, number[]> }
+
 export class Layer {
   readonly parts: LoadedPart[] = []
+  soft?: Soft
   constructor(readonly id: ViewLayer, readonly mesh: BatchedMesh, readonly material: MeshStandardMaterial) {}
   /** Geometry sharing this layer's buffers but drawing one part only. */
   slice(instance: number): BufferGeometry {
@@ -51,6 +57,18 @@ function pad4(a: BufferAttribute | InterleavedBufferAttribute): BufferAttribute 
   return new BufferAttribute(out, 4, a.normalized)
 }
 
+/** The same, but as metres in the world, ready to be moved about. */
+function plain3(a: BufferAttribute | InterleavedBufferAttribute, matrix?: Matrix4): Float32Array {
+  const out = new Float32Array(a.count * 3)
+  for (let i = 0; i < a.count; i++) { V.fromBufferAttribute(a, i); if (matrix) V.applyMatrix4(matrix); V.toArray(out, i * 3) }
+  return out
+}
+function bytes4(a: BufferAttribute | InterleavedBufferAttribute): Int8Array {
+  const out = new Int8Array(a.count * 4)
+  for (let i = 0; i < a.count; i++) { V.fromBufferAttribute(a, i).normalize().multiplyScalar(127); out[i * 4] = V.x; out[i * 4 + 1] = V.y; out[i * 4 + 2] = V.z }
+  return out
+}
+
 export class Body {
   readonly layers = new Map<ViewLayer, Layer>()
   readonly loaded = new Map<string, LoadedPart>()
@@ -58,6 +76,7 @@ export class Body {
   readonly bounds = new Box3()
   /** Size of this body against a grown one. Every camera distance scales with it, so a 3 mm embryo handles like an adult. */
   readonly unit: number
+  growth?: { to: string; maps: Map<string, Matrix4>; from: Box3; until: Box3 }
   private rest = new Map<LoadedPart, { matrix: Matrix4; box: Box3 }>()
   private idle: LoadedPart[] = []
   private idleTimer = 0
@@ -95,9 +114,20 @@ export class Body {
     const mesh = new BatchedMesh(nodes.length, verts, idx, material)
     mesh.name = id; mesh.frustumCulled = false; mesh.matrixAutoUpdate = false
     const layer = new Layer(id, mesh, material), color = new Color()
+    const goals = ['1', '2'].filter(k => nodes[0]!.mesh.geometry.hasAttribute(`_p${k}`))
+    if (goals.length) layer.soft = { at: new Float32Array(verts * 3), facing: new Int8Array(verts * 4), goals: goals.map(() => ({ by: new Float32Array(verts * 3), facing: new Int8Array(verts * 4) })) }
+    let start = 0
     for (const { part, mesh: m } of nodes) {
-      const g = new BufferGeometry()
+      const g = new BufferGeometry(), src = m.geometry
+      if (layer.soft) {
+        const at = plain3(src.getAttribute('position'), m.matrixWorld), facing = bytes4(src.getAttribute('normal'))
+        layer.soft.at.set(at, start * 3); layer.soft.facing.set(facing, start * 4)
+        goals.forEach((k, i) => { const to = layer.soft!.goals[i]!; to.by.set(plain3(src.getAttribute(`_p${k}`)), start * 3); to.facing.set(bytes4(src.getAttribute(`_n${k}`)), start * 4) })
+        start += at.length / 3; m.matrixWorld.identity()
+        g.setAttribute('position', new BufferAttribute(at, 3)); g.setAttribute('normal', new BufferAttribute(facing, 4, true))
+      } else {
       g.setAttribute('position', pad4(m.geometry.getAttribute('position'))); g.setAttribute('normal', pad4(m.geometry.getAttribute('normal')))
+      }
       g.setIndex(m.geometry.index)
       const gid = mesh.addGeometry(g), instance = mesh.addInstance(gid)
       mesh.setMatrixAt(instance, m.matrixWorld); mesh.setColorAt(instance, color.set(id === 'outline' ? '#fff' : part.color))
@@ -114,13 +144,55 @@ export class Body {
     return layer
   }
 
-  /** Move tagged parts, each by a world-space matrix from its resting place. */
-  pose(poses: ReadonlyMap<string, Matrix4>) {
+  /** Bend the changing surfaces towards their goals, 0 to 1 each. Call `settle` once the shape stays. */
+  shape(ids: ViewLayer[], weights: number[]) {
+    for (const id of ids) {
+      const layer = this.layers.get(id), s = layer?.soft; if (!layer || !s) continue
+      const pos = layer.mesh.geometry.getAttribute('position') as BufferAttribute, nor = layer.mesh.geometry.getAttribute('normal') as BufferAttribute
+      const p = pos.array as Float32Array, n = nor.array as Int8Array
+      p.set(s.at); n.set(s.facing)
+      s.goals.forEach((g, i) => {
+        const w = weights[i] ?? 0; if (!w) return
+        for (let j = 0; j < p.length; j++) p[j]! += w * g.by[j]!
+        for (let j = 0; j < n.length; j++) n[j] = n[j]! + w * (g.facing[j]! - s.facing[j]!)
+      })
+      pos.needsUpdate = nor.needsUpdate = true
+    }
+  }
+  /** Renew what picking needs after a change of shape. */
+  settle() {
+    for (const layer of this.layers.values()) {
+      if (!layer.soft || layer.id === 'outline') continue
+      const pos = layer.mesh.geometry.getAttribute('position') as BufferAttribute
+      for (const lp of layer.parts) {
+        const r = layer.mesh.getGeometryRangeAt(lp.instance)!
+        lp.box.makeEmpty(); for (let i = r.vertexStart; i < r.vertexStart + r.vertexCount; i++) lp.box.expandByPoint(V.fromBufferAttribute(pos, i))
+        lp.box.expandByScalar(.0004 * this.unit); lp.bvh = undefined
+      }
+      this.idle.push(...layer.parts)
+    }
+    this.pumpIdle()
+  }
+  setGrowth(g: Growth, until: Box3) {
+    this.growth = { to: g.to, from: this.bounds.clone(), until, maps: new Map(Object.entries(g.parts).map(([id, m]) => [id, new Matrix4().fromArray([...m, 0, 0, 0, 1]).transpose()])) }
+  }
+  /** Part of the way, 0 to 1, to the next stage of life. */
+  grow(k: number) {
+    const g = this.growth; if (!g) return
+    const at = new Map<string, Matrix4>(), rest = new Matrix4().elements
+    for (const [id, m] of g.maps) { const x = new Matrix4(); for (let i = 0; i < 16; i++) x.elements[i] = rest[i]! + (m.elements[i]! - rest[i]!) * k; at.set(id, x) }
+    this.pose(at, lp => lp.part.id)
+    this.shape(['outline', 'skin'], [k])
+    this.bounds.min.lerpVectors(g.from.min, g.until.min, k); this.bounds.max.lerpVectors(g.from.max, g.until.max, k)
+  }
+
+  /** Move named parts, each by a world-space matrix from its resting place. */
+  pose(poses: ReadonlyMap<string, Matrix4>, name: (lp: LoadedPart) => string | undefined = lp => lp.part.tag) {
     for (const lp of this.loaded.values()) {
-      if (!lp.part.tag) continue
+      const key = name(lp); if (!key) continue
       let r = this.rest.get(lp)
       if (!r) this.rest.set(lp, r = { matrix: lp.matrix.clone(), box: lp.box.clone() })
-      const m = poses.get(lp.part.tag)
+      const m = poses.get(key)
       lp.matrix.copy(r.matrix); lp.box.copy(r.box)
       if (m) { lp.matrix.premultiply(m); lp.box.applyMatrix4(m) }
       lp.inverse.copy(lp.matrix).invert(); lp.layer.mesh.setMatrixAt(lp.instance, lp.matrix)

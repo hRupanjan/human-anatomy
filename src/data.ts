@@ -1,6 +1,6 @@
 export type Sex = 'male' | 'female'
 /** `outline` is the plain glass figure around a child's organs: always faint, never selectable. */
-export type LayerId = 'outline' | 'skin' | 'muscles' | 'organs' | 'vessels' | 'nerves' | 'lymph' | 'joints' | 'bones'
+export type LayerId = 'outline' | 'skin' | 'fat' | 'muscles' | 'organs' | 'vessels' | 'nerves' | 'lymph' | 'joints' | 'bones'
 
 /** Fascia comes in the muscle file but covers the muscles like a stocking, so the viewer peels it separately. */
 export type ViewLayer = LayerId | 'fascia'
@@ -22,7 +22,7 @@ export interface Content {
 }
 
 /** Layers in the order the depth slider removes them. Layers in one group leave together. */
-export const DEPTH_GROUPS: ViewLayer[][] = [['skin', 'fascia'], ['muscles'], ['organs'], ['vessels', 'nerves', 'lymph'], ['joints'], ['bones']]
+export const DEPTH_GROUPS: ViewLayer[][] = [['skin', 'fat', 'fascia'], ['muscles'], ['organs'], ['vessels', 'nerves', 'lymph'], ['joints'], ['bones']]
 export const DEPTH_STOPS = ['Skin', 'Muscles', 'Organs', 'Vessels & nerves', 'Joints', 'Bones']
 export const MAX_DEPTH = DEPTH_STOPS.length - 1
 
@@ -44,8 +44,8 @@ export function toDepth(local: number, stops: readonly number[]) {
 }
 export function depthOpacity(l: ViewLayer, depth: number, stops: readonly number[] = ALL_STOPS) {
   const d = toLocal(depth, stops)
-  // Skin goes in the first half of its band, the fascia under it in the second.
-  const left = l === 'skin' ? 1 - d / .55 : l === 'fascia' ? (1 - d) / .5 : stops.indexOf(depthOf(l)) + 1 - d
+  // Within the first band the skin goes first, then the fat under it, then the fascia.
+  const left = l === 'skin' ? 1 - d / .4 : l === 'fat' ? (.8 - d) / .2 : l === 'fascia' ? (1 - d) / .2 : stops.indexOf(depthOf(l)) + 1 - d
   return Math.min(1, Math.max(0, left))
 }
 

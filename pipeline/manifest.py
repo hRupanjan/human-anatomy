@@ -5,7 +5,7 @@ LAT = {}
 for r in open(ROOT+'/raw/zanatomy/TA2.csv', encoding='utf-8-sig').read().splitlines()[1:]:
     c = r.strip('"').split(';')
     if len(c) > 2 and c[2]: LAT.setdefault(slugify(re.sub(r'^[(\[](.*)[)\]]$', r'\1', c[1])), re.sub(r'^[(\[](.*)[)\]]$', r'\1', c[2]))
-LABEL = [('outline', 'Body outline'), ('skin', 'Skin'), ('muscles', 'Muscles'), ('organs', 'Organs'), ('vessels', 'Heart & vessels'), ('nerves', 'Brain & nerves'), ('lymph', 'Lymphatics'), ('joints', 'Joints & ligaments'), ('bones', 'Bones')]
+LABEL = [('outline', 'Body outline'), ('skin', 'Skin'), ('fat', 'Fat'), ('muscles', 'Muscles'), ('organs', 'Organs'), ('vessels', 'Heart & vessels'), ('nerves', 'Brain & nerves'), ('lymph', 'Lymphatics'), ('joints', 'Joints & ligaments'), ('bones', 'Bones')]
 def latin(slug):
     for s in (slug, re.sub('-muscle$', '', slug), slug+'-muscle', slug+'-bone', re.sub('-(m\\d-segment|abdominal-part|thoracic-part)$', '', slug)):
         if s in LAT: return LAT[s]

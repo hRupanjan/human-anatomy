@@ -33,6 +33,9 @@ Needs pydicom and scikit-image, `raw/ped-studies.json` and the outlines from the
     python pipeline/growing.py                # newborn to 15 years
     python pipeline/prenatal.py               # first cells, fetus, birth
     bash pipeline/pack_stages.sh 5y-m w20     # name the stages to pack
+    python pipeline/morph.py                  # how each stage grows into the next
+    python pipeline/fat.py                    # body fat shapes for both adults
+    bash pipeline/pack_stages.sh 5y-m 5y-f    # pack again after morph.py; node pipeline/pack.mjs male skin, male fat after fat.py
     python pipeline/life.py && python pipeline/life_content.py
     node pipeline/check.mjs all
 

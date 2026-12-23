@@ -10,6 +10,8 @@ export function rail(o: {
   class: string; label: string; step: number
   /** Position in stops, while dragging or stepping. */
   move: (v: number) => void
+  /** Stops with nothing between them and the next. */
+  whole?: (i: number) => boolean
   /** A stop was chosen by name. */
   settle: (i: number) => void
 }) {
@@ -36,8 +38,8 @@ export function rail(o: {
   track.addEventListener('lostpointercapture', () => root.classList.remove('dragging'))
   input.addEventListener('input', () => go(+input.value))
   input.addEventListener('keydown', e => {
-    const s = o.step === 1 ? 1 : .25
-    const to = { ArrowDown: value + s, ArrowRight: value + s, ArrowUp: value - s, ArrowLeft: value - s, PageDown: Math.floor(value + 1.001), PageUp: Math.ceil(value - 1.001), Home: 0, End: last() }[e.key]
+    const s = o.step === 1 ? 1 : .25, on = o.whole?.(Math.floor(value)) ? 1 : s, back = o.whole?.(Math.ceil(value) - 1) ? 1 : s
+    const to = { ArrowDown: value + on, ArrowRight: value + on, ArrowUp: value - back, ArrowLeft: value - back, PageDown: Math.floor(value + 1.001), PageUp: Math.ceil(value - 1.001), Home: 0, End: last() }[e.key]
     if (to === undefined) return
     e.preventDefault()
     const v = Math.min(last(), Math.max(0, to))

@@ -44,7 +44,11 @@ export const CREDITS: Credit[] = [
   },
   {
     title: 'Growing up and Before birth',
-    text: 'The skeleton and brain of children and babies are the adult ones, resized part by part to published average proportions. The fetus, uterus, cord and first cells are models built from published measurements, not scans. Each stage says how it was made under About this stage. Children are shown only as organs and skeleton inside a plain outline.',
+    text: 'The skeleton and brain of children and babies are the adult ones, resized part by part to published average proportions. The fetus, uterus, cord and first cells are models built from published measurements, not scans. Each stage says how it was made under About this stage. Children are shown only as organs and skeleton inside a plain outline. Between stages the body is worked out from the models on either side: bones move from one to the other, organs change size and place, and height and weight follow the WHO growth standards and reference and the CDC growth charts.',
+  },
+  {
+    title: 'Body fat',
+    text: 'A model, not a scan. Fat is added under the skin where people usually gain it first, around the belly in men and on the hips, thighs and breasts in women, in the amount that gives the weight shown. Muscles, bones and organs stay as they are, and fat around the organs is not drawn. Healthy ranges for ages 20 to 39 are from Gallagher and others, American Journal of Clinical Nutrition, 2000.',
   },
   {
     title: 'This site',

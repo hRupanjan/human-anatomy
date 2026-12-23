@@ -8,5 +8,6 @@ for s in S:
     p = f"{ROOT}/raw/build/{d[0]}/steps.json"
     if os.path.exists(p):
         poses = json.load(open(p)); assert len(poses) == len(s['steps']), 'one pose per birth step'; s['steps'] = [t | dict(pose=q) for t, q in zip(s['steps'], poses)]
+    if all(os.path.exists(f'{ROOT}/public/data/{x}/morph.json') for x in d): s['grows'] = True
     out.append(s)
 json.dump(dict(stages=out), open(ROOT+'/public/data/life.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':')); print(len(out), 'stages', [s['id'] for s in out])

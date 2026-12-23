@@ -12,12 +12,14 @@ export function caption(on: { sex: (s: Sex) => void; more: () => void; ways: [st
   const stage = el('div', { class: 'stage-caption', hidden: true }, title, age, text, more)
   return {
     who, more, root: el('div', { class: 'caption' }, stage, ways),
-    sync(place: Place, sex: Sex, s: LifeStage | undefined, sexed: boolean) {
+    sync(place: Place, sex: Sex, s: LifeStage | undefined, sexed: boolean, between?: { label: string; measures: string; ends: string }) {
       const grown = place === 'body' || (!!s && isAdult(s))
       who.hidden = !sexed
       sexes.forEach((b, i) => { b.textContent = grown ? ['Man', 'Woman'][i]! : ['Boy', 'Girl'][i]!; b.setAttribute('aria-pressed', String((i === 0) === (sex === 'male'))) })
       stage.hidden = !s
       if (!s) return
+      more.hidden = !!between
+      if (between) { title.textContent = between.label; age.textContent = between.measures; text.textContent = between.ends; return }
       title.textContent = s.label
       age.textContent = [s.size ? `${length(s.size.mm)} ${s.size.label.toLowerCase().replace(/^(height|length)$/, m => (m === 'height' ? 'tall' : 'long'))}` : '', s.weight ?? ''].filter(Boolean).join(', ')
       text.textContent = s.summary

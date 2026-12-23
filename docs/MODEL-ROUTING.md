@@ -44,3 +44,10 @@ Signed off 2026-12-23. Not covered: a physical phone, Safari itself, a slow conn
 - Random sample of 140 by Claude Alt: 6 serious errors left, 10 minor. At least two were introduced by the first pass.
 - Second pass (Claude Alt) over the other 1,714: 83 corrected. No sample was drawn after it, so the remaining error rate is not measured.
 - Doubtful positions were settled by measuring the 3D model.
+
+## Life-stage fact check, 2026-12-23
+- Codex read the stage and part text for Before birth and Growing up: 28 findings, 3 serious (reduced fetal movement, waters breaking, how the head passes the pelvis), 25 minor.
+- The orchestrator judged every one sound and applied them all, five in its own wording. No sample was drawn afterwards.
+
+## Growth and body fat engines, 2026-12-23
+- Written and checked by the orchestrator (Claude Opus), no delegate: the work was tightly coupled to the pipeline and viewer already in its context.
