@@ -55,7 +55,10 @@ def pattern(sex, p, n):
 def build(sex):
     V, F, J = surface(sex, 'skin'); quiet = np.zeros(len(V), bool); groin = np.zeros(len(V), bool)
     for q in J: quiet[q['v'][0]:sum(q['v'])] = bool(STILL.search(q['id'])); groin[q["v"][0]:sum(q["v"])] = bool(re.search("urogenital|pubic-hair", q["id"]))
-    S = Solid(V, F); wide = gaussian_filter(S.sdf, .010/S.d); soft = gaussian_filter(S.sdf, .018/S.d); U, inv = np.unique(np.round(V, 4), axis=0, return_inverse=True); inv = inv.reshape(-1); still_ = np.zeros(len(U)); np.maximum.at(still_, inv, quiet.astype(float))
+    # Alpha cards have no volume. Leave them out of the solid and swept area.
+    shell = np.concatenate([F[q['f'][0]:sum(q['f'])] for q in J
+                            if not re.search('hairs-of-head|eyebrow|eyelash', q['id'])])
+    S = Solid(V, shell); wide = gaussian_filter(S.sdf, .010/S.d); soft = gaussian_filter(S.sdf, .018/S.d); U, inv = np.unique(np.round(V, 4), axis=0, return_inverse=True); inv = inv.reshape(-1); still_ = np.zeros(len(U)); np.maximum.at(still_, inv, quiet.astype(float))
     _, nb = cKDTree(U).query(U, 13); n0 = S.slope(wide, U); n = S.slope(gaussian_filter(S.sdf, .022/S.d), U)      # broad directions, so that folds do not pinch
     pick = np.random.default_rng(3).permutation(len(U))[:14000]; fd, fj = cKDTree(U[pick]).query(U, 48); fw = np.exp(-fd**2/(2*.016**2))*((n0[pick][fj]*n0[:, None]).sum(-1) > .1)+1e-9; fw /= fw.sum(1, keepdims=True); flow1 = lambda X: (X[pick][fj]*fw[..., None]).sum(1); flow = lambda X: flow1(flow1(flow1(X)))
     def even(x, k):
@@ -66,14 +69,21 @@ def build(sex):
     room = np.full(len(U), .2)       # room before the skin meets another part of the body
     out_ = np.zeros(len(U), bool)      # pieces lying just under other skin (nipple, areola) count room only once they are outside
     for t in np.arange(.002, .2, .004): s_ = S.at(S.sdf, U+n*t); room = np.where((room == .2) & out_ & (s_ < -.001), t, room); out_ |= s_ > 0
-    tri = inv[F]; tri = tri[(tri[:, 0] != tri[:, 1]) & (tri[:, 1] != tri[:, 2]) & (tri[:, 0] != tri[:, 2])]
+    tri = inv[shell]; tri = tri[(tri[:, 0] != tri[:, 1]) & (tri[:, 1] != tri[:, 2]) & (tri[:, 0] != tri[:, 2])]
     c3 = np.cross(U[tri[:, 1]]-U[tri[:, 0]], U[tri[:, 2]]-U[tri[:, 0]]); big = ((c3*n[tri].mean(1)).sum(1) > .3*np.linalg.norm(c3, axis=1)) & (S.at(S.sdf, U[tri].mean(1)) > -.004); out = tri[big]
     vol0 = S.vol-.5*S.d*np.linalg.norm(c3, axis=1)[big].sum()/2-(.0045 if sex == 'male' else .0035)      # less the air in the lungs
     f0 = BASE[sex]; lean = 1/(1/1.1+f0/(1-f0)/.9)*vol0*1000; kg = lambda pct: lean/(1-pct); M0 = kg(f0)
     fatty = lambda dv: (f0*M0+.9*1000*dv)/(M0+.9*1000*dv)
+    # Keep the eyelid/globe fit and the attached cards stationary. Blend
+    # down the cheek into the ordinary facial fat distribution.
+    stop = np.clip(((1.571 if sex == 'male' else .742)-U[:, 1])/.05, 0, 1)
+    stop = stop*stop*(3-2*stop)
+    cards = np.concatenate([np.arange(q['v'][0], sum(q['v'])) for q in J
+                            if re.search('hairs-of-head|eyebrow|eyelash', q['id'])])
+    stop[inv[cards]] = 0
     def grown(k):
         """fat smooths the shape under it as well as standing out from it"""
-        t = np.minimum(T*k, .46*room); t = even(np.minimum(even(t, 10), .5*room), 4); a = np.clip(t/.025, 0, 1)*.75; bulge = S.at(soft, U); D = n*(t-a*np.clip(bulge+.002, -.012, .012))[:, None]; return U+D+(flow(flow(D))-D)*free[:, None]
+        t = np.minimum(T*k, .46*room); t = even(np.minimum(even(t, 10), .5*room), 4); a = np.clip(t/.025, 0, 1)*.75; bulge = S.at(soft, U); D = n*(t-a*np.clip(bulge+.002, -.012, .012))[:, None]; return U+(D+(flow(flow(D))-D)*free[:, None])*stop[:, None]
     def volume(W):
         """swept between the outer skin and the same skin moved"""
         rate = lambda s: (lambda X: (np.cross(X[out[:, 1]]-X[out[:, 0]], X[out[:, 2]]-X[out[:, 0]])/2*(W-U)[out].mean(1)).sum())(U+s*(W-U)); return (rate(0)+4*rate(.5)+rate(1))/6
@@ -85,7 +95,7 @@ def build(sex):
     want = (f0-LOW[sex])*M0/(1-LOW[sex])/900; wide_ = np.clip(dq/.06, 0, 1); wide_ = wide_*wide_*(3-2*wide_); gz = np.zeros(len(U)); np.maximum.at(gz, inv, groin.astype(float)); gd = np.clip((cKDTree(U[gz > 0]).query(U)[0]-.03)/.07, 0, 1); wide_ = wide_*gd*gd*(3-2*gd); clamp = lambda D: D*np.minimum(1, room2*.85/np.maximum(-(D*n0).sum(1), 1e-9))[:, None]; cut = lambda k: (lambda D: U+clamp(D+(flow(flow(D))-D)*wide_[:, None]))(wide_[:, None]*-n0*even(np.minimum(even(np.minimum(room2*.8, T*k), 8), room2*.8), 6)[:, None]); lo, hi = 0, .04
     for _ in range(8):
         k2 = (lo+hi)/2; lo, hi = (k2, hi) if -volume(cut(k2)) < want else (lo, k2)
-    low = cut(k2); dl = volume(low); pc = [fatty(dl), f0, *(fatty(volume(U+(top-U)*x)) for x in (.25, .5, .75)), fatty(dv)]
+    low = U+(cut(k2)-U)*stop[:, None]; dl = volume(low); pc = [fatty(dl), f0, *(fatty(volume(U+(top-U)*x)) for x in (.25, .5, .75)), fatty(dv)]
     d = f'{ROOT}/raw/build/{sex}/'; top[inv].astype('<f4').tofile(d+'skin.t'); low[inv].astype('<f4').tofile(d+'skin.t2')
     # the fat itself: just under the skin, and following it
     bald = np.concatenate([F[q['f'][0]:sum(q['f'])] for q in J if not re.search('hair|eyebrow|eyelash|nail', q['id'])]); fine = Solid(V, bald, .003); g = gaussian_filter(fine.sdf, .8); g = g-np.quantile(fine.at(g, U[out].mean(1)), .1)+.0025; fv, ff, _, _ = marching_cubes(g, 0); fv = fine.lo+(fv+.5)*fine.d; lab = trimesh_main(fv, ff); fv, ff = lab

@@ -1,6 +1,6 @@
 import {
   BatchedMesh, Box3, BufferAttribute, BufferGeometry, Color, DoubleSide, FrontSide, InterleavedBufferAttribute, Matrix4, Mesh,
-  MeshStandardMaterial, MeshPhysicalMaterial, Ray, Vector3, Vector4, type Object3D,
+  MeshStandardMaterial, MeshPhysicalMaterial, TextureLoader, SRGBColorSpace, type Texture, Ray, Vector3, Vector4, type Object3D,
 } from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
@@ -24,6 +24,7 @@ export class Layer {
   slice(instance: number): BufferGeometry {
     const g = new BufferGeometry(), src = this.mesh.geometry, r = this.mesh.getGeometryRangeAt(instance)!
     g.setAttribute('position', src.getAttribute('position')); g.setAttribute('normal', src.getAttribute('normal'))
+    for (const key of ['uv', 'iris']) if (src.hasAttribute(key)) g.setAttribute(key, src.getAttribute(key))
     g.setIndex(src.index); g.setDrawRange(r.start, r.count)
     return g
   }
@@ -65,17 +66,58 @@ if (uMove > .5 && distance(mvPosition.xyz, uZone.xyz) < uZone.w) {
 vTissuePosition = mvPosition.xyz;
 mvPosition = modelViewMatrix * mvPosition;
 gl_Position = projectionMatrix * mvPosition;`
-export function tissue(id: ViewLayer): MeshStandardMaterial {
+// A shared atlas keeps skin, brows, hair and lashes in the same draw batch.
+// UV zero belongs to the old body. Use the same alpha cutout at every
+// quality level, including the depth prepass during a layer transition.
+const HEAD = `#ifdef USE_MAP
+if (vMapUv.x > .001) {
+  vec4 albedo = texture2D(map, vMapUv);
+  if (vMapUv.x > .5) {
+    if (albedo.a < (vMapUv.y > .5 ? .35 : .42)) discard;
+    if (uQuality > .5) {
+      vec3 card = vMapUv.y > .5 ? vec3(.68) + albedo.rgb : albedo.rgb / vec3(.055, .036, .024);
+      diffuseColor.rgb *= clamp(card, vec3(.35), vec3(3.));
+      if (vMapUv.y > .5) diffuseColor.rgb = mix(vec3(.48,.26,.16), diffuseColor.rgb, smoothstep(.27, .99, albedo.a) * .72 + .14);
+    }
+  } else if (vMapUv.y > .992) {
+    diffuseColor.rgb *= vec3(.16, .05, .05);
+  } else if (uQuality > .5) {
+    float blend = smoothstep(.009, .048, vTissuePosition.y - uJoin);
+    vec3 ratio = albedo.rgb / uCheek;
+    diffuseColor.rgb *= mix(vec3(1.), clamp(ratio, vec3(.05), vec3(1.45)), blend * albedo.a * .86);
+  }
+}
+#endif`
+
+export function tissue(id: ViewLayer, atlas?: Texture | null): MeshStandardMaterial {
   const m = new MeshPhysicalMaterial({ roughness: ROUGH[id], metalness: 0, side: DoubleSide, sheen: id === 'skin' && quality.value ? .2 : 0, sheenColor: '#d9876a', sheenRoughness: .8, clearcoat: id === 'organs' && quality.value ? .28 : 0, clearcoatRoughness: .25 })
-m.userData['tissue'] = id
-m.customProgramCacheKey = () => `tissue-${id}`
+  if (atlas) m.map = atlas
+  m.userData['tissue'] = id
+  m.customProgramCacheKey = () => `tissue-${id}`
   m.forceSinglePass = true
   m.onBeforeCompile = s => {
     s.uniforms['uQuality'] = quality;
 s.uniforms['uMove'] = moving.on; s.uniforms['uZone'] = moving.zone; s.uniforms['uCount'] = moving.count; s.uniforms['uList'] = moving.list; s.uniforms['uSeg'] = moving.seg; s.uniforms['uCapA'] = moving.capA; s.uniforms['uCapB'] = moving.capB
     s.vertexShader = `varying vec3 vTissuePosition; uniform float uMove; uniform vec4 uZone; uniform int uCount; uniform int uList[${SEGMENTS}]; uniform mat4 uSeg[${SEGMENTS}]; uniform vec4 uCapA[${SEGMENTS}]; uniform vec3 uCapB[${SEGMENTS}];\n` + s.vertexShader.replace('#include <project_vertex>', BEND)
     s.uniforms['uCut'] = cutting; s.fragmentShader = 'uniform float uCut; uniform float uQuality; varying vec3 vTissuePosition;\n' + s.fragmentShader
-if (['skin', 'muscles', 'bones'].includes(id)) {
+if (atlas) {
+      const male = atlas.name === 'male'
+      s.uniforms['uJoin'] = { value: male ? 1.47735 : .63035 }
+      s.uniforms['uCheek'] = { value: new Color(male ? '#e1ac8a' : '#e1b89d') }
+      s.fragmentShader = 'uniform float uJoin; uniform vec3 uCheek;\n' + s.fragmentShader.replace('#include <map_fragment>', HEAD)
+    }
+    if (id === 'nerves') {
+      s.vertexShader = 'attribute vec2 iris; varying vec2 vIris;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvIris = iris;')
+      s.fragmentShader = 'varying vec2 vIris;\n' + s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+if (uQuality > .5 && dot(vIris, vIris) > .001) {
+  float r = length(vIris);
+  float a = atan(vIris.y, vIris.x);
+  float fibres = .12*sin(95.*a + 3.*sin(11.*a+r)) + .08*sin(167.*a+13.*r);
+  diffuseColor.rgb *= (.44 + fibres) * (1. - .45*smoothstep(.0, .9, vIris.y)) * (1. - .75*smoothstep(.79, .98, r));
+  diffuseColor.rgb += vec3(.075, .032, .005)*(1.-smoothstep(.28, .66, r));
+}`)
+    }
+    if (['skin', 'muscles', 'bones'].includes(id)) {
   // Stable model-space detail, no UVs or extra texture fetches. Derivatives give a subtle bump.
   const pattern = id === 'muscles' ? 'sin(p.y * 630. + sin(p.x * 45.) * 2.) * sin(p.z * 55.)' : id === 'bones' ? 'sin(p.x * 420.) * sin(p.y * 390.) * sin(p.z * 410.)' : 'sin(p.x * 320.) * sin(p.y * 340.) * sin(p.z * 310.)'
   s.fragmentShader = s.fragmentShader.replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
@@ -152,15 +194,25 @@ export class Body {
       const id = viewLayer(part), set = sets.get(id)
       if (set) set.push({ part, mesh: o }); else sets.set(id, [{ part, mesh: o }])
     })
-    const made = [...sets].map(([id, nodes]) => this.build(id, nodes))
+    const sex = this.manifest.sex
+    let atlas: Texture | undefined
+    if ((sex === 'male' || sex === 'female') && sets.get('skin')?.[0]?.mesh.geometry.hasAttribute('uv')) {
+      atlas = await new TextureLoader().loadAsync(`data/${sex}/head.webp`)
+      atlas.flipY = false
+      atlas.name = sex
+      atlas.colorSpace = SRGBColorSpace
+      atlas.anisotropy = 4
+      if (this.disposed) { atlas.dispose(); return [] }
+    }
+    const made = [...sets].map(([id, nodes]) => this.build(id, nodes, id === 'skin' ? atlas : undefined))
     this.pumpIdle()
     return made
   }
 
-  private build(id: ViewLayer, nodes: Source[]): Layer {
+  private build(id: ViewLayer, nodes: Source[], atlas?: Texture): Layer {
     let verts = 0, idx = 0
     for (const { mesh } of nodes) { verts += mesh.geometry.getAttribute('position').count; idx += mesh.geometry.index!.count }
-    const material = tissue(id)
+    const material = tissue(id, atlas)
     const mesh = new BatchedMesh(nodes.length, verts, idx, material)
     mesh.name = id; mesh.frustumCulled = false; mesh.matrixAutoUpdate = false
     const layer = new Layer(id, mesh, material), color = new Color()
@@ -177,6 +229,23 @@ export class Body {
         g.setAttribute('position', new BufferAttribute(at, 3)); g.setAttribute('normal', new BufferAttribute(facing, 4, true))
       } else {
       g.setAttribute('position', pad4(m.geometry.getAttribute('position'))); g.setAttribute('normal', pad4(m.geometry.getAttribute('normal')))
+      }
+      if (atlas) {
+        const uv = src.getAttribute('uv'), coords = new Float32Array(uv.count * 2)
+        for (let i = 0; i < uv.count; i++) { coords[2*i] = uv.getX(i); coords[2*i+1] = uv.getY(i) }
+        g.setAttribute('uv', new BufferAttribute(coords, 2))
+      }
+      if (id === 'nerves') {
+        const pos = src.getAttribute('position'), iris = new Float32Array(pos.count * 2)
+        if (part.slug === 'iris') {
+          const [x, y, , X, Y] = part.box
+          for (let i = 0; i < pos.count; i++) {
+            V.fromBufferAttribute(pos, i).applyMatrix4(m.matrixWorld)
+            iris[i * 2] = (2 * V.x - X - x) / (X - x)
+            iris[i * 2 + 1] = (2 * V.y - Y - y) / (Y - y)
+          }
+        }
+        g.setAttribute('iris', new BufferAttribute(iris, 2))
       }
       g.setIndex(m.geometry.index)
       const gid = mesh.addGeometry(g), instance = mesh.addInstance(gid)
@@ -314,7 +383,7 @@ export class Body {
 
   dispose() {
     this.disposed = true; this.idle = []
-    for (const l of this.layers.values()) { l.mesh.removeFromParent(); l.mesh.dispose(); l.mesh.geometry.dispose(); l.material.dispose() }
+    for (const l of this.layers.values()) { l.mesh.removeFromParent(); l.mesh.dispose(); l.mesh.geometry.dispose(); l.material.map?.dispose(); l.material.dispose() }
   }
 }
 const V = new Vector3(), R = new Ray(), C = new Color()

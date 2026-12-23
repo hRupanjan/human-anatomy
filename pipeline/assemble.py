@@ -7,7 +7,9 @@ MAIN = {'Head': 'Head', 'Neck': 'Neck', 'Trunk': 'Trunk', 'Left upper limb': 'Up
 def color(layer, name, mat):
     n, m = name.lower(), (mat or '').lower()
     if layer == 'skin':
-        if 'hairs' in n or 'eyebrow' in n or 'eyelash' in n: return '#3a2a20'
+        if 'eyelash' in n: return '#604638'
+        if 'hairs' in n or 'eyebrow' in n: return '#3a2a20'
+        if re.search(r'\blip\b|angle of mouth', n): return '#c98c80'
         return '#f0c9b4' if 'nail' in n else '#d9a384'
     if layer == 'bones':
         if re.search('molar|canine|incisor', n): return '#f7f3e8'
@@ -64,6 +66,11 @@ class Body:
                 V.append(yup(p['_v']).astype('<f4')); F.append(p['_f'].astype('<u4'))
                 lo, hi = yup(np.stack([p['_lo'], p['_hi']])); man.append({k: v for k, v in p.items() if k[0] != '_' and v not in (None, [])} | dict(box=[round(float(x), 4) for x in (*np.minimum(lo, hi), *np.maximum(lo, hi))]))
             json.dump(J, open(d+layer+'.json', 'w')); np.concatenate(V).tofile(d+layer+'.v'); np.concatenate(F).tofile(d+layer+'.f')
+        if sex in ('male', 'female'):
+            # Preserve the unmodified region surfaces for repeatable head fitting.
+            from shutil import copyfile
+            for ext in ('.v', '.f', '.json'):
+                copyfile(d+'skin'+ext, d+'skin-base'+ext)
         json.dump(man, open(d+'manifest-parts.json', 'w', encoding='utf8'), ensure_ascii=False)
         print(sex, len(man), 'parts', len({m['slug'] for m in man}), 'slugs', C.Counter(m['layer'] for m in man))
 

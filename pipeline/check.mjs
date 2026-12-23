@@ -21,11 +21,19 @@ for (const s of stages) { // life stages: every mesh listed, boxes agree, all in
 const life = existsSync('public/data/life.json') ? JSON.parse(readFileSync('public/data/life.json')).stages : [];
 for (const s of life) for (const d of typeof s.data === 'string' ? [s.data] : Object.values(s.data)) if (!existsSync(`public/data/${d}/manifest.json`)) bad(s.id, 'folder missing', d);
 for (const sex of ['male', 'female']) {
+  const atlas = `public/data/${sex}/head.webp`;
+  if (!existsSync(atlas) || readFileSync(atlas).toString('ascii', 8, 12) !== 'WEBP') bad(sex, 'missing or invalid head atlas');
   const m = JSON.parse(readFileSync(`public/data/${sex}/manifest.json`)), mid = sex === 'male' ? 0 : -0.006, seen = new Set(), skin = [9, 9, 9, -9, -9, -9];
   const by = new Map(m.parts.map(p => [p.id, p])); if (by.size !== m.parts.length) bad(sex, 'duplicate ids');
   for (const p of m.parts) if (p.layer === 'skin' && !/hair/.test(p.slug)) for (let i = 0; i < 3; i++) { skin[i] = Math.min(skin[i], p.box[i]); skin[i + 3] = Math.max(skin[i + 3], p.box[i + 3]); }
   for (const l of m.layers) for (const n of (await io.read(`public/data/${sex}/${l.file}`)).getRoot().listNodes()) {
     const p = by.get(n.getName()); if (!p) { bad(sex, l.id, 'not in manifest', n.getName()); continue; } if (p.layer !== l.id) bad(p.id, 'wrong layer'); seen.add(p.id);
+    if (l.id === 'skin') {
+      const prim = n.getMesh().listPrimitives()[0], uv = prim.getAttribute('TEXCOORD_0');
+      if (!uv || uv.getCount() !== prim.getAttribute('POSITION').getCount()) bad(sex, p.id, 'missing skin UVs');
+      else if (['hairs-of-head', 'eyebrow', 'eyelashes', 'frontal-region', 'oral-region'].includes(p.slug) &&
+               !uv.getArray().some(x => x !== 0)) bad(sex, p.id, 'empty head UVs');
+    }
     const b = getBounds(n), a = [...b.min, ...b.max]; const tol = Math.max(0.0065, 0.055 * Math.hypot(...[0, 1, 2].map(k => p.box[k + 3] - p.box[k]))); if (a.some((x, i) => !(Math.abs(x - p.box[i]) < tol))) bad(sex, p.id, 'box differs', a.map((x, i) => +(x - p.box[i]).toFixed(4)).join());
   }
   for (const p of m.parts) {

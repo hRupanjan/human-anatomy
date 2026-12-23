@@ -134,7 +134,7 @@ export class Stage {
       const mats = Array.isArray(o.material) ? o.material : [o.material]
       for (const m of mats) if (m instanceof MeshPhysicalMaterial) {
         const id = m.userData['tissue']
-        m.sheen = high && id === 'skin' ? .2 : 0; m.clearcoat = high && id === 'organs' ? .28 : 0
+        m.sheen = high && id === 'skin' ? .2 : 0; m.clearcoat = high ? m.userData['cornea'] ? 1 : id === 'organs' ? .28 : 0 : 0
       }
     })
     this.onQuality(high); this.invalidate()
@@ -225,7 +225,7 @@ export class Stage {
   }
 
   private makeSolid(lp: LoadedPart): Mesh {
-    const m = new Mesh(lp.layer.slice(lp.instance), tissue(lp.layer.id))
+    const m = new Mesh(lp.layer.slice(lp.instance), tissue(lp.layer.id, lp.layer.material.map))
     m.matrixAutoUpdate = false; m.matrix.copy(lp.matrix); m.frustumCulled = false; m.name = lp.part.id
     this.solids.add(m)
     return m
@@ -237,7 +237,33 @@ export class Stage {
       const mat = m.material as MeshStandardMaterial
       // No light comes back out of an eye, so the lens fills the pupil with black.
       if (lp.part.slug === 'lens') { mat.color.set('#0d0b0b'); mat.roughness = .3 }
-      else Object.assign(mat, { transparent: true, opacity: .1, depthWrite: false, roughness: .08 })
+      else {
+        const cornea = lp.part.slug === 'cornea'
+        Object.assign(mat, { transparent: true, opacity: cornea ? .035 : .012, depthWrite: false, roughness: cornea ? .055 : .15 })
+        if (cornea && mat instanceof MeshPhysicalMaterial) {
+          mat.color.set('#ecf7ff')
+          mat.specularIntensity = 1
+          mat.ior = 1.376
+          mat.clearcoat = quality.value
+          mat.clearcoatRoughness = .035
+          mat.userData['cornea'] = true
+          // Keep specular reflections visible through the clear tissue.
+          // Ordinary alpha blending would dim them along with the diffuse light.
+          const compile = mat.onBeforeCompile
+          mat.customProgramCacheKey = () => 'tissue-cornea'
+          mat.onBeforeCompile = (shader, renderer) => {
+            compile.call(mat, shader, renderer)
+            shader.fragmentShader = shader.fragmentShader.replace('#include <opaque_fragment>', `
+if (uQuality > .5) {
+  vec3 reflection = reflectedLight.directSpecular + reflectedLight.indirectSpecular;
+  float weight = clamp(max(max(reflection.r, reflection.g), reflection.b), 0., .85);
+  diffuseColor.a += weight;
+  outgoingLight = (outgoingLight * opacity + reflection) / diffuseColor.a;
+}
+#include <opaque_fragment>`)
+          }
+        }
+      }
     }
     return m
   }

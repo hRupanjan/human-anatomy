@@ -3,6 +3,12 @@ export interface Credit { title: string; text: string; licence?: string; url?: s
 export const DISCLAIMER = 'For education only, not medical advice.'
 
 export const CREDITS: Credit[] = [
+  {
+    title: 'MakeHuman Community',
+    text: 'Manuel Bastioni, Data Collection AB, Joel Palmius, Jonas Hauquier and contributors. We fitted the hm08 head and young adult shape targets to the atlas, transferred the regional labels and adapted the young male and female skin maps, short04 and ponytail01 hair, eyebrow003 and eyelashes01. The eyes and teeth remain from Z-Anatomy.',
+    licence: 'CC0 1.0',
+    url: 'https://www.makehumancommunity.org/',
+  },
   { title: 'Photo Studio 01', text: 'Studio environment HDRI by Poly Haven.', licence: 'CC0 1.0', url: 'https://polyhaven.com/a/photo_studio_01' },
   {
     title: 'Z-Anatomy',
