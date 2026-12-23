@@ -56,13 +56,24 @@ def base(sex):
         # young female blend and shape the soft tissue before registration.
         targets.update({
             'head/head-oval': 0.12,
-            'chin/chin-width-decr': 0.55,
+            'chin/chin-width-decr': 0.74,
+            'chin/chin-prominent-incr': 0.22,
             'eyebrows/eyebrows-trans-backward': 0.55,
             'nose/nose-scale-horiz-decr': 0.55,
             'nose/nose-scale-depth-decr': 0.20,
-            'mouth/mouth-upperlip-height-incr': 0.36,
-            'mouth/mouth-lowerlip-height-incr': 0.15,
+            'mouth/mouth-upperlip-height-decr': 0.20,
+            'mouth/mouth-lowerlip-height-decr': 0.48,
+            'mouth/mouth-lowerlip-volume-decr': 0.25,
+            'mouth/mouth-cupidsbow-incr': 0.38,
+            'mouth/mouth-angles-up': 0.46,
+            'mouth/mouth-scale-horiz-incr': 0.18,
+            'mouth/mouth-scale-depth-decr': 0.19,
         })
+        for side in 'lr':
+            targets[f'eyes/{side}-eye-eyefold-down'] = 0.18
+            targets[f'cheek/{side}-cheek-trans-up'] = 0.38
+            targets[f'cheek/{side}-cheek-bones-incr'] = 0.24
+            targets[f'cheek/{side}-cheek-volume-decr'] = 0.18
     for target, weight in targets.items():
         name = f'makehuman/data/targets/{target}.target'
         data = subprocess.check_output(['git', '-C', repo, 'show', 'HEAD:' + name])
@@ -268,6 +279,16 @@ def landmarks(sex, skin, nerves, v, eyes):
         chin = smooth((-y - 78) / 24) * smooth((z + 22) / 25)
         cheek = smooth((-y - 10) / 28) * smooth((82 + y) / 32)
         out[:, 0] -= np.sign(x) * side * (jaw * (7.5 + 3 * chin) + 1.8 * cheek)
+        # Round the malar region above a narrower, gently tapering jaw.
+        malar = np.exp(-0.5 * (((abs(x) - 40) / 17)**2 + ((y + 25) / 14)**2))
+        out[:, 2] += 3.4 * malar * smooth((z + 19) / 25)
+        out[:, 0] -= 3.8 * np.sign(x) * side * jaw * smooth((y + 139) / 55)
+        # Compress both lips towards the closed seam, with the strongest
+        # falloff below the centre. Leave room for the incisors behind it.
+        dy = out[:, 1] - B[6, 1]
+        lips = np.exp(-0.5 * ((x / 21)**2 + (dy / 13)**2)) * smooth((z - 16) / 16)
+        out[:, 1] -= 0.35 * dy * lips
+        out[:, 2] -= 3.0 * lips
     print(
         sex,
         'landmark errors mm (eyes, nose, chin, mental, crown, lips, ears and jaw)',
@@ -360,6 +381,10 @@ def eye_fit(v, f, globes, fronts, sex):
         q[:, 1] *= 1.28 if sex == 'male' else 1.08
         q[:, 1] += (0.2 if sex == 'male' else 1.0) - q[:, 1].mean()
         q[:, 0] -= 0.45 * q[:, 0].mean()
+        if sex == 'female':
+            # Draping the upper lid over the iris also brings the outer
+            # corner down a little. Re-seat the rim on the measured globe.
+            q[:, 1] += 0.10 - 0.58 * smooth((q[:, 1] + 2) / 7)
         q[:, 2] = np.sqrt(np.maximum(6, 12.45**2 - q[:, 0] ** 2 - q[:, 1] ** 2))
         depth = front(q + globe) - globe[2] - 0.32
         q[:, 2] = np.where(np.isfinite(depth), depth, q[:, 2])
@@ -530,6 +555,31 @@ def samples(d, z):
     return np.vstack(points), np.array(labels)
 
 
+def soften_face(v, g, tex, mid):
+    """Redistribute local pressure from the clearance pass over the cheeks."""
+    x, y, depth = (v - mid).T
+    cheek = smooth((abs(x) - 22) / 19) * smooth((69 - abs(x)) / 15)
+    cheek *= smooth((depth + 35) / 30) * smooth((-y - 8) / 23) * smooth((y + 115) / 32)
+    adj = igl.adjacency_matrix(g).tocsr().astype(float)
+    deg = np.maximum(np.asarray(adj.sum(axis=1)).ravel(), 1)
+    for _ in range(12):
+        v += (adj @ v / deg[:, None] - v) * (0.46 * cheek[:, None])
+
+    # Sample the shared lip seam after registration. Lift both corners
+    # together and smooth the uneven pull of the muscles underneath.
+    rim = v[np.unique(g[tex[:, 0, 0] < 0])]
+    half = np.ptp(rim[:, 0]) / 2
+    x, y, z = (v - centre(rim)).T
+    near = (np.abs(x) < 55) & (np.abs(y) < 38) & (z > -24)
+    weights = np.exp(-0.5 * ((v[near, :1] - rim[:, 0]) / 5)**2)
+    line = (weights @ rim[:, 1]) / weights.sum(1)
+    target = np.median(rim[:, 1]) - 0.9 + 4.3 * smooth((abs(x[near]) / half)**1.7)
+    fall = smooth((55 - abs(x[near])) / 27) * smooth((z[near] + 24) / 20)
+    v[near, 1] += (target - line) * fall * np.exp(-0.5 * (y[near] / 13)**2)
+    lower = np.exp(-0.5 * ((x[near] / 17)**2 + ((y[near] + 10) / 6)**2))
+    v[near, 1] += 1.8 * lower * fall
+
+
 def soften_jaw(pieces, v, g, mid, z):
     """Fair the fitted jaw and the scan collar as one surface, in mm."""
     # Include both copies of the join. The field is evaluated at physical
@@ -642,6 +692,30 @@ def contain(d, z, v, f, globes, fronts):
     return v
 
 
+def complexion(image):
+    """Balance baked-in shading on the young female diffuse map."""
+    rgb = np.array(image, dtype=np.float32)
+    # The face is sideways in the atlas. Use quarter-atlas pixel units,
+    # with y measuring distance from the facial midline.
+    y, x = np.mgrid[:image.height, :image.width]
+    x = x * (504 / image.width)
+    y = abs(y * (1008 / image.height) - 504)
+
+    def spot(cx, cy, rx, ry):
+        return np.exp(-0.5 * (((x - cx) / rx)**2 + ((y - cy) / ry)**2))
+
+    skin = rgb[:, :, :3]
+    eyes = spot(280, 56, 23, 32)
+    mouth = spot(380, 0, 29, 51)
+    lip = np.clip((skin[:, :, 0] - skin[:, :, 1] - 47) / 32, 0, 1) * mouth
+    blend = 0.77 * eyes + 0.42 * mouth - 0.32 * lip
+    skin += (np.array([229, 191, 165]) - skin) * blend[:, :, None]
+    skin += spot(272, 55, 11, 28)[:, :, None] * [7, 7, 6]
+    skin += spot(318, 78, 23, 33)[:, :, None] * [8, -6, -3]
+    skin += lip[:, :, None] * [7, -3, -1]
+    return Image.fromarray(np.clip(rgb, 0, 255).astype('uint8'))
+
+
 def atlas(sex, tex, g):
     """Pack the face UV island and three alpha maps into one 2K WebP.
     Pixels outside those islands (including the unused MH body) stay clear."""
@@ -661,6 +735,8 @@ def atlas(sex, tex, g):
         image = Image.open(path / name).convert('RGBA')
         if key == 'skin':
             image = image.crop((1296, 352, 2048, 1760))
+            if sex == 'female':
+                image = complexion(image)
         if key in CARDS:
             from PIL import ImageFilter
 
@@ -703,7 +779,7 @@ def atlas(sex, tex, g):
     return uv, coords, np.asarray(out)[:, :, 3]
 
 
-def accessory(folder, w, before, v, faces):
+def accessory(folder, w, before, v, faces, sex):
     path = ASSETS / folder
     a, f, uv, _ = obj(path / (path.name + '.obj'))
     data = (path / (path.name + '.mhclo')).read_text(encoding='utf8')
@@ -746,9 +822,16 @@ def accessory(folder, w, before, v, faces):
             x, y = a[sel, :2].T
             weights = np.exp(-0.5 * ((x - x[:, None]) / 3.0) ** 2)
             arch = weights @ y / weights.sum(1)
-            tail = smooth(((x - x.mean()) * side - 8) / 15)
             inner = smooth((x.mean() - x) * side / 19)
-            a[sel, 1] = arch + (y - arch) * (0.50 - 0.12 * tail) + 2.8 * inner
+            if sex == 'female':
+                t = (x - x.min()) / np.ptp(x)
+                if side < 0:
+                    t = 1 - t
+                arc = 4 * t * (1 - t)
+                a[sel, 1] = y.mean() + 4.2 + 2.2 * arc - 5 * t**4 + (y - arch) * (0.80 - 0.14 * inner)
+            else:
+                tail = smooth(((x - x.mean()) * side - 8) / 15)
+                a[sel, 1] = arch + (y - arch) * (0.50 - 0.12 * tail) + 2.8 * inner
         _, _, pt = igl.point_mesh_squared_distance(a, v, faces)
         a = pt + [0, 0, 0.48]
     if folder == 'hair/short04':
@@ -790,7 +873,7 @@ def split(v, f, uv):
     return packed, inv.reshape(-1, 3)
 
 
-def export(sex, skin, pieces, v, g, tex, before, w, old):
+def export(sex, skin, pieces, v, g, tex, before, w, old, mid):
     d = RAW / 'build' / sex
     sv, sf, labels = old
     centres = v[g].mean(1)
@@ -810,16 +893,27 @@ def export(sex, skin, pieces, v, g, tex, before, w, old):
                 break
     uv, coords, alpha = atlas(sex, tex, g)
     hair = 'hair/' + HAIR[sex]
-    a, b, t = accessory(hair, w, before, v, g)
+    a, b, t = accessory(hair, w, before, v, g, sex)
     # Spatial projection can cross the narrow gap behind the pinna.
     ear = np.array([bool(re.search('auricl|helix|tragus|concha', key)) for key in ids])
     if sex == 'female':
-        # Seat the swept-back front and crown without pulling on the tail.
-        ds, _, pt = igl.point_mesh_squared_distance(a, v, g)
+        # Ease the hairline down towards one temple. Allow a little lift
+        # over the forehead without moving the nape or the ponytail.
+        x, y, depth = (a - mid).T
+        sweep = smooth((depth + 50) / 60) * smooth((y - 2) / 40)
+        a[:, 1] -= sweep * (7 + 6 * np.exp(-0.5 * ((x + 30) / 23)**2))
+        a[:, 2] += sweep * 11
+        ds, idx, pt = igl.point_mesh_squared_distance(a, v, g)
         height = a[:, 1] - JOIN[sex]
         front = smooth((a[:, 2] + 55) / 50) * smooth((height - 130) / 35)
         crown = smooth((height - 185) / 30) * smooth((a[:, 2] + 150) / 50)
         a += (pt - a) * (np.maximum(front, crown) * np.maximum(0, 1 - 1.1 / np.sqrt(ds + 1e-8)))[:, None]
+        # The lower hairline crosses the forehead more obliquely. Seat
+        # these cards on the outside even when a root started inside.
+        p, q, r = v[g[idx]].transpose(1, 0, 2)
+        normal = np.cross(q - p, r - p)
+        normal /= np.maximum(1e-10, np.linalg.norm(normal, axis=1, keepdims=True))
+        a += (pt + normal * (2.1 + 0.14 * np.sqrt(ds))[:, None] - a) * sweep[:, None]
     # Sample all strands before clipping cards against the ears. This
     # leaves continuous colour beneath the cut triangles above the helix.
     scalp, fringe = roots(v, g, a, b, coords('hairs-of-head', t), alpha)
@@ -838,7 +932,7 @@ def export(sex, skin, pieces, v, g, tex, before, w, old):
         use = ids == key
         groups.setdefault(key, []).append(split(v, g[use], skin_uv[use]))
     for slug, folder in {**CARDS, 'hairs-of-head': 'hair/' + HAIR[sex]}.items():
-        a, b, t = locks if folder == hair else accessory(folder, w, before, v, g)
+        a, b, t = locks if folder == hair else accessory(folder, w, before, v, g, sex)
         coverage = fringe if folder == hair else np.ones(len(a))
         for key in skin:
             if key.split('.')[0] == slug:
@@ -850,6 +944,10 @@ def export(sex, skin, pieces, v, g, tex, before, w, old):
     assert set(groups) == set(skin)
     parts = json.loads((d / 'manifest-parts.json').read_text(encoding='utf8'))
     meta = {p['id']: p for p in parts}
+    if sex == 'female':
+        for side in 'lr':
+            meta['iris.' + side]['color'] = '#76543e'
+            meta['sclera.' + side]['color'] = '#d8d1c8'
     out, P, F, nv, nf = [], [], [], 0, 0
     for key in skin:
         a, b = merge(groups[key])
@@ -894,10 +992,11 @@ def build(sex):
     before = v.copy()
     contain(d, z, v, g, globes, fronts)
     if sex == 'female':
+        soften_face(v, g, tex, globes.mean(0))
         soften_jaw(pieces, v, g, globes.mean(0), z)
         contain(d, z, v, g, globes, fronts)
     print('correction mm', np.percentile(np.linalg.norm(v - before, axis=1), [50, 95, 100]))
-    export(sex, skin, pieces, v, g, tex, before, bindings, old)
+    export(sex, skin, pieces, v, g, tex, before, bindings, old, globes.mean(0))
 
 
 if __name__ == '__main__':

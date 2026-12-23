@@ -5,7 +5,7 @@ export const DISCLAIMER = 'For education only, not medical advice.'
 export const CREDITS: Credit[] = [
   {
     title: 'MakeHuman Community',
-      text: 'Manuel Bastioni, Data Collection AB, Joel Palmius, Jonas Hauquier and contributors. We fitted the hm08 head and young adult shape targets to the atlas, including targets for the face outline, chin, brow, nose and lips. We transferred regional labels and adapted the young male and female skin maps, short04 and ponytail01 hair, eyebrow003 and eyelashes01. The eyes and teeth remain from Z-Anatomy.',
+    text: 'Manuel Bastioni, Data Collection AB, Joel Palmius, Jonas Hauquier and contributors. We fitted the hm08 head and young adult shape targets to the atlas, including targets for the face outline, chin, cheeks, brow, eyelids, nose and lips. We transferred regional labels and adapted the young male and female skin maps, short04 and ponytail01 hair, eyebrow003 and eyelashes01. The eyes and teeth remain from Z-Anatomy.',
     licence: 'CC0 1.0',
     url: 'https://www.makehumancommunity.org/',
   },

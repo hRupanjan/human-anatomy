@@ -84,7 +84,54 @@ def smooth_collar(V, U, inv, cards, top, low):
     return result
 
 
-def build(sex):
+def previous_points(folder, name):
+    return np.fromfile(folder / name, '<f4').reshape(-1, 3).astype(float)
+
+
+def head_weight(points):
+    """Only the upper neck and head may change during a face refit."""
+    t = np.clip((points[:, 1] - .590) / .040, 0, 1)
+    return (t * t * (3 - 2 * t))[:, None]
+
+
+def keep_body_shapes(folder, v, cards, high, low):
+    # Sampling the whole mesh again changes even distant fat offsets when
+    # a head edit changes the seed population. Match by rest position,
+    # since the number of vertices per skin region can also change.
+    old = previous_points(folder, 'skin.v')
+    body = v[:, 1] < .630
+    body[cards] = False
+    p = v[body]
+    dist, idx = cKDTree(old).query(p)
+    if np.any(dist[p[:, 1] <= .590] > 1e-7):
+        raise ValueError('Body reference and current skin differ below the neck')
+    weight = head_weight(p)
+    for name, target in [('skin.t', high), ('skin.t2', low)]:
+        original = previous_points(folder, name)[idx] + (p - old[idx])
+        target[body] = original + weight * (target[body] - original)
+
+
+def refit_fat_surface(folder, v, f):
+    """Keep the original fat topology and fit only its upper end."""
+    import igl
+
+    old = previous_points(folder, 'fat.v')
+    faces = np.fromfile(folder / 'fat.f', '<u4').reshape(-1, 3)
+    weight = head_weight(old)
+    head = weight[:, 0] > 0
+    p = old[head]
+    _, _, on = igl.point_mesh_squared_distance(p, v, f.astype(np.int64))
+    # Use a continuous field. A fixed neighbour count can flip tiny
+    # marching-cubes triangles when adjacent vertices pick different sets.
+    tree = cKDTree(p)
+    kernel = tree.sparse_distance_matrix(tree, .012, output_type='coo_matrix')
+    kernel.data = np.exp(-0.5 * (kernel.data / .003)**2)
+    kernel = kernel.tocsr()
+    old[head] += weight[head] * (kernel @ (on - p)) / np.asarray(kernel.sum(1))
+    return old, faces, weight
+
+
+def build(sex, body_from=None):
     V, F, J = surface(sex, 'skin'); quiet = np.zeros(len(V), bool); groin = np.zeros(len(V), bool)
     for q in J: quiet[q['v'][0]:sum(q['v'])] = bool(STILL.search(q['id'])); groin[q["v"][0]:sum(q["v"])] = bool(re.search("urogenital|pubic-hair", q["id"]))
     # Alpha cards have no volume. Leave them out of the solid and swept area.
@@ -130,6 +177,8 @@ def build(sex):
     low = U+(cut(k2)-U)*stop[:, None]
     if sex == 'female':
         high_skin, low_skin = smooth_collar(V, U, inv, cards, top, low)
+        if body_from:
+            keep_body_shapes(body_from, V, cards, high_skin, low_skin)
         # Sample the same field on the volume grid and the underlying fat.
         first = np.unique(inv, return_index=True)[1]
         top, low = high_skin[first], low_skin[first]
@@ -140,12 +189,24 @@ def build(sex):
     d = f'{ROOT}/raw/build/{sex}/'; high_skin.astype('<f4').tofile(d+'skin.t'); low_skin.astype('<f4').tofile(d+'skin.t2')
     # the fat itself: just under the skin, and following it
     bald = np.concatenate([F[q['f'][0]:sum(q['f'])] for q in J if not re.search('hair|eyebrow|eyelash|nail', q['id'])]); fine = Solid(V, bald, .003); g = gaussian_filter(fine.sdf, .8); g = g-np.quantile(fine.at(g, U[out].mean(1)), .1)+.0025; fv, ff, _, _ = marching_cubes(g, 0); fv = fine.lo+(fv+.5)*fine.d; lab = trimesh_main(fv, ff); fv, ff = lab
+    if body_from:
+        fv, ff, weight = refit_fat_surface(body_from, fv, ff)
     dd, jj = cKDTree(U).query(fv, 6); w = 1/(dd+1e-4); w /= w.sum(1, keepdims=True); mv = lambda X: fv+((X-U)[jj]*w[..., None]).sum(1); ft, fl = mv(top), mv(low)
+    if body_from:
+        for name, target in [('fat.t', ft), ('fat.t2', fl)]:
+            original = previous_points(body_from, name)
+            target[:] = original + weight * (target - original)
     fv.astype('<f4').tofile(d+'fat.v'); ff.astype('<u4').tofile(d+'fat.f'); ft.astype('<f4').tofile(d+'fat.t'); fl.astype('<f4').tofile(d+'fat.t2'); size = float(np.ptp(fv, 0).max())
     json.dump([dict(id='subcutaneous-fat', size=size, v=[0, len(fv)], f=[0, len(ff)])], open(d+'fat.json', 'w'))
     parts = [p for p in json.load(open(d+'manifest-parts.json', encoding='utf8')) if p['layer'] != 'fat']; b = [round(float(x), 5) for x in (*fv.min(0), *fv.max(0))]
     parts.append(dict(id='subcutaneous-fat', slug='subcutaneous-fat', name='Subcutaneous fat', layer='fat', system='integumentary', group=['Skin', 'Fat under the skin'], color='#e9c46f', src='derived', box=b)); json.dump(parts, open(d+'manifest-parts.json', 'w', encoding='utf8'), ensure_ascii=False)
-    table = [[round(100*float(x), 1), w] for x, w in zip(pc, (-1, 0, .25, .5, .75, 1))]; json.dump(dict(base=100*f0, lean=round(lean, 1), table=table), open(f'{ROOT}/public/data/{sex}/fat.json', 'w'))
+    table = [[round(100*float(x), 1), w] for x, w in zip(pc, (-1, 0, .25, .5, .75, 1))]
+    calibration = dict(base=100*f0, lean=round(lean, 1), table=table)
+    if body_from:
+        # Keep intermediate slider positions fixed as well as endpoints.
+        calibration = json.loads((body_from / 'body-fat.json').read_text())
+        table = calibration['table']
+    json.dump(calibration, open(f'{ROOT}/public/data/{sex}/fat.json', 'w'))
     assert all(a[0] < b[0] for a, b in zip(table, table[1:])), table; assert np.isfinite(top).all() and np.isfinite(low).all()
     return f'{sex}: volume {S.vol*1000:.1f} l, {M0:.0f} kg at {f0:.0%}; added {dv*1000:.1f} l of {need*1000:.1f}, taken {-dl*1000:.1f} of {want*1000:.1f}; table {table}; deepest {np.linalg.norm(top-U, axis=1).max()*100:.1f} cm; k {k:.4f}'
 def trimesh_main(v, f):
@@ -153,6 +214,17 @@ def trimesh_main(v, f):
     c = np.cross(v[f[:, 1]]-v[f[:, 0]], v[f[:, 2]]-v[f[:, 0]]); return v, f if (c*v[f[:, 0]]).sum() > 0 else f[:, ::-1]
 
 if __name__ == '__main__':
+    import argparse
     import concurrent.futures as X
+    from pathlib import Path
+    parser = argparse.ArgumentParser()
+    parser.add_argument('sex', nargs='*')
+    parser.add_argument('--body-from', type=Path, help='Prior female build directory for a face-only refit')
+    args = parser.parse_args()
+    if args.body_from:
+        if args.sex != ['female']:
+            parser.error('--body-from requires the female build alone')
+        print(build('female', args.body_from), flush=True)
+        sys.exit(0)
     with X.ProcessPoolExecutor(2) as ex:
-        for r in ex.map(build, sys.argv[1:] or ('male', 'female')): print(r, flush=True)
+        for r in ex.map(build, args.sex or ('male', 'female')): print(r, flush=True)
