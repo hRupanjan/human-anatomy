@@ -347,3 +347,5 @@ dt { color: var(--soft); max-width: 130px; }
 .isolate-system { font: 12px var(--sans); color: var(--soft); padding: 0 6px 4px 28px; }
 .isolate-system:hover { color: var(--accent); }
 .controls-hint { position: absolute; right: 0; bottom: 100%; white-space: nowrap; color: var(--soft); font: 11px var(--sans); }
+
+.quality-button { margin-top: 6px; padding: 5px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--sheet); color: var(--ink); cursor: pointer; font: inherit; font-size: 12px; }

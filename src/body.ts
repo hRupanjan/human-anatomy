@@ -1,6 +1,6 @@
 import {
   BatchedMesh, Box3, BufferAttribute, BufferGeometry, Color, DoubleSide, FrontSide, InterleavedBufferAttribute, Matrix4, Mesh,
-  MeshStandardMaterial, Ray, Vector3, Vector4, type Object3D,
+  MeshStandardMaterial, MeshPhysicalMaterial, Ray, Vector3, Vector4, type Object3D,
 } from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
@@ -35,6 +35,8 @@ export interface Hit { part: LoadedPart; distance: number; point: Vector3 }
  * Skin hardly does, or the edges of its regions would show as seams. */
 /** 1 while the body is cut open: the inner faces then show as flat cut surfaces. Shared by every tissue material. */
 export const cutting = { value: 0 }
+/** Shared so quality changes also affect already-created and selected parts. */
+export const quality = { value: 1 }
 /** Limb segments for moving the body (see move.ts): each a capsule from joint to joint, and where it has moved to.
  * Every point of every layer follows the segments it lies nearest, blended, so skin, muscle, vessel and nerve bend together. */
 export const SEGMENTS = 14
@@ -60,19 +62,35 @@ if (uMove > .5 && distance(mvPosition.xyz, uZone.xyz) < uZone.w) {
   vNormal = normalize(mat3(viewMatrix) * (r / sum * (transpose(mat3(viewMatrix)) * vNormal)));
 #endif
 }
+vTissuePosition = mvPosition.xyz;
 mvPosition = modelViewMatrix * mvPosition;
 gl_Position = projectionMatrix * mvPosition;`
 export function tissue(id: ViewLayer): MeshStandardMaterial {
-  const m = new MeshStandardMaterial({ roughness: ROUGH[id], metalness: 0, side: DoubleSide })
+  const m = new MeshPhysicalMaterial({ roughness: ROUGH[id], metalness: 0, side: DoubleSide, sheen: id === 'skin' && quality.value ? .2 : 0, sheenColor: '#d9876a', sheenRoughness: .8, clearcoat: id === 'organs' && quality.value ? .28 : 0, clearcoatRoughness: .25 })
+m.userData['tissue'] = id
+m.customProgramCacheKey = () => `tissue-${id}`
   m.forceSinglePass = true
   m.onBeforeCompile = s => {
-    s.uniforms['uMove'] = moving.on; s.uniforms['uZone'] = moving.zone; s.uniforms['uCount'] = moving.count; s.uniforms['uList'] = moving.list; s.uniforms['uSeg'] = moving.seg; s.uniforms['uCapA'] = moving.capA; s.uniforms['uCapB'] = moving.capB
-    s.vertexShader = `uniform float uMove; uniform vec4 uZone; uniform int uCount; uniform int uList[${SEGMENTS}]; uniform mat4 uSeg[${SEGMENTS}]; uniform vec4 uCapA[${SEGMENTS}]; uniform vec3 uCapB[${SEGMENTS}];\n` + s.vertexShader.replace('#include <project_vertex>', BEND)
-    s.uniforms['uCut'] = cutting; s.fragmentShader = 'uniform float uCut;\n' + s.fragmentShader
+    s.uniforms['uQuality'] = quality;
+s.uniforms['uMove'] = moving.on; s.uniforms['uZone'] = moving.zone; s.uniforms['uCount'] = moving.count; s.uniforms['uList'] = moving.list; s.uniforms['uSeg'] = moving.seg; s.uniforms['uCapA'] = moving.capA; s.uniforms['uCapB'] = moving.capB
+    s.vertexShader = `varying vec3 vTissuePosition; uniform float uMove; uniform vec4 uZone; uniform int uCount; uniform int uList[${SEGMENTS}]; uniform mat4 uSeg[${SEGMENTS}]; uniform vec4 uCapA[${SEGMENTS}]; uniform vec3 uCapB[${SEGMENTS}];\n` + s.vertexShader.replace('#include <project_vertex>', BEND)
+    s.uniforms['uCut'] = cutting; s.fragmentShader = 'uniform float uCut; uniform float uQuality; varying vec3 vTissuePosition;\n' + s.fragmentShader
+if (['skin', 'muscles', 'bones'].includes(id)) {
+  // Stable model-space detail, no UVs or extra texture fetches. Derivatives give a subtle bump.
+  const pattern = id === 'muscles' ? 'sin(p.y * 630. + sin(p.x * 45.) * 2.) * sin(p.z * 55.)' : id === 'bones' ? 'sin(p.x * 420.) * sin(p.y * 390.) * sin(p.z * 410.)' : 'sin(p.x * 320.) * sin(p.y * 340.) * sin(p.z * 310.)'
+  s.fragmentShader = s.fragmentShader.replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+if (uQuality > .5) { vec3 p = vTissuePosition; float grain = ${pattern};
+  normal = normalize(normal + vec3(dFdx(grain), dFdy(grain), 0.) * ${id === 'muscles' ? '.055' : '.025'});
+}`)
+  if (id === 'skin') s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+if (uQuality > .5) { vec3 p = vTissuePosition; float m = sin(p.x * 24.) * sin(p.y * 29.) * sin(p.z * 21.); diffuseColor.rgb *= 1. + .035 * m; }`)
+}
+
     s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', id === 'outline'
       // Like blown glass: clear where it faces the viewer, visible at its edge.
       ? 'diffuseColor.a *= mix(1., .12, smoothstep(0., .75, abs(dot(normal, normalize(vViewPosition)))));\n#include <opaque_fragment>'
-      : `outgoingLight *= mix(${id === 'skin' ? '.86' : '.5'}, 1., smoothstep(0., .8, abs(dot(normal, normalize(vViewPosition)))));\nif (uCut > .5 && !gl_FrontFacing) outgoingLight = diffuseColor.rgb * .6;\n#include <opaque_fragment>`)
+      : `if (uQuality > .5) { float cavity = mix(.84, 1., smoothstep(-.8, .65, normal.y)); outgoingLight *= cavity; ${id === 'skin' ? 'outgoingLight += diffuseColor.rgb * .035 * (1. - abs(dot(normal, normalize(vViewPosition))));' : ''} }
+outgoingLight *= mix(${id === 'skin' ? '.86' : '.5'}, 1., smoothstep(0., .8, abs(dot(normal, normalize(vViewPosition)))));\nif (uCut > .5 && !gl_FrontFacing) outgoingLight = diffuseColor.rgb * .6;\n#include <opaque_fragment>`)
   }
   return m
 }

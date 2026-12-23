@@ -1,9 +1,10 @@
 import {
   Color, DirectionalLight, Group, MOUSE, type Object3D, HemisphereLight, MathUtils, Mesh, MeshStandardMaterial, PerspectiveCamera, Raycaster, Scene, Sphere, Spherical,
-  Vector2, Vector3, WebGLRenderer, Box3, Ray, NoToneMapping, SRGBColorSpace, Plane,
+  Vector2, Vector3, WebGLRenderer, Box3, Ray, NoToneMapping, ACESFilmicToneMapping, SRGBColorSpace, Plane, PMREMGenerator, Texture, MeshPhysicalMaterial,
 } from 'three'
+import { HDRLoader } from 'three/examples/jsm/loaders/HDRLoader.js'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-import { cutting, tissue, type Body, type Hit, type Layer, type LoadedPart } from './body'
+import { cutting, quality, tissue, type Body, type Hit, type Layer, type LoadedPart } from './body'
 import { ALL_STOPS, DEPTH_GROUPS, depthOpacity, type ViewLayer } from './data'
 
 export type LayerMode = 'show' | 'faint' | 'hide'
@@ -66,6 +67,14 @@ export class Stage {
   private lowered = false
   private lastDraw = 0
   private slow = 0
+  private slowFrames = 0
+  private qualityChoice = false
+  private environment?: Texture
+  private key!: DirectionalLight
+  private fill!: DirectionalLight
+  private rim!: DirectionalLight
+  private hemi!: HemisphereLight
+  onQuality: (high: boolean) => void = () => {}
   /** Called with the part under the pointer, or undefined. */
   onHover: (hit: Hit | undefined, x: number, y: number) => void = () => {}
   onPick: (hit: Hit | undefined) => void = () => {}
@@ -83,7 +92,20 @@ export class Stage {
     const key = new DirectionalLight('#fffaf2', 2.5), fill = new DirectionalLight('#e8f0ff', .55), rim = new DirectionalLight('#ffffff', .7)
     key.position.set(-1.1, 1.5, 1.6); fill.position.set(1.8, .1, 1); rim.position.set(.6, 1.2, -1.6)
     for (const l of [key, fill, rim]) { this.camera.add(l, l.target); l.target.position.set(0, 0, 0) }
-    this.scene.add(this.camera, new HemisphereLight('#ffffff', '#a99c92', 1.2), this.solids, this.glasses)
+    this.key = key; this.fill = fill; this.rim = rim
+    this.hemi = new HemisphereLight('#ffffff', '#a99c92', 1.2)
+    this.scene.add(this.camera, this.hemi, this.solids, this.glasses)
+    let saved: string | null = null
+    try { saved = localStorage.getItem('anatomy-quality') } catch { /* storage may be unavailable */ }
+    this.qualityChoice = saved === 'high' || saved === 'simple'
+    this.setQuality(saved !== 'simple', false)
+    new HDRLoader().load('env/photo_studio_01_1k.hdr', hdr => {
+      const pmrem = new PMREMGenerator(this.renderer)
+      this.environment = pmrem.fromEquirectangular(hdr).texture
+      hdr.dispose(); pmrem.dispose()
+      if (quality.value) this.scene.environment = this.environment
+      this.invalidate()
+    }, undefined, () => console.warn('Studio environment could not be loaded'))
     this.controls = new OrbitControls(this.camera, canvas)
     Object.assign(this.controls, { enableDamping: !reduced.matches, dampingFactor: .12, zoomToCursor: true, rotateSpeed: .75, zoomSpeed: 1.1, minDistance: .03, screenSpacePanning: true, minPolarAngle: .05, maxPolarAngle: Math.PI - .05 })
     reduced.addEventListener('change', () => { this.controls.enableDamping = !reduced.matches })
@@ -96,6 +118,26 @@ export class Stage {
     this.bindPointer(); this.bindKeys()
     new ResizeObserver(() => this.resize()).observe(canvas.parentElement!)
     this.resize()
+  }
+
+  get highQuality() { return quality.value === 1 }
+  setQuality(high: boolean, remember = true) {
+    quality.value = high ? 1 : 0
+    if (remember) { this.qualityChoice = true; try { localStorage.setItem('anatomy-quality', high ? 'high' : 'simple') } catch { /* storage may be unavailable */ } }
+    this.renderer.toneMapping = high ? ACESFilmicToneMapping : NoToneMapping
+    this.renderer.toneMappingExposure = high ? 1 : 1
+    this.key.intensity = high ? 1.5 : 2.5; this.fill.intensity = high ? .4 : .55; this.rim.intensity = high ? .5 : .7; this.hemi.intensity = high ? .55 : 1.2
+    this.scene.environment = high ? this.environment ?? null : null
+    this.scene.environmentIntensity = .45
+    this.scene.traverse(o => {
+      if (!(o instanceof Mesh)) return
+      const mats = Array.isArray(o.material) ? o.material : [o.material]
+      for (const m of mats) if (m instanceof MeshPhysicalMaterial) {
+        const id = m.userData['tissue']
+        m.sheen = high && id === 'skin' ? .2 : 0; m.clearcoat = high && id === 'organs' ? .28 : 0
+      }
+    })
+    this.onQuality(high); this.invalidate()
   }
 
   // ---------- content ----------
@@ -391,6 +433,11 @@ export class Stage {
     this.lastDraw = now
     if (busy && gap < 200) {
       this.slow = this.slow * .8 + gap * .2
+      // Ignore initial shader compilation and require sustained slow motion before opting down.
+      if (!this.qualityChoice && this.highQuality) {
+        this.slowFrames = this.motionScale <= .5 && this.slow > 24 ? this.slowFrames + 1 : Math.max(0, this.slowFrames - 1)
+        if (this.slowFrames > 90) this.setQuality(false)
+      }
       if (this.slow > 24 && this.motionScale > .5) { this.motionScale = Math.max(.5, this.motionScale - .25); this.slow = 16 }
     }
     // One slow moment, such as a shader compiling, should not blur every later movement.

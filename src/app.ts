@@ -222,6 +222,10 @@ export class App {
 
     try {
       this.stage = new Stage(this.canvas)
+      const qualityButton = el('button', { type: 'button', class: 'quality-button', 'aria-label': 'Rendering quality' })
+      const syncQuality = (high: boolean) => { qualityButton.textContent = `Quality: ${high ? 'High' : 'Simple'}`; qualityButton.setAttribute('aria-pressed', String(high)); qualityButton.title = 'Switch rendering quality' }
+      qualityButton.addEventListener('click', () => this.stage?.setQuality(!this.stage.highQuality))
+      this.stage.onQuality = syncQuality; syncQuality(this.stage.highQuality); this.views.root.append(qualityButton)
       this.stage.onPick = hit => { this.touched(); if (this.pinOn && this.target.place === 'body') { if (hit) void this.prick(hit.point); return } if (hit) { this.from = undefined; this.closeDrawer(false); this.select(hit.part.part, 'nudge') } else if (!this.tour) this.deselect() }
       this.stage.onHover = (hit, x, y) => this.hover(hit?.part.part, x, y)
       this.stage.onTouch = () => this.touched()

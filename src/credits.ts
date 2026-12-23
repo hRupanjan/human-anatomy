@@ -3,6 +3,7 @@ export interface Credit { title: string; text: string; licence?: string; url?: s
 export const DISCLAIMER = 'For education only, not medical advice.'
 
 export const CREDITS: Credit[] = [
+  { title: 'Photo Studio 01', text: 'Studio environment HDRI by Poly Haven.', licence: 'CC0 1.0', url: 'https://polyhaven.com/a/photo_studio_01' },
   {
     title: 'Z-Anatomy',
     text: 'The libre 3D atlas of anatomy, by Gauthier Kervyn and contributors. Source of the skeleton, muscles, vessels, nerves, most organs and the names. Changed here: corrected some names, simplified the meshes, recoloured them, divided the bowel into its parts, and reshaped the set to fit the female body.',
