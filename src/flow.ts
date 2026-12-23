@@ -67,6 +67,8 @@ export class Flow {
     const way = this.kind === 'air' ? Math.sin(now / BREATH * 2 * Math.PI) * 1.6 : 1
     this.step(reduced.matches || !this.kind ? 0 : dt * SPEED[this.kind] * way); return !reduced.matches
   }
+  /** Moves a point, x y z at `at` in the array, where the body has moved to. */
+  warp?: (a: Float32Array, at: number) => void
   private step(d: number) {
     const pos = this.points.geometry.getAttribute('position') as BufferAttribute, a = pos.array as Float32Array
     this.dot.forEach((o, i) => {
@@ -74,6 +76,7 @@ export class Flow {
       // Paths are spaced evenly, so a share of the length is a share of the points.
       const s = o.u / tr.len * (tr.n - 1), j = Math.min(tr.n - 2, Math.floor(s)), f = s - j, p = tr.p
       for (let k = 0; k < 3; k++) a[i * 3 + k] = p[j * 3 + k]! + (p[j * 3 + 3 + k]! - p[j * 3 + k]!) * f
+      this.warp?.(a, i * 3)
     })
     pos.needsUpdate = true
   }

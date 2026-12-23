@@ -5,16 +5,16 @@ import { disc } from './flow'
 /** A pin prick: the signal runs from the skin along the nerves to the spinal cord, up to the brain, and back out as a reflex.
  * Nerve paths come from pipeline/routes.py; each line runs towards the cord and says which line it joins, and where. */
 /** All nerve points in mm; `next` is the step towards the cord along the shortest way, -1 on the cord, which runs upwards. */
-interface Nerves { p: number[]; next: number[]; lines: { id: string; s: number; n: number }[]; cord: { s: number; n: number }; thalamus: Record<'l' | 'r', number[]>; 'postcentral-gyrus': Record<'l' | 'r', number[]> }
+export interface Nerves { p: number[]; next: number[]; lines: { id: string; s: number; n: number }[]; cord: { s: number; n: number }; thalamus: Record<'l' | 'r', number[]>; 'postcentral-gyrus': Record<'l' | 'r', number[]>; 'precentral-gyrus': Record<'l' | 'r', number[]>; medulla: number[] }
 
 /** Typical conduction speeds, metres a second. Sharp pain: thin myelinated A-delta fibres. Dull pain: unmyelinated C fibres. Reflex: large motor fibres (70 to 120). Real times vary from person to person; these show the order and rough size. */
 export const SPEEDS = { sharp: 20, dull: 1, motor: 80 }
 const SYNAPSE = .001 // seconds at each relay
 /** How much slower than life the pulse is drawn. */
-const SLOW = 25
+export const SLOW = 25
 
 export interface Prick { feel: number; cord: number; reflex: number; brain: number; dull: number; nerve: string; length: number }
-const v = (a: number[], i: number) => new Vector3(a[i * 3]! / 1000, a[i * 3 + 1]! / 1000, a[i * 3 + 2]! / 1000)
+export const v = (a: number[], i: number) => new Vector3(a[i * 3]! / 1000, a[i * 3 + 1]! / 1000, a[i * 3 + 2]! / 1000)
 
 export class Pain {
   readonly group = new Group()
@@ -23,6 +23,8 @@ export class Pain {
   private ring = new Mesh(new IcosahedronGeometry(1, 2), new MeshBasicMaterial({ color: '#ff4b3a', transparent: true, depthTest: false }))
   private glow = new Mesh(new IcosahedronGeometry(.012, 2), new MeshBasicMaterial({ color: '#ffd34d', transparent: true, depthTest: false }))
   private trail = new Line(new BufferGeometry(), new LineBasicMaterial({ color: '#ffb020', transparent: true, opacity: .55, depthTest: false }))
+  /** Where each point has moved to while the body moves. */
+  warp?: (p: Vector3) => Vector3
   onStep: (passed: (keyof Omit<Prick, 'nerve' | 'length'>)[]) => void = () => {}
   private constructor(private n: Nerves) {
     for (const o of [this.trail, this.ring, this.glow, this.head, this.back]) { o.renderOrder = 12; this.group.add(o) }
@@ -63,10 +65,12 @@ export class Pain {
     const t = (now - r.t0) / 1000 / SLOW, p = r.prick, last = r.cum.at(-1)!
     // Sharp signal: at A-delta speed to the cord, a relay, then on up to the brain.
     const dist = t < p.cord ? t * SPEEDS.sharp : Math.min(last, p.length + Math.max(0, t - p.cord - 2 * SYNAPSE) * SPEEDS.sharp)
-    place(this.head, r.up, r.cum, dist)
+    const w = this.warp, up = w ? r.up.map(w) : r.up, out = w ? r.out.map(w) : r.out
+    if (w) { this.trail.geometry.setFromPoints(up); this.ring.position.copy(w(r.at)) }
+    place(this.head, up, r.cum, dist)
     // The reflex goes back out to the muscles from the cord.
     const back = t > p.cord + 2 * SYNAPSE ? (t - p.cord - 2 * SYNAPSE) * SPEEDS.motor : -1
-    this.back.visible = back >= 0 && back <= r.outCum.at(-1)!; if (this.back.visible) place(this.back, r.out, r.outCum, back)
+    this.back.visible = back >= 0 && back <= r.outCum.at(-1)!; if (this.back.visible) place(this.back, out, r.outCum, back)
     const ring = Math.min(1, t / .03); this.ring.scale.setScalar(.004 + .02 * ring); (this.ring.material as MeshBasicMaterial).opacity = 1 - ring * .8
     const lit = t >= p.brain; this.glow.visible = lit; (this.glow.material as MeshBasicMaterial).opacity = lit ? .45 + .35 * Math.sin(now / 150) : 0
     this.onStep((['cord', 'reflex', 'brain', 'dull'] as const).filter(k => t >= p[k]))
@@ -74,14 +78,14 @@ export class Pain {
   }
 }
 
-function dots(color: string, size: number) {
+export function dots(color: string, size: number) {
   const g = new BufferGeometry(); g.setAttribute('position', new BufferAttribute(new Float32Array(3 * 6), 3)); g.setAttribute('color', new BufferAttribute(new Float32Array(3 * 6), 3))
   const c = new Color(color), col = g.getAttribute('color') as BufferAttribute
   for (let i = 0; i < 6; i++) col.setXYZ(i, c.r * (1 - i / 7), c.g * (1 - i / 7), c.b * (1 - i / 7))
   return new Points(g, new PointsMaterial({ size, sizeAttenuation: false, vertexColors: true, map: disc(), alphaTest: .5, depthTest: false, transparent: true }))
 }
 /** A pulse and a short tail, `d` metres along a path. */
-function place(p: Points, path: Vector3[], cum: number[], d: number) {
+export function place(p: Points, path: Vector3[], cum: number[], d: number) {
   const pos = p.geometry.getAttribute('position') as BufferAttribute
   for (let i = 0; i < 6; i++) {
     const x = Math.max(0, d - i * .012); let k = cum.findIndex(c => c >= x); if (k <= 0) k = 1

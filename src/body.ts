@@ -1,6 +1,6 @@
 import {
   BatchedMesh, Box3, BufferAttribute, BufferGeometry, Color, DoubleSide, FrontSide, InterleavedBufferAttribute, Matrix4, Mesh,
-  MeshStandardMaterial, Ray, Vector3, type Object3D,
+  MeshStandardMaterial, Ray, Vector3, Vector4, type Object3D,
 } from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
@@ -35,10 +35,38 @@ export interface Hit { part: LoadedPart; distance: number; point: Vector3 }
  * Skin hardly does, or the edges of its regions would show as seams. */
 /** 1 while the body is cut open: the inner faces then show as flat cut surfaces. Shared by every tissue material. */
 export const cutting = { value: 0 }
+/** Limb segments for moving the body (see move.ts): each a capsule from joint to joint, and where it has moved to.
+ * Every point of every layer follows the segments it lies nearest, blended, so skin, muscle, vessel and nerve bend together. */
+export const SEGMENTS = 14
+export const moving = {
+  on: { value: 0 }, seg: { value: Array.from({ length: SEGMENTS }, () => new Matrix4()) },
+  capA: { value: Array.from({ length: SEGMENTS }, () => new Vector4()) }, capB: { value: Array.from({ length: SEGMENTS }, () => new Vector3()) },
+}
+const BEND = `vec4 mvPosition = vec4(transformed, 1.);
+#ifdef USE_BATCHING
+mvPosition = batchingMatrix * mvPosition;
+#endif
+if (uMove > .5) {
+  float d[${SEGMENTS}]; float near = 1e3;
+  for (int i = 0; i < ${SEGMENTS}; i++) {
+    vec3 a = uCapA[i].xyz, ab = uCapB[i] - a; float t = clamp(dot(mvPosition.xyz - a, ab) / dot(ab, ab), 0., 1.);
+    d[i] = length(mvPosition.xyz - a - ab * t) - uCapA[i].w; near = min(near, d[i]);
+  }
+  vec3 p = vec3(0.); mat3 r = mat3(0.); float sum = 0.;
+  for (int i = 0; i < ${SEGMENTS}; i++) { float w = exp((near - d[i]) / .015); if (w < .01) continue; sum += w; p += w * (uSeg[i] * mvPosition).xyz; r += w * mat3(uSeg[i]); }
+  mvPosition.xyz = p / sum;
+#ifndef FLAT_SHADED
+  vNormal = normalize(mat3(viewMatrix) * (r / sum * (transpose(mat3(viewMatrix)) * vNormal)));
+#endif
+}
+mvPosition = modelViewMatrix * mvPosition;
+gl_Position = projectionMatrix * mvPosition;`
 export function tissue(id: ViewLayer): MeshStandardMaterial {
   const m = new MeshStandardMaterial({ roughness: ROUGH[id], metalness: 0, side: DoubleSide })
   m.forceSinglePass = true
   m.onBeforeCompile = s => {
+    s.uniforms['uMove'] = moving.on; s.uniforms['uSeg'] = moving.seg; s.uniforms['uCapA'] = moving.capA; s.uniforms['uCapB'] = moving.capB
+    s.vertexShader = `uniform float uMove; uniform mat4 uSeg[${SEGMENTS}]; uniform vec4 uCapA[${SEGMENTS}]; uniform vec3 uCapB[${SEGMENTS}];\n` + s.vertexShader.replace('#include <project_vertex>', BEND)
     s.uniforms['uCut'] = cutting; s.fragmentShader = 'uniform float uCut;\n' + s.fragmentShader
     s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', id === 'outline'
       // Like blown glass: clear where it faces the viewer, visible at its edge.
@@ -83,7 +111,7 @@ export class Body {
   private rest = new Map<LoadedPart, { matrix: Matrix4; box: Box3 }>()
   private idle: LoadedPart[] = []
   private idleTimer = 0
-  private disposed = false
+  disposed = false
 
   constructor(readonly manifest: Manifest) {
     for (const p of manifest.parts) {

@@ -4,7 +4,8 @@ import { ALL_STOPS, ContentStore, DEPTH_STOPS, MAX_DEPTH, depthOf, depthOpacity,
 import { PLACES, amid, between, folderOf, isAdult, loadLife, type LifeStage, type Place, type Step } from './life'
 import { Stage, type Cut, type LayerMode } from './stage'
 import { FLOWS, Flow, markOf, type FlowKind } from './flow'
-import { Pain } from './pain'
+import { Pain, SLOW } from './pain'
+import { MOVES, Mover, WITHDRAW } from './move'
 import { TOURS } from './tours'
 import { aboutDialog } from './ui/about'
 import { browsePanel } from './ui/browse'
@@ -94,7 +95,7 @@ export class App {
   })
   private card = tourCard({ go: n => this.goTour(this.tour!.t, this.tour!.s + n), end: () => this.endTour(), choose: id => this.reveal(id) })
   private stageUi = stagePanel({ step: n => this.goStep(n), choose: id => this.reveal(id) })
-  private views = viewControls({ view: v => { this.touched(); this.stage?.view(v) }, zoom: f => { this.touched(); this.stage?.zoom(f) }, home: () => this.stage?.home(), cut: c => { this.cut = c; this.stage?.setCut(c); this.commit() }, flow: k => { this.flowKind = k; void this.applyFlow(); this.commit() }, pin: on => this.setPin(on) })
+  private views = viewControls({ view: v => { this.touched(); this.stage?.view(v) }, zoom: f => { this.touched(); this.stage?.zoom(f) }, home: () => this.stage?.home(), cut: c => { this.cut = c; this.stage?.setCut(c); this.commit(); this.measure() }, flow: k => { this.flowKind = k; void this.applyFlow(); this.commit(); this.measure() }, pin: on => { this.setPin(on); this.measure() }, move: id => { this.moveId = id; void this.applyMove(true); this.commit(); this.measure() } })
   private pinOn = false
   private pains = new Map<Sex, Promise<Pain>>()
   private setPin(on: boolean) {
@@ -109,7 +110,37 @@ export class App {
     const r = pain.prick(at, performance.now()), name = this.body?.byId.get(r.nerve)?.name ?? 'nerve'
     pain.onStep = passed => this.views.pricked(r, name, passed)
     this.views.pricked(r, name, []); this.stage?.setOverlay('pain', pain.group, now => pain.tick(now))
+    // The reflex pulls the limb away.
+    const mover = await this.mover(); const limb = mover?.limbAt(at)
+    if (mover && limb && this.pinOn) {
+      this.moveId = undefined; this.views.showMove(undefined); this.views.showPin(true); pain.warp = p => mover.skel.warp(p)
+      mover.onStep = () => {}; mover.start(WITHDRAW[limb.limb], limb.side, performance.now(), { delay: r.reflex * SLOW * 1000, reflex: true })
+      this.stage?.setOverlay('move', mover.group, now => mover.tick(now) || (this.update(), false))
+    }
     this.announce(`Pricked. Sharp pain reaches the brain in about ${Math.round(r.brain * 1000)} milliseconds.`)
+  }
+  // ---------- moving ----------
+  private moveId?: string
+  private movers?: { body: Body; p: Promise<Mover | undefined> }
+  /** The mover for the body shown, made once per body. */
+  private mover() {
+    const body = this.body; if (!body || this.target.place !== 'body') return Promise.resolve(undefined)
+    if (this.movers?.body !== body) {
+      this.movers?.p.then(m => m?.stop()).catch(() => undefined)
+      this.movers = { body, p: Mover.load(this.target.sex, body).catch(() => undefined) }
+    }
+    return this.movers.p
+  }
+  /** Play the chosen movement on the right side, or stop. Muscles come into view when a visitor picks one. */
+  private async applyMove(picked = false) {
+    const def = MOVES.find(m => m.id === this.moveId), mover = await this.mover()
+    if (!mover) return
+    if (!def || this.target.place !== 'body') { if (mover.active) { mover.stop(); this.stage?.setOverlay('move', undefined); this.update() } return }
+    if (picked && this.depth < 1) this.glideTo(1)
+    const run = mover.start(def, 'r', performance.now()), nerve = def.nerve.replace(/-/g, ' ')
+    mover.onStep = passed => this.views.moved(run, nerve, passed)
+    this.stage?.setOverlay('move', mover.group, now => mover.tick(now))
+    this.announce(`${def.label}. ${def.note}`)
   }
   private cut?: Cut
   private flowKind?: FlowKind
@@ -121,6 +152,7 @@ export class App {
     let f = this.flows.get(t.sex); if (!f) { f = Flow.load(t.sex); this.flows.set(t.sex, f) }
     const flow = await f.catch(() => undefined); if (!flow || this.flowKind !== k || this.target.sex !== t.sex || this.target.place !== 'body') return
     flow.show(k); this.stage?.setOverlay('flow', flow.points, now => flow.tick(now))
+    void this.mover().then(m => { if (m) flow.warp = m.skel.warpArray })
   }
   // ---------- what can go wrong ----------
   private ills?: Promise<Conditions | undefined>
@@ -347,8 +379,8 @@ export class App {
     if (this.stage) {
       for (const data of ready) await body.addLayer(data)
       if (signal.aborted) { thaw?.(); return }
-      if (!same) { this.stage.setBody(body); this.stage.setOverlay('pain', undefined) }
-      this.applyFat(); this.applyAge(); void this.applyFlow()
+      if (!same) { this.stage.setBody(body); this.stage.setOverlay('pain', undefined); this.stage.setOverlay('move', undefined); void this.movers?.p.then(m => m?.stop()); this.movers = undefined }
+      this.applyFat(); this.applyAge(); void this.applyFlow(); void this.applyMove()
       if (info?.steps?.length) { body.pose(between(info.steps[0]!, info.steps[0]!, 0)); this.stage.posed() }
       await this.frameStage()
       if (signal.aborted) { thaw?.(); return }
@@ -693,7 +725,11 @@ export class App {
       const over = view && view !== 'explore' ? Math.max(0, this.canvas.parentElement!.getBoundingClientRect().bottom - this.sheet.getBoundingClientRect().top) : 0
       const fat = !view && !this.fatUi.root.hidden ? this.fatUi.root.offsetHeight + 12 : 0
       this.stage.setInset({ left: 0, right: 0, top: life && !view ? 56 : 8, bottom: over + (life && !view ? 40 : 8) + fat })
-    } else this.stage.setInset({ left: life && !view && innerWidth < 1300 ? 250 : 0, right: view ? this.sheet.offsetWidth : 0, top: 6, bottom: life ? 12 : 26 })
+    } else {
+      // An open tool panel (cut, flow, pin, move) keeps its strip free too, so it does not cover the body.
+      const tool = [...this.views.root.querySelectorAll<HTMLElement>('.cut')].find(p => !p.hidden), panel = tool ? Math.min(440, innerWidth - tool.getBoundingClientRect().left + 16) : 0
+      this.stage.setInset({ left: life && !view && innerWidth < 1300 ? 250 : 0, right: Math.max(view ? this.sheet.offsetWidth : 0, panel), top: 6, bottom: life ? 12 : 26 })
+    }
   }
 
   // ---------- keyboard ----------
@@ -717,6 +753,7 @@ export class App {
     if (!q.has('stage')) this.fat[q.get('sex') === 'female' ? 'female' : 'male'] = Number.isFinite(fat) ? Math.min(60, Math.max(3, fat)) : undefined
     const [axis, at] = (q.get('cut') ?? '').split(':'), cut = (['front', 'side', 'top'] as const).find(a => a === axis)
     this.flowKind = FLOWS.find(f => f[0] === q.get('flow'))?.[0]; this.views.showFlow(this.flowKind)
+    this.moveId = MOVES.find(m => m.id === q.get('move'))?.id; this.views.showMove(this.moveId)
     this.cut = cut ? { axis: cut, at: Math.min(1, Math.max(0, +(at ?? '') || .5)) } : undefined; this.views.show(this.cut); this.stage?.setCut(this.cut)
     const named = DEPTH_STOPS.findIndex(s => s.toLowerCase() === q.get('depth')?.toLowerCase())
     const n = named >= 0 ? named : Number.parseFloat(q.get('depth') ?? '0'), place = PLACES.find(p => p[0] === q.get('place'))?.[0] ?? 'body'
@@ -732,6 +769,7 @@ export class App {
     q.set('sex', sex); q.set('depth', String(+this.depths[place].toFixed(2)))
     if (this.selected) q.set('part', this.selected.id)
     if (this.flowKind && place === 'body') q.set('flow', this.flowKind)
+    if (this.moveId && place === 'body') q.set('move', this.moveId)
     if (this.cut) q.set('cut', `${this.cut.axis}:${this.cut.at.toFixed(2)}`)
     return `#${q}`
   }
@@ -751,7 +789,7 @@ export class App {
       this.stopDepthAnim(); this.depths[h.target.place] = h.depth; this.selected = undefined
       void this.load(h.target, h.part, 'none'); return
     }
-    this.applyFat(); void this.applyFlow(); this.update()
+    this.applyFat(); void this.applyFlow(); void this.applyMove(); this.update()
     // Set at once, not eased: choosing the camera angle below depends on what is already stripped.
     if (h.depth !== this.depth) { this.stopDepthAnim(); this.depth = h.depth; this.update() }
     const p = this.resolve(h.part)

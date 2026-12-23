@@ -155,6 +155,7 @@ canvas:focus-visible { outline-offset: -3px; }
 .pin-steps { margin: 6px 0 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.35; }
 .pin-steps li { padding: 3px 0; color: var(--soft); opacity: .45; transition: opacity .3s; } .pin-steps li.done { opacity: 1; color: var(--ink); }
 .pin-steps b { display: inline-block; min-width: 52px; font-variant-numeric: tabular-nums; }
+.move-key i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: -1px; margin-right: 2px; } .move-key i.on { background: #ff3b2f; } .move-key i.off { background: #5aa0e6; margin-left: 8px; }
 canvas.pinning { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M3 29L16 16' stroke='%23555' stroke-width='2'/%3E%3Ccircle cx='21' cy='11' r='7' fill='%23d8352c' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") 3 29, crosshair; }
 .dial { position: relative; width: 80px; height: 80px; border-radius: 50%; background: var(--stage); }
 .dial svg { position: absolute; inset: 0; width: 100%; height: 100%; }

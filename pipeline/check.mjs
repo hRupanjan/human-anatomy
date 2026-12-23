@@ -47,7 +47,14 @@ for (const sex of ['male', 'female']) {
   const nf = `public/data/${sex}/nerves.json`; if (!existsSync(nf)) { bad(sex, 'no nerves.json'); continue }
   const N = JSON.parse(readFileSync(nf)), count = N.p.length / 3, onCord = i => i >= N.cord.s && i < N.cord.s + N.cord.n
   N.next.forEach((j, i) => { if (j < -1 || j >= count || (j === -1 && !onCord(i))) bad(sex, 'nerve point off the cord', i) })
-  for (const k of ['thalamus', 'postcentral-gyrus']) for (const s of 'lr') if (N[k]?.[s]?.length !== 3) bad(sex, 'nerves missing', k, s)
+  for (const k of ['thalamus', 'postcentral-gyrus', 'precentral-gyrus']) for (const s of 'lr') if (N[k]?.[s]?.length !== 3) bad(sex, 'nerves missing', k, s)
+  if (N.medulla?.length !== 3) bad(sex, 'nerves missing medulla')
+  // Joints for moving: each limb runs down from its root, and every part a movement names exists.
+  const jf = `public/data/${sex}/joints.json`; if (!existsSync(jf)) { bad(sex, 'no joints.json'); continue }
+  const J = JSON.parse(readFileSync(jf))
+  for (const s of 'lr') for (const chain of [['shoulder', 'elbow', 'wrist', 'fingers'], ['hip', 'knee', 'ankle']]) chain.slice(1).forEach((k, i) => { if (!(J[`${k}.${s}`]?.[1] < J[`${chain[i]}.${s}`]?.[1])) bad(sex, 'joint order', k, s) })
+  const moves = readFileSync('src/move.ts', 'utf8'), named = [...moves.matchAll(/'([a-z-]+-(?:muscle|nerve|brachii|femoris|gastrocnemius|major))'/g)].map(m => m[1])
+  for (const id of new Set(named)) for (const s of 'lr') if (!ids.has(`${id}.${s}`)) bad(sex, 'move names a missing part', id, s)
 }
 if (existsSync('public/data/content/conditions.json')) {
   const c = JSON.parse(readFileSync('public/data/content/conditions.json')), slugs = new Set(['male', 'female'].flatMap(s => JSON.parse(readFileSync(`public/data/${s}/manifest.json`)).parts.map(p => p.slug)))

@@ -105,7 +105,8 @@ def run(sex):
     dist, pred, _ = dijkstra(G, indices=np.arange(off[c], off[c+1]), min_only=True, return_predecessors=True)
     print(sex, 'nerve points cut off from the cord:', int(np.isinf(dist).sum()))
     out = dict(p=np.round(P*1000).astype(int).ravel().tolist(), next=np.where(np.isinf(dist) | (pred < 0), -1, pred).astype(int).tolist(), lines=[dict(id=i, s=int(off[k]), n=n[k]) for k, i in enumerate(ids)],
-               cord=dict(s=int(off[c]), n=n[c]), **{k: {s: np.round(mid(f'{k}.{s}')*1000).astype(int).tolist() for s in 'lr'} for k in ('thalamus', 'postcentral-gyrus')})
+               cord=dict(s=int(off[c]), n=n[c]), **{k: {s: np.round(mid(f'{k}.{s}')*1000).astype(int).tolist() for s in 'lr'} for k in ('thalamus', 'postcentral-gyrus', 'precentral-gyrus')},
+               medulla=np.round((mid('pyramid-of-medulla-oblongata.l')+mid('pyramid-of-medulla-oblongata.r'))/2*1000).astype(int).tolist())
     json.dump(out, open(f'{ROOT}/public/data/{sex}/nerves.json', 'w'), separators=(',', ':'))
     print(sex, 'food, air, urine', len(paths), 'paths;', len(par), 'of', len(keep), 'nerves reach the cord')
 

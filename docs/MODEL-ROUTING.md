@@ -58,3 +58,6 @@ Signed off 2026-12-23. Not covered: a physical phone, Safari itself, a slow conn
 
 ## Food, air, urine and pin, 2026-12-23
 - Built by Claude (orchestrator). Fact check: Codex (gpt-5.6-terra, high). 1 serious finding (receptors 'detect', pain is felt in the brain), applied; also motor speed 60 to 80 m/s, reflex wording, food transit times.
+
+## Moving the body, 2026-12-23
+- Built by Claude (orchestrator). Fact check: Codex (gpt-6.1-terra, high). 4 serious findings applied: supraspinatus and psoas have their own nerves (noted), return movement wording (gravity and lengthening), muscle first fires at the listed time rather than visibly contracting. Minor: volume-keeping bulge (about 8%), rectus femoris off the withdrawal's relaxing list, pathway wording.

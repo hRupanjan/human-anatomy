@@ -426,7 +426,7 @@ export class Stage {
       for (const l of shell) mode(l, true, alpha(l))
       only(shell, false)
     }
-    if (this.overlay.children.length) { if ([...this.ticks.values()].some(t => t(now))) this.invalidate(); this.renderer.render(this.overlay, this.camera) }
+    if (this.overlay.children.length) { let more = false; for (const t of this.ticks.values()) more = t(now) || more; if (more) this.invalidate(); this.renderer.render(this.overlay, this.camera) }
   }
 
   // ---------- input ----------
