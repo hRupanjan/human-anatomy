@@ -55,3 +55,6 @@ Signed off 2026-12-23. Not covered: a physical phone, Safari itself, a slow conn
 ## Common problems and embryo stages
 - Writer: Claude Alt (claude-opus-5-6, high), 178 conditions in 62 topics, each with 1 to 3 cited public sources, numbers checked against them.
 - Fact check: Codex (gpt-5.6-terra, high), different vendor. 1 serious finding (abdominal thrusts must not be used in pregnancy), applied through content/conditions/fixes.json. Embryo stage text: no findings.
+
+## Food, air, urine and pin, 2026-12-23
+- Built by Claude (orchestrator). Fact check: Codex (gpt-5.6-terra, high). 1 serious finding (receptors 'detect', pain is felt in the brain), applied; also motor speed 60 to 80 m/s, reflex wording, food transit times.

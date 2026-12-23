@@ -41,8 +41,13 @@ for (const sex of ['male', 'female']) {
 for (const sex of ['male', 'female']) {
   const f = `public/data/${sex}/flow.json`; if (!existsSync(f)) continue
   const ids = new Set(JSON.parse(readFileSync(`public/data/${sex}/manifest.json`)).parts.map(p => p.id)), paths = JSON.parse(readFileSync(f)).paths
-  for (const k of ['a', 'v', 'l', 'f']) if (!paths.some(p => p.k === k)) bad(sex, 'no flow of kind', k)
-  for (const p of paths) if ((p.id && !ids.has(p.id)) || p.p.length < 6 || p.p.length % 3) bad(sex, 'flow path', p.id ?? p.k)
+  for (const k of ['a', 'v', 'l', 'f', 'g', 'r', 'u']) if (!paths.some(p => p.k === k)) bad(sex, 'no flow of kind', k)
+  for (const p of paths) if ((p.id && !ids.has(p.id)) || p.p.length < 6 || p.p.length % 3 || ('gru'.includes(p.k) && !(p.s > 0))) bad(sex, 'flow path', p.id ?? p.k)
+  // Every nerve point leads to the spinal cord: only cord points end the chain.
+  const nf = `public/data/${sex}/nerves.json`; if (!existsSync(nf)) { bad(sex, 'no nerves.json'); continue }
+  const N = JSON.parse(readFileSync(nf)), count = N.p.length / 3, onCord = i => i >= N.cord.s && i < N.cord.s + N.cord.n
+  N.next.forEach((j, i) => { if (j < -1 || j >= count || (j === -1 && !onCord(i))) bad(sex, 'nerve point off the cord', i) })
+  for (const k of ['thalamus', 'postcentral-gyrus']) for (const s of 'lr') if (N[k]?.[s]?.length !== 3) bad(sex, 'nerves missing', k, s)
 }
 if (existsSync('public/data/content/conditions.json')) {
   const c = JSON.parse(readFileSync('public/data/content/conditions.json')), slugs = new Set(['male', 'female'].flatMap(s => JSON.parse(readFileSync(`public/data/${s}/manifest.json`)).parts.map(p => p.slug)))

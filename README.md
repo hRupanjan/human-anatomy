@@ -44,6 +44,7 @@ Needs trimesh and the Denver Visible Human Female models in `raw/vhf/`.
 
     python pipeline/vhf.py                    # her own hip and leg muscles; then node pipeline/pack.mjs female muscles
     python pipeline/flow.py                   # flow paths and the lymph ducts; then pack lymph for both and run manifest.py and content_build.py
+    python pipeline/routes.py                 # food, air and urine paths into flow.json, and the nerve tree (nerves.json) for the pin
     python pipeline/conditions.py             # content/conditions -> public/data/content/conditions.json
     node pipeline/check.mjs all
 

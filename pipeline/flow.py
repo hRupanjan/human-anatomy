@@ -40,6 +40,39 @@ def resample(L, step):
     u = np.linspace(0, s[-1], max(2, int(s[-1]/step)+1))
     return np.stack([np.interp(u, s, L[:, i]) for i in range(3)], 1)
 
+def orient(L, outward, at):
+    """Run away from `at` (outward) or towards it."""
+    near0 = np.linalg.norm(L[0]-at) < np.linalg.norm(L[-1]-at)
+    return L if near0 == outward else L[::-1]
+
+def trace(lines, seeds, outward):
+    """Tubes that touch are linked. From the seeds ({id: entry point of its line}), each tube reached runs away from (outward) or towards
+    the tube it was reached from. Lines in `lines` ({id: (line, radius)}) are turned in place. Returns {id: (parent id, index in its line)}."""
+    ids = list(lines); P = np.vstack([lines[i][0] for i in ids]); lab = np.repeat(np.arange(len(ids)), [len(lines[i][0]) for i in ids]); tree = cKDTree(P); R = np.array([lines[i][1] for i in ids])
+    nb = [set() for _ in ids]
+    for n, i in enumerate(ids):
+        L, r = lines[i]
+        for e in (L[0], L[-1]):
+            q = np.array(tree.query_ball_point(e, r+.02), int); q = q[lab[q] != n]
+            for j in set(lab[q[np.linalg.norm(P[q]-e, axis=1) < r+R[lab[q]]+.006]]): nb[n].add(j); nb[j].add(n)
+    par, todo = {}, []
+    for n, i in enumerate(ids):
+        if i in seeds: L = lines[i][0]; lines[i] = (orient(L, outward, seeds[i](L)), lines[i][1]); par[n] = None; todo.append(n)
+    while todo:
+        nxt = []
+        for n in todo:
+            for j in nb[n]:
+                if j in par: continue
+                par[j] = n; Lp, L = lines[ids[n]][0], lines[ids[j]][0]; d0, d1 = (np.linalg.norm(Lp-q, axis=1).min() for q in (L[0], L[-1]))
+                lines[ids[j]] = (orient(L, outward, L[0] if d0 < d1 else L[-1]), lines[ids[j]][1]); nxt.append(j)
+        todo = nxt
+    out = {}
+    for j, n in par.items():
+        if n is None: out[ids[j]] = (None, 0); continue
+        L, Lp = lines[ids[j]][0], lines[ids[n]][0]; end = L[0] if outward else L[-1]
+        out[ids[j]] = (ids[n], int(np.argmin(np.linalg.norm(Lp-end, axis=1))))
+    return out
+
 def kind(name):
     n = name.lower()
     if re.search(r'\bvein|vena|sinus\b|venous', n): return 'v'
@@ -80,33 +113,10 @@ def run(sex):
              'v': {'superior-vena-cava': lowest, 'inferior-vena-cava-thoracic-part': highest, 'coronary-sinus': lambda L: L[np.argmin(np.linalg.norm(L-ra, axis=1))],
                    'hepatic-portal-vein': lambda L: L[np.argmin(np.linalg.norm(L-liver, axis=1))], 'hepatic-veins': highest,
                    **{j: (lambda L: L[np.argmin(np.linalg.norm(L-la, axis=1))]) for j in lines if j.endswith('pulmonary-vein')}}}
-    def orient(L, k, at):
-        """at: the point where blood enters (arteries) or leaves (veins)."""
-        near0 = np.linalg.norm(L[0]-at) < np.linalg.norm(L[-1]-at)
-        return L if near0 == (k == 'a') else L[::-1]
     for k in 'av':
-        ids = [i for i in lines if lines[i][2] == k]; P = np.vstack([lines[i][0] for i in ids]); lab = np.repeat(np.arange(len(ids)), [len(lines[i][0]) for i in ids]); tree = cKDTree(P); R = np.array([lines[i][1] for i in ids])
-        nb = [set() for _ in ids]
-        for n, i in enumerate(ids):
-            L, r, _ = lines[i]
-            for e in (L[0], L[-1]):
-                q = np.array(tree.query_ball_point(e, r+.02), int); q = q[lab[q] != n]
-                for j in set(lab[q[np.linalg.norm(P[q]-e, axis=1) < r+R[lab[q]]+.006]]): nb[n].add(j); nb[j].add(n)
-        par, todo = {}, []
-        for n, i in enumerate(ids):
-            if i in seeds[k]: L = lines[i][0]; lines[i] = (orient(L, k, seeds[k][i](L)), *lines[i][1:]); par[n] = None; todo.append(n)
-        while todo:
-            nxt = []
-            for n in todo:
-                for j in nb[n]:
-                    if j in par: continue
-                    par[j] = n; Lp = lines[ids[n]][0]; L = lines[ids[j]][0]
-                    dist = lambda q: np.linalg.norm(Lp-q, axis=1).min()
-                    lines[ids[j]] = (orient(L, k, L[0] if dist(L[0]) < dist(L[-1]) else L[-1]), *lines[ids[j]][1:]); nxt.append(j)
-            todo = nxt
-        for n, i in enumerate(ids):
-            if n not in par: lines[i] = (orient(lines[i][0], k, heart), *lines[i][1:])
-        print(sex, k, len(par), 'of', len(ids), 'traced from the heart')
+        sub = {i: lines[i][:2] for i in lines if lines[i][2] == k}; par = trace(sub, seeds[k], k == 'a')
+        for i, (L, r) in sub.items(): lines[i] = (L if i in par else orient(L, k == 'a', heart), r, k)
+        print(sex, k, len(par), 'of', len(sub), 'traced from the heart')
     for i, (L, r, k) in lines.items(): paths.append(dict(k=k, id=i, r=r, p=L))
     # ---- Through the heart: veins to right atrium, to right ventricle, to the lungs; lungs to left atrium, to left ventricle, to the aorta.
     cen = lambda pat: np.mean([mid(j) for j in allp if re.fullmatch(pat, j)], 0)
