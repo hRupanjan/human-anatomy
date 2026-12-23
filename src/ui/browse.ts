@@ -8,7 +8,7 @@ const ORDER = ['integumentary', 'muscular', 'skeletal', 'articular', 'cardiovasc
 const REPEATS = /^(Skeletal|Muscular|Nervous|Cardiovascular|Visceral) systems?$|^Arthrology$|^Regions of human body$/
 
 /** Tree of system > group > part. Children are created when a branch is first opened. */
-export function browsePanel(on: { choose: (id: string) => void }) {
+export function browsePanel(on: { choose: (id: string) => void; isolate: (system: string) => void }) {
   const root = el('div', { class: 'pane tree' })
   let selected: string | undefined
   const buttons = new Map<string, HTMLButtonElement>()
@@ -26,9 +26,9 @@ export function browsePanel(on: { choose: (id: string) => void }) {
       ...[...parts].sort((a, b) => (a.side ?? '').localeCompare(b.side ?? '')).map(p => make(p, p.side === 'l' ? 'Left' : p.side === 'r' ? 'Right' : 'Middle', 'leaf-side')))
   }
   const fill = (n: Node) => el('ul', {},
-    ...[...n.children.values()].sort((a, b) => a.label.localeCompare(b.label)).map(branch),
+    ...[...n.children.values()].sort((a, b) => a.label.localeCompare(b.label)).map(n => branch(n)),
     ...[...n.leaves].sort((a, b) => a[1][0]!.name.localeCompare(b[1][0]!.name, 'en', { numeric: true })).map(([s, p]) => leaf(s, p)))
-  function branch(n: Node): HTMLLIElement {
+  function branch(n: Node, system?: string): HTMLLIElement {
     let list: HTMLUListElement | undefined
     const b = el('button', { type: 'button', class: 'branch', 'aria-expanded': 'false', onclick: () => {
       const open = b.getAttribute('aria-expanded') !== 'true'
@@ -37,11 +37,12 @@ export function browsePanel(on: { choose: (id: string) => void }) {
       list.hidden = !open
     } }, icon('chevron'), el('span', { text: n.label }), el('small', { text: String(n.count), 'aria-label': `${n.count} structures` }))
     const li = el('li', {}, b)
+    if (system) li.append(el('button', { type: 'button', class: 'isolate-system', text: 'Show one system', 'aria-label': `Show only ${n.label}`, onclick: () => on.isolate(system) }))
     return li
   }
   return {
     root,
-    build(parts: Part[]) {
+    build(parts: Part[], adult = true) {
       const top = new Map<string, Node>()
       for (const p of parts) {
         let n: Node = top.get(p.system) ?? node(systemLabel(p.system)); top.set(p.system, n)
@@ -52,7 +53,7 @@ export function browsePanel(on: { choose: (id: string) => void }) {
       }
       buttons.clear()
       const rank = (s: string) => (ORDER.indexOf(s) + 99) % 99
-      root.replaceChildren(el('ul', {}, ...[...top].sort((a, b) => rank(a[0]) - rank(b[0])).map(([, n]) => branch(n))))
+      root.replaceChildren(el('ul', {}, ...[...top].sort((a, b) => rank(a[0]) - rank(b[0])).map(([system, n]) => branch(n, adult ? system : undefined))))
     },
     sync(id: string | undefined) {
       if (id === selected) return

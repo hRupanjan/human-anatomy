@@ -7,7 +7,7 @@ import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.j
 import { MeshBVH } from 'three-mesh-bvh'
 import { viewLayer, type Manifest, type Part, type ViewLayer } from './data'
 
-const ROUGH: Record<ViewLayer, number> = { outline: .5, fascia: .6, skin: .72, fat: .5, muscles: .58, organs: .46, vessels: .5, nerves: .6, lymph: .55, joints: .5, bones: .68 }
+const ROUGH: Record<ViewLayer, number> = { outline: .5, fascia: .6, skin: .62, fat: .5, muscles: .58, organs: .46, vessels: .5, nerves: .6, lymph: .55, joints: .5, bones: .68 }
 
 export interface LoadedPart { part: Part; layer: Layer; instance: number; box: Box3; bvh?: MeshBVH; matrix: Matrix4; inverse: Matrix4 }
 

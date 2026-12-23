@@ -193,7 +193,7 @@ canvas.pinning { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org
 .notice h2 { font: 500 28px/1.15 var(--serif); margin-bottom: 8px; }
 .row { display: flex; gap: 10px; margin-top: 18px; }
 .no-webgl :is(.depth, .views, .actions, .scale) { display: none; }
-.strip { position: absolute; bottom: 24px; left: calc((100% - var(--side)) / 2); transform: translateX(-50%); display: flex; align-items: center; gap: 16px; padding: 6px 16px; background: var(--stage); border-radius: 4px; white-space: nowrap; }
+.strip { position: absolute; top: 12px; left: calc((100% - var(--side)) / 2); transform: translateX(-50%); display: flex; align-items: center; gap: 16px; padding: 6px 16px; background: var(--stage); border-radius: 4px; white-space: nowrap; }
 .strip button { color: var(--accent); padding: 4px 0; }
 
 /* ---------- the sheet ---------- */
@@ -317,7 +317,7 @@ dt { color: var(--soft); max-width: 130px; }
   .views { margin: 0 12px 10px 0; flex-direction: column; gap: 6px; } .zoom { flex-direction: column; }
   .has-sheet .views { display: none; }
   .scale { margin: 0 0 6px 10px; gap: 18px; } .has-sheet .scale { display: none; }
-  .status span { left: 18px; bottom: 8px; } .strip { bottom: 12px; }
+  .status span { left: 18px; bottom: 8px; }
   .has-sheet .strip { bottom: auto; top: 6px; }
 
   .sheet { grid-area: 2 / 1; align-self: end; width: auto; justify-self: stretch; max-height: 212px; border-radius: 14px 14px 0 0; }
@@ -343,3 +343,7 @@ dt { color: var(--soft); max-width: 130px; }
 @media (prefers-reduced-motion: no-preference) and (max-width: 760px) { .sheet { animation-name: rise; } @keyframes rise { from { opacity: 0; transform: translateY(24px); } } }
 @media (prefers-reduced-motion: reduce) { :root { --move: 0s; } .bead, .ways, .depth::after, .depth .rail-labels button { transition: none !important; } }
 @media (max-width: 760px) { .cut { top: 0; bottom: auto; right: calc(100% + 8px); } }
+
+.isolate-system { font: 12px var(--sans); color: var(--soft); padding: 0 6px 4px 28px; }
+.isolate-system:hover { color: var(--accent); }
+.controls-hint { position: absolute; right: 0; bottom: 100%; white-space: nowrap; color: var(--soft); font: 11px var(--sans); }

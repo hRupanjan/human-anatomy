@@ -1,5 +1,5 @@
 import {
-  Color, DirectionalLight, Group, type Object3D, HemisphereLight, MathUtils, Mesh, MeshStandardMaterial, PerspectiveCamera, Raycaster, Scene, Sphere, Spherical,
+  Color, DirectionalLight, Group, MOUSE, type Object3D, HemisphereLight, MathUtils, Mesh, MeshStandardMaterial, PerspectiveCamera, Raycaster, Scene, Sphere, Spherical,
   Vector2, Vector3, WebGLRenderer, Box3, Ray, NoToneMapping, SRGBColorSpace, Plane,
 } from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
@@ -170,8 +170,7 @@ export class Stage {
     // Whole skin covers these, so they need no drawing. Eyes and genitals belong to other layers and stay.
     if (this.opacity.get('skin') === 1 && body.layers.has('skin') && body.layers.has('fat') && !look.isolated && !look.hidden.size && !this.cut) for (const id of ['fat', 'fascia', 'muscles', 'vessels', 'lymph', 'joints', 'bones'] as const) this.opacity.set(id, 0)
     this.opacity.set('outline', GLASS)
-    const want = new Set([...look.focus, ...(look.isolated ?? [])].filter(id => body.loaded.has(id) && !look.hidden.has(id)))
-    if (look.isolated) for (const id of want) if (!look.isolated.has(id) && !look.focus.has(id)) want.delete(id)
+    const want = new Set([...look.focus, ...(look.isolated ?? [])].filter(id => body.loaded.has(id) && !look.hidden.has(id) && (!look.isolated || look.isolated.has(id))))
     for (const [id, m] of this.solid) if (!want.has(id)) { this.dropSolid(m); this.solid.delete(id) }
     for (const id of want) if (!this.solid.has(id)) this.solid.set(id, this.makeSolid(body.loaded.get(id)!))
     for (const lp of body.loaded.values()) {
@@ -326,6 +325,15 @@ export class Stage {
     s.radius = MathUtils.clamp(s.radius, want, Math.max(want * 3.2, .5 * this.unit))
     this.moveTo(sp.center, s, true)
   }
+  /** Frame the combined bounds of the named parts. */
+  frameParts(ids: Iterable<string>) {
+    const box = new Box3()
+    for (const id of ids) { const lp = this.body?.loaded.get(id), part = this.body?.byId.get(id); if (lp) box.union(lp.box); else if (part) { const b = part.box; box.expandByPoint(new Vector3(b[0], b[1], b[2])); box.expandByPoint(new Vector3(b[3], b[4], b[5])) } }
+    if (box.isEmpty()) return
+    this.framed = false
+    const sp = box.getBoundingSphere(new Sphere()), s = this.spherical()
+    s.radius = this.fitSphere(sp.radius); this.moveTo(sp.center, s, true)
+  }
   /** Bring parts into view from the side where they are least covered. Returns how much of them is exposed. */
   show(ids: string[], opts: { animate?: boolean; view?: ViewName } = {}): number {
     const lps = ids.map(i => this.body?.loaded.get(i)).filter(x => !!x)
@@ -453,15 +461,39 @@ export class Stage {
     c.addEventListener('pointercancel', () => { down = undefined })
     c.addEventListener('pointerup', e => {
       const d = down; down = undefined
-      if (!d || d.id !== e.pointerId || e.button !== 0) return
+      if (!d || d.id !== e.pointerId || e.button !== 0 || this.controls.mouseButtons.LEFT === MOUSE.PAN) return
       if (Math.hypot(e.clientX - d.x, e.clientY - d.y) > (e.pointerType === 'touch' ? 10 : 4)) return
       this.onPick(this.pickAt(e.clientX, e.clientY))
     })
   }
   private bindKeys() {
+    let space = false
+    const setSpace = (on: boolean) => {
+      space = on; this.controls.mouseButtons.LEFT = on ? MOUSE.PAN : MOUSE.ROTATE
+      this.canvas.style.cursor = on ? 'grab' : ''
+    }
+    // Only when nothing else wants the key: Space still presses a focused button.
+    window.addEventListener('keydown', e => {
+      if (e.code !== 'Space' || (e.target !== this.canvas && e.target !== document.body) || e.ctrlKey || e.metaKey || e.altKey) return
+      e.preventDefault(); if (!space) setSpace(true)
+    })
+    window.addEventListener('keyup', e => { if (e.code === 'Space' && space) { e.preventDefault(); setSpace(false) } })
+    window.addEventListener('blur', () => setSpace(false))
+    this.canvas.addEventListener('pointerdown', e => { if (space && e.button === 0) this.canvas.style.cursor = 'grabbing' })
+    window.addEventListener('pointerup', () => { if (space) this.canvas.style.cursor = 'grab' })
     this.canvas.addEventListener('keydown', e => {
       if (e.ctrlKey || e.metaKey || e.altKey) return
       const s = this.spherical(), step = .22
+      if (e.shiftKey && e.key.startsWith('Arrow')) {
+        const right = new Vector3().setFromMatrixColumn(this.camera.matrix, 0), up = new Vector3().setFromMatrixColumn(this.camera.matrix, 1)
+        const target = this.controls.target.clone(), amount = s.radius * .1
+        if (e.key === 'ArrowLeft') target.addScaledVector(right, -amount)
+        else if (e.key === 'ArrowRight') target.addScaledVector(right, amount)
+        else if (e.key === 'ArrowUp') target.addScaledVector(up, amount)
+        else if (e.key === 'ArrowDown') target.addScaledVector(up, -amount)
+        else return
+        e.preventDefault(); this.framed = false; this.onTouch(); this.moveTo(target, s, true, 200); return
+      }
       switch (e.key) {
         case 'ArrowLeft': s.theta -= step; break
         case 'ArrowRight': s.theta += step; break

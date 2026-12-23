@@ -53,7 +53,7 @@ for (const sex of ['male', 'female']) {
   const jf = `public/data/${sex}/joints.json`; if (!existsSync(jf)) { bad(sex, 'no joints.json'); continue }
   const J = JSON.parse(readFileSync(jf))
   for (const s of 'lr') for (const chain of [['shoulder', 'elbow', 'wrist', 'fingers'], ['hip', 'knee', 'ankle']]) chain.slice(1).forEach((k, i) => { if (!(J[`${k}.${s}`]?.[1] < J[`${chain[i]}.${s}`]?.[1])) bad(sex, 'joint order', k, s) })
-  const moves = readFileSync('src/move.ts', 'utf8'), named = [...moves.matchAll(/'([a-z-]+-(?:muscle|nerve|brachii|femoris|gastrocnemius|major))'/g)].map(m => m[1])
+  const moves = readFileSync('src/move.ts', 'utf8'), named = [...moves.matchAll(/'([a-z-]+-(?:muscle|nerve|brachii|femoris|gastrocnemius|major|superficialis|profundus|digitorum))'/g)].map(m => m[1])
   for (const id of new Set(named)) for (const s of 'lr') if (!ids.has(`${id}.${s}`)) bad(sex, 'move names a missing part', id, s)
 }
 if (existsSync('public/data/content/conditions.json')) {

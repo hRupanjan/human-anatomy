@@ -67,3 +67,5 @@ Everything in SPEC.md's quality bar, plus: no more than one panel over the body 
 - **What can go wrong.** 178 common problems across 62 topics, written by Claude Alt with sources and checked by Codex (one serious fix, the choking advice in pregnancy). Each can pick out the parts it affects, and 14 show a mark: a stone, clot, plaque, bulge or inflammation.
 - **Embryos.** Carnegie stages 12 to 23 (weeks 5 to 10 of pregnancy) are scans of real embryos from NIH 3D.
 - **Female legs.** Her hip and leg muscles are the Visible Human Female models from the University of Denver, fitted to her bones.
+
+The view dial frames the whole body; Space-drag and Shift-arrow keys pan. Adult system headings can isolate all parts of a system. Movement includes side selection, a simplified hand bend for a fist, and alternating walking.

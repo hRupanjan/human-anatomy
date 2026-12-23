@@ -9,7 +9,7 @@ const SVG = 'http://www.w3.org/2000/svg'
 const TITLE: Record<ViewName, string> = { front: 'See the front', back: 'See the back', left: 'See the body’s left side', right: 'See the body’s right side' }
 
 /** The body from above, in a ring. The dot is where the visitor stands; pressing a side of the ring walks there. */
-export function viewControls(on: { view: (v: ViewName) => void; zoom: (f: number) => void; home: () => void; cut: (c: Cut | undefined) => void; flow: (k: FlowKind | undefined) => void; pin: (on: boolean) => void; move: (id: string | undefined) => void }) {
+export function viewControls(on: { view: (v: ViewName) => void; zoom: (f: number) => void; home: () => void; cut: (c: Cut | undefined) => void; flow: (k: FlowKind | undefined) => void; pin: (on: boolean) => void; move: (id: string | undefined) => void; side: (side: 'l' | 'r') => void }) {
   const plan = document.createElementNS(SVG, 'svg')
   plan.setAttribute('viewBox', '-40 -40 80 80'); plan.setAttribute('aria-hidden', 'true')
   plan.innerHTML = '<circle class="ring" r="30"/><path class="person" d="M-17 1c0-5 5-7 10-7h14c5 0 10 2 10 7 0 3-2 5-5 4l-4-1H-8l-4 1c-3 1-5-1-5-4z"/><ellipse class="person head" cx="0" cy="1" rx="6" ry="7"/><circle class="eye" r="5.5"/>'
@@ -59,7 +59,8 @@ export function viewControls(on: { view: (v: ViewName) => void; zoom: (f: number
   const moveNote = el('p'), moveSteps = el('ol', { class: 'pin-steps' })
   const key = el('p', { class: 'move-key' }, el('i', { class: 'on' }), ' contracting ', el('i', { class: 'off' }), ' lengthening. Times are estimates; shapes simplified.')
   const moves = MOVES.map(m => el('button', { type: 'button', 'aria-pressed': 'false', text: m.label, onclick: () => pickMove(m.id) }))
-  const movePanel = el('div', { class: 'cut flow pin move', role: 'group', 'aria-label': 'Move', 'aria-live': 'polite', hidden: true }, ...moves, moveNote, key, moveSteps)
+  const sides = (['l', 'r'] as const).map(side => el('button', { type: 'button', text: side === 'l' ? 'Left' : 'Right', 'aria-pressed': String(side === 'r'), onclick: () => { sides.forEach((b, i) => b.setAttribute('aria-pressed', String((['l', 'r'] as const)[i] === side))); on.side(side) } }))
+  const movePanel = el('div', { class: 'cut flow pin move', role: 'group', 'aria-label': 'Move', 'aria-live': 'polite', hidden: true }, ...moves, ...sides, moveNote, key, moveSteps)
   const walk = tool('move', 'Move the body', () => pickMove(move ? undefined : MOVES[0]!.id))
   walk.setAttribute('aria-pressed', 'false')
   const showMove = (id: string | undefined) => {
@@ -72,7 +73,7 @@ export function viewControls(on: { view: (v: ViewName) => void; zoom: (f: number
   const time = (s: number) => (s < 1 ? `${Math.round(s * 1000)} ms` : `${s.toFixed(1)} s`)
   return {
     root: el('div', { class: 'views', role: 'group', 'aria-label': 'View' },
-      dial, el('div', { class: 'zoom' }, tool('plus', 'Zoom in', () => on.zoom(.7)), tool('minus', 'Zoom out', () => on.zoom(1.43)), tool('fit', 'Whole body', on.home), knife, stream, needle, walk), panel, flowPanel, pinPanel, movePanel),
+      dial, el('p', { class: 'controls-hint', text: 'Drag to turn · Space+drag or right-drag to move · Scroll to zoom' }), el('div', { class: 'zoom' }, tool('plus', 'Zoom in', () => on.zoom(.7)), tool('minus', 'Zoom out', () => on.zoom(1.43)), tool('fit', 'Whole body', on.home), knife, stream, needle, walk), panel, flowPanel, pinPanel, movePanel),
     show: (c: Cut | undefined) => { show(c); if (c) flowPanel.hidden = true },
     showFlow,
     /** Flow paths exist for the adult bodies only. */
@@ -80,6 +81,7 @@ export function viewControls(on: { view: (v: ViewName) => void; zoom: (f: number
     showMove,
     /** What a movement involves, and how far it has got. */
     moved(r: MoveRun, nerve: string, passed: Step[]) {
+      if (r.def.id === 'walk') { moveSteps.replaceChildren(); return }
       const brain = r.side === 'r' ? 'left' : 'right', rows: [Step, number | undefined, string][] = [
         ['brain', 0, `The motor cortex in the ${brain} half of the brain sends the command`],
         ['cross', r.go.cross, 'It crosses over, mostly low in the brainstem, and runs down the spinal cord'],

@@ -52,3 +52,5 @@ Needs trimesh and the Denver Visible Human Female models in `raw/vhf/`.
 Stage text is in `content/life-stages.json`; part text is in `pipeline/life_content.py`.
 
 Licence: see `LICENSE.md`.
+
+The view dial frames the whole body. Drag to turn, hold Space and drag (or right-drag) to pan, and scroll to zoom. Browse can isolate a whole adult system; the move panel includes side selection, a simplified fist and walking.

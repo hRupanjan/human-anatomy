@@ -88,14 +88,14 @@ export class App {
   private about = aboutDialog()
   private depthUi = depthControl({ drag: d => { this.touched(); this.stopDepthAnim(); this.setDepth(d) }, stop: d => { this.touched(); this.glideTo(d) } })
   private layersUi = layersPanel({ mode: (l, m) => { this.overrides.set(l, m); this.update() }, follow: () => { this.overrides.clear(); this.update() } })
-  private browse = browsePanel({ choose: id => { this.from = 'browse'; this.reveal(id) } })
+  private browse = browsePanel({ choose: id => { this.from = 'browse'; this.reveal(id) }, isolate: system => this.isolateSystem(system) })
   private search = searchBox({ choose: id => { this.search.clear(); this.search.input.blur(); this.from = undefined; this.reveal(id) } })
   private details = detailsPanel({
     isolate: () => this.isolate(), hide: () => this.hideSelected(), fade: () => this.toggleFade(), reset: () => this.reset(), other: id => this.reveal(id),
   })
   private card = tourCard({ go: n => this.goTour(this.tour!.t, this.tour!.s + n), end: () => this.endTour(), choose: id => this.reveal(id) })
   private stageUi = stagePanel({ step: n => this.goStep(n), choose: id => this.reveal(id) })
-  private views = viewControls({ view: v => { this.touched(); this.stage?.view(v) }, zoom: f => { this.touched(); this.stage?.zoom(f) }, home: () => this.stage?.home(), cut: c => { this.cut = c; this.stage?.setCut(c); this.commit(); this.measure() }, flow: k => { this.flowKind = k; void this.applyFlow(); this.commit(); this.measure() }, pin: on => { this.setPin(on); this.measure() }, move: id => { this.moveId = id; void this.applyMove(true); this.commit(); this.measure() } })
+  private views = viewControls({ view: v => { this.touched(); this.stage?.home(v) }, zoom: f => { this.touched(); this.stage?.zoom(f) }, home: () => this.stage?.home(), cut: c => { this.cut = c; this.stage?.setCut(c); this.commit(); this.measure() }, flow: k => { this.flowKind = k; void this.applyFlow(); this.commit(); this.measure() }, pin: on => { this.setPin(on); this.measure() }, move: id => { this.moveId = id; void this.applyMove(true); this.commit(); this.measure() }, side: side => { this.moveSide = side; void this.applyMove() } })
   private pinOn = false
   private pains = new Map<Sex, Promise<Pain>>()
   private setPin(on: boolean) {
@@ -120,6 +120,7 @@ export class App {
     this.announce(`Pricked. Sharp pain reaches the brain in about ${Math.round(r.brain * 1000)} milliseconds.`)
   }
   // ---------- moving ----------
+  private moveSide: 'l' | 'r' = 'r'
   private moveId?: string
   private movers?: { body: Body; p: Promise<Mover | undefined> }
   /** The mover for the body shown, made once per body. */
@@ -137,7 +138,7 @@ export class App {
     if (!mover) return
     if (!def || this.target.place !== 'body') { if (mover.active) { mover.stop(); this.stage?.setOverlay('move', undefined); this.update() } return }
     if (picked && this.depth < 1) this.glideTo(1)
-    const run = mover.start(def, 'r', performance.now()), nerve = def.nerve.replace(/-/g, ' ')
+    const run = mover.start(def, this.moveSide, performance.now()), nerve = def.nerve.replace(/-/g, ' ')
     mover.onStep = passed => this.views.moved(run, nerve, passed)
     this.stage?.setOverlay('move', mover.group, now => mover.tick(now))
     this.announce(`${def.label}. ${def.note}`)
@@ -372,7 +373,7 @@ export class App {
     for (const s of info?.steps ?? []) body.reserve(new Map(Object.entries(s.pose).map(([k, m]) => [k, new Matrix4().fromArray(m)])))
     if (!first) { this.peel = { hidden: new Set([...this.peel.hidden].filter(id => body.byId.has(id))) }; this.history = [] }
     this.setStops(stopsOf(manifest))
-    if (!same) { this.layersUi.build(manifest.layers); this.search.build(parts, manifest.layers); this.browse.build(parts) }
+    if (!same) { this.layersUi.build(manifest.layers); this.search.build(parts, manifest.layers); this.browse.build(parts, t.place === 'body') }
     if (info) { this.stageUi.show(info, parts); this.stageUi.step(info, 0); if (info.steps?.length) this.stageOpen = true; else if (this.stageOpen && old?.stage !== t.stage && this.sheetView() !== 'stage') this.stageOpen = false }
     const match = this.resolve(keep, like), before = this.selected
     this.selected = undefined
@@ -557,10 +558,19 @@ export class App {
     if (this.peel.isolated && !this.peel.isolated.size) this.peel.isolated = undefined
     this.deselect(); this.announce(`${fullName(p)} hidden. Undo is available.`)
   }
+  private isolateSystem(system: string) {
+    const body = this.body; if (!body || this.target.place !== 'body') return
+    const ids = new Set(body.manifest.parts.filter(p => p.system === system).map(p => p.id))
+    if (!ids.size) return
+    this.remember(); this.deselect(); this.peel.hidden = new Set([...this.peel.hidden].filter(id => !ids.has(id)))
+    const same = this.peel.isolated?.size === ids.size && [...ids].every(id => this.peel.isolated?.has(id))
+    this.peel.isolated = same ? undefined : ids; this.update(); if (!same) this.stage?.frameParts(ids)
+    this.announce(same ? 'Everything is shown again' : `Showing only the ${system} system`)
+  }
   private isolate() {
     const p = this.selected; if (!p) return
     this.remember(); this.peel.isolated = this.peel.isolated ? undefined : new Set([p.id])
-    this.update(); this.announce(this.peel.isolated ? `Only ${fullName(p)} is shown` : 'Everything is shown again')
+    this.update(); if (this.peel.isolated) this.stage?.frameParts(this.peel.isolated); this.announce(this.peel.isolated ? `Only ${fullName(p)} is shown` : 'Everything is shown again')
   }
   private toggleFade() { if (this.selected) { this.fade = !this.fade; this.autoFade = false; this.update() } }
   private undo() {
@@ -693,11 +703,11 @@ export class App {
     if (this.fatUi.root.hidden !== !fat) queueMicrotask(() => this.measure())
     this.fatUi.root.hidden = !fat; this.fatUi.build(fat); this.fatUi.sync(this.fat[t.sex], t.sex, this.peeking)
     this.scale.root.hidden = !info; this.scale.sync(this.sameScale); this.scale.root.classList.toggle('alone', !!info?.steps)
-    const n = this.peel.hidden.size, iso = !!this.peel.isolated
+    const n = this.peel.hidden.size, iso = this.peel.isolated?.size ?? 0
     const key = `${n}/${iso}/${this.history.length > 0}`
     if (this.strip.dataset['key'] !== key) {
       this.strip.dataset['key'] = key; this.strip.hidden = !n && !iso
-      this.strip.replaceChildren(el('span', { text: iso ? 'One structure isolated' : `${n} hidden` }),
+      this.strip.replaceChildren(el('span', { text: iso > 1 ? `${iso} structures isolated` : iso ? 'One structure isolated' : `${n} hidden` }),
         el('button', { type: 'button', text: 'Undo', disabled: !this.history.length, onclick: () => this.undo() }), el('button', { type: 'button', text: 'Show all', onclick: () => this.showAll() }))
     }
     this.syncSheet()

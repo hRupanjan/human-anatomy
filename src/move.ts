@@ -6,7 +6,7 @@ import { dots, place, SLOW, SPEEDS, v, type Nerves } from './pain'
 /** Moving the body: joints from pipeline/joints.py, segments between them, and movements that show the signal from the brain,
  * the muscles that contract and those that relax, and the limb moving. */
 export type Side = 'l' | 'r'
-type Joint = 'shoulder' | 'elbow' | 'hip' | 'knee' | 'ankle'
+type Joint = 'shoulder' | 'elbow' | 'wrist' | 'hip' | 'knee' | 'ankle'
 /** A joint turned by degrees. Bending (flex) moves the part beyond it forwards, or for the knee, backwards when negative;
  * at the ankle, positive lifts the toes. Abduct lifts the arm out to the side. */
 type Turn = [Joint, number, ('flex' | 'abduct')?]
@@ -15,14 +15,18 @@ export interface MoveDef { id: string; label: string; limb: 'arm' | 'leg'; pose:
 const HAMSTRINGS = ['long-head-of-biceps-femoris', 'short-head-of-biceps-femoris', 'semitendinosus-muscle', 'semimembranosus-muscle']
 const BICEPS = ['long-head-of-biceps-brachii', 'short-head-of-biceps-brachii', 'brachialis-muscle'], TRICEPS = ['long-head-of-triceps-brachii', 'lateral-head-of-triceps-brachii', 'medial-head-of-triceps-brachii']
 export const MOVES: MoveDef[] = [
-  { id: 'elbow', who: ['biceps and brachialis', 'triceps'], label: 'Bend the elbow', limb: 'arm', pose: [['elbow', 115]], agonists: BICEPS, nerve: 'musculocutaneous-nerve', antagonists: TRICEPS, backNerve: 'radial-nerve',
+  { id: 'elbow', who: ['biceps and brachialis', 'triceps'], label: 'Bend the elbow', limb: 'arm', pose: [['elbow', 100]], agonists: BICEPS, nerve: 'musculocutaneous-nerve', antagonists: TRICEPS, backNerve: 'radial-nerve',
     note: 'Muscles only pull, so they work in pairs: one bends the elbow, the other straightens it.' },
   { id: 'arm', who: ['deltoid and supraspinatus', 'latissimus dorsi'], label: 'Raise the arm', limb: 'arm', pose: [['shoulder', 75, 'abduct']], agonists: ['acromial-part-of-deltoid-muscle', 'supraspinatus-muscle'], nerve: 'axillary-nerve', antagonists: ['latissimus-dorsi-muscle'], backNerve: 'thoracodorsal-nerve',
     note: 'The supraspinatus helps start the lift and works with the deltoid as the arm rises. The signal is drawn to the deltoid; the supraspinatus has its own nerve, the suprascapular.' },
-  { id: 'knee', who: ['hamstrings', 'quadriceps'], label: 'Bend the knee', limb: 'leg', pose: [['knee', -95]], agonists: HAMSTRINGS, nerve: 'sciatic-nerve', antagonists: ['rectus-femoris-muscle', 'vastus-lateralis-muscle', 'vastus-medialis-muscle', 'vastus-intermedius-muscle'], backNerve: 'femoral-nerve',
+  { id: 'knee', who: ['hamstrings', 'quadriceps'], label: 'Bend the knee', limb: 'leg', pose: [['knee', -90]], agonists: HAMSTRINGS, nerve: 'sciatic-nerve', antagonists: ['rectus-femoris-muscle', 'vastus-lateralis-muscle', 'vastus-medialis-muscle', 'vastus-intermedius-muscle'], backNerve: 'femoral-nerve',
     note: 'The back of the thigh bends the knee; the front of the thigh straightens it.' },
   { id: 'hip', who: ['iliopsoas and rectus femoris', 'hamstrings'], label: 'Lift the leg', limb: 'leg', pose: [['hip', 65], ['knee', -60]], agonists: ['iliacus-muscle', 'psoas-major', 'rectus-femoris-muscle'], nerve: 'femoral-nerve', antagonists: HAMSTRINGS, backNerve: 'sciatic-nerve',
     note: 'Iliopsoas and rectus femoris lift the thigh. The signal is drawn along the femoral nerve; psoas major is supplied straight from lumbar nerves.' },
+  { id: 'fist', who: ['finger flexors', 'finger extensors'], label: 'Make a fist', limb: 'arm', pose: [['wrist', 45]], agonists: ['humero-ulnar-head-of-flexor-digitorum-superficialis', 'radial-head-of-flexor-digitorum-superficialis', 'flexor-digitorum-profundus'], nerve: 'median-nerve', antagonists: ['extensor-digitorum'], backNerve: 'radial-nerve',
+    note: 'The forearm finger flexors curl the fingers. The hand bends as a simplified stand-in for individual fingers.' },
+  { id: 'walk', who: ['leg muscles', 'leg muscles'], label: 'Walk', limb: 'leg', pose: [], agonists: HAMSTRINGS, nerve: 'sciatic-nerve', antagonists: ['rectus-femoris-muscle'], backNerve: 'femoral-nerve',
+    note: 'A simplified gait cycle: the legs alternate as the arms swing in opposition.' },
   { id: 'ankle', who: ['calf muscles', 'tibialis anterior'], label: 'Point the foot', limb: 'leg', pose: [['ankle', -35]], agonists: ['medial-head-of-gastrocnemius', 'lateral-head-of-gastrocnemius', 'soleus-muscle'], nerve: 'tibial-nerve', antagonists: ['tibialis-anterior-muscle'], backNerve: 'deep-fibular-nerve',
     note: 'As in standing on tiptoe; the front of the shin lifts the foot back.' },
 ]
@@ -34,7 +38,7 @@ export const WITHDRAW: Record<'arm' | 'leg', MoveDef> = {
 
 // ---------- the skeleton ----------
 type Seg = { name: string; a: Vector3; b: Vector3; r: number; parent: number }
-const OF_JOINT: Record<Joint, string> = { shoulder: 'arm', elbow: 'forearm', hip: 'thigh', knee: 'shank', ankle: 'foot' }
+const OF_JOINT: Record<Joint, string> = { shoulder: 'arm', elbow: 'forearm', wrist: 'hand', hip: 'thigh', knee: 'shank', ankle: 'foot' }
 const FORWARD = new Vector3(0, 0, 1)
 
 export class Skeleton {
@@ -57,13 +61,13 @@ export class Skeleton {
   use() { this.segs.forEach((s, i) => { moving.capA.value[i]!.set(s.a.x, s.a.y, s.a.z, s.r); moving.capB.value[i]!.copy(s.b) }) }
   index(name: string) { return this.segs.findIndex(s => s.name === name) }
   /** Bend the joints of one side, each turn scaled by `k`, 0 to 1. */
-  set(turns: Turn[], side: Side, k: number) {
+  set(turns: Turn[], side: Side, k: number, other: Turn[] = []) {
     for (const m of this.local) m.identity()
-    for (const [joint, deg, kind] of turns) {
-      const i = this.index(`${OF_JOINT[joint]}.${side}`), s = this.segs[i]!
+    for (const [joint, deg, kind, which] of [...turns.map(t => [t[0], t[1], t[2], side] as [Joint, number, Turn[2], Side]), ...other.map(t => [t[0], t[1], t[2], side === 'l' ? 'r' : 'l'] as [Joint, number, Turn[2], Side])]) {
+      const i = this.index(`${OF_JOINT[joint]}.${which}`), s = this.segs[i]!
       // The ankle bends about the line across it, which the shin gives better than the foot.
-      const along = joint === 'ankle' ? this.dir(this.index(`shank.${side}`)) : this.dir(i)
-      const axis = kind === 'abduct' ? new Vector3(0, 0, side === 'l' ? 1 : -1) : along.cross(FORWARD).normalize()
+      const along = joint === 'ankle' ? this.dir(this.index(`shank.${which}`)) : this.dir(i)
+      const axis = kind === 'abduct' ? new Vector3(0, 0, which === 'l' ? 1 : -1) : along.cross(FORWARD).normalize()
       const q = new Quaternion().setFromAxisAngle(axis, deg * k * Math.PI / 180)
       this.local[i]!.makeTranslation(s.a.x, s.a.y, s.a.z).multiply(new Matrix4().makeRotationFromQuaternion(q)).multiply(new Matrix4().makeTranslation(-s.a.x, -s.a.y, -s.a.z))
     }
@@ -105,14 +109,14 @@ export interface MoveRun { def: MoveDef; side: Side; go: Signal; back: Signal }
 export type Step = 'brain' | 'cross' | 'cord' | 'muscle' | 'back'
 const CENTRAL = 60 // m/s, the corticospinal tract; the motor nerve uses SPEEDS.motor
 const SYNAPSE = .001, CONTRACT = 900, HOLD = 900, RELEASE = 900, REST = 1000
-const RED = new Color('#ff3b2f'), BLUE = new Color('#5aa0e6')
+const RED = new Color('#ff3b2f'), BLUE = new Color('#5aa0e6'), BLEND = new Color()
 
 export class Mover {
   readonly group = new Group()
   onStep: (passed: Step[]) => void = () => {}
   private pulse = dots('#7ad7ff', 12)
   private trail = new Line(new BufferGeometry(), new LineBasicMaterial({ color: '#6cc8f0', transparent: true, opacity: .5, depthTest: false }))
-  private run?: MoveRun & { t0: number; delay: number; loop: boolean; signal: boolean; said?: string; paths: { go: Path; back: Path }; muscles: Map<LoadedPart, { c: Vector3; u: Vector3; agonist: boolean }> }
+  private run?: MoveRun & { t0: number; delay: number; loop: boolean; signal: boolean; said?: string; paths: { go: Path; back: Path }; muscles: Map<LoadedPart, { c: Vector3; u: Vector3; agonist: boolean; blend: number; at: number }> }
   private constructor(readonly skel: Skeleton, private n: Nerves, private body: Body) {
     for (const o of [this.trail, this.pulse]) { o.renderOrder = 12; this.group.add(o) }
     this.group.visible = false
@@ -130,9 +134,9 @@ export class Mover {
   /** Start a movement of one side. A reflex starts in the cord after `delay` ms and runs once. */
   start(def: MoveDef, side: Side, now: number, o: { delay?: number; reflex?: boolean } = {}): MoveRun {
     this.stop(); this.skel.use()
-    const muscles = new Map<LoadedPart, { c: Vector3; u: Vector3; agonist: boolean }>()
+    const muscles = new Map<LoadedPart, { c: Vector3; u: Vector3; agonist: boolean; blend: number; at: number }>()
     const go = this.path(def.agonists, def.nerve, side), back = this.path(def.antagonists, def.backNerve, side)
-    this.run = { def, side, go: go.signal, back: back.signal, t0: now, delay: o.delay ?? 0, loop: !o.reflex, signal: !o.reflex, paths: { go, back }, muscles }
+    this.run = { def, side, go: go.signal, back: back.signal, t0: now, delay: o.delay ?? 0, loop: !o.reflex, signal: !o.reflex && def.id !== 'walk', paths: { go, back }, muscles }
     this.group.visible = true
     return this.run
   }
@@ -140,7 +144,7 @@ export class Mover {
   private collect(r: NonNullable<Mover['run']>) {
     for (const [ids, agonist] of [[r.def.agonists, true], [r.def.antagonists, false]] as const) for (const id of ids) {
       const lp = this.body.loaded.get(`${id}.${r.side}`); if (!lp || r.muscles.has(lp)) continue
-      const c = lp.box.getCenter(new Vector3()); r.muscles.set(lp, { c, u: this.skel.dir(this.skel.index(this.skel.nearest(c))), agonist })
+      const c = lp.box.getCenter(new Vector3()); r.muscles.set(lp, { c, u: this.skel.dir(this.skel.index(this.skel.nearest(c))), agonist, blend: 0, at: performance.now() })
     }
   }
   stop() {
@@ -182,13 +186,19 @@ export class Mover {
     if (t >= end) { if (!r.loop) { this.stop(); return false } r.t0 += end * Math.floor(t / end); t = now - r.t0 - r.delay }
     const ease = (x: number) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x) }
     const k = t < go ? 0 : t < go + contract ? ease((t - go) / contract) : t < go + contract + HOLD + back ? 1 : ease(1 - (t - go - contract - HOLD - back) / RELEASE)
-    this.skel.set(r.def.pose, r.side, k)
+    if (r.def.id === 'walk') {
+      const phase = t / end * Math.PI * 2, stride = Math.sin(phase)
+      const gait = (x: number): Turn[] => [['hip', 25 * x], ['knee', -35 * Math.max(0, -x)], ['ankle', 10 * x], ['shoulder', -20 * x]]
+      this.skel.set(gait(stride), r.side, 1, gait(-stride))
+    } else this.skel.set(r.def.pose, r.side, k)
     // Contracting muscles redden, shorten and thicken; the ones on the other side relax, go blue and are stretched.
     const returning = t >= go + contract + HOLD + back && t < end - REST
     const poses = new Map<string, Matrix4>()
     for (const [lp, m] of r.muscles) {
       const on = m.agonist ? (returning ? 0 : k) : returning ? k : 0, eased = m.agonist ? k : 0
-      this.body.setColor(lp, on > .01 ? RED : BLUE, on > .01 ? .8 * Math.max(on, eased) : .45 * k)
+      const target = on > .01 ? 1 : 0, change = Math.max(0, now - m.at) / 250
+      m.blend = target ? Math.min(1, m.blend + change) : Math.max(0, m.blend - change); m.at = now
+      this.body.setColor(lp, BLEND.copy(BLUE).lerp(RED, m.blend), .45 * k + .35 * Math.max(on, eased))
       poses.set(lp.part.id, squeeze(m.c, m.u, on))
     }
     this.body.pose(poses, lp => (r.muscles.has(lp) ? lp.part.id : undefined))

@@ -63,6 +63,10 @@ export const CREDITS: Credit[] = [
     text: 'A model, not a scan. Fat is added under the skin where people usually gain it first, around the belly in men and on the hips, thighs and breasts in women, in the amount that gives the weight shown. Muscles, bones and organs stay as they are, and fat around the organs is not drawn. Healthy ranges for ages 20 to 39 are from Gallagher and others, American Journal of Clinical Nutrition, 2000.',
   },
   {
+    title: 'Movement',
+    text: 'Movements are simplified illustrations. The fist bends the hand as a stand-in for finger flexion; walking shows an alternating gait.',
+  },
+  {
     title: 'This site',
     text: 'The code and the adapted 3D data are shared under the same licence as Z-Anatomy, so you may reuse them with credit.',
     licence: 'CC BY-SA 4.0',
