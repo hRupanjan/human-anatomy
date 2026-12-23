@@ -125,7 +125,7 @@ def birth():
     head = lambda T=None: None; hv = np.concatenate([w(v) for i, (m, v, _) in Q.items() if re.search('parietal|occipital-bone|frontal-bone', i)]); hc = (hv.min(0)+hv.max(0))/2; hr = np.ptp(hv, 0).max()/2; shift = inlet+up*.030-lean@hc; W = lambda v: v@lean.T+shift
     for p in b.parts: v = p['_v']; v = W(np.stack([v[:, 0], v[:, 2], -v[:, 1]], 1)); v = np.stack([v[:, 0], -v[:, 2], v[:, 1]], 1); p['_v'] = v; u = v[np.unique(p['_f'])]; p['_lo'], p['_hi'] = u.min(0), u.max(0)
     T, new, old = X['T']['head']; nk = new; hd = np.mean([v.mean(0) for i, (m, v, _) in Q.items() if 'parietal' in i], 0)-nk; hd /= np.linalg.norm(hd); add_baby(b, Q, O, S, lambda v: W(w(v)), 'baby', lambda v: (v-nk)@hd-.004)
-    for i in ('sacrum', 'coccyx', 'hip-bone.l', 'hip-bone.r', 'vertebra-l5', 'vertebra-l4', 'vertebra-l3'): m, v, f = F_[i]; add(b, i+'-mother', {**m, 'name': m['name']+' of the mother'}, v, f)
+    for i in ('sacrum', 'coccyx', 'hip-bone.l', 'hip-bone.r'): m, v, f = F_[i]; add(b, i+'-mother', {**m, 'name': m['name']+' of the mother'}, v, f)
     b.write('birth'); HC_, NK, UP = W(w(np.array([nk])))[0]*0+lean@hc+shift, W(w(nk[None]))[0], up
     # poses: 4x4 about a pivot
     def M(R=np.eye(3), at=(0, 0, 0), to=None, s=1.): m = np.eye(4); A = np.asarray(R)*s; m[:3, :3] = A; at = np.asarray(at, float); m[:3, 3] = (at if to is None else np.asarray(to))-A@at; return m

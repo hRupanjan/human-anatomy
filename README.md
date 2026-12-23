@@ -1,6 +1,6 @@
 # Human anatomy in 3D
 
-A website that shows the male and female body in 3D. Strip away skin, muscles, organs and vessels down to the skeleton, and read about any structure you point at. It runs entirely in the browser and needs no server code.
+A website that shows the male and female body in 3D. Strip away skin, muscles, organs and vessels down to the skeleton, and read about any structure you point at. It also shows how a body grows, from the first cell through pregnancy and birth to the adult. It runs entirely in the browser and needs no server code.
 
     npm install
     npm run dev       # work on it locally
@@ -26,5 +26,16 @@ Needs Blender 5, Python 3.11 with numpy, scipy and pillow, and the source files 
     python pipeline/assemble.py female        # uses the packed male parts
     node pipeline/pack.mjs female
     python pipeline/manifest.py male female
+
+### Life stages
+Needs pydicom and scikit-image, `raw/ped-studies.json` and the outlines from the Pediatric-CT-SEG collection in `raw/ped/all/`, and the HRA placenta in `raw/hra/`.
+
+    python pipeline/growing.py                # newborn to 15 years
+    python pipeline/prenatal.py               # first cells, fetus, birth
+    bash pipeline/pack_stages.sh 5y-m w20     # name the stages to pack
+    python pipeline/life.py && python pipeline/life_content.py
+    node pipeline/check.mjs all
+
+Stage text is in `content/life-stages.json`; part text is in `pipeline/life_content.py`.
 
 Licence: see `LICENSE.md`.

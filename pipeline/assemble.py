@@ -147,6 +147,12 @@ def add_ears(body, z, warp=lambda v: v):
         c = z.geo('Vestibule.'+s)[0]; c = (c.min(0)+c.max(0))/2
         for n, v, f in inner_ear(c, s): body.add(n, s, 'nerves', warp(v), f, ['Nervous system', 'Sense organs', 'Ear', 'Internal ear'], 'Head', src='Original (schematic)')
 
+def join(b, move, to, reach):
+    """bend the near end of a vessel or duct onto what it should meet; the far end stays put"""
+    from scipy.spatial import cKDTree
+    P = {p['id']: p for p in b.parts}; p = P[move]; v = p['_v'] = np.array(p['_v'], 'f8'); u = np.unique(p['_f']); t = P[to]; q = t['_v'][np.unique(t['_f'])]; d, j = cKDTree(q).query(v[u]); k = d.argmin(); a = v[u][k].copy()
+    r = np.linalg.norm(v-a, axis=1); w = np.clip(1-r/min(reach, .8*r[u].max()), 0, 1); v += (q[j[k]]-a)*(w*w*(3-2*w))[:, None]; p['_lo'], p['_hi'] = v[u].min(0), v[u].max(0); print('joined', move, 'to', to, round(d[k]*1e3, 1), 'mm')
+
 if __name__ == '__main__':
     sex = sys.argv[1]; b = Body(); z = Src('z')
     if sex == 'female': import female; female.build(b, z)
@@ -160,4 +166,5 @@ if __name__ == '__main__':
             t = z.geo('Kidney.'+s)[0]; a, A, c, D = k.min(0), k.max(0), t.min(0), t.max(0); sc = np.cbrt(np.prod((D-c)/(A-a)))
             return lambda v: (v-(a+A)/2)*sc+(c+D)/2
         kidneys(b, Src('m'), fit); add_ears(b, z)
+    for x, n in (('l', 'left'), ('r', 'right')): join(b, n+'-renal-vein', 'renal-pelvis.'+x, .055); join(b, 'ureter.'+x, 'renal-pelvis.'+x, .09)
     b.write(sex)

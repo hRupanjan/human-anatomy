@@ -40,7 +40,7 @@ for jaw in ('upper', 'lower'):
         T[f'{jaw}-{k}'] = e(f'The {jaw} {n}, one of the 20 milk teeth.', f'In the {jaw} jaw, one on each side.', 'Smaller and whiter than an adult tooth, with thinner enamel. In this model an adult tooth stands in its place, made smaller.', f+f'. It also keeps the space open for {r}.', [('Comes through', 'About '+a), ('Falls out', 'About '+b), ('Followed by', r[0].upper()+r[1:])], 'Milk teeth decay easily because their enamel is thin. Brushing with fluoride toothpaste should start with the first tooth.', 'Deciduous_teeth')
 A = {}
 for l in ('bones', 'organs'): A |= json.load(open(f'{ROOT}/public/data/content/{l}.json', encoding='utf8'))
-for s in ('sacrum', 'coccyx', 'hip-bone', 'vertebra-l3', 'vertebra-l4', 'vertebra-l5'): T[s+'-of-the-mother'] = A[s]
+for s in ('sacrum', 'coccyx', 'hip-bone'): T[s+'-of-the-mother'] = A[s]
 for i in range(1, 9): T[f'blastomere-{i}'] = T['blastomere']; T[f'nucleus-of-blastomere-{i}'] = T['nucleus-of-blastomere']
 T = {k: v for k, v in T.items() if v}
 json.dump(T, open(ROOT+'/public/data/content/life.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))

@@ -40,10 +40,19 @@ for (const layer of only ? [only] : readdirSync(dir).filter(f => /^[a-z]+\.v$/.t
       for (const q of [a, c, d]) for (let k = 0; k < 3; k++) N[q + k] += x[k];
     }
     for (let i = 0; i < N.length; i += 3) { const l = Math.hypot(N[i], N[i + 1], N[i + 2]) || 1; for (let k = 0; k < 3; k++) N[i + k] /= l; if (l === 1 && !N[i] && !N[i + 1] && !N[i + 2]) N[i + 1] = 1; }
-    dump.push([p.id, P, s]); after += s.length / 3; stats[p.id] = s.length / 3;
+    dump.push([p.id, P, s, N]); after += s.length / 3; stats[p.id] = s.length / 3;
     const acc = (a, t) => doc.createAccessor().setArray(a).setType(t).setBuffer(b);
     const prim = doc.createPrimitive().setAttribute('POSITION', acc(P, 'VEC3')).setAttribute('NORMAL', acc(N, 'VEC3')).setIndices(acc(n < 65535 ? new Uint16Array(s) : new Uint32Array(s), 'SCALAR'));
     scene.addChild(doc.createNode(p.id).setMesh(doc.createMesh(p.id).addPrimitive(prim)));
+  }
+  if (sex === 'male' && layer === 'skin') { // its regions are bevelled slabs: blend normals across the borders so that they do not show as grooves
+    const cell = .008, grid = new Map(), key = (x, y, z) => `${Math.floor(x / cell)},${Math.floor(y / cell)},${Math.floor(z / cell)}`, all = dump.filter(d => !/hair|eye|brow|lash|nail|nipple|areola/.test(d[0]));
+    all.forEach(([, P, s, N], o) => { const A = new Float32Array(P.length / 3); for (let i = 0; i < s.length; i += 3) { const [a, b, c] = [s[i] * 3, s[i + 1] * 3, s[i + 2] * 3], u = [0, 1, 2].map(k => P[b + k] - P[a + k]), w = [0, 1, 2].map(k => P[c + k] - P[a + k]), t = Math.hypot(u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]); for (const q of [a, b, c]) A[q / 3] += t; }
+      for (let i = 0; i < P.length; i += 3) { const k = key(P[i], P[i + 1], P[i + 2]); (grid.get(k) ?? grid.set(k, []).get(k)).push([o, P[i], P[i + 1], P[i + 2], N[i], N[i + 1], N[i + 2], A[i / 3]]); } });
+    const next = all.map(([, P, , N], o) => { const M = N.slice(); for (let i = 0; i < P.length; i += 3) { const r = P[i + 1] > 1.5 ? .005 : .008, n = [0, 0, 0]; let near = false;
+      for (let x = -1; x < 2; x++) for (let y = -1; y < 2; y++) for (let z = -1; z < 2; z++) for (const q of grid.get(key(P[i] + x * cell, P[i + 1] + y * cell, P[i + 2] + z * cell)) ?? []) { const d = Math.hypot(q[1] - P[i], q[2] - P[i + 1], q[3] - P[i + 2]); if (d > r || q[4] * N[i] + q[5] * N[i + 1] + q[6] * N[i + 2] < -.3) continue; if (q[0] !== o && d < r * .75) near = true; const w = q[7] * (1 - d / r); for (let k = 0; k < 3; k++) n[k] += w * q[4 + k]; }
+      const l = Math.hypot(...n); if (near && l > 0) for (let k = 0; k < 3; k++) M[i + k] = n[k] / l; } return M; });
+    all.forEach((d, o) => d[3].set(next[o]));
   }
   if (process.env.DUMP) { // simplified geometry, reused as input for the female warp
     let nv = 0, nf = 0; const J = dump.map(([id, P, s]) => { const r = { id, v: [nv, P.length / 3], f: [nf, s.length / 3] }; nv += r.v[1]; nf += r.f[1]; return r; });
