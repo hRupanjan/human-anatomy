@@ -32,6 +32,8 @@ const PATHS = {
   shown: 'M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6zM12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5z',
   fade: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 4v16M15 7v10M18 9.5v5',
   reset: 'M4 5v5h5M4.6 10A8 8 0 1 1 4 13',
+  cut: 'M5 4h9l5 5v11H5zM3 21L21 3',
+  flow: 'M3 8c3-3 6 3 9 0s6-3 9 0M3 16c3-3 6 3 9 0s6-3 9 0',
 }
 export function icon(name: keyof typeof PATHS): SVGSVGElement {
   const ns = 'http://www.w3.org/2000/svg', s = document.createElementNS(ns, 'svg'), p = document.createElementNS(ns, 'path')

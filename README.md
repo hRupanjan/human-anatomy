@@ -35,8 +35,16 @@ Needs pydicom and scikit-image, `raw/ped-studies.json` and the outlines from the
     bash pipeline/pack_stages.sh 5y-m w20     # name the stages to pack
     python pipeline/morph.py                  # how each stage grows into the next
     python pipeline/fat.py                    # body fat shapes for both adults
+    python pipeline/embryo.py                 # raw/embryo/*.stl (NIH 3D Carnegie scans) -> cs12 ... cs23
     bash pipeline/pack_stages.sh 5y-m 5y-f    # pack again after morph.py; node pipeline/pack.mjs male skin, male fat after fat.py
     python pipeline/life.py && python pipeline/life_content.py
+
+### Flows, ducts, female legs and common problems
+Needs trimesh and the Denver Visible Human Female models in `raw/vhf/`.
+
+    python pipeline/vhf.py                    # her own hip and leg muscles; then node pipeline/pack.mjs female muscles
+    python pipeline/flow.py                   # flow paths and the lymph ducts; then pack lymph for both and run manifest.py and content_build.py
+    python pipeline/conditions.py             # content/conditions -> public/data/content/conditions.json
     node pipeline/check.mjs all
 
 Stage text is in `content/life-stages.json`; part text is in `pipeline/life_content.py`.

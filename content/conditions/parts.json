@@ -1,0 +1,5569 @@
+{
+"abdominal-aorta": {
+"name": "Abdominal aorta",
+"layer": "vessels"
+},
+"abducens-nerve-vi": {
+"name": "Abducens nerve (VI)",
+"layer": "nerves"
+},
+"accessory-branch-of-middle-meningeal-artery": {
+"name": "Accessory branch of middle meningeal artery",
+"layer": "vessels"
+},
+"accessory-hemi-azygos-vein": {
+"name": "Accessory hemi-azygos vein",
+"layer": "vessels"
+},
+"accessory-nerve-xi": {
+"name": "Accessory nerve (XI)",
+"layer": "nerves"
+},
+"accessory-nucleus-of-oculomotor-nerve": {
+"name": "Accessory nucleus of oculomotor nerve",
+"layer": "nerves"
+},
+"accessory-pancreatic-duct": {
+"name": "Accessory pancreatic duct",
+"layer": "organs"
+},
+"accessory-parotid-gland": {
+"name": "Accessory parotid gland",
+"layer": "organs"
+},
+"acetabular-labrum": {
+"name": "Acetabular labrum",
+"layer": "joints"
+},
+"acromioclavicular-ligament": {
+"name": "Acromioclavicular ligament",
+"layer": "joints"
+},
+"adenohypophysis": {
+"name": "Adenohypophysis",
+"layer": "organs"
+},
+"adipose-tissue-of-breast": {
+"name": "Adipose tissue of breast",
+"layer": "organs",
+"only": "female"
+},
+"ampulla-of-lacrimal-canaliculus": {
+"name": "Ampulla of lacrimal canaliculus",
+"layer": "nerves"
+},
+"ampulla-of-uterine-tube": {
+"name": "Ampulla of uterine tube",
+"layer": "organs",
+"only": "female"
+},
+"amygdaloid-body": {
+"name": "Amygdaloid body",
+"layer": "nerves"
+},
+"anal-canal": {
+"name": "Anal canal",
+"layer": "organs"
+},
+"angular-artery": {
+"name": "Angular artery",
+"layer": "vessels"
+},
+"angular-gyrus": {
+"name": "Angular gyrus",
+"layer": "nerves"
+},
+"angular-vein": {
+"name": "Angular vein",
+"layer": "vessels"
+},
+"annular-ligament-of-radius": {
+"name": "Annular ligament of radius",
+"layer": "joints"
+},
+"anterior-axillary-nodes": {
+"name": "Anterior axillary nodes",
+"layer": "lymph"
+},
+"anterior-basal-segmental-artery-of-left-lung": {
+"name": "Anterior basal segmental artery of left lung",
+"layer": "vessels"
+},
+"anterior-basal-segmental-artery-of-right-lung": {
+"name": "Anterior basal segmental artery of right lung",
+"layer": "vessels"
+},
+"anterior-basal-segmental-bronchus-of-left-lung-bviii": {
+"name": "Anterior basal segmental bronchus of left lung (BVIII)",
+"layer": "organs"
+},
+"anterior-basal-segmental-bronchus-of-right-lung-bviii": {
+"name": "Anterior basal segmental bronchus of right lung (BVIII)",
+"layer": "organs"
+},
+"anterior-branch-of-medial-antebrachial-cutaneous-nerve": {
+"name": "Anterior branch of medial antebrachial cutaneous nerve",
+"layer": "nerves"
+},
+"anterior-branch-of-obturator-nerve": {
+"name": "Anterior branch of obturator nerve",
+"layer": "nerves"
+},
+"anterior-branch-of-renal-artery": {
+"name": "Anterior branch of renal artery",
+"layer": "vessels"
+},
+"anterior-cells-of-ethmoid-bone": {
+"name": "Anterior cells of ethmoid bone",
+"layer": "bones"
+},
+"anterior-cerebral-artery": {
+"name": "Anterior cerebral artery",
+"layer": "vessels"
+},
+"anterior-chamber-of-eyeball": {
+"name": "Anterior chamber of eyeball",
+"layer": "nerves"
+},
+"anterior-circumflex-humeral-artery": {
+"name": "Anterior circumflex humeral artery",
+"layer": "vessels"
+},
+"anterior-circumflex-humeral-vein": {
+"name": "Anterior circumflex humeral vein",
+"layer": "vessels"
+},
+"anterior-cochlear-nucleus": {
+"name": "Anterior cochlear nucleus",
+"layer": "nerves"
+},
+"anterior-commissure": {
+"name": "Anterior commissure",
+"layer": "nerves"
+},
+"anterior-communicating-artery": {
+"name": "Anterior communicating artery",
+"layer": "vessels"
+},
+"anterior-corticospinal-tract": {
+"name": "Anterior corticospinal tract",
+"layer": "nerves"
+},
+"anterior-cruciate-ligament": {
+"name": "Anterior cruciate ligament",
+"layer": "joints"
+},
+"anterior-cutaneous-branches-of-femoral-nerve": {
+"name": "Anterior cutaneous branches of femoral nerve",
+"layer": "nerves"
+},
+"anterior-deep-temporal-artery": {
+"name": "Anterior deep temporal artery",
+"layer": "vessels"
+},
+"anterior-division-of-inferior-trunk-of-brachial-plexus": {
+"name": "Anterior division of inferior trunk of brachial plexus",
+"layer": "nerves"
+},
+"anterior-division-of-internal-iliac-artery": {
+"name": "Anterior division of internal iliac artery",
+"layer": "vessels"
+},
+"anterior-division-of-mandibular-nerve": {
+"name": "Anterior division of mandibular nerve",
+"layer": "nerves"
+},
+"anterior-division-of-middle-trunk-of-brachial-plexus": {
+"name": "Anterior division of middle trunk of brachial plexus",
+"layer": "nerves"
+},
+"anterior-division-of-retromandibular-vein": {
+"name": "Anterior division of retromandibular vein",
+"layer": "vessels"
+},
+"anterior-division-of-superior-trunk-of-brachial-plexus": {
+"name": "Anterior division of superior trunk of brachial plexus",
+"layer": "nerves"
+},
+"anterior-ethmoidal-artery": {
+"name": "Anterior ethmoidal artery",
+"layer": "vessels"
+},
+"anterior-fasciculus-proprius": {
+"name": "Anterior fasciculus proprius",
+"layer": "nerves"
+},
+"anterior-horn-of-spinal-cord": {
+"name": "Anterior horn of spinal cord",
+"layer": "nerves"
+},
+"anterior-inferior-cerebellar-artery": {
+"name": "Anterior inferior cerebellar artery",
+"layer": "vessels"
+},
+"anterior-inferior-jugular-nodes": {
+"name": "Anterior inferior jugular nodes",
+"layer": "lymph"
+},
+"anterior-inferior-pancreaticoduodenal-artery": {
+"name": "Anterior inferior pancreaticoduodenal artery",
+"layer": "vessels"
+},
+"anterior-intercavernous-sinus": {
+"name": "Anterior intercavernous sinus",
+"layer": "vessels"
+},
+"anterior-interosseous-nerve-of-forearm": {
+"name": "Anterior interosseous nerve of forearm",
+"layer": "nerves"
+},
+"anterior-interventricular-artery": {
+"name": "Anterior interventricular artery",
+"layer": "vessels"
+},
+"anterior-jugular-vein": {
+"name": "Anterior jugular vein",
+"layer": "vessels"
+},
+"anterior-lateral-segment-of-liver-vi": {
+"name": "Anterior lateral segment of liver (VI)",
+"layer": "organs"
+},
+"anterior-ligament-of-fibular-head": {
+"name": "Anterior ligament of fibular head",
+"layer": "joints"
+},
+"anterior-longitudinal-ligament": {
+"name": "Anterior longitudinal ligament",
+"layer": "joints"
+},
+"anterior-medial-segment-of-liver-v": {
+"name": "Anterior medial segment of liver (V)",
+"layer": "organs"
+},
+"anterior-meniscotibial-ligament-lateral-meniscus": {
+"name": "Anterior meniscotibial ligament (Lateral meniscus)",
+"layer": "joints"
+},
+"anterior-meniscotibial-ligament-medial-meniscus": {
+"name": "Anterior meniscotibial ligament (Medial meniscus)",
+"layer": "joints"
+},
+"anterior-occipital-sulcus": {
+"name": "Anterior occipital sulcus",
+"layer": "nerves"
+},
+"anterior-papillary-muscle-of-right-ventricle": {
+"name": "Anterior papillary muscle of right ventricle",
+"layer": "vessels"
+},
+"anterior-quadrangular-lobule": {
+"name": "Anterior quadrangular lobule",
+"layer": "nerves"
+},
+"anterior-root-of-posterior-femoral-cutaneous-nerve": {
+"name": "Anterior root of posterior femoral cutaneous nerve",
+"layer": "nerves"
+},
+"anterior-root-of-spinal-nerve": {
+"name": "Anterior root of spinal nerve",
+"layer": "nerves"
+},
+"anterior-sacro-iliac-ligament": {
+"name": "Anterior sacro-iliac ligament",
+"layer": "joints"
+},
+"anterior-segment-of-eyeball": {
+"name": "Anterior segment of eyeball",
+"layer": "nerves"
+},
+"anterior-segmental-artery-of-left-lung": {
+"name": "Anterior segmental artery of left lung",
+"layer": "vessels"
+},
+"anterior-segmental-artery-of-right-lung": {
+"name": "Anterior segmental artery of right lung",
+"layer": "vessels"
+},
+"anterior-segmental-bronchus-of-left-lung-biii": {
+"name": "Anterior segmental bronchus of left lung (BIII)",
+"layer": "organs"
+},
+"anterior-segmental-bronchus-of-right-lung-biii": {
+"name": "Anterior segmental bronchus of right lung (BIII)",
+"layer": "organs"
+},
+"anterior-semicircular-canal": {
+"name": "Anterior semicircular canal",
+"layer": "nerves"
+},
+"anterior-semilunar-leaflet-of-pulmonary-valve": {
+"name": "Anterior semilunar leaflet of pulmonary valve",
+"layer": "vessels"
+},
+"anterior-septal-branches-of-anterior-ethmoidal-artery": {
+"name": "Anterior septal branches of anterior ethmoidal artery",
+"layer": "vessels"
+},
+"anterior-spinal-artery": {
+"name": "Anterior spinal artery",
+"layer": "vessels"
+},
+"anterior-spinocerebellar-tract": {
+"name": "Anterior spinocerebellar tract",
+"layer": "nerves"
+},
+"anterior-spinothalamic-tract": {
+"name": "Anterior spinothalamic tract",
+"layer": "nerves"
+},
+"anterior-sternoclavicular-ligament": {
+"name": "Anterior sternoclavicular ligament",
+"layer": "joints"
+},
+"anterior-talocalcaneal-ligament": {
+"name": "Anterior talocalcaneal ligament",
+"layer": "joints"
+},
+"anterior-talofibular-ligament": {
+"name": "Anterior talofibular ligament",
+"layer": "joints"
+},
+"anterior-temporal-branch": {
+"name": "Anterior temporal branch",
+"layer": "vessels"
+},
+"anterior-tibial-artery": {
+"name": "Anterior tibial artery",
+"layer": "vessels"
+},
+"anterior-tibial-node": {
+"name": "Anterior tibial node",
+"layer": "lymph"
+},
+"anterior-tibial-veins": {
+"name": "Anterior tibial veins",
+"layer": "vessels"
+},
+"anterior-tibiofibular-ligament": {
+"name": "Anterior tibiofibular ligament",
+"layer": "joints"
+},
+"anterior-vein-of-left-lung": {
+"name": "Anterior vein of left lung",
+"layer": "vessels"
+},
+"anterior-vein-of-right-lung": {
+"name": "Anterior vein of right lung",
+"layer": "vessels"
+},
+"anteromedial-basal-segmental-bronchus-of-left-lung": {
+"name": "Anteromedial basal segmental bronchus of left lung",
+"layer": "organs"
+},
+"aortic-arch": {
+"name": "Aortic arch",
+"layer": "vessels"
+},
+"apical-axillary-nodes": {
+"name": "Apical axillary nodes",
+"layer": "lymph"
+},
+"apical-segmental-artery-of-left-lung": {
+"name": "Apical segmental artery of left lung",
+"layer": "vessels"
+},
+"apical-segmental-artery-of-right-lung": {
+"name": "Apical segmental artery of right lung",
+"layer": "vessels"
+},
+"apical-segmental-bronchus-of-right-lung-bi": {
+"name": "Apical segmental bronchus of right lung (BI)",
+"layer": "organs"
+},
+"apical-vein-of-right-lung": {
+"name": "Apical vein of right lung",
+"layer": "vessels"
+},
+"apicoposterior-segmental-bronchus-of-left-lung-bi-bii": {
+"name": "Apicoposterior segmental bronchus of left lung (BI+BII)",
+"layer": "organs"
+},
+"apicoposterior-vein-of-left-lung": {
+"name": "Apicoposterior vein of left lung",
+"layer": "vessels"
+},
+"appendicular-artery": {
+"name": "Appendicular artery",
+"layer": "vessels"
+},
+"appendicular-nodes": {
+"name": "Appendicular nodes",
+"layer": "lymph"
+},
+"aqueduct-of-midbrain": {
+"name": "Aqueduct of midbrain",
+"layer": "nerves"
+},
+"arcuate-artery": {
+"name": "Arcuate artery",
+"layer": "vessels"
+},
+"arcuate-popliteal-ligament": {
+"name": "Arcuate popliteal ligament",
+"layer": "joints"
+},
+"artery-of-central-sulcus": {
+"name": "Artery of central sulcus",
+"layer": "vessels"
+},
+"artery-of-precentral-sulcus": {
+"name": "Artery of precentral sulcus",
+"layer": "vessels"
+},
+"artery-of-pterygoid-canal": {
+"name": "Artery of pterygoid canal",
+"layer": "vessels"
+},
+"articular-capsule-of-acromioclavicular-joint": {
+"name": "Articular capsule of acromioclavicular joint",
+"layer": "joints"
+},
+"articular-capsule-of-elbow-joint": {
+"name": "Articular capsule of elbow joint",
+"layer": "joints"
+},
+"articular-capsule-of-glenohumeral-joint": {
+"name": "Articular capsule of glenohumeral joint",
+"layer": "joints"
+},
+"articular-capsule-of-hip-joint": {
+"name": "Articular capsule of hip joint",
+"layer": "joints"
+},
+"articular-capsule-of-interphalangeal-joint-of-great-toe": {
+"name": "Articular capsule of interphalangeal joint of great toe",
+"layer": "joints"
+},
+"articular-capsule-of-knee-joint": {
+"name": "Articular capsule of knee joint",
+"layer": "joints"
+},
+"articular-capsule-of-radiocarpal-joint": {
+"name": "Articular capsule of radiocarpal joint",
+"layer": "joints"
+},
+"articular-capsule-of-sternoclavicular-joint": {
+"name": "Articular capsule of sternoclavicular joint",
+"layer": "joints"
+},
+"articular-capsule-of-superior-tibiofibular-joint": {
+"name": "Articular capsule of superior tibiofibular joint",
+"layer": "joints"
+},
+"articular-capsule-of-temporomandibular-joint": {
+"name": "Articular capsule of temporomandibular joint",
+"layer": "joints"
+},
+"articular-capsules-of-distal-interphalangeal-joints": {
+"name": "Articular capsules of distal interphalangeal joints",
+"layer": "joints"
+},
+"articular-capsules-of-distal-interphalangeal-joints-of-foot": {
+"name": "Articular capsules of distal interphalangeal joints of foot",
+"layer": "joints"
+},
+"articular-capsules-of-metacarpophalangeal-joints": {
+"name": "Articular capsules of metacarpophalangeal joints",
+"layer": "joints"
+},
+"articular-capsules-of-metatarsophalangeal-joints": {
+"name": "Articular capsules of metatarsophalangeal joints",
+"layer": "joints"
+},
+"articular-capsules-of-proximal-interphalangeal-joints": {
+"name": "Articular capsules of proximal interphalangeal joints",
+"layer": "joints"
+},
+"articular-capsules-of-proximal-interphalangeal-joints-of-foot": {
+"name": "Articular capsules of proximal interphalangeal joints of foot",
+"layer": "joints"
+},
+"articular-disc-of-acromioclavicular-joint": {
+"name": "Articular disc of acromioclavicular joint",
+"layer": "joints"
+},
+"articular-disc-of-distal-radio-ulnar-joint": {
+"name": "Articular disc of distal radio-ulnar joint",
+"layer": "joints"
+},
+"articular-disc-of-sternoclavicular-joint": {
+"name": "Articular disc of sternoclavicular joint",
+"layer": "joints"
+},
+"articular-disc-of-temporomandibular-joint": {
+"name": "Articular disc of temporomandibular joint",
+"layer": "joints"
+},
+"arytenoid-cartilage": {
+"name": "Arytenoid cartilage",
+"layer": "bones"
+},
+"ascending-aorta": {
+"name": "Ascending aorta",
+"layer": "vessels"
+},
+"ascending-branch-of-left-colic-artery": {
+"name": "Ascending branch of left colic artery",
+"layer": "vessels"
+},
+"ascending-colon": {
+"name": "Ascending colon",
+"layer": "organs"
+},
+"ascending-pharyngeal-artery": {
+"name": "Ascending pharyngeal artery",
+"layer": "vessels"
+},
+"ascending-ramus-of-lateral-sulcus": {
+"name": "Ascending ramus of lateral sulcus",
+"layer": "nerves"
+},
+"atlas-c1": {
+"name": "Atlas (C1)",
+"layer": "bones"
+},
+"auditory-tube": {
+"name": "Auditory tube",
+"layer": "nerves"
+},
+"axillary-artery": {
+"name": "Axillary artery",
+"layer": "vessels"
+},
+"axillary-nerve": {
+"name": "Axillary nerve",
+"layer": "nerves"
+},
+"axillary-vein": {
+"name": "Axillary vein",
+"layer": "vessels"
+},
+"axis-c2": {
+"name": "Axis (C2)",
+"layer": "bones"
+},
+"azygos-vein": {
+"name": "Azygos vein",
+"layer": "vessels"
+},
+"base-of-peduncle": {
+"name": "Base of peduncle",
+"layer": "nerves"
+},
+"basilar-artery": {
+"name": "Basilar artery",
+"layer": "vessels"
+},
+"basilar-venous-plexus": {
+"name": "Basilar venous plexus",
+"layer": "vessels"
+},
+"basilic-vein": {
+"name": "Basilic vein",
+"layer": "vessels"
+},
+"bifurcation-of-pulmonary-trunk": {
+"name": "Bifurcation of pulmonary trunk",
+"layer": "vessels"
+},
+"bile-duct": {
+"name": "Bile duct",
+"layer": "organs"
+},
+"biventral-lobule": {
+"name": "Biventral lobule",
+"layer": "nerves"
+},
+"body-of-sternum": {
+"name": "Body of sternum",
+"layer": "bones"
+},
+"body-of-uterus": {
+"name": "Body of uterus",
+"layer": "organs",
+"only": "female"
+},
+"brachial-artery": {
+"name": "Brachial artery",
+"layer": "vessels"
+},
+"brachial-nodes": {
+"name": "Brachial nodes",
+"layer": "lymph"
+},
+"brachial-veins": {
+"name": "Brachial veins",
+"layer": "vessels"
+},
+"brachiocephalic-nodes": {
+"name": "Brachiocephalic nodes",
+"layer": "lymph"
+},
+"brachiocephalic-trunk": {
+"name": "Brachiocephalic trunk",
+"layer": "vessels"
+},
+"branch-to-angular-gyrus": {
+"name": "Branch to angular gyrus",
+"layer": "vessels"
+},
+"broad-ligament-of-uterus": {
+"name": "Broad ligament of uterus",
+"layer": "organs",
+"only": "female"
+},
+"buccal-artery": {
+"name": "Buccal artery",
+"layer": "vessels"
+},
+"buccal-nerve": {
+"name": "Buccal nerve",
+"layer": "nerves"
+},
+"bucinator-node": {
+"name": "Bucinator node",
+"layer": "lymph"
+},
+"caecum": {
+"name": "Caecum",
+"layer": "organs"
+},
+"calcaneal-branches-of-fibular-artery": {
+"name": "Calcaneal branches of fibular artery",
+"layer": "vessels"
+},
+"calcaneal-branches-of-posterior-tibial-artery": {
+"name": "Calcaneal branches of posterior tibial artery",
+"layer": "vessels"
+},
+"calcaneocuboid-ligament": {
+"name": "Calcaneocuboid ligament",
+"layer": "joints"
+},
+"calcaneofibular-ligament": {
+"name": "Calcaneofibular ligament",
+"layer": "joints"
+},
+"calcaneonavicular-ligament": {
+"name": "Calcaneonavicular ligament",
+"layer": "joints"
+},
+"calcaneus": {
+"name": "Calcaneus",
+"layer": "bones"
+},
+"calcarine-sulcus": {
+"name": "Calcarine sulcus",
+"layer": "nerves"
+},
+"callosomarginal-artery": {
+"name": "Callosomarginal artery",
+"layer": "vessels"
+},
+"capitate-bone": {
+"name": "Capitate bone",
+"layer": "bones"
+},
+"capitohamate-interosseous-ligament": {
+"name": "Capitohamate interosseous ligament",
+"layer": "joints"
+},
+"capsule-of-kidney": {
+"name": "Capsule of kidney",
+"layer": "organs"
+},
+"cardinal-ligament": {
+"name": "Cardinal ligament",
+"layer": "organs",
+"only": "female"
+},
+"cauda-equina": {
+"name": "Cauda equina",
+"layer": "nerves"
+},
+"caudate-nucleus": {
+"name": "Caudate nucleus",
+"layer": "nerves"
+},
+"cavernous-sinus": {
+"name": "Cavernous sinus",
+"layer": "vessels"
+},
+"central-axillary-nodes": {
+"name": "Central axillary nodes",
+"layer": "lymph"
+},
+"central-canal": {
+"name": "Central canal",
+"layer": "nerves"
+},
+"central-lobule": {
+"name": "Central lobule",
+"layer": "nerves"
+},
+"central-retinal-artery": {
+"name": "Central retinal artery",
+"layer": "vessels"
+},
+"central-sulcus": {
+"name": "Central sulcus",
+"layer": "nerves"
+},
+"central-superior-mesenteric-nodes": {
+"name": "Central superior mesenteric nodes",
+"layer": "lymph"
+},
+"cephalic-vein": {
+"name": "Cephalic vein",
+"layer": "vessels"
+},
+"cervicovaginal-junction": {
+"name": "Cervicovaginal junction",
+"layer": "organs",
+"only": "female"
+},
+"cervix-of-uterus": {
+"name": "Cervix of uterus",
+"layer": "organs",
+"only": "female"
+},
+"chorda-tympani": {
+"name": "Chorda tympani",
+"layer": "nerves"
+},
+"choroid-plexus": {
+"name": "Choroid plexus",
+"layer": "nerves"
+},
+"cingulate-gyrus-and-sulcus-middle-anterior-part": {
+"name": "Cingulate gyrus and sulcus (Middle anterior part)",
+"layer": "nerves"
+},
+"cingulate-gyrus-and-sulcus-middle-posterior-part": {
+"name": "Cingulate gyrus and sulcus (Middle posterior part)",
+"layer": "nerves"
+},
+"cingulate-gyrus-and-sulcus-posterior-dorsal-part": {
+"name": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+"layer": "nerves"
+},
+"cingulate-gyrus-posteroventral-part": {
+"name": "Cingulate gyrus (Posteroventral part)",
+"layer": "nerves"
+},
+"cingulate-sulcus-marginal-part": {
+"name": "Cingulate sulcus (Marginal part)",
+"layer": "nerves"
+},
+"circular-sulcus-of-insula": {
+"name": "Circular sulcus of insula",
+"layer": "nerves"
+},
+"circumflex-artery-of-heart": {
+"name": "Circumflex artery of heart",
+"layer": "vessels"
+},
+"circumflex-scapular-artery": {
+"name": "Circumflex scapular artery",
+"layer": "vessels"
+},
+"circumflex-scapular-vein": {
+"name": "Circumflex scapular vein",
+"layer": "vessels"
+},
+"clavicle": {
+"name": "Clavicle",
+"layer": "bones"
+},
+"coccyx": {
+"name": "Coccyx",
+"layer": "bones"
+},
+"cochlea": {
+"name": "Cochlea",
+"layer": "nerves"
+},
+"cochlear-nerve": {
+"name": "Cochlear nerve",
+"layer": "nerves"
+},
+"coeliac-nodes": {
+"name": "Coeliac nodes",
+"layer": "lymph"
+},
+"coeliac-trunk": {
+"name": "Coeliac trunk",
+"layer": "vessels"
+},
+"colic-branch-of-ileocolic-artery": {
+"name": "Colic branch of ileocolic artery",
+"layer": "vessels"
+},
+"collateral-interphalangeal-ligaments-of-foot": {
+"name": "Collateral interphalangeal ligaments of foot",
+"layer": "joints"
+},
+"collateral-interphalangeal-ligaments-of-hand": {
+"name": "Collateral interphalangeal ligaments of hand",
+"layer": "joints"
+},
+"collateral-metacarpophalangeal-ligaments": {
+"name": "Collateral metacarpophalangeal ligaments",
+"layer": "joints"
+},
+"collateral-metatarsophalangeal-ligaments": {
+"name": "Collateral metatarsophalangeal ligaments",
+"layer": "joints"
+},
+"collateral-sulcus": {
+"name": "Collateral sulcus",
+"layer": "nerves"
+},
+"common-facial-vein": {
+"name": "Common facial vein",
+"layer": "vessels"
+},
+"common-fibular-nerve": {
+"name": "Common fibular nerve",
+"layer": "nerves"
+},
+"common-hepatic-artery": {
+"name": "Common hepatic artery",
+"layer": "vessels"
+},
+"common-iliac-artery": {
+"name": "Common iliac artery",
+"layer": "vessels"
+},
+"common-iliac-vein": {
+"name": "Common iliac vein",
+"layer": "vessels"
+},
+"common-interosseous-artery": {
+"name": "Common interosseous artery",
+"layer": "vessels"
+},
+"common-palmar-digital-arteries": {
+"name": "Common palmar digital arteries",
+"layer": "vessels"
+},
+"common-palmar-digital-branches-of-median-nerve": {
+"name": "Common palmar digital branches of median nerve",
+"layer": "nerves"
+},
+"common-palmar-digital-branches-of-ulnar-nerve": {
+"name": "Common palmar digital branches of ulnar nerve",
+"layer": "nerves"
+},
+"common-plantar-digital-arteries": {
+"name": "Common plantar digital arteries",
+"layer": "vessels"
+},
+"common-plantar-digital-branches-of-lateral-plantar-nerve": {
+"name": "Common plantar digital branches of lateral plantar nerve",
+"layer": "nerves"
+},
+"common-plantar-digital-branches-of-medial-plantar-nerve": {
+"name": "Common plantar digital branches of medial plantar nerve",
+"layer": "nerves"
+},
+"communicating-branch-of-median-nerve-with-ulnar-nerve": {
+"name": "Communicating branch of median nerve with ulnar nerve",
+"layer": "nerves"
+},
+"conoid-ligament": {
+"name": "Conoid ligament",
+"layer": "joints"
+},
+"coraco-acromial-ligament": {
+"name": "Coraco-acromial ligament",
+"layer": "joints"
+},
+"coracohumeral-ligament": {
+"name": "Coracohumeral ligament",
+"layer": "joints"
+},
+"cornea": {
+"name": "Cornea",
+"layer": "nerves"
+},
+"corniculate-cartilage": {
+"name": "Corniculate cartilage",
+"layer": "bones"
+},
+"coronary-sinus": {
+"name": "Coronary sinus",
+"layer": "vessels"
+},
+"corpus-callosum": {
+"name": "Corpus callosum",
+"layer": "nerves"
+},
+"corpus-cavernosum-of-penis": {
+"name": "Corpus cavernosum of penis",
+"layer": "organs",
+"only": "male"
+},
+"corpus-spongiosum-of-penis": {
+"name": "Corpus spongiosum of penis",
+"layer": "organs",
+"only": "male"
+},
+"costal-cartilage-of-eighth-rib": {
+"name": "Costal cartilage of eighth rib",
+"layer": "bones"
+},
+"costal-cartilage-of-fifth-rib": {
+"name": "Costal cartilage of fifth rib",
+"layer": "bones"
+},
+"costal-cartilage-of-first-rib": {
+"name": "Costal cartilage of first rib",
+"layer": "bones"
+},
+"costal-cartilage-of-fourth-rib": {
+"name": "Costal cartilage of fourth rib",
+"layer": "bones"
+},
+"costal-cartilage-of-ninth-rib": {
+"name": "Costal cartilage of ninth rib",
+"layer": "bones"
+},
+"costal-cartilage-of-second-rib": {
+"name": "Costal cartilage of second rib",
+"layer": "bones"
+},
+"costal-cartilage-of-seventh-rib": {
+"name": "Costal cartilage of seventh rib",
+"layer": "bones"
+},
+"costal-cartilage-of-sixth-rib": {
+"name": "Costal cartilage of sixth rib",
+"layer": "bones"
+},
+"costal-cartilage-of-tenth-rib": {
+"name": "Costal cartilage of tenth rib",
+"layer": "bones"
+},
+"costal-cartilage-of-third-rib": {
+"name": "Costal cartilage of third rib",
+"layer": "bones"
+},
+"costocervical-trunk": {
+"name": "Costocervical trunk",
+"layer": "vessels"
+},
+"costoclavicular-ligament": {
+"name": "Costoclavicular ligament",
+"layer": "joints"
+},
+"costotransverse-ligament": {
+"name": "Costotransverse ligament",
+"layer": "joints"
+},
+"cricoid-cartilage": {
+"name": "Cricoid cartilage",
+"layer": "bones"
+},
+"cricopharyngeal-ligament": {
+"name": "Cricopharyngeal ligament",
+"layer": "joints"
+},
+"cubital-nodes": {
+"name": "Cubital nodes",
+"layer": "lymph"
+},
+"cuboid-bone": {
+"name": "Cuboid bone",
+"layer": "bones"
+},
+"culmen": {
+"name": "Culmen",
+"layer": "nerves"
+},
+"cuneate-fasciculus": {
+"name": "Cuneate fasciculus",
+"layer": "nerves"
+},
+"cuneocuboid-interosseous-ligament": {
+"name": "Cuneocuboid interosseous ligament",
+"layer": "joints"
+},
+"cuneometatarsal-interosseous-ligaments": {
+"name": "Cuneometatarsal interosseous ligaments",
+"layer": "joints"
+},
+"cuneus": {
+"name": "Cuneus",
+"layer": "nerves"
+},
+"cystic-node": {
+"name": "Cystic node",
+"layer": "lymph"
+},
+"declive": {
+"name": "Declive",
+"layer": "nerves"
+},
+"deep-artery-of-penis": {
+"name": "Deep artery of penis",
+"layer": "vessels",
+"only": "male"
+},
+"deep-brachial-artery": {
+"name": "Deep brachial artery",
+"layer": "vessels"
+},
+"deep-branch-of-radial-nerve": {
+"name": "Deep branch of radial nerve",
+"layer": "nerves"
+},
+"deep-branch-of-transverse-cervical-artery": {
+"name": "Deep branch of transverse cervical artery",
+"layer": "vessels"
+},
+"deep-branch-of-ulnar-nerve": {
+"name": "Deep branch of ulnar nerve",
+"layer": "nerves"
+},
+"deep-cervical-artery": {
+"name": "Deep cervical artery",
+"layer": "vessels"
+},
+"deep-dorsal-vein-of-penis": {
+"name": "Deep dorsal vein of penis",
+"layer": "vessels",
+"only": "male"
+},
+"deep-external-pudendal-artery": {
+"name": "Deep external pudendal artery",
+"layer": "vessels"
+},
+"deep-femoral-artery": {
+"name": "Deep femoral artery",
+"layer": "vessels"
+},
+"deep-femoral-vein": {
+"name": "Deep femoral vein",
+"layer": "vessels"
+},
+"deep-fibular-nerve": {
+"name": "Deep fibular nerve",
+"layer": "nerves"
+},
+"deep-palmar-arch": {
+"name": "Deep palmar arch",
+"layer": "vessels"
+},
+"deep-part-of-tibial-collateral-ligament": {
+"name": "Deep part of tibial collateral ligament",
+"layer": "joints"
+},
+"deep-plantar-artery": {
+"name": "Deep plantar artery",
+"layer": "vessels"
+},
+"deep-popliteal-nodes": {
+"name": "Deep popliteal nodes",
+"layer": "lymph"
+},
+"deep-transverse-metacarpal-ligament": {
+"name": "Deep transverse metacarpal ligament",
+"layer": "joints"
+},
+"deep-transverse-metatarsal-ligament": {
+"name": "Deep transverse metatarsal ligament",
+"layer": "joints"
+},
+"deep-venous-palmar-arch": {
+"name": "Deep venous palmar arch",
+"layer": "vessels"
+},
+"descending-branch-of-lateral-circumflex-femoral-artery": {
+"name": "Descending branch of lateral circumflex femoral artery",
+"layer": "vessels"
+},
+"descending-branch-of-left-colic-artery": {
+"name": "Descending branch of left colic artery",
+"layer": "vessels"
+},
+"descending-colon": {
+"name": "Descending colon",
+"layer": "organs"
+},
+"descending-palatine-artery": {
+"name": "Descending palatine artery",
+"layer": "vessels"
+},
+"descending-part-of-iliofemoral-ligament": {
+"name": "Descending part of iliofemoral ligament",
+"layer": "joints"
+},
+"distal-lateral-striate-branches": {
+"name": "Distal lateral striate branches",
+"layer": "vessels"
+},
+"distal-phalanx-of-fifth-finger-of-foot": {
+"name": "Distal phalanx of fifth finger of foot",
+"layer": "bones"
+},
+"distal-phalanx-of-fifth-finger-of-hand": {
+"name": "Distal phalanx of fifth finger of hand",
+"layer": "bones"
+},
+"distal-phalanx-of-first-finger-of-foot": {
+"name": "Distal phalanx of first finger of foot",
+"layer": "bones"
+},
+"distal-phalanx-of-first-finger-of-hand": {
+"name": "Distal phalanx of first finger of hand",
+"layer": "bones"
+},
+"distal-phalanx-of-fourth-finger-of-foot": {
+"name": "Distal phalanx of fourth finger of foot",
+"layer": "bones"
+},
+"distal-phalanx-of-fourth-finger-of-hand": {
+"name": "Distal phalanx of fourth finger of hand",
+"layer": "bones"
+},
+"distal-phalanx-of-second-finger-of-foot": {
+"name": "Distal phalanx of second finger of foot",
+"layer": "bones"
+},
+"distal-phalanx-of-second-finger-of-hand": {
+"name": "Distal phalanx of second finger of hand",
+"layer": "bones"
+},
+"distal-phalanx-of-third-finger-of-foot": {
+"name": "Distal phalanx of third finger of foot",
+"layer": "bones"
+},
+"distal-phalanx-of-third-finger-of-hand": {
+"name": "Distal phalanx of third finger of hand",
+"layer": "bones"
+},
+"dorsal-artery-of-penis": {
+"name": "Dorsal artery of penis",
+"layer": "vessels",
+"only": "male"
+},
+"dorsal-branch-of-ulnar-nerve": {
+"name": "Dorsal branch of ulnar nerve",
+"layer": "nerves"
+},
+"dorsal-calcaneocuboid-ligament": {
+"name": "Dorsal calcaneocuboid ligament",
+"layer": "joints"
+},
+"dorsal-carpal-anastomosis": {
+"name": "Dorsal carpal anastomosis",
+"layer": "vessels"
+},
+"dorsal-carpal-branch-of-ulnar-artery": {
+"name": "Dorsal carpal branch of ulnar artery",
+"layer": "vessels"
+},
+"dorsal-carpometacarpal-ligaments": {
+"name": "Dorsal carpometacarpal ligaments",
+"layer": "joints"
+},
+"dorsal-cuboideonavicular-ligament": {
+"name": "Dorsal cuboideonavicular ligament",
+"layer": "joints"
+},
+"dorsal-cuneocuboid-ligament": {
+"name": "Dorsal cuneocuboid ligament",
+"layer": "joints"
+},
+"dorsal-cuneonavicular-ligaments": {
+"name": "Dorsal cuneonavicular ligaments",
+"layer": "joints"
+},
+"dorsal-digital-arteries-of-foot": {
+"name": "Dorsal digital arteries of foot",
+"layer": "vessels"
+},
+"dorsal-digital-arteries-of-hand": {
+"name": "Dorsal digital arteries of hand",
+"layer": "vessels"
+},
+"dorsal-digital-branches-of-deep-fibular-nerve": {
+"name": "Dorsal digital branches of deep fibular nerve",
+"layer": "nerves"
+},
+"dorsal-digital-branches-of-radial-nerve": {
+"name": "Dorsal digital branches of radial nerve",
+"layer": "nerves"
+},
+"dorsal-digital-branches-of-superficial-fibular-nerve": {
+"name": "Dorsal digital branches of superficial fibular nerve",
+"layer": "nerves"
+},
+"dorsal-digital-branches-of-ulnar-nerve": {
+"name": "Dorsal digital branches of ulnar nerve",
+"layer": "nerves"
+},
+"dorsal-digital-veins-of-foot": {
+"name": "Dorsal digital veins of foot",
+"layer": "vessels"
+},
+"dorsal-digital-veins-of-hand": {
+"name": "Dorsal digital veins of hand",
+"layer": "vessels"
+},
+"dorsal-intercarpal-ligaments": {
+"name": "Dorsal intercarpal ligaments",
+"layer": "joints"
+},
+"dorsal-intercuneiform-ligaments": {
+"name": "Dorsal intercuneiform ligaments",
+"layer": "joints"
+},
+"dorsal-metacarpal-arteries": {
+"name": "Dorsal metacarpal arteries",
+"layer": "vessels"
+},
+"dorsal-metacarpal-ligaments": {
+"name": "Dorsal metacarpal ligaments",
+"layer": "joints"
+},
+"dorsal-metatarsal-arteries": {
+"name": "Dorsal metatarsal arteries",
+"layer": "vessels"
+},
+"dorsal-metatarsal-ligaments": {
+"name": "Dorsal metatarsal ligaments",
+"layer": "joints"
+},
+"dorsal-metatarsal-veins": {
+"name": "Dorsal metatarsal veins",
+"layer": "vessels"
+},
+"dorsal-radio-ulnar-ligament": {
+"name": "Dorsal radio-ulnar ligament",
+"layer": "joints"
+},
+"dorsal-radiocarpal-ligament": {
+"name": "Dorsal radiocarpal ligament",
+"layer": "joints"
+},
+"dorsal-scaphotriquetral-ligament": {
+"name": "Dorsal scaphotriquetral ligament",
+"layer": "joints"
+},
+"dorsal-scapular-nerve": {
+"name": "Dorsal scapular nerve",
+"layer": "nerves"
+},
+"dorsal-tarsometatarsal-ligaments": {
+"name": "Dorsal tarsometatarsal ligaments",
+"layer": "joints"
+},
+"dorsal-ulnocarpal-ligament": {
+"name": "Dorsal ulnocarpal ligament",
+"layer": "joints"
+},
+"dorsal-venous-arch-of-foot": {
+"name": "Dorsal venous arch of foot",
+"layer": "vessels"
+},
+"dorsal-venous-network-of-hand": {
+"name": "Dorsal venous network of hand",
+"layer": "vessels"
+},
+"dorsalis-pedis-artery": {
+"name": "Dorsalis pedis artery",
+"layer": "vessels"
+},
+"ductus-deferens": {
+"name": "Ductus deferens",
+"layer": "organs",
+"only": "male"
+},
+"duodenum": {
+"name": "Duodenum",
+"layer": "organs"
+},
+"eighth-rib": {
+"name": "Eighth rib",
+"layer": "bones"
+},
+"ejaculatory-duct": {
+"name": "Ejaculatory duct",
+"layer": "organs",
+"only": "male"
+},
+"eleventh-rib": {
+"name": "Eleventh rib",
+"layer": "bones"
+},
+"epididymis": {
+"name": "Epididymis",
+"layer": "organs",
+"only": "male"
+},
+"epiglottis": {
+"name": "Epiglottis",
+"layer": "organs"
+},
+"ethmoid-bone": {
+"name": "Ethmoid bone",
+"layer": "bones"
+},
+"external-carotid-artery": {
+"name": "External carotid artery",
+"layer": "vessels"
+},
+"external-iliac-artery": {
+"name": "External iliac artery",
+"layer": "vessels"
+},
+"external-iliac-vein": {
+"name": "External iliac vein",
+"layer": "vessels"
+},
+"external-intercostal-membrane": {
+"name": "External intercostal membrane",
+"layer": "joints"
+},
+"external-jugular-vein": {
+"name": "External jugular vein",
+"layer": "vessels"
+},
+"external-os-of-uterus": {
+"name": "External os of uterus",
+"layer": "organs",
+"only": "female"
+},
+"external-pudendal-veins": {
+"name": "External pudendal veins",
+"layer": "vessels"
+},
+"facial-artery": {
+"name": "Facial artery",
+"layer": "vessels"
+},
+"facial-nerve-vii": {
+"name": "Facial nerve (VII)",
+"layer": "nerves"
+},
+"facial-vein": {
+"name": "Facial vein",
+"layer": "vessels"
+},
+"falx-cerebri": {
+"name": "Falx cerebri",
+"layer": "nerves"
+},
+"femoral-artery": {
+"name": "Femoral artery",
+"layer": "vessels"
+},
+"femoral-branch-of-genitofemoral-nerve": {
+"name": "Femoral branch of genitofemoral nerve",
+"layer": "nerves"
+},
+"femoral-nerve": {
+"name": "Femoral nerve",
+"layer": "nerves"
+},
+"femoral-vein": {
+"name": "Femoral vein",
+"layer": "vessels"
+},
+"femur": {
+"name": "Femur",
+"layer": "bones"
+},
+"fibula": {
+"name": "Fibula",
+"layer": "bones"
+},
+"fibular-artery": {
+"name": "Fibular artery",
+"layer": "vessels"
+},
+"fibular-collateral-ligament": {
+"name": "Fibular collateral ligament",
+"layer": "joints"
+},
+"fibular-node": {
+"name": "Fibular node",
+"layer": "lymph"
+},
+"fibular-veins": {
+"name": "Fibular veins",
+"layer": "vessels"
+},
+"fifth-metacarpal-bone": {
+"name": "Fifth metacarpal bone",
+"layer": "bones"
+},
+"fifth-metatarsal-bone": {
+"name": "Fifth metatarsal bone",
+"layer": "bones"
+},
+"fifth-rib": {
+"name": "Fifth rib",
+"layer": "bones"
+},
+"fimbriae-of-uterine-tube": {
+"name": "Fimbriae of uterine tube",
+"layer": "organs",
+"only": "female"
+},
+"first-metacarpal-bone": {
+"name": "First metacarpal bone",
+"layer": "bones"
+},
+"first-metatarsal-bone": {
+"name": "First metatarsal bone",
+"layer": "bones"
+},
+"first-posterior-intercostal-artery": {
+"name": "First posterior intercostal artery",
+"layer": "vessels"
+},
+"first-rib": {
+"name": "First rib",
+"layer": "bones"
+},
+"flocculus": {
+"name": "Flocculus",
+"layer": "nerves"
+},
+"folium-of-vermis": {
+"name": "Folium of vermis",
+"layer": "nerves"
+},
+"fornix": {
+"name": "Fornix",
+"layer": "nerves"
+},
+"fourth-metacarpal-bone": {
+"name": "Fourth metacarpal bone",
+"layer": "bones"
+},
+"fourth-metatarsal-bone": {
+"name": "Fourth metatarsal bone",
+"layer": "bones"
+},
+"fourth-rib": {
+"name": "Fourth rib",
+"layer": "bones"
+},
+"fourth-ventricle": {
+"name": "Fourth ventricle",
+"layer": "nerves"
+},
+"free-taenia": {
+"name": "Free taenia",
+"layer": "organs"
+},
+"frenula-capsulae": {
+"name": "Frenula capsulae",
+"layer": "joints"
+},
+"frontal-bone": {
+"name": "Frontal bone",
+"layer": "bones"
+},
+"frontal-branch-of-superficial-temporal-artery": {
+"name": "Frontal branch of superficial temporal artery",
+"layer": "vessels"
+},
+"frontal-branches-of-callosomarginal-artery": {
+"name": "Frontal branches of callosomarginal artery",
+"layer": "vessels"
+},
+"fundus-of-uterus": {
+"name": "Fundus of uterus",
+"layer": "organs",
+"only": "female"
+},
+"gallbladder": {
+"name": "Gallbladder",
+"layer": "organs"
+},
+"ganglia-of-sympathetic-trunk": {
+"name": "Ganglia of sympathetic trunk",
+"layer": "nerves"
+},
+"gastroduodenal-artery": {
+"name": "Gastroduodenal artery",
+"layer": "vessels"
+},
+"genicular-veins": {
+"name": "Genicular veins",
+"layer": "vessels"
+},
+"genital-branch-of-genitofemoral-nerve": {
+"name": "Genital branch of genitofemoral nerve",
+"layer": "nerves"
+},
+"genitofemoral-nerve": {
+"name": "Genitofemoral nerve",
+"layer": "nerves"
+},
+"gingiva": {
+"name": "Gingiva",
+"layer": "organs"
+},
+"glans-penis": {
+"name": "Glans penis",
+"layer": "organs",
+"only": "male"
+},
+"glenoid-labrum": {
+"name": "Glenoid labrum",
+"layer": "joints"
+},
+"globus-pallidus": {
+"name": "Globus pallidus",
+"layer": "nerves"
+},
+"glossopharyngeal-nerve-ix": {
+"name": "Glossopharyngeal nerve (IX)",
+"layer": "nerves"
+},
+"gracile-fasciculus": {
+"name": "Gracile fasciculus",
+"layer": "nerves"
+},
+"gracile-lobule": {
+"name": "Gracile lobule",
+"layer": "nerves"
+},
+"great-cardiac-vein": {
+"name": "Great cardiac vein",
+"layer": "vessels"
+},
+"great-saphenous-vein": {
+"name": "Great saphenous vein",
+"layer": "vessels"
+},
+"greater-omentum": {
+"name": "Greater omentum",
+"layer": "organs"
+},
+"greater-palatine-artery": {
+"name": "Greater palatine artery",
+"layer": "vessels"
+},
+"habenula": {
+"name": "Habenula",
+"layer": "nerves"
+},
+"hamate-bone": {
+"name": "Hamate bone",
+"layer": "bones"
+},
+"hemi-azygos-vein": {
+"name": "Hemi-azygos vein",
+"layer": "vessels"
+},
+"hepatic-portal-vein": {
+"name": "Hepatic portal vein",
+"layer": "vessels"
+},
+"hepatic-veins": {
+"name": "Hepatic veins",
+"layer": "vessels"
+},
+"hip-bone": {
+"name": "Hip bone",
+"layer": "bones"
+},
+"hippocampal-commissure": {
+"name": "Hippocampal commissure",
+"layer": "nerves"
+},
+"hippocampus": {
+"name": "Hippocampus",
+"layer": "nerves"
+},
+"horizontal-ramus-of-lateral-sulcus": {
+"name": "Horizontal ramus of lateral sulcus",
+"layer": "nerves"
+},
+"humerus": {
+"name": "Humerus",
+"layer": "bones"
+},
+"hyoid-bone": {
+"name": "Hyoid bone",
+"layer": "bones"
+},
+"hypoglossal-nerve-xii": {
+"name": "Hypoglossal nerve (XII)",
+"layer": "nerves"
+},
+"hypothalamus": {
+"name": "Hypothalamus",
+"layer": "nerves"
+},
+"ileal-branch-of-ileocolic-artery": {
+"name": "Ileal branch of ileocolic artery",
+"layer": "vessels"
+},
+"ileocolic-artery": {
+"name": "Ileocolic artery",
+"layer": "vessels"
+},
+"ileocolic-nodes": {
+"name": "Ileocolic nodes",
+"layer": "lymph"
+},
+"ileum": {
+"name": "Ileum",
+"layer": "organs"
+},
+"iliacus-branch-of-iliolumbar-artery": {
+"name": "Iliacus branch of iliolumbar artery",
+"layer": "vessels"
+},
+"ilio-inguinal-nerve": {
+"name": "Ilio-inguinal nerve",
+"layer": "nerves"
+},
+"iliohypogastric-nerve": {
+"name": "Iliohypogastric nerve",
+"layer": "nerves"
+},
+"iliolumbar-artery": {
+"name": "Iliolumbar artery",
+"layer": "vessels"
+},
+"iliolumbar-ligament": {
+"name": "Iliolumbar ligament",
+"layer": "joints"
+},
+"iliolumbar-vein": {
+"name": "Iliolumbar vein",
+"layer": "vessels"
+},
+"incus": {
+"name": "Incus",
+"layer": "bones"
+},
+"inferior-alveolar-artery": {
+"name": "Inferior alveolar artery",
+"layer": "vessels"
+},
+"inferior-alveolar-nerve": {
+"name": "Inferior alveolar nerve",
+"layer": "nerves"
+},
+"inferior-basal-vein-of-left-lung": {
+"name": "Inferior basal vein of left lung",
+"layer": "vessels"
+},
+"inferior-basal-vein-of-right-lung": {
+"name": "Inferior basal vein of right lung",
+"layer": "vessels"
+},
+"inferior-colliculus": {
+"name": "Inferior colliculus",
+"layer": "nerves"
+},
+"inferior-deep-lateral-cervical-nodes": {
+"name": "Inferior deep lateral cervical nodes",
+"layer": "lymph"
+},
+"inferior-diaphragmatic-nodes": {
+"name": "Inferior diaphragmatic nodes",
+"layer": "lymph"
+},
+"inferior-epigastric-artery": {
+"name": "Inferior epigastric artery",
+"layer": "vessels"
+},
+"inferior-epigastric-nodes": {
+"name": "Inferior epigastric nodes",
+"layer": "lymph"
+},
+"inferior-epigastric-vein": {
+"name": "Inferior epigastric vein",
+"layer": "vessels"
+},
+"inferior-frontal-sulcus": {
+"name": "Inferior frontal sulcus",
+"layer": "nerves"
+},
+"inferior-glenohumeral-ligament": {
+"name": "Inferior glenohumeral ligament",
+"layer": "joints"
+},
+"inferior-gluteal-artery": {
+"name": "Inferior gluteal artery",
+"layer": "vessels"
+},
+"inferior-gluteal-nodes": {
+"name": "Inferior gluteal nodes",
+"layer": "lymph"
+},
+"inferior-gluteal-veins": {
+"name": "Inferior gluteal veins",
+"layer": "vessels"
+},
+"inferior-labial-artery": {
+"name": "Inferior labial artery",
+"layer": "vessels"
+},
+"inferior-labial-veins": {
+"name": "Inferior labial veins",
+"layer": "vessels"
+},
+"inferior-lateral-brachial-cutaneous-nerve": {
+"name": "Inferior lateral brachial cutaneous nerve",
+"layer": "nerves"
+},
+"inferior-lateral-genicular-artery": {
+"name": "Inferior lateral genicular artery",
+"layer": "vessels"
+},
+"inferior-leaflet-of-right-atrioventricular-valve": {
+"name": "Inferior leaflet of right atrioventricular valve",
+"layer": "vessels"
+},
+"inferior-lingular-artery-of-left-lung": {
+"name": "Inferior lingular artery of left lung",
+"layer": "vessels"
+},
+"inferior-lingular-segmental-bronchus-of-left-lung-bv": {
+"name": "Inferior lingular segmental bronchus of left lung (BV)",
+"layer": "organs"
+},
+"inferior-lingular-vein-of-left-lung": {
+"name": "Inferior lingular vein of left lung",
+"layer": "vessels"
+},
+"inferior-lobar-artery-of-right-lung": {
+"name": "Inferior lobar artery of right lung",
+"layer": "vessels"
+},
+"inferior-lobe-of-left-lung": {
+"name": "Inferior lobe of left lung",
+"layer": "organs"
+},
+"inferior-lobe-of-right-lung": {
+"name": "Inferior lobe of right lung",
+"layer": "organs"
+},
+"inferior-medial-genicular-artery": {
+"name": "Inferior medial genicular artery",
+"layer": "vessels"
+},
+"inferior-mesenteric-artery": {
+"name": "Inferior mesenteric artery",
+"layer": "vessels"
+},
+"inferior-mesenteric-vein": {
+"name": "Inferior mesenteric vein",
+"layer": "vessels"
+},
+"inferior-nasal-concha-bone": {
+"name": "Inferior nasal concha bone",
+"layer": "bones"
+},
+"inferior-occipital-gyrus-and-sulcus": {
+"name": "Inferior occipital gyrus and sulcus",
+"layer": "nerves"
+},
+"inferior-ophthalmic-vein": {
+"name": "Inferior ophthalmic vein",
+"layer": "vessels"
+},
+"inferior-pancreatic-nodes": {
+"name": "Inferior pancreatic nodes",
+"layer": "lymph"
+},
+"inferior-pancreaticoduodenal-artery": {
+"name": "Inferior pancreaticoduodenal artery",
+"layer": "vessels"
+},
+"inferior-papillary-muscle-of-left-ventricle": {
+"name": "Inferior papillary muscle of left ventricle",
+"layer": "vessels"
+},
+"inferior-papillary-muscle-of-right-ventricle": {
+"name": "Inferior papillary muscle of right ventricle",
+"layer": "vessels"
+},
+"inferior-parathyroid-gland": {
+"name": "Inferior parathyroid gland",
+"layer": "organs"
+},
+"inferior-petrosal-sinus": {
+"name": "Inferior petrosal sinus",
+"layer": "vessels"
+},
+"inferior-phrenic-artery": {
+"name": "Inferior phrenic artery",
+"layer": "vessels"
+},
+"inferior-pubic-ligament": {
+"name": "Inferior pubic ligament",
+"layer": "joints"
+},
+"inferior-sagittal-sinus": {
+"name": "Inferior sagittal sinus",
+"layer": "vessels"
+},
+"inferior-salivatory-nucleus": {
+"name": "Inferior salivatory nucleus",
+"layer": "nerves"
+},
+"inferior-semilunar-lobule": {
+"name": "Inferior semilunar lobule",
+"layer": "nerves"
+},
+"inferior-subscapular-nerve": {
+"name": "Inferior subscapular nerve",
+"layer": "nerves"
+},
+"inferior-superficial-inguinal-nodes": {
+"name": "Inferior superficial inguinal nodes",
+"layer": "lymph"
+},
+"inferior-suprarenal-artery": {
+"name": "Inferior suprarenal artery",
+"layer": "vessels"
+},
+"inferior-temporal-gyrus": {
+"name": "Inferior temporal gyrus",
+"layer": "nerves"
+},
+"inferior-temporal-sulcus": {
+"name": "Inferior temporal sulcus",
+"layer": "nerves"
+},
+"inferior-thyroid-artery": {
+"name": "Inferior thyroid artery",
+"layer": "vessels"
+},
+"inferior-tracheobronchial-nodes": {
+"name": "Inferior tracheobronchial nodes",
+"layer": "lymph"
+},
+"inferior-transverse-scapular-ligament": {
+"name": "Inferior transverse scapular ligament",
+"layer": "joints"
+},
+"inferior-trunk-of-brachial-plexus": {
+"name": "Inferior trunk of brachial plexus",
+"layer": "nerves"
+},
+"inferior-ulnar-collateral-artery": {
+"name": "Inferior ulnar collateral artery",
+"layer": "vessels"
+},
+"inferior-vein-of-left-ventricle": {
+"name": "Inferior vein of left ventricle",
+"layer": "vessels"
+},
+"inferior-vena-cava-abdominal-part": {
+"name": "Inferior vena cava (abdominal part)",
+"layer": "vessels"
+},
+"inferior-vena-cava-thoracic-part": {
+"name": "Inferior vena cava (thoracic part)",
+"layer": "vessels"
+},
+"infra-auricular-nodes": {
+"name": "Infra-auricular nodes",
+"layer": "lymph"
+},
+"infra-orbital-artery": {
+"name": "Infra-orbital artery",
+"layer": "vessels"
+},
+"infraclavicular-nodes": {
+"name": "Infraclavicular nodes",
+"layer": "lymph"
+},
+"infrapatellar-branch-of-saphenous-nerve": {
+"name": "Infrapatellar branch of saphenous nerve",
+"layer": "nerves"
+},
+"infrapatellar-fat-pad": {
+"name": "Infrapatellar fat pad",
+"layer": "joints"
+},
+"infundibulum-of-uterine-tube": {
+"name": "Infundibulum of uterine tube",
+"layer": "organs",
+"only": "female"
+},
+"insula-subcentral-gyrus-and-ant-and-post-sulci": {
+"name": "Insula (Subcentral gyrus and ant. and post. sulci)",
+"layer": "nerves"
+},
+"insular-branches-of-middle-cerebral-artery-m2-segment": {
+"name": "Insular branches of middle cerebral artery (M2-segment)",
+"layer": "vessels"
+},
+"intercapitular-veins-of-foot": {
+"name": "Intercapitular veins of foot",
+"layer": "vessels"
+},
+"interclavicular-ligament": {
+"name": "Interclavicular ligament",
+"layer": "joints"
+},
+"intercornual-ligament": {
+"name": "Intercornual ligament",
+"layer": "joints"
+},
+"intercostal-nerves": {
+"name": "Intercostal nerves",
+"layer": "nerves"
+},
+"intercostal-nodes": {
+"name": "Intercostal nodes",
+"layer": "lymph"
+},
+"intercuneiform-interosseous-ligaments": {
+"name": "Intercuneiform interosseous ligaments",
+"layer": "joints"
+},
+"intermediate-bronchus": {
+"name": "Intermediate bronchus",
+"layer": "organs"
+},
+"intermediate-common-iliac-nodes": {
+"name": "Intermediate common iliac nodes",
+"layer": "lymph"
+},
+"intermediate-cuneiform-bone": {
+"name": "Intermediate cuneiform bone",
+"layer": "bones"
+},
+"intermediate-deep-inguinal-node": {
+"name": "Intermediate deep inguinal node",
+"layer": "lymph"
+},
+"intermediate-dorsal-cutaneous-nerve-of-foot": {
+"name": "Intermediate dorsal cutaneous nerve of foot",
+"layer": "nerves"
+},
+"intermediate-external-iliac-nodes": {
+"name": "Intermediate external iliac nodes",
+"layer": "lymph"
+},
+"intermediate-lacunar-node": {
+"name": "Intermediate lacunar node",
+"layer": "lymph"
+},
+"intermediate-lumbar-nodes": {
+"name": "Intermediate lumbar nodes",
+"layer": "lymph"
+},
+"intermediate-sulcus-of-jensen": {
+"name": "Intermediate sulcus of Jensen",
+"layer": "nerves"
+},
+"intermediolateral-nucleus": {
+"name": "Intermediolateral nucleus",
+"layer": "nerves"
+},
+"intermediomedial-nucleus": {
+"name": "Intermediomedial nucleus",
+"layer": "nerves"
+},
+"internal-carotid-artery": {
+"name": "Internal carotid artery",
+"layer": "vessels"
+},
+"internal-iliac-artery": {
+"name": "Internal iliac artery",
+"layer": "vessels"
+},
+"internal-iliac-vein": {
+"name": "Internal iliac vein",
+"layer": "vessels"
+},
+"internal-intercostal-membrane": {
+"name": "Internal intercostal membrane",
+"layer": "joints"
+},
+"internal-jugular-vein": {
+"name": "Internal jugular vein",
+"layer": "vessels"
+},
+"internal-os-of-uterus": {
+"name": "Internal os of uterus",
+"layer": "organs",
+"only": "female"
+},
+"internal-pudendal-artery": {
+"name": "Internal pudendal artery",
+"layer": "vessels"
+},
+"internal-pudendal-vein": {
+"name": "Internal pudendal vein",
+"layer": "vessels"
+},
+"internal-thoracic-artery": {
+"name": "Internal thoracic artery",
+"layer": "vessels"
+},
+"internal-thoracic-veins": {
+"name": "Internal thoracic veins",
+"layer": "vessels"
+},
+"interosseous-membrane-of-forearm": {
+"name": "Interosseous membrane of forearm",
+"layer": "joints"
+},
+"interosseous-membrane-of-leg": {
+"name": "Interosseous membrane of leg",
+"layer": "joints"
+},
+"interosseous-metacarpal-ligaments": {
+"name": "Interosseous metacarpal ligaments",
+"layer": "joints"
+},
+"interosseous-sacro-iliac-ligament": {
+"name": "Interosseous sacro-iliac ligament",
+"layer": "joints"
+},
+"interpectoral-nodes": {
+"name": "Interpectoral nodes",
+"layer": "lymph"
+},
+"interpeduncular-fossa": {
+"name": "Interpeduncular fossa",
+"layer": "nerves"
+},
+"interpubic-disc": {
+"name": "Interpubic disc",
+"layer": "joints"
+},
+"intersesamoid-ligament": {
+"name": "Intersesamoid ligament",
+"layer": "joints"
+},
+"interspinous-ligaments": {
+"name": "Interspinous ligaments",
+"layer": "joints"
+},
+"intertransverse-ligaments": {
+"name": "Intertransverse ligaments",
+"layer": "joints"
+},
+"intervertebral-disc-c2-c3": {
+"name": "Intervertebral disc C2-C3",
+"layer": "joints"
+},
+"intervertebral-disc-c3-c4": {
+"name": "Intervertebral disc C3-C4",
+"layer": "joints"
+},
+"intervertebral-disc-c4-c5": {
+"name": "Intervertebral disc C4-C5",
+"layer": "joints"
+},
+"intervertebral-disc-c5-c6": {
+"name": "Intervertebral disc C5-C6",
+"layer": "joints"
+},
+"intervertebral-disc-c6-c7": {
+"name": "Intervertebral disc C6-C7",
+"layer": "joints"
+},
+"intervertebral-disc-c7-t1": {
+"name": "Intervertebral disc C7-T1",
+"layer": "joints"
+},
+"intervertebral-disc-l1-l2": {
+"name": "Intervertebral disc L1-L2",
+"layer": "joints"
+},
+"intervertebral-disc-l2-l3": {
+"name": "Intervertebral disc L2-L3",
+"layer": "joints"
+},
+"intervertebral-disc-l3-l4": {
+"name": "Intervertebral disc L3-L4",
+"layer": "joints"
+},
+"intervertebral-disc-l4-l5": {
+"name": "Intervertebral disc L4-L5",
+"layer": "joints"
+},
+"intervertebral-disc-l5-s1": {
+"name": "Intervertebral disc L5-S1",
+"layer": "joints"
+},
+"intervertebral-disc-t1-t2": {
+"name": "Intervertebral disc T1-T2",
+"layer": "joints"
+},
+"intervertebral-disc-t10-t11": {
+"name": "Intervertebral disc T10-T11",
+"layer": "joints"
+},
+"intervertebral-disc-t11-t12": {
+"name": "Intervertebral disc T11-T12",
+"layer": "joints"
+},
+"intervertebral-disc-t12-l1": {
+"name": "Intervertebral disc T12-L1",
+"layer": "joints"
+},
+"intervertebral-disc-t2-t3": {
+"name": "Intervertebral disc T2-T3",
+"layer": "joints"
+},
+"intervertebral-disc-t3-t4": {
+"name": "Intervertebral disc T3-T4",
+"layer": "joints"
+},
+"intervertebral-disc-t4-t5": {
+"name": "Intervertebral disc T4-T5",
+"layer": "joints"
+},
+"intervertebral-disc-t5-t6": {
+"name": "Intervertebral disc T5-T6",
+"layer": "joints"
+},
+"intervertebral-disc-t6-t7": {
+"name": "Intervertebral disc T6-T7",
+"layer": "joints"
+},
+"intervertebral-disc-t7-t8": {
+"name": "Intervertebral disc T7-T8",
+"layer": "joints"
+},
+"intervertebral-disc-t8-t9": {
+"name": "Intervertebral disc T8-T9",
+"layer": "joints"
+},
+"intervertebral-disc-t9-t10": {
+"name": "Intervertebral disc T9-T10",
+"layer": "joints"
+},
+"intra-articular-ligament-of-head-of-rib": {
+"name": "Intra-articular ligament of head of rib",
+"layer": "joints"
+},
+"intraglandular-parotid-nodes": {
+"name": "Intraglandular parotid nodes",
+"layer": "lymph"
+},
+"intraparietal-sulcus": {
+"name": "Intraparietal sulcus",
+"layer": "nerves"
+},
+"intrapulmonary-nodes": {
+"name": "Intrapulmonary nodes",
+"layer": "lymph"
+},
+"iris": {
+"name": "Iris",
+"layer": "nerves"
+},
+"ischiofemoral-ligament": {
+"name": "Ischiofemoral ligament",
+"layer": "joints"
+},
+"isthmus-of-uterine-tube": {
+"name": "Isthmus of uterine tube",
+"layer": "organs",
+"only": "female"
+},
+"isthmus-of-uterus": {
+"name": "Isthmus of uterus",
+"layer": "organs",
+"only": "female"
+},
+"jejunum": {
+"name": "Jejunum",
+"layer": "organs"
+},
+"jugulodigastric-node": {
+"name": "Jugulodigastric node",
+"layer": "lymph"
+},
+"juxta-intestinal-mesenteric-nodes": {
+"name": "Juxta-intestinal mesenteric nodes",
+"layer": "lymph"
+},
+"juxta-oesophageal-nodes": {
+"name": "Juxta-oesophageal nodes",
+"layer": "lymph"
+},
+"lacrimal-artery": {
+"name": "Lacrimal artery",
+"layer": "vessels"
+},
+"lacrimal-bone": {
+"name": "Lacrimal bone",
+"layer": "bones"
+},
+"lacrimal-canaliculus": {
+"name": "Lacrimal canaliculus",
+"layer": "nerves"
+},
+"lacrimal-gland": {
+"name": "Lacrimal gland",
+"layer": "nerves"
+},
+"lacrimal-sac": {
+"name": "Lacrimal sac",
+"layer": "nerves"
+},
+"lactiferous-ducts": {
+"name": "Lactiferous ducts",
+"layer": "organs",
+"only": "female"
+},
+"lactiferous-sinuses": {
+"name": "Lactiferous sinuses",
+"layer": "organs",
+"only": "female"
+},
+"laryngopharynx": {
+"name": "Laryngopharynx",
+"layer": "organs"
+},
+"lateral-antebrachial-cutaneous-nerve": {
+"name": "Lateral antebrachial cutaneous nerve",
+"layer": "nerves"
+},
+"lateral-aortic-nodes": {
+"name": "Lateral aortic nodes",
+"layer": "lymph"
+},
+"lateral-axillary-nodes": {
+"name": "Lateral axillary nodes",
+"layer": "lymph"
+},
+"lateral-basal-segmental-artery-of-left-lung": {
+"name": "Lateral basal segmental artery of left lung",
+"layer": "vessels"
+},
+"lateral-basal-segmental-artery-of-right-lung": {
+"name": "Lateral basal segmental artery of right lung",
+"layer": "vessels"
+},
+"lateral-basal-segmental-bronchus-of-left-lung-bix": {
+"name": "Lateral basal segmental bronchus of left lung (BIX)",
+"layer": "organs"
+},
+"lateral-basal-segmental-bronchus-of-right-lung-bix": {
+"name": "Lateral basal segmental bronchus of right lung (BIX)",
+"layer": "organs"
+},
+"lateral-caval-nodes": {
+"name": "Lateral caval nodes",
+"layer": "lymph"
+},
+"lateral-circumflex-femoral-artery": {
+"name": "Lateral circumflex femoral artery",
+"layer": "vessels"
+},
+"lateral-circumflex-femoral-veins": {
+"name": "Lateral circumflex femoral veins",
+"layer": "vessels"
+},
+"lateral-common-iliac-nodes": {
+"name": "Lateral common iliac nodes",
+"layer": "lymph"
+},
+"lateral-corticospinal-tract": {
+"name": "Lateral corticospinal tract",
+"layer": "nerves"
+},
+"lateral-cuneiform-bone": {
+"name": "Lateral cuneiform bone",
+"layer": "bones"
+},
+"lateral-fasciculus-proprius": {
+"name": "Lateral fasciculus proprius",
+"layer": "nerves"
+},
+"lateral-femoral-cutaneous-nerve": {
+"name": "Lateral femoral cutaneous nerve",
+"layer": "nerves"
+},
+"lateral-frontobasal-artery": {
+"name": "Lateral frontobasal artery",
+"layer": "vessels"
+},
+"lateral-geniculate-body": {
+"name": "Lateral geniculate body",
+"layer": "nerves"
+},
+"lateral-intermediate-substance": {
+"name": "Lateral intermediate substance",
+"layer": "nerves"
+},
+"lateral-lacunar-node": {
+"name": "Lateral lacunar node",
+"layer": "lymph"
+},
+"lateral-meniscus": {
+"name": "Lateral meniscus",
+"layer": "joints"
+},
+"lateral-occipital-artery": {
+"name": "Lateral occipital artery",
+"layer": "vessels"
+},
+"lateral-occipital-gyrus-middle-occipital-gyrus": {
+"name": "Lateral occipital gyrus (Middle occipital gyrus)",
+"layer": "nerves"
+},
+"lateral-occipitotemporal-gyrus": {
+"name": "Lateral occipitotemporal gyrus",
+"layer": "nerves"
+},
+"lateral-pectoral-nerve": {
+"name": "Lateral pectoral nerve",
+"layer": "nerves"
+},
+"lateral-pericardial-nodes": {
+"name": "Lateral pericardial nodes",
+"layer": "lymph"
+},
+"lateral-plantar-artery": {
+"name": "Lateral plantar artery",
+"layer": "vessels"
+},
+"lateral-plantar-nerve": {
+"name": "Lateral plantar nerve",
+"layer": "nerves"
+},
+"lateral-plantar-veins": {
+"name": "Lateral plantar veins",
+"layer": "vessels"
+},
+"lateral-pontine-branches-of-basilar-artery": {
+"name": "Lateral pontine branches of basilar artery",
+"layer": "vessels"
+},
+"lateral-process-of-nasal-septal-cartilage": {
+"name": "Lateral process of nasal septal cartilage",
+"layer": "bones"
+},
+"lateral-reticulospinal-tract": {
+"name": "Lateral reticulospinal tract",
+"layer": "nerves"
+},
+"lateral-sacral-nodes": {
+"name": "Lateral sacral nodes",
+"layer": "lymph"
+},
+"lateral-sacral-veins": {
+"name": "Lateral sacral veins",
+"layer": "vessels"
+},
+"lateral-segmental-artery-of-right-lung": {
+"name": "Lateral segmental artery of right lung",
+"layer": "vessels"
+},
+"lateral-segmental-bronchus-of-right-lung-biv": {
+"name": "Lateral segmental bronchus of right lung (BIV)",
+"layer": "organs"
+},
+"lateral-semicircular-canal": {
+"name": "Lateral semicircular canal",
+"layer": "nerves"
+},
+"lateral-spinothalamic-tract": {
+"name": "Lateral spinothalamic tract",
+"layer": "nerves"
+},
+"lateral-superior-jugular-node": {
+"name": "Lateral superior jugular node",
+"layer": "lymph"
+},
+"lateral-talocalcaneal-ligament": {
+"name": "Lateral talocalcaneal ligament",
+"layer": "joints"
+},
+"lateral-tarsal-artery": {
+"name": "Lateral tarsal artery",
+"layer": "vessels"
+},
+"lateral-temporomandibular-ligament": {
+"name": "Lateral temporomandibular ligament",
+"layer": "joints"
+},
+"lateral-thoracic-artery": {
+"name": "Lateral thoracic artery",
+"layer": "vessels"
+},
+"lateral-thoracic-vein": {
+"name": "Lateral thoracic vein",
+"layer": "vessels"
+},
+"lateral-thyrohyoid-ligament": {
+"name": "Lateral thyrohyoid ligament",
+"layer": "joints"
+},
+"lateral-vein-of-right-lung": {
+"name": "Lateral vein of right lung",
+"layer": "vessels"
+},
+"lateral-ventricle": {
+"name": "Lateral ventricle",
+"layer": "nerves"
+},
+"lateral-vesical-nodes": {
+"name": "Lateral vesical nodes",
+"layer": "lymph"
+},
+"lateral-vestibulospinal-tract": {
+"name": "Lateral vestibulospinal tract",
+"layer": "nerves"
+},
+"left-anterior-lateral-segment-of-liver-iii": {
+"name": "Left anterior lateral segment of liver (III)",
+"layer": "organs"
+},
+"left-ascending-lumbar-vein": {
+"name": "Left ascending lumbar vein",
+"layer": "vessels"
+},
+"left-atrium": {
+"name": "Left atrium",
+"layer": "vessels"
+},
+"left-brachiocephalic-vein": {
+"name": "Left brachiocephalic vein",
+"layer": "vessels"
+},
+"left-colic-artery": {
+"name": "Left colic artery",
+"layer": "vessels"
+},
+"left-colic-nodes": {
+"name": "Left colic nodes",
+"layer": "lymph"
+},
+"left-common-carotid-artery": {
+"name": "Left common carotid artery",
+"layer": "vessels"
+},
+"left-coronary-artery": {
+"name": "Left coronary artery",
+"layer": "vessels"
+},
+"left-coronary-leaflet": {
+"name": "Left coronary leaflet",
+"layer": "vessels"
+},
+"left-gastric-artery": {
+"name": "Left gastric artery",
+"layer": "vessels"
+},
+"left-gastro-omental-vein": {
+"name": "Left gastro-omental vein",
+"layer": "vessels"
+},
+"left-inferior-lobar-bronchus": {
+"name": "Left inferior lobar bronchus",
+"layer": "organs"
+},
+"left-inferior-pulmonary-vein": {
+"name": "Left inferior pulmonary vein",
+"layer": "vessels"
+},
+"left-lobe-of-thymus": {
+"name": "Left lobe of thymus",
+"layer": "lymph"
+},
+"left-main-bronchus": {
+"name": "Left main bronchus",
+"layer": "organs"
+},
+"left-medial-segment-of-liver-iv": {
+"name": "Left medial segment of liver (IV)",
+"layer": "organs"
+},
+"left-ovarian-artery": {
+"name": "Left ovarian artery",
+"layer": "vessels",
+"only": "female"
+},
+"left-ovarian-vein": {
+"name": "Left ovarian vein",
+"layer": "vessels",
+"only": "female"
+},
+"left-posterior-lateral-segment-of-liver-ii": {
+"name": "Left posterior lateral segment of liver (II)",
+"layer": "organs"
+},
+"left-pulmonary-artery": {
+"name": "Left pulmonary artery",
+"layer": "vessels"
+},
+"left-renal-artery": {
+"name": "Left renal artery",
+"layer": "vessels"
+},
+"left-renal-vein": {
+"name": "Left renal vein",
+"layer": "vessels"
+},
+"left-semilunar-leaflet-of-pulmonary-valve": {
+"name": "Left semilunar leaflet of pulmonary valve",
+"layer": "vessels"
+},
+"left-subclavian-artery": {
+"name": "Left subclavian artery",
+"layer": "vessels"
+},
+"left-subclavian-vein": {
+"name": "Left subclavian vein",
+"layer": "vessels"
+},
+"left-subcostal-vein": {
+"name": "Left subcostal vein",
+"layer": "vessels"
+},
+"left-superior-intercostal-vein": {
+"name": "Left superior intercostal vein",
+"layer": "vessels"
+},
+"left-superior-lobar-bronchus": {
+"name": "Left superior lobar bronchus",
+"layer": "organs"
+},
+"left-superior-pulmonary-vein": {
+"name": "Left superior pulmonary vein",
+"layer": "vessels"
+},
+"left-testicular-artery": {
+"name": "Left testicular artery",
+"layer": "vessels",
+"only": "male"
+},
+"left-testicular-vein": {
+"name": "Left testicular vein",
+"layer": "vessels",
+"only": "male"
+},
+"left-ventricle": {
+"name": "Left ventricle",
+"layer": "vessels"
+},
+"lens": {
+"name": "Lens",
+"layer": "nerves"
+},
+"lentiform-nucleus": {
+"name": "Lentiform nucleus",
+"layer": "nerves"
+},
+"lesser-omentum": {
+"name": "Lesser omentum",
+"layer": "organs"
+},
+"ligament-of-head-of-femur": {
+"name": "Ligament of head of femur",
+"layer": "joints"
+},
+"ligament-of-ovary": {
+"name": "Ligament of ovary",
+"layer": "organs",
+"only": "female"
+},
+"ligamenta-flava": {
+"name": "Ligamenta flava",
+"layer": "joints"
+},
+"lingual-gyrus": {
+"name": "Lingual gyrus",
+"layer": "nerves"
+},
+"lingual-nerve": {
+"name": "Lingual nerve",
+"layer": "nerves"
+},
+"lingual-vein": {
+"name": "Lingual vein",
+"layer": "vessels"
+},
+"lingula-of-cerebellum": {
+"name": "Lingula of cerebellum",
+"layer": "nerves"
+},
+"lingular-vein-of-left-lung": {
+"name": "Lingular vein of left lung",
+"layer": "vessels"
+},
+"liver": {
+"name": "Liver",
+"layer": "organs"
+},
+"lobes-of-mammary-gland": {
+"name": "Lobes of mammary gland",
+"layer": "organs",
+"only": "female"
+},
+"long-plantar-ligament": {
+"name": "Long plantar ligament",
+"layer": "joints"
+},
+"long-posterior-ciliary-arteries": {
+"name": "Long posterior ciliary arteries",
+"layer": "vessels"
+},
+"long-thoracic-nerve": {
+"name": "Long thoracic nerve",
+"layer": "nerves"
+},
+"lower-canine": {
+"name": "Lower canine",
+"layer": "bones"
+},
+"lower-first-molar-tooth": {
+"name": "Lower first molar tooth",
+"layer": "bones"
+},
+"lower-first-premolar": {
+"name": "Lower first premolar",
+"layer": "bones"
+},
+"lower-lateral-incisor": {
+"name": "Lower lateral incisor",
+"layer": "bones"
+},
+"lower-medial-incisor": {
+"name": "Lower medial incisor",
+"layer": "bones"
+},
+"lower-second-molar-tooth": {
+"name": "Lower second molar tooth",
+"layer": "bones"
+},
+"lower-second-premolar": {
+"name": "Lower second premolar",
+"layer": "bones"
+},
+"lumbar-arteries": {
+"name": "Lumbar arteries",
+"layer": "vessels"
+},
+"lumbar-branch-of-iliolumbar-artery": {
+"name": "Lumbar branch of iliolumbar artery",
+"layer": "vessels"
+},
+"lumbar-veins": {
+"name": "Lumbar veins",
+"layer": "vessels"
+},
+"lunate-bone": {
+"name": "Lunate bone",
+"layer": "bones"
+},
+"lunate-sulcus": {
+"name": "Lunate sulcus",
+"layer": "nerves"
+},
+"lunotriquetral-interosseous-ligament": {
+"name": "Lunotriquetral interosseous ligament",
+"layer": "joints"
+},
+"major-alar-cartilage": {
+"name": "Major alar cartilage",
+"layer": "bones"
+},
+"major-calyces": {
+"name": "Major calyces",
+"layer": "organs"
+},
+"malleus": {
+"name": "Malleus",
+"layer": "bones"
+},
+"mamillary-body": {
+"name": "Mamillary body",
+"layer": "nerves"
+},
+"mandible": {
+"name": "Mandible",
+"layer": "bones"
+},
+"mandibular-node": {
+"name": "Mandibular node",
+"layer": "lymph"
+},
+"manubrium-of-sternum": {
+"name": "Manubrium of sternum",
+"layer": "bones"
+},
+"marginal-artery": {
+"name": "Marginal artery",
+"layer": "vessels"
+},
+"mastoid-nodes": {
+"name": "Mastoid nodes",
+"layer": "lymph"
+},
+"maxilla": {
+"name": "Maxilla",
+"layer": "bones"
+},
+"maxillary-artery": {
+"name": "Maxillary artery",
+"layer": "vessels"
+},
+"maxillary-nerve": {
+"name": "Maxillary nerve",
+"layer": "nerves"
+},
+"maxillary-veins": {
+"name": "Maxillary veins",
+"layer": "vessels"
+},
+"medial-antebrachial-cutaneous-nerve": {
+"name": "Medial antebrachial cutaneous nerve",
+"layer": "nerves"
+},
+"medial-basal-segmental-artery-of-left-lung": {
+"name": "Medial basal segmental artery of left lung",
+"layer": "vessels"
+},
+"medial-basal-segmental-artery-of-right-lung": {
+"name": "Medial basal segmental artery of right lung",
+"layer": "vessels"
+},
+"medial-basal-segmental-bronchus-of-left-lung-bvii": {
+"name": "Medial basal segmental bronchus of left lung (BVII)",
+"layer": "organs"
+},
+"medial-basal-segmental-bronchus-of-right-lung-bvii": {
+"name": "Medial basal segmental bronchus of right lung (BVII)",
+"layer": "organs"
+},
+"medial-brachial-cutaneous-nerve": {
+"name": "Medial brachial cutaneous nerve",
+"layer": "nerves"
+},
+"medial-circumflex-femoral-artery": {
+"name": "Medial circumflex femoral artery",
+"layer": "vessels"
+},
+"medial-circumflex-femoral-veins": {
+"name": "Medial circumflex femoral veins",
+"layer": "vessels"
+},
+"medial-common-iliac-nodes": {
+"name": "Medial common iliac nodes",
+"layer": "lymph"
+},
+"medial-crural-cutaneous-branches-of-saphenous-nerve": {
+"name": "Medial crural cutaneous branches of saphenous nerve",
+"layer": "nerves"
+},
+"medial-cuneiform-bone": {
+"name": "Medial cuneiform bone",
+"layer": "bones"
+},
+"medial-dorsal-cutaneous-nerve-of-foot": {
+"name": "Medial dorsal cutaneous nerve of foot",
+"layer": "nerves"
+},
+"medial-external-iliac-nodes": {
+"name": "Medial external iliac nodes",
+"layer": "lymph"
+},
+"medial-geniculate-body": {
+"name": "Medial geniculate body",
+"layer": "nerves"
+},
+"medial-lacunar-node": {
+"name": "Medial lacunar node",
+"layer": "lymph"
+},
+"medial-meniscus": {
+"name": "Medial meniscus",
+"layer": "joints"
+},
+"medial-occipital-artery": {
+"name": "Medial occipital artery",
+"layer": "vessels"
+},
+"medial-occipitotemporal-gyrus-parahippocampal": {
+"name": "Medial occipitotemporal gyrus (Parahippocampal)",
+"layer": "nerves"
+},
+"medial-pectoral-nerve": {
+"name": "Medial pectoral nerve",
+"layer": "nerves"
+},
+"medial-plantar-artery": {
+"name": "Medial plantar artery",
+"layer": "vessels"
+},
+"medial-plantar-nerve": {
+"name": "Medial plantar nerve",
+"layer": "nerves"
+},
+"medial-plantar-veins": {
+"name": "Medial plantar veins",
+"layer": "vessels"
+},
+"medial-pontine-branches-of-basilar-artery": {
+"name": "Medial pontine branches of basilar artery",
+"layer": "vessels"
+},
+"medial-reticulospinal-tract": {
+"name": "Medial reticulospinal tract",
+"layer": "nerves"
+},
+"medial-segmental-artery-of-right-lung": {
+"name": "Medial segmental artery of right lung",
+"layer": "vessels"
+},
+"medial-segmental-bronchus-of-right-lung-bv": {
+"name": "Medial segmental bronchus of right lung (BV)",
+"layer": "organs"
+},
+"medial-sural-cutaneous-nerve": {
+"name": "Medial sural cutaneous nerve",
+"layer": "nerves"
+},
+"medial-talocalcaneal-ligament": {
+"name": "Medial talocalcaneal ligament",
+"layer": "joints"
+},
+"medial-vein-of-right-lung": {
+"name": "Medial vein of right lung",
+"layer": "vessels"
+},
+"medial-vestibulospinal-tract": {
+"name": "Medial vestibulospinal tract",
+"layer": "nerves"
+},
+"median-antebrachial-vein": {
+"name": "Median antebrachial vein",
+"layer": "vessels"
+},
+"median-cricothyroid-ligament": {
+"name": "Median cricothyroid ligament",
+"layer": "joints"
+},
+"median-cubital-vein": {
+"name": "Median cubital vein",
+"layer": "vessels"
+},
+"median-nerve": {
+"name": "Median nerve",
+"layer": "nerves"
+},
+"median-sacral-artery": {
+"name": "Median sacral artery",
+"layer": "vessels"
+},
+"median-sacral-nodes": {
+"name": "Median sacral nodes",
+"layer": "lymph"
+},
+"median-thyrohyoid-ligament": {
+"name": "Median thyrohyoid ligament",
+"layer": "joints"
+},
+"medulla-oblongata": {
+"name": "Medulla oblongata",
+"layer": "nerves"
+},
+"meningeal-branch-of-maxillary-nerve": {
+"name": "Meningeal branch of maxillary nerve",
+"layer": "nerves"
+},
+"meniscopatellar-ligament": {
+"name": "Meniscopatellar ligament",
+"layer": "joints"
+},
+"mental-branch-of-inferior-alveolar-artery": {
+"name": "Mental branch of inferior alveolar artery",
+"layer": "vessels"
+},
+"mental-nerve": {
+"name": "Mental nerve",
+"layer": "nerves"
+},
+"meso-appendix": {
+"name": "Meso-appendix",
+"layer": "organs"
+},
+"mesocolic-taenia": {
+"name": "Mesocolic taenia",
+"layer": "organs"
+},
+"mesocolon": {
+"name": "Mesocolon",
+"layer": "organs"
+},
+"mesosalpinx": {
+"name": "Mesosalpinx",
+"layer": "organs",
+"only": "female"
+},
+"mesovarium": {
+"name": "Mesovarium",
+"layer": "organs",
+"only": "female"
+},
+"metatarsal-interosseous-ligaments": {
+"name": "Metatarsal interosseous ligaments",
+"layer": "joints"
+},
+"midbrain": {
+"name": "Midbrain",
+"layer": "nerves"
+},
+"middle-cardiac-vein": {
+"name": "Middle cardiac vein",
+"layer": "vessels"
+},
+"middle-cells-of-ethmoid-bone": {
+"name": "Middle cells of ethmoid bone",
+"layer": "bones"
+},
+"middle-cerebral-artery-m1-segment": {
+"name": "Middle cerebral artery (M1-segment)",
+"layer": "vessels"
+},
+"middle-cerebral-artery-m3-segment": {
+"name": "Middle cerebral artery (M3-segment)",
+"layer": "vessels"
+},
+"middle-colic-artery": {
+"name": "Middle colic artery",
+"layer": "vessels"
+},
+"middle-colic-nodes": {
+"name": "Middle colic nodes",
+"layer": "lymph"
+},
+"middle-colic-vein": {
+"name": "Middle colic vein",
+"layer": "vessels"
+},
+"middle-collateral-artery": {
+"name": "Middle collateral artery",
+"layer": "vessels"
+},
+"middle-frontal-gyrus": {
+"name": "Middle frontal gyrus",
+"layer": "nerves"
+},
+"middle-genicular-artery": {
+"name": "Middle genicular artery",
+"layer": "vessels"
+},
+"middle-glenohumeral-ligament": {
+"name": "Middle glenohumeral ligament",
+"layer": "joints"
+},
+"middle-lobar-artery-of-right-lung": {
+"name": "Middle lobar artery of right lung",
+"layer": "vessels"
+},
+"middle-lobar-bronchus": {
+"name": "Middle lobar bronchus",
+"layer": "organs"
+},
+"middle-lobe-of-right-lung": {
+"name": "Middle lobe of right lung",
+"layer": "organs"
+},
+"middle-meningeal-artery": {
+"name": "Middle meningeal artery",
+"layer": "vessels"
+},
+"middle-phalanx-of-fifth-finger-of-foot": {
+"name": "Middle phalanx of fifth finger of foot",
+"layer": "bones"
+},
+"middle-phalanx-of-fifth-finger-of-hand": {
+"name": "Middle phalanx of fifth finger of hand",
+"layer": "bones"
+},
+"middle-phalanx-of-fourth-finger-of-foot": {
+"name": "Middle phalanx of fourth finger of foot",
+"layer": "bones"
+},
+"middle-phalanx-of-fourth-finger-of-hand": {
+"name": "Middle phalanx of fourth finger of hand",
+"layer": "bones"
+},
+"middle-phalanx-of-second-finger-of-foot": {
+"name": "Middle phalanx of second finger of foot",
+"layer": "bones"
+},
+"middle-phalanx-of-second-finger-of-hand": {
+"name": "Middle phalanx of second finger of hand",
+"layer": "bones"
+},
+"middle-phalanx-of-third-finger-of-foot": {
+"name": "Middle phalanx of third finger of foot",
+"layer": "bones"
+},
+"middle-phalanx-of-third-finger-of-hand": {
+"name": "Middle phalanx of third finger of hand",
+"layer": "bones"
+},
+"middle-temporal-gyrus": {
+"name": "Middle temporal gyrus",
+"layer": "nerves"
+},
+"middle-trunk-of-brachial-plexus": {
+"name": "Middle trunk of brachial plexus",
+"layer": "nerves"
+},
+"minor-calyces": {
+"name": "Minor calyces",
+"layer": "organs"
+},
+"motor-nucleus-of-facial-nerve": {
+"name": "Motor nucleus of facial nerve",
+"layer": "nerves"
+},
+"motor-root-of-trigeminal-nerve": {
+"name": "Motor root of trigeminal nerve",
+"layer": "nerves"
+},
+"mucosa-of-nasal-cavity": {
+"name": "Mucosa of nasal cavity",
+"layer": "organs"
+},
+"mucosa-of-stomach": {
+"name": "Mucosa of stomach",
+"layer": "organs"
+},
+"muscular-branches-of-axillary-nerve": {
+"name": "Muscular branches of axillary nerve",
+"layer": "nerves"
+},
+"muscular-branches-of-deep-fibular-nerve": {
+"name": "Muscular branches of deep fibular nerve",
+"layer": "nerves"
+},
+"muscular-branches-of-median-nerve": {
+"name": "Muscular branches of median nerve",
+"layer": "nerves"
+},
+"muscular-branches-of-radial-nerve": {
+"name": "Muscular branches of radial nerve",
+"layer": "nerves"
+},
+"muscular-branches-of-ulnar-nerve": {
+"name": "Muscular branches of ulnar nerve",
+"layer": "nerves"
+},
+"musculocutaneous-nerve": {
+"name": "Musculocutaneous nerve",
+"layer": "nerves"
+},
+"musculophrenic-artery": {
+"name": "Musculophrenic artery",
+"layer": "vessels"
+},
+"musculophrenic-veins": {
+"name": "Musculophrenic veins",
+"layer": "vessels"
+},
+"mylohyoid-branch-of-inferior-alveolar-artery": {
+"name": "Mylohyoid branch of inferior alveolar artery",
+"layer": "vessels"
+},
+"nasal-bone": {
+"name": "Nasal bone",
+"layer": "bones"
+},
+"nasal-septal-cartilage": {
+"name": "Nasal septal cartilage",
+"layer": "bones"
+},
+"nasolabial-node": {
+"name": "Nasolabial node",
+"layer": "lymph"
+},
+"nasolacrimal-duct": {
+"name": "Nasolacrimal duct",
+"layer": "nerves"
+},
+"nasopharynx": {
+"name": "Nasopharynx",
+"layer": "organs"
+},
+"navicular-bone": {
+"name": "Navicular bone",
+"layer": "bones"
+},
+"nerve-to-mylohyoid-muscle": {
+"name": "Nerve to mylohyoid muscle",
+"layer": "nerves"
+},
+"nerve-to-piriformis-muscle": {
+"name": "Nerve to piriformis muscle",
+"layer": "nerves"
+},
+"nerve-to-quadratus-femoris-muscle": {
+"name": "Nerve to quadratus femoris muscle",
+"layer": "nerves"
+},
+"neurohypophysis": {
+"name": "Neurohypophysis",
+"layer": "organs"
+},
+"ninth-rib": {
+"name": "Ninth rib",
+"layer": "bones"
+},
+"node-of-arch-of-azygos-vein": {
+"name": "Node of arch of azygos vein",
+"layer": "lymph"
+},
+"node-of-ligamentum-arteriosum": {
+"name": "Node of ligamentum arteriosum",
+"layer": "lymph"
+},
+"nodule-of-vermis": {
+"name": "Nodule of vermis",
+"layer": "nerves"
+},
+"non-coronary-leaflet": {
+"name": "Non-coronary leaflet",
+"layer": "vessels"
+},
+"nuchal-ligament": {
+"name": "Nuchal ligament",
+"layer": "joints"
+},
+"nucleus-ambiguus": {
+"name": "Nucleus ambiguus",
+"layer": "nerves"
+},
+"nucleus-of-abducens-nerve": {
+"name": "Nucleus of abducens nerve",
+"layer": "nerves"
+},
+"nucleus-of-accessory-nerve": {
+"name": "Nucleus of accessory nerve",
+"layer": "nerves"
+},
+"nucleus-of-hypoglossal-nerve": {
+"name": "Nucleus of hypoglossal nerve",
+"layer": "nerves"
+},
+"nucleus-of-oculomotor-nerve": {
+"name": "Nucleus of oculomotor nerve",
+"layer": "nerves"
+},
+"nucleus-of-solitary-tract": {
+"name": "Nucleus of solitary tract",
+"layer": "nerves"
+},
+"nucleus-of-trochlear-nerve": {
+"name": "Nucleus of trochlear nerve",
+"layer": "nerves"
+},
+"nucleus-proprius": {
+"name": "Nucleus proprius",
+"layer": "nerves"
+},
+"nucleus-pulposus-c2-c3": {
+"name": "Nucleus pulposus C2-C3",
+"layer": "joints"
+},
+"nucleus-pulposus-c3-c4": {
+"name": "Nucleus pulposus C3-C4",
+"layer": "joints"
+},
+"nucleus-pulposus-c4-c5": {
+"name": "Nucleus pulposus C4-C5",
+"layer": "joints"
+},
+"nucleus-pulposus-c5-c6": {
+"name": "Nucleus pulposus C5-C6",
+"layer": "joints"
+},
+"nucleus-pulposus-c6-c7": {
+"name": "Nucleus pulposus C6-C7",
+"layer": "joints"
+},
+"nucleus-pulposus-c7-t1": {
+"name": "Nucleus pulposus C7-T1",
+"layer": "joints"
+},
+"nucleus-pulposus-l1-l2": {
+"name": "Nucleus pulposus L1-L2",
+"layer": "joints"
+},
+"nucleus-pulposus-l2-l3": {
+"name": "Nucleus pulposus L2-L3",
+"layer": "joints"
+},
+"nucleus-pulposus-l3-l4": {
+"name": "Nucleus pulposus L3-L4",
+"layer": "joints"
+},
+"nucleus-pulposus-l4-l5": {
+"name": "Nucleus pulposus L4-L5",
+"layer": "joints"
+},
+"nucleus-pulposus-l5-s1": {
+"name": "Nucleus pulposus L5-S1",
+"layer": "joints"
+},
+"nucleus-pulposus-t1-t2": {
+"name": "Nucleus pulposus T1-T2",
+"layer": "joints"
+},
+"nucleus-pulposus-t10-t11": {
+"name": "Nucleus pulposus T10-T11",
+"layer": "joints"
+},
+"nucleus-pulposus-t11-t12": {
+"name": "Nucleus pulposus T11-T12",
+"layer": "joints"
+},
+"nucleus-pulposus-t12-l1": {
+"name": "Nucleus pulposus T12-L1",
+"layer": "joints"
+},
+"nucleus-pulposus-t2-t3": {
+"name": "Nucleus pulposus T2-T3",
+"layer": "joints"
+},
+"nucleus-pulposus-t3-t4": {
+"name": "Nucleus pulposus T3-T4",
+"layer": "joints"
+},
+"nucleus-pulposus-t4-t5": {
+"name": "Nucleus pulposus T4-T5",
+"layer": "joints"
+},
+"nucleus-pulposus-t5-t6": {
+"name": "Nucleus pulposus T5-T6",
+"layer": "joints"
+},
+"nucleus-pulposus-t6-t7": {
+"name": "Nucleus pulposus T6-T7",
+"layer": "joints"
+},
+"nucleus-pulposus-t7-t8": {
+"name": "Nucleus pulposus T7-T8",
+"layer": "joints"
+},
+"nucleus-pulposus-t8-t9": {
+"name": "Nucleus pulposus T8-T9",
+"layer": "joints"
+},
+"nucleus-pulposus-t9-t10": {
+"name": "Nucleus pulposus T9-T10",
+"layer": "joints"
+},
+"oblique-cord": {
+"name": "Oblique cord",
+"layer": "joints"
+},
+"oblique-popliteal-ligament": {
+"name": "Oblique popliteal ligament",
+"layer": "joints"
+},
+"obturator-artery": {
+"name": "Obturator artery",
+"layer": "vessels"
+},
+"obturator-membrane": {
+"name": "Obturator membrane",
+"layer": "joints"
+},
+"obturator-nerve": {
+"name": "Obturator nerve",
+"layer": "nerves"
+},
+"obturator-nodes": {
+"name": "Obturator nodes",
+"layer": "lymph"
+},
+"occipital-artery": {
+"name": "Occipital artery",
+"layer": "vessels"
+},
+"occipital-bone": {
+"name": "Occipital bone",
+"layer": "bones"
+},
+"occipital-nodes": {
+"name": "Occipital nodes",
+"layer": "lymph"
+},
+"occipital-pole": {
+"name": "Occipital pole",
+"layer": "nerves"
+},
+"occipital-sinus": {
+"name": "Occipital sinus",
+"layer": "vessels"
+},
+"occipital-vein": {
+"name": "Occipital vein",
+"layer": "vessels"
+},
+"occipitotemporal-sulcus-lateral-part": {
+"name": "Occipitotemporal sulcus (Lateral part)",
+"layer": "nerves"
+},
+"oculomotor-nerve-iii": {
+"name": "Oculomotor nerve (III)",
+"layer": "nerves"
+},
+"oesophagus": {
+"name": "Oesophagus",
+"layer": "organs"
+},
+"olfactory-nerve-i": {
+"name": "Olfactory nerve (I)",
+"layer": "nerves"
+},
+"olfactory-sulcus": {
+"name": "Olfactory sulcus",
+"layer": "nerves"
+},
+"olive": {
+"name": "Olive",
+"layer": "nerves"
+},
+"omental-taenia": {
+"name": "Omental taenia",
+"layer": "organs"
+},
+"opercular-part-of-inferior-frontal-gyrus": {
+"name": "Opercular part of inferior frontal gyrus",
+"layer": "nerves"
+},
+"ophthalmic-artery": {
+"name": "Ophthalmic artery",
+"layer": "vessels"
+},
+"ophthalmic-nerve": {
+"name": "Ophthalmic nerve",
+"layer": "nerves"
+},
+"optic-chiasm": {
+"name": "Optic chiasm",
+"layer": "nerves"
+},
+"optic-nerve-ii": {
+"name": "Optic nerve (II)",
+"layer": "nerves"
+},
+"optic-tract": {
+"name": "Optic tract",
+"layer": "nerves"
+},
+"orbital-gyri": {
+"name": "Orbital gyri",
+"layer": "nerves"
+},
+"orbital-gyri-frontomarginal-gyrus-and-sulcus": {
+"name": "Orbital gyri (Frontomarginal gyrus and sulcus)",
+"layer": "nerves"
+},
+"orbital-part-of-inferior-frontal-gyrus": {
+"name": "Orbital part of inferior frontal gyrus",
+"layer": "nerves"
+},
+"orbital-sulci-h-shaped-orbital-sulci": {
+"name": "Orbital sulci (H-shaped orbital sulci)",
+"layer": "nerves"
+},
+"orbital-sulci-lateral-orbital-sulcus": {
+"name": "Orbital sulci (Lateral Orbital sulcus)",
+"layer": "nerves"
+},
+"orbitofrontal-branches-of-anterior-cerebral-artery": {
+"name": "Orbitofrontal branches of anterior cerebral artery",
+"layer": "vessels"
+},
+"oropharynx": {
+"name": "Oropharynx",
+"layer": "organs"
+},
+"ovary": {
+"name": "Ovary",
+"layer": "organs",
+"only": "female"
+},
+"palatine-bone": {
+"name": "Palatine bone",
+"layer": "bones"
+},
+"palatine-tonsil": {
+"name": "Palatine tonsil",
+"layer": "lymph"
+},
+"palmar-branch-of-median-nerve": {
+"name": "Palmar branch of median nerve",
+"layer": "nerves"
+},
+"palmar-branch-of-ulnar-nerve": {
+"name": "Palmar branch of ulnar nerve",
+"layer": "nerves"
+},
+"palmar-capitohamate-ligament": {
+"name": "Palmar capitohamate ligament",
+"layer": "joints"
+},
+"palmar-carpal-branch-of-radial-artery": {
+"name": "Palmar carpal branch of radial artery",
+"layer": "vessels"
+},
+"palmar-carpometacarpal-ligaments": {
+"name": "Palmar carpometacarpal ligaments",
+"layer": "joints"
+},
+"palmar-digital-veins": {
+"name": "Palmar digital veins",
+"layer": "vessels"
+},
+"palmar-interphalangeal-ligaments": {
+"name": "Palmar interphalangeal ligaments",
+"layer": "joints"
+},
+"palmar-lunotriquetral-ligament": {
+"name": "Palmar lunotriquetral ligament",
+"layer": "joints"
+},
+"palmar-metacarpal-arteries": {
+"name": "Palmar metacarpal arteries",
+"layer": "vessels"
+},
+"palmar-metacarpal-ligaments": {
+"name": "Palmar metacarpal ligaments",
+"layer": "joints"
+},
+"palmar-radio-ulnar-ligament": {
+"name": "Palmar radio-ulnar ligament",
+"layer": "joints"
+},
+"palmar-scaphotriquetral-ligament": {
+"name": "Palmar scaphotriquetral ligament",
+"layer": "joints"
+},
+"palmar-trapezoideocapitate-ligament": {
+"name": "Palmar trapezoideocapitate ligament",
+"layer": "joints"
+},
+"pancreas": {
+"name": "Pancreas",
+"layer": "organs"
+},
+"pancreatic-duct": {
+"name": "Pancreatic duct",
+"layer": "organs"
+},
+"paracentral-gyrus-and-sulcus": {
+"name": "Paracentral gyrus and sulcus",
+"layer": "nerves"
+},
+"paracentral-sulcus": {
+"name": "Paracentral sulcus",
+"layer": "nerves"
+},
+"paracolic-superior-mesenteric-nodes": {
+"name": "Paracolic superior mesenteric nodes",
+"layer": "lymph"
+},
+"pararectal-nodes": {
+"name": "Pararectal nodes",
+"layer": "lymph"
+},
+"parasternal-nodes": {
+"name": "Parasternal nodes",
+"layer": "lymph"
+},
+"paratracheal-cervical-nodes": {
+"name": "Paratracheal cervical nodes",
+"layer": "lymph"
+},
+"paratracheal-thoracic-nodes": {
+"name": "Paratracheal thoracic nodes",
+"layer": "lymph"
+},
+"parietal-bone": {
+"name": "Parietal bone",
+"layer": "bones"
+},
+"parietal-branches-of-middle-cerebral-artery": {
+"name": "Parietal branches of middle cerebral artery",
+"layer": "vessels"
+},
+"parieto-occipital-artery": {
+"name": "Parieto-occipital artery",
+"layer": "vessels"
+},
+"parieto-occipital-sulcus": {
+"name": "Parieto-occipital sulcus",
+"layer": "nerves"
+},
+"parotid-duct": {
+"name": "Parotid duct",
+"layer": "organs"
+},
+"parotid-gland": {
+"name": "Parotid gland",
+"layer": "organs"
+},
+"patella": {
+"name": "Patella",
+"layer": "bones"
+},
+"patellar-anastomosis": {
+"name": "Patellar anastomosis",
+"layer": "vessels"
+},
+"pectoral-branches-of-thoraco-acromial-artery": {
+"name": "Pectoral branches of thoraco-acromial artery",
+"layer": "vessels"
+},
+"peduncle-of-flocculus": {
+"name": "Peduncle of flocculus",
+"layer": "nerves"
+},
+"perforating-branches-of-plantar-metatarsal-arteries": {
+"name": "Perforating branches of plantar metatarsal arteries",
+"layer": "vessels"
+},
+"perforating-femoral-arteries": {
+"name": "Perforating femoral arteries",
+"layer": "vessels"
+},
+"perforating-veins": {
+"name": "Perforating veins",
+"layer": "vessels"
+},
+"pericallosal-artery": {
+"name": "Pericallosal artery",
+"layer": "vessels"
+},
+"pineal-gland": {
+"name": "Pineal gland",
+"layer": "organs"
+},
+"pisiform-bone": {
+"name": "Pisiform bone",
+"layer": "bones"
+},
+"pisohamate-ligament": {
+"name": "Pisohamate ligament",
+"layer": "joints"
+},
+"pisometacarpal-ligament": {
+"name": "Pisometacarpal ligament",
+"layer": "joints"
+},
+"pisotriquetral-ligament": {
+"name": "Pisotriquetral ligament",
+"layer": "joints"
+},
+"plantar-arch": {
+"name": "Plantar arch",
+"layer": "vessels"
+},
+"plantar-calcaneocuboid-ligament": {
+"name": "Plantar calcaneocuboid ligament",
+"layer": "joints"
+},
+"plantar-calcaneonavicular-ligament": {
+"name": "Plantar calcaneonavicular ligament",
+"layer": "joints"
+},
+"plantar-cuboideonavicular-ligament": {
+"name": "Plantar cuboideonavicular ligament",
+"layer": "joints"
+},
+"plantar-cuneocuboid-ligament": {
+"name": "Plantar cuneocuboid ligament",
+"layer": "joints"
+},
+"plantar-cuneonavicular-ligaments": {
+"name": "Plantar cuneonavicular ligaments",
+"layer": "joints"
+},
+"plantar-digital-veins": {
+"name": "Plantar digital veins",
+"layer": "vessels"
+},
+"plantar-intercuneiform-ligaments": {
+"name": "Plantar intercuneiform ligaments",
+"layer": "joints"
+},
+"plantar-interphalangeal-ligaments": {
+"name": "Plantar interphalangeal ligaments",
+"layer": "joints"
+},
+"plantar-metatarsal-arteries": {
+"name": "Plantar metatarsal arteries",
+"layer": "vessels"
+},
+"plantar-metatarsal-ligaments": {
+"name": "Plantar metatarsal ligaments",
+"layer": "joints"
+},
+"plantar-metatarsal-veins": {
+"name": "Plantar metatarsal veins",
+"layer": "vessels"
+},
+"plantar-metatarsophalangeal-ligaments": {
+"name": "Plantar metatarsophalangeal ligaments",
+"layer": "joints"
+},
+"plantar-tarsometatarsal-ligaments": {
+"name": "Plantar tarsometatarsal ligaments",
+"layer": "joints"
+},
+"plantar-venous-arch": {
+"name": "Plantar venous arch",
+"layer": "vessels"
+},
+"pleura": {
+"name": "Pleura",
+"layer": "organs"
+},
+"pons": {
+"name": "Pons",
+"layer": "nerves"
+},
+"popliteal-artery": {
+"name": "Popliteal artery",
+"layer": "vessels"
+},
+"popliteal-vein": {
+"name": "Popliteal vein",
+"layer": "vessels"
+},
+"popliteofibular-ligament": {
+"name": "Popliteofibular ligament",
+"layer": "joints"
+},
+"postcentral-arterial-branch": {
+"name": "Postcentral arterial branch",
+"layer": "vessels"
+},
+"postcentral-gyrus": {
+"name": "Postcentral gyrus",
+"layer": "nerves"
+},
+"postcentral-sulcus": {
+"name": "Postcentral sulcus",
+"layer": "nerves"
+},
+"posterior-antebrachial-cutaneous-nerve": {
+"name": "Posterior antebrachial cutaneous nerve",
+"layer": "nerves"
+},
+"posterior-auricular-vein": {
+"name": "Posterior auricular vein",
+"layer": "vessels"
+},
+"posterior-axillary-nodes": {
+"name": "Posterior axillary nodes",
+"layer": "lymph"
+},
+"posterior-basal-segmental-artery-of-left-lung": {
+"name": "Posterior basal segmental artery of left lung",
+"layer": "vessels"
+},
+"posterior-basal-segmental-artery-of-right-lung": {
+"name": "Posterior basal segmental artery of right lung",
+"layer": "vessels"
+},
+"posterior-basal-segmental-bronchus-of-left-lung-bx": {
+"name": "Posterior basal segmental bronchus of left lung (BX)",
+"layer": "organs"
+},
+"posterior-basal-segmental-bronchus-of-right-lung-bx": {
+"name": "Posterior basal segmental bronchus of right lung (BX)",
+"layer": "organs"
+},
+"posterior-branch-of-medial-antebrachial-cutaneous-nerve": {
+"name": "Posterior branch of medial antebrachial cutaneous nerve",
+"layer": "nerves"
+},
+"posterior-branch-of-obturator-nerve": {
+"name": "Posterior branch of obturator nerve",
+"layer": "nerves"
+},
+"posterior-branch-of-renal-artery": {
+"name": "Posterior branch of renal artery",
+"layer": "vessels"
+},
+"posterior-cells-of-ethmoid-bone": {
+"name": "Posterior cells of ethmoid bone",
+"layer": "bones"
+},
+"posterior-cerebral-artery": {
+"name": "Posterior cerebral artery",
+"layer": "vessels"
+},
+"posterior-circumflex-humeral-artery": {
+"name": "Posterior circumflex humeral artery",
+"layer": "vessels"
+},
+"posterior-circumflex-humeral-vein": {
+"name": "Posterior circumflex humeral vein",
+"layer": "vessels"
+},
+"posterior-cochlear-nucleus": {
+"name": "Posterior cochlear nucleus",
+"layer": "nerves"
+},
+"posterior-commissure": {
+"name": "Posterior commissure",
+"layer": "nerves"
+},
+"posterior-communicating-artery": {
+"name": "Posterior communicating artery",
+"layer": "vessels"
+},
+"posterior-cord-of-brachial-plexus": {
+"name": "Posterior cord of brachial plexus",
+"layer": "nerves"
+},
+"posterior-cruciate-ligament": {
+"name": "Posterior cruciate ligament",
+"layer": "joints"
+},
+"posterior-deep-temporal-artery": {
+"name": "Posterior deep temporal artery",
+"layer": "vessels"
+},
+"posterior-division-of-inferior-trunk-of-brachial-plexus": {
+"name": "Posterior division of inferior trunk of brachial plexus",
+"layer": "nerves"
+},
+"posterior-division-of-internal-iliac-artery": {
+"name": "Posterior division of internal iliac artery",
+"layer": "vessels"
+},
+"posterior-division-of-mandibular-nerve": {
+"name": "Posterior division of mandibular nerve",
+"layer": "nerves"
+},
+"posterior-division-of-middle-trunk-of-brachial-plexus": {
+"name": "Posterior division of middle trunk of brachial plexus",
+"layer": "nerves"
+},
+"posterior-division-of-retromandibular-vein": {
+"name": "Posterior division of retromandibular vein",
+"layer": "vessels"
+},
+"posterior-division-of-superior-trunk-of-brachial-plexus": {
+"name": "Posterior division of superior trunk of brachial plexus",
+"layer": "nerves"
+},
+"posterior-ethmoidal-artery": {
+"name": "Posterior ethmoidal artery",
+"layer": "vessels"
+},
+"posterior-fasciculus-proprius": {
+"name": "Posterior fasciculus proprius",
+"layer": "nerves"
+},
+"posterior-femoral-cutaneous-nerve": {
+"name": "Posterior femoral cutaneous nerve",
+"layer": "nerves"
+},
+"posterior-horn-of-spinal-cord": {
+"name": "Posterior horn of spinal cord",
+"layer": "nerves"
+},
+"posterior-inferior-cerebellar-artery": {
+"name": "Posterior inferior cerebellar artery",
+"layer": "vessels"
+},
+"posterior-intercavernous-sinus": {
+"name": "Posterior intercavernous sinus",
+"layer": "vessels"
+},
+"posterior-intercostal-arteries": {
+"name": "Posterior intercostal arteries",
+"layer": "vessels"
+},
+"posterior-interosseous-artery": {
+"name": "Posterior interosseous artery",
+"layer": "vessels"
+},
+"posterior-interosseous-nerve-of-forearm": {
+"name": "Posterior interosseous nerve of forearm",
+"layer": "nerves"
+},
+"posterior-lateral-nasal-branches-of-sphenopalatine-artery": {
+"name": "Posterior lateral nasal branches of sphenopalatine artery",
+"layer": "vessels"
+},
+"posterior-lateral-segment-of-liver-vii": {
+"name": "Posterior lateral segment of liver (VII)",
+"layer": "organs"
+},
+"posterior-leaflet-of-left-atrioventricular-valve": {
+"name": "Posterior leaflet of left atrioventricular valve",
+"layer": "vessels"
+},
+"posterior-ligament-of-fibular-head": {
+"name": "Posterior ligament of fibular head",
+"layer": "joints"
+},
+"posterior-longitudinal-ligament": {
+"name": "Posterior longitudinal ligament",
+"layer": "joints"
+},
+"posterior-medial-segment-of-liver-viii": {
+"name": "Posterior medial segment of liver (VIII)",
+"layer": "organs"
+},
+"posterior-meniscotibial-ligament-lateral-meniscus": {
+"name": "Posterior meniscotibial ligament (Lateral meniscus)",
+"layer": "joints"
+},
+"posterior-meniscotibial-ligament-medial-meniscus": {
+"name": "Posterior meniscotibial ligament (Medial meniscus)",
+"layer": "joints"
+},
+"posterior-nucleus-of-vagus-nerve": {
+"name": "Posterior nucleus of vagus nerve",
+"layer": "nerves"
+},
+"posterior-parietal-artery": {
+"name": "Posterior parietal artery",
+"layer": "vessels"
+},
+"posterior-quadrangular-lobule": {
+"name": "Posterior quadrangular lobule",
+"layer": "nerves"
+},
+"posterior-ramus-of-lateral-sulcus": {
+"name": "Posterior ramus of lateral sulcus",
+"layer": "nerves"
+},
+"posterior-root-of-posterior-femoral-cutaneous-nerve": {
+"name": "Posterior root of posterior femoral cutaneous nerve",
+"layer": "nerves"
+},
+"posterior-root-of-spinal-nerve": {
+"name": "Posterior root of spinal nerve",
+"layer": "nerves"
+},
+"posterior-sacro-iliac-ligament": {
+"name": "Posterior sacro-iliac ligament",
+"layer": "joints"
+},
+"posterior-segment-of-eyeball": {
+"name": "Posterior segment of eyeball",
+"layer": "nerves"
+},
+"posterior-segment-of-liver-i": {
+"name": "Posterior segment of liver (I)",
+"layer": "organs"
+},
+"posterior-segmental-artery-of-left-lung": {
+"name": "Posterior segmental artery of left lung",
+"layer": "vessels"
+},
+"posterior-segmental-artery-of-right-lung": {
+"name": "Posterior segmental artery of right lung",
+"layer": "vessels"
+},
+"posterior-segmental-bronchus-of-right-lung-bii": {
+"name": "Posterior segmental bronchus of right lung (BII)",
+"layer": "organs"
+},
+"posterior-semicircular-canal": {
+"name": "Posterior semicircular canal",
+"layer": "nerves"
+},
+"posterior-septal-branches-of-sphenopalatine-artery": {
+"name": "Posterior septal branches of sphenopalatine artery",
+"layer": "vessels"
+},
+"posterior-spinocerebellar-tract": {
+"name": "Posterior spinocerebellar tract",
+"layer": "nerves"
+},
+"posterior-sternoclavicular-ligament": {
+"name": "Posterior sternoclavicular ligament",
+"layer": "joints"
+},
+"posterior-superior-alveolar-artery": {
+"name": "Posterior superior alveolar artery",
+"layer": "vessels"
+},
+"posterior-talocalcaneal-ligament": {
+"name": "Posterior talocalcaneal ligament",
+"layer": "joints"
+},
+"posterior-talofibular-ligament": {
+"name": "Posterior talofibular ligament",
+"layer": "joints"
+},
+"posterior-temporal-branch": {
+"name": "Posterior temporal branch",
+"layer": "vessels"
+},
+"posterior-tibial-artery": {
+"name": "Posterior tibial artery",
+"layer": "vessels"
+},
+"posterior-tibial-node": {
+"name": "Posterior tibial node",
+"layer": "lymph"
+},
+"posterior-tibial-veins": {
+"name": "Posterior tibial veins",
+"layer": "vessels"
+},
+"posterior-tibiofibular-ligament": {
+"name": "Posterior tibiofibular ligament",
+"layer": "joints"
+},
+"posterior-tibiotalar-ligament": {
+"name": "Posterior tibiotalar ligament",
+"layer": "joints"
+},
+"posterior-transverse-collateral-sulcus": {
+"name": "Posterior transverse collateral sulcus",
+"layer": "nerves"
+},
+"posterior-vein-of-left-ventricle": {
+"name": "Posterior vein of left ventricle",
+"layer": "vessels"
+},
+"posterior-vein-of-right-lung": {
+"name": "Posterior vein of right lung",
+"layer": "vessels"
+},
+"posterolateral-tract": {
+"name": "Posterolateral tract",
+"layer": "nerves"
+},
+"postvesical-nodes": {
+"name": "Postvesical nodes",
+"layer": "lymph"
+},
+"pre-aortic-nodes": {
+"name": "Pre-aortic nodes",
+"layer": "lymph"
+},
+"pre-auricular-nodes": {
+"name": "Pre-auricular nodes",
+"layer": "lymph"
+},
+"precaecal-nodes": {
+"name": "Precaecal nodes",
+"layer": "lymph"
+},
+"precaval-nodes": {
+"name": "Precaval nodes",
+"layer": "lymph"
+},
+"precentral-gyrus": {
+"name": "Precentral gyrus",
+"layer": "nerves"
+},
+"precentral-sulcus-inferior-part": {
+"name": "Precentral sulcus (inferior part)",
+"layer": "nerves"
+},
+"precentral-sulcus-superior-part": {
+"name": "Precentral sulcus (Superior part)",
+"layer": "nerves"
+},
+"precuneus": {
+"name": "Precuneus",
+"layer": "nerves"
+},
+"prefrontal-artery": {
+"name": "Prefrontal artery",
+"layer": "vessels"
+},
+"prepericardial-nodes": {
+"name": "Prepericardial nodes",
+"layer": "lymph"
+},
+"pretracheal-nodes": {
+"name": "Pretracheal nodes",
+"layer": "lymph"
+},
+"prevertebral-nodes": {
+"name": "Prevertebral nodes",
+"layer": "lymph"
+},
+"prevesical-nodes": {
+"name": "Prevesical nodes",
+"layer": "lymph"
+},
+"proper-hepatic-artery": {
+"name": "Proper hepatic artery",
+"layer": "vessels"
+},
+"proper-palmar-digital-arteries": {
+"name": "Proper palmar digital arteries",
+"layer": "vessels"
+},
+"proper-palmar-digital-branches-of-median-nerve": {
+"name": "Proper palmar digital branches of median nerve",
+"layer": "nerves"
+},
+"proper-palmar-digital-branches-of-ulnar-nerve": {
+"name": "Proper palmar digital branches of ulnar nerve",
+"layer": "nerves"
+},
+"proper-plantar-digital-arteries": {
+"name": "Proper plantar digital arteries",
+"layer": "vessels"
+},
+"proper-plantar-digital-branches-of-lateral-plantar-nerve": {
+"name": "Proper plantar digital branches of lateral plantar nerve",
+"layer": "nerves"
+},
+"proper-plantar-digital-branches-of-medial-plantar-nerve": {
+"name": "Proper plantar digital branches of medial plantar nerve",
+"layer": "nerves"
+},
+"prostate": {
+"name": "Prostate",
+"layer": "organs",
+"only": "male"
+},
+"proximal-deep-inguinal-node": {
+"name": "Proximal deep inguinal node",
+"layer": "lymph"
+},
+"proximal-lateral-striate-branches": {
+"name": "Proximal lateral striate branches",
+"layer": "vessels"
+},
+"proximal-phalanx-of-fifth-finger-of-foot": {
+"name": "Proximal phalanx of fifth finger of foot",
+"layer": "bones"
+},
+"proximal-phalanx-of-fifth-finger-of-hand": {
+"name": "Proximal phalanx of fifth finger of hand",
+"layer": "bones"
+},
+"proximal-phalanx-of-first-finger-of-foot": {
+"name": "Proximal phalanx of first finger of foot",
+"layer": "bones"
+},
+"proximal-phalanx-of-first-finger-of-hand": {
+"name": "Proximal phalanx of first finger of hand",
+"layer": "bones"
+},
+"proximal-phalanx-of-fourth-finger-of-foot": {
+"name": "Proximal phalanx of fourth finger of foot",
+"layer": "bones"
+},
+"proximal-phalanx-of-fourth-finger-of-hand": {
+"name": "Proximal phalanx of fourth finger of hand",
+"layer": "bones"
+},
+"proximal-phalanx-of-second-finger-of-foot": {
+"name": "Proximal phalanx of second finger of foot",
+"layer": "bones"
+},
+"proximal-phalanx-of-second-finger-of-hand": {
+"name": "Proximal phalanx of second finger of hand",
+"layer": "bones"
+},
+"proximal-phalanx-of-third-finger-of-foot": {
+"name": "Proximal phalanx of third finger of foot",
+"layer": "bones"
+},
+"proximal-phalanx-of-third-finger-of-hand": {
+"name": "Proximal phalanx of third finger of hand",
+"layer": "bones"
+},
+"pterygospinous-ligament": {
+"name": "Pterygospinous ligament",
+"layer": "joints"
+},
+"pubic-symphysis": {
+"name": "Pubic symphysis",
+"layer": "joints"
+},
+"pubofemoral-ligament": {
+"name": "Pubofemoral ligament",
+"layer": "joints"
+},
+"pudendal-nerve": {
+"name": "Pudendal nerve",
+"layer": "nerves"
+},
+"pulmonary-trunk": {
+"name": "Pulmonary trunk",
+"layer": "vessels"
+},
+"putamen": {
+"name": "Putamen",
+"layer": "nerves"
+},
+"pyramid-of-medulla-oblongata": {
+"name": "Pyramid of medulla oblongata",
+"layer": "nerves"
+},
+"pyramis-of-vermis": {
+"name": "Pyramis of vermis",
+"layer": "nerves"
+},
+"quadrangular-membrane": {
+"name": "Quadrangular membrane",
+"layer": "joints"
+},
+"quadrate-ligament": {
+"name": "Quadrate ligament",
+"layer": "joints"
+},
+"radial-artery": {
+"name": "Radial artery",
+"layer": "vessels"
+},
+"radial-collateral-artery": {
+"name": "Radial collateral artery",
+"layer": "vessels"
+},
+"radial-collateral-ligament": {
+"name": "Radial collateral ligament",
+"layer": "joints"
+},
+"radial-collateral-ligament-of-wrist-joint": {
+"name": "Radial collateral ligament of wrist joint",
+"layer": "joints"
+},
+"radial-nerve": {
+"name": "Radial nerve",
+"layer": "nerves"
+},
+"radial-veins": {
+"name": "Radial veins",
+"layer": "vessels"
+},
+"radiate-carpal-ligament": {
+"name": "Radiate carpal ligament",
+"layer": "joints"
+},
+"radiate-ligament-of-head-of-rib": {
+"name": "Radiate ligament of head of rib",
+"layer": "joints"
+},
+"radiocapitate-ligament": {
+"name": "Radiocapitate ligament",
+"layer": "joints"
+},
+"radioscaphocapitate-ligament": {
+"name": "Radioscaphocapitate ligament",
+"layer": "joints"
+},
+"radius": {
+"name": "Radius",
+"layer": "bones"
+},
+"rectum": {
+"name": "Rectum",
+"layer": "organs"
+},
+"recurrent-interosseous-artery": {
+"name": "Recurrent interosseous artery",
+"layer": "vessels"
+},
+"red-nucleus": {
+"name": "Red nucleus",
+"layer": "nerves"
+},
+"renal-columns": {
+"name": "Renal columns",
+"layer": "organs"
+},
+"renal-cortex": {
+"name": "Renal cortex",
+"layer": "organs"
+},
+"renal-papillae": {
+"name": "Renal papillae",
+"layer": "organs"
+},
+"renal-pelvis": {
+"name": "Renal pelvis",
+"layer": "organs"
+},
+"renal-pyramids": {
+"name": "Renal pyramids",
+"layer": "organs"
+},
+"retina": {
+"name": "Retina",
+"layer": "nerves"
+},
+"retro-aortic-nodes": {
+"name": "Retro-aortic nodes",
+"layer": "lymph"
+},
+"retrocaecal-nodes": {
+"name": "Retrocaecal nodes",
+"layer": "lymph"
+},
+"retrocaval-nodes": {
+"name": "Retrocaval nodes",
+"layer": "lymph"
+},
+"retromandibular-vein": {
+"name": "Retromandibular vein",
+"layer": "vessels"
+},
+"retropharyngeal-nodes": {
+"name": "Retropharyngeal nodes",
+"layer": "lymph"
+},
+"retropyloric-nodes": {
+"name": "Retropyloric nodes",
+"layer": "lymph"
+},
+"right-ascending-lumbar-vein": {
+"name": "Right ascending lumbar vein",
+"layer": "vessels"
+},
+"right-atrium": {
+"name": "Right atrium",
+"layer": "vessels"
+},
+"right-brachiocephalic-vein": {
+"name": "Right brachiocephalic vein",
+"layer": "vessels"
+},
+"right-colic-artery": {
+"name": "Right colic artery",
+"layer": "vessels"
+},
+"right-colic-nodes": {
+"name": "Right colic nodes",
+"layer": "lymph"
+},
+"right-colic-vein": {
+"name": "Right colic vein",
+"layer": "vessels"
+},
+"right-common-carotid-artery": {
+"name": "Right common carotid artery",
+"layer": "vessels"
+},
+"right-coronary-artery": {
+"name": "Right coronary artery",
+"layer": "vessels"
+},
+"right-coronary-leaflet": {
+"name": "Right coronary leaflet",
+"layer": "vessels"
+},
+"right-gastric-nodes": {
+"name": "Right gastric nodes",
+"layer": "lymph"
+},
+"right-gastro-omental-nodes": {
+"name": "Right gastro-omental nodes",
+"layer": "lymph"
+},
+"right-gastro-omental-vein": {
+"name": "Right gastro-omental vein",
+"layer": "vessels"
+},
+"right-inferior-lobar-bronchus": {
+"name": "Right inferior lobar bronchus",
+"layer": "organs"
+},
+"right-inferior-pulmonary-vein": {
+"name": "Right inferior pulmonary vein",
+"layer": "vessels"
+},
+"right-inferolateral-branch-of-right-coronary-artery": {
+"name": "Right inferolateral branch of right coronary artery",
+"layer": "vessels"
+},
+"right-lobe-of-thymus": {
+"name": "Right lobe of thymus",
+"layer": "lymph"
+},
+"right-main-bronchus": {
+"name": "Right main bronchus",
+"layer": "organs"
+},
+"right-ovarian-artery": {
+"name": "Right ovarian artery",
+"layer": "vessels",
+"only": "female"
+},
+"right-ovarian-vein": {
+"name": "Right ovarian vein",
+"layer": "vessels",
+"only": "female"
+},
+"right-pulmonary-artery": {
+"name": "Right pulmonary artery",
+"layer": "vessels"
+},
+"right-renal-artery": {
+"name": "Right renal artery",
+"layer": "vessels"
+},
+"right-renal-vein": {
+"name": "Right renal vein",
+"layer": "vessels"
+},
+"right-semilunar-leaflet-of-pulmonary-valve": {
+"name": "Right semilunar leaflet of pulmonary valve",
+"layer": "vessels"
+},
+"right-subclavian-artery": {
+"name": "Right subclavian artery",
+"layer": "vessels"
+},
+"right-subclavian-vein": {
+"name": "Right subclavian vein",
+"layer": "vessels"
+},
+"right-subcostal-vein": {
+"name": "Right subcostal vein",
+"layer": "vessels"
+},
+"right-superior-intercostal-vein": {
+"name": "Right superior intercostal vein",
+"layer": "vessels"
+},
+"right-superior-lobar-bronchus": {
+"name": "Right superior lobar bronchus",
+"layer": "organs"
+},
+"right-superior-phrenic-vein": {
+"name": "Right superior phrenic vein",
+"layer": "vessels"
+},
+"right-superior-pulmonary-vein": {
+"name": "Right superior pulmonary vein",
+"layer": "vessels"
+},
+"right-testicular-artery": {
+"name": "Right testicular artery",
+"layer": "vessels",
+"only": "male"
+},
+"right-testicular-vein": {
+"name": "Right testicular vein",
+"layer": "vessels",
+"only": "male"
+},
+"right-ventricle": {
+"name": "Right ventricle",
+"layer": "vessels"
+},
+"roots-of-brachial-plexus": {
+"name": "Roots of brachial plexus",
+"layer": "nerves"
+},
+"round-ligament-of-uterus": {
+"name": "Round ligament of uterus",
+"layer": "organs",
+"only": "female"
+},
+"rubrospinal-tract": {
+"name": "Rubrospinal tract",
+"layer": "nerves"
+},
+"sacrococcygeal-symphysis": {
+"name": "Sacrococcygeal symphysis",
+"layer": "joints"
+},
+"sacrospinous-ligament": {
+"name": "Sacrospinous ligament",
+"layer": "joints"
+},
+"sacrotuberous-ligament": {
+"name": "Sacrotuberous ligament",
+"layer": "joints"
+},
+"sacrum": {
+"name": "Sacrum",
+"layer": "bones"
+},
+"saphenous-nerve": {
+"name": "Saphenous nerve",
+"layer": "nerves"
+},
+"scaphocapitate-ligament": {
+"name": "Scaphocapitate ligament",
+"layer": "joints"
+},
+"scaphoid-bone": {
+"name": "Scaphoid bone",
+"layer": "bones"
+},
+"scapholunate-interosseous-ligament": {
+"name": "Scapholunate interosseous ligament",
+"layer": "joints"
+},
+"scaphotrapeziotrapezoidal-ligament": {
+"name": "Scaphotrapeziotrapezoidal ligament",
+"layer": "joints"
+},
+"scapula": {
+"name": "Scapula",
+"layer": "bones"
+},
+"sciatic-nerve": {
+"name": "Sciatic nerve",
+"layer": "nerves"
+},
+"sclera": {
+"name": "Sclera",
+"layer": "nerves"
+},
+"second-metacarpal-bone": {
+"name": "Second metacarpal bone",
+"layer": "bones"
+},
+"second-metatarsal-bone": {
+"name": "Second metatarsal bone",
+"layer": "bones"
+},
+"second-posterior-intercostal-artery": {
+"name": "Second posterior intercostal artery",
+"layer": "vessels"
+},
+"second-rib": {
+"name": "Second rib",
+"layer": "bones"
+},
+"seminal-gland": {
+"name": "Seminal gland",
+"layer": "organs",
+"only": "male"
+},
+"sensory-root-of-trigeminal-nerve": {
+"name": "Sensory root of trigeminal nerve",
+"layer": "nerves"
+},
+"septal-branches-of-anterior-interventricular-artery": {
+"name": "Septal branches of anterior interventricular artery",
+"layer": "vessels"
+},
+"septal-branches-of-posterior-ethmoidal-artery": {
+"name": "Septal branches of posterior ethmoidal artery",
+"layer": "vessels"
+},
+"septal-leaflet-of-right-atrioventricular-valve": {
+"name": "Septal leaflet of right atrioventricular valve",
+"layer": "vessels"
+},
+"septal-nuclei": {
+"name": "Septal nuclei",
+"layer": "nerves"
+},
+"septal-papillary-muscle-of-right-ventricle": {
+"name": "Septal papillary muscle of right ventricle",
+"layer": "vessels"
+},
+"septum-pellucidum": {
+"name": "Septum pellucidum",
+"layer": "nerves"
+},
+"sesamoid-bones-of-foot": {
+"name": "Sesamoid bones of foot",
+"layer": "bones"
+},
+"seventh-rib": {
+"name": "Seventh rib",
+"layer": "bones"
+},
+"short-posterior-ciliary-arteries": {
+"name": "Short posterior ciliary arteries",
+"layer": "vessels"
+},
+"sigmoid-arteries": {
+"name": "Sigmoid arteries",
+"layer": "vessels"
+},
+"sigmoid-colon": {
+"name": "Sigmoid colon",
+"layer": "organs"
+},
+"sigmoid-nodes": {
+"name": "Sigmoid nodes",
+"layer": "lymph"
+},
+"sigmoid-sinus": {
+"name": "Sigmoid sinus",
+"layer": "vessels"
+},
+"sigmoid-veins": {
+"name": "Sigmoid veins",
+"layer": "vessels"
+},
+"sinus-of-frontal-bone": {
+"name": "Sinus of frontal bone",
+"layer": "bones"
+},
+"sinus-of-sphenoid-bone": {
+"name": "Sinus of sphenoid bone",
+"layer": "bones"
+},
+"sixth-rib": {
+"name": "Sixth rib",
+"layer": "bones"
+},
+"small-saphenous-vein": {
+"name": "Small saphenous vein",
+"layer": "vessels"
+},
+"soft-palate": {
+"name": "Soft palate",
+"layer": "organs"
+},
+"sphenoid-bone": {
+"name": "Sphenoid bone",
+"layer": "bones"
+},
+"sphenomandibular-ligament": {
+"name": "Sphenomandibular ligament",
+"layer": "joints"
+},
+"spinal-branch-of-iliolumbar-artery": {
+"name": "Spinal branch of iliolumbar artery",
+"layer": "vessels"
+},
+"spinal-dura": {
+"name": "Spinal dura",
+"layer": "nerves"
+},
+"spinal-ganglion": {
+"name": "Spinal ganglion",
+"layer": "nerves"
+},
+"spinotectal-tract": {
+"name": "Spinotectal tract",
+"layer": "nerves"
+},
+"spleen": {
+"name": "Spleen",
+"layer": "lymph"
+},
+"splenic-artery": {
+"name": "Splenic artery",
+"layer": "vessels"
+},
+"splenic-nodes": {
+"name": "Splenic nodes",
+"layer": "lymph"
+},
+"splenic-vein": {
+"name": "Splenic vein",
+"layer": "vessels"
+},
+"stapes": {
+"name": "Stapes",
+"layer": "bones"
+},
+"stomach": {
+"name": "Stomach",
+"layer": "organs"
+},
+"straight-gyrus-gyrus-rectus": {
+"name": "Straight gyrus (Gyrus rectus)",
+"layer": "nerves"
+},
+"straight-sinus": {
+"name": "Straight sinus",
+"layer": "vessels"
+},
+"stria-medullaris-thalami": {
+"name": "Stria medullaris thalami",
+"layer": "nerves"
+},
+"stria-terminalis": {
+"name": "Stria terminalis",
+"layer": "nerves"
+},
+"stylohyoid-ligament": {
+"name": "Stylohyoid ligament",
+"layer": "joints"
+},
+"stylomandibular-ligament": {
+"name": "Stylomandibular ligament",
+"layer": "joints"
+},
+"subaortic-nodes": {
+"name": "Subaortic nodes",
+"layer": "lymph"
+},
+"subclavian-nerve": {
+"name": "Subclavian nerve",
+"layer": "nerves"
+},
+"subcostal-artery": {
+"name": "Subcostal artery",
+"layer": "vessels"
+},
+"sublingual-gland": {
+"name": "Sublingual gland",
+"layer": "organs"
+},
+"submandibular-duct": {
+"name": "Submandibular duct",
+"layer": "organs"
+},
+"submandibular-gland": {
+"name": "Submandibular gland",
+"layer": "organs"
+},
+"submandibular-nodes": {
+"name": "Submandibular nodes",
+"layer": "lymph"
+},
+"submental-artery": {
+"name": "Submental artery",
+"layer": "vessels"
+},
+"submental-nodes": {
+"name": "Submental nodes",
+"layer": "lymph"
+},
+"submental-vein": {
+"name": "Submental vein",
+"layer": "vessels"
+},
+"subparietal-sulcus": {
+"name": "Subparietal sulcus",
+"layer": "nerves"
+},
+"subpyloric-nodes": {
+"name": "Subpyloric nodes",
+"layer": "lymph"
+},
+"subscapular-artery": {
+"name": "Subscapular artery",
+"layer": "vessels"
+},
+"subscapular-vein": {
+"name": "Subscapular vein",
+"layer": "vessels"
+},
+"superficial-anterior-cervical-nodes": {
+"name": "Superficial anterior cervical nodes",
+"layer": "lymph"
+},
+"superficial-branch-of-medial-plantar-artery": {
+"name": "Superficial branch of medial plantar artery",
+"layer": "vessels"
+},
+"superficial-branch-of-radial-nerve": {
+"name": "Superficial branch of radial nerve",
+"layer": "nerves"
+},
+"superficial-branch-of-transverse-cervical-artery": {
+"name": "Superficial branch of transverse cervical artery",
+"layer": "vessels"
+},
+"superficial-branch-of-ulnar-nerve": {
+"name": "Superficial branch of ulnar nerve",
+"layer": "nerves"
+},
+"superficial-dorsal-veins-of-penis": {
+"name": "Superficial dorsal veins of penis",
+"layer": "vessels",
+"only": "male"
+},
+"superficial-epigastric-artery": {
+"name": "Superficial epigastric artery",
+"layer": "vessels"
+},
+"superficial-epigastric-vein": {
+"name": "Superficial epigastric vein",
+"layer": "vessels"
+},
+"superficial-external-pudendal-artery": {
+"name": "Superficial external pudendal artery",
+"layer": "vessels"
+},
+"superficial-fibular-nerve": {
+"name": "Superficial fibular nerve",
+"layer": "nerves"
+},
+"superficial-lateral-cervical-nodes": {
+"name": "Superficial lateral cervical nodes",
+"layer": "lymph"
+},
+"superficial-palmar-arch": {
+"name": "Superficial palmar arch",
+"layer": "vessels"
+},
+"superficial-parotid-nodes": {
+"name": "Superficial parotid nodes",
+"layer": "lymph"
+},
+"superficial-part-of-tibial-collateral-ligament": {
+"name": "Superficial part of tibial collateral ligament",
+"layer": "joints"
+},
+"superficial-popliteal-nodes": {
+"name": "Superficial popliteal nodes",
+"layer": "lymph"
+},
+"superficial-temporal-artery": {
+"name": "Superficial temporal artery",
+"layer": "vessels"
+},
+"superficial-temporal-veins": {
+"name": "Superficial temporal veins",
+"layer": "vessels"
+},
+"superficial-venous-palmar-arch": {
+"name": "Superficial venous palmar arch",
+"layer": "vessels"
+},
+"superior-anorectal-artery": {
+"name": "Superior anorectal artery",
+"layer": "vessels"
+},
+"superior-basal-vein-of-left-lung": {
+"name": "Superior basal vein of left lung",
+"layer": "vessels"
+},
+"superior-basal-vein-of-right-lung": {
+"name": "Superior basal vein of right lung",
+"layer": "vessels"
+},
+"superior-cerebellar-artery": {
+"name": "Superior cerebellar artery",
+"layer": "vessels"
+},
+"superior-cerebellar-peduncle": {
+"name": "Superior cerebellar peduncle",
+"layer": "nerves"
+},
+"superior-colliculus": {
+"name": "Superior colliculus",
+"layer": "nerves"
+},
+"superior-diaphragmatic-nodes": {
+"name": "Superior diaphragmatic nodes",
+"layer": "lymph"
+},
+"superior-epigastric-artery": {
+"name": "Superior epigastric artery",
+"layer": "vessels"
+},
+"superior-epigastric-veins": {
+"name": "Superior epigastric veins",
+"layer": "vessels"
+},
+"superior-frontal-gyrus": {
+"name": "Superior frontal gyrus",
+"layer": "nerves"
+},
+"superior-frontal-sulcus": {
+"name": "Superior frontal sulcus",
+"layer": "nerves"
+},
+"superior-glenohumeral-ligament": {
+"name": "Superior glenohumeral ligament",
+"layer": "joints"
+},
+"superior-gluteal-artery": {
+"name": "Superior gluteal artery",
+"layer": "vessels"
+},
+"superior-gluteal-nerve": {
+"name": "Superior gluteal nerve",
+"layer": "nerves"
+},
+"superior-gluteal-nodes": {
+"name": "Superior gluteal nodes",
+"layer": "lymph"
+},
+"superior-gluteal-veins": {
+"name": "Superior gluteal veins",
+"layer": "vessels"
+},
+"superior-labial-artery": {
+"name": "Superior labial artery",
+"layer": "vessels"
+},
+"superior-labial-vein": {
+"name": "Superior labial vein",
+"layer": "vessels"
+},
+"superior-lateral-brachial-cutaneous-nerve": {
+"name": "Superior lateral brachial cutaneous nerve",
+"layer": "nerves"
+},
+"superior-lateral-genicular-artery": {
+"name": "Superior lateral genicular artery",
+"layer": "vessels"
+},
+"superior-lingular-artery-of-left-lung": {
+"name": "Superior lingular artery of left lung",
+"layer": "vessels"
+},
+"superior-lingular-segmental-bronchus-of-left-lung-biv": {
+"name": "Superior lingular segmental bronchus of left lung (BIV)",
+"layer": "organs"
+},
+"superior-lingular-vein-of-left-lung": {
+"name": "Superior lingular vein of left lung",
+"layer": "vessels"
+},
+"superior-lobar-artery-of-right-lung": {
+"name": "Superior lobar artery of right lung",
+"layer": "vessels"
+},
+"superior-lobe-of-left-lung": {
+"name": "Superior lobe of left lung",
+"layer": "organs"
+},
+"superior-lobe-of-right-lung": {
+"name": "Superior lobe of right lung",
+"layer": "organs"
+},
+"superior-medial-genicular-artery": {
+"name": "Superior medial genicular artery",
+"layer": "vessels"
+},
+"superior-mesenteric-artery": {
+"name": "Superior mesenteric artery",
+"layer": "vessels"
+},
+"superior-mesenteric-vein": {
+"name": "Superior mesenteric vein",
+"layer": "vessels"
+},
+"superior-occipital-gyri": {
+"name": "Superior occipital gyri",
+"layer": "nerves"
+},
+"superior-ophthalmic-vein": {
+"name": "Superior ophthalmic vein",
+"layer": "vessels"
+},
+"superior-pancreatic-nodes": {
+"name": "Superior pancreatic nodes",
+"layer": "lymph"
+},
+"superior-pancreaticoduodenal-nodes": {
+"name": "Superior pancreaticoduodenal nodes",
+"layer": "lymph"
+},
+"superior-parathyroid-gland": {
+"name": "Superior parathyroid gland",
+"layer": "organs"
+},
+"superior-parietal-lobule": {
+"name": "Superior parietal lobule",
+"layer": "nerves"
+},
+"superior-petrosal-sinus": {
+"name": "Superior petrosal sinus",
+"layer": "vessels"
+},
+"superior-phrenic-arteries": {
+"name": "Superior phrenic arteries",
+"layer": "vessels"
+},
+"superior-pubic-ligament": {
+"name": "Superior pubic ligament",
+"layer": "joints"
+},
+"superior-sagittal-sinus": {
+"name": "Superior sagittal sinus",
+"layer": "vessels"
+},
+"superior-salivatory-nucleus": {
+"name": "Superior salivatory nucleus",
+"layer": "nerves"
+},
+"superior-segmental-artery-of-left-lung": {
+"name": "Superior segmental artery of left lung",
+"layer": "vessels"
+},
+"superior-segmental-artery-of-right-lung": {
+"name": "Superior segmental artery of right lung",
+"layer": "vessels"
+},
+"superior-segmental-bronchus-of-left-lung-bvi": {
+"name": "Superior segmental bronchus of left lung (BVI)",
+"layer": "organs"
+},
+"superior-segmental-bronchus-of-right-lung-bvi": {
+"name": "Superior segmental bronchus of right lung (BVI)",
+"layer": "organs"
+},
+"superior-semilunar-lobule": {
+"name": "Superior semilunar lobule",
+"layer": "nerves"
+},
+"superior-subscapular-nerve": {
+"name": "Superior subscapular nerve",
+"layer": "nerves"
+},
+"superior-temporal-gyrus-lateral-part": {
+"name": "Superior temporal gyrus (Lateral part)",
+"layer": "nerves"
+},
+"superior-temporal-sulcus": {
+"name": "Superior temporal sulcus",
+"layer": "nerves"
+},
+"superior-thyroid-vein": {
+"name": "Superior thyroid vein",
+"layer": "vessels"
+},
+"superior-tracheobronchial-nodes": {
+"name": "Superior tracheobronchial nodes",
+"layer": "lymph"
+},
+"superior-transverse-scapular-ligament": {
+"name": "Superior transverse scapular ligament",
+"layer": "joints"
+},
+"superior-trunk-of-brachial-plexus": {
+"name": "Superior trunk of brachial plexus",
+"layer": "nerves"
+},
+"superior-ulnar-collateral-artery": {
+"name": "Superior ulnar collateral artery",
+"layer": "vessels"
+},
+"superior-vein-of-left-lung": {
+"name": "Superior vein of left lung",
+"layer": "vessels"
+},
+"superior-vein-of-right-lung": {
+"name": "Superior vein of right lung",
+"layer": "vessels"
+},
+"superior-vena-cava": {
+"name": "Superior vena cava",
+"layer": "vessels"
+},
+"superolateral-superficial-inguinal-nodes": {
+"name": "Superolateral superficial inguinal nodes",
+"layer": "lymph"
+},
+"superomedial-superficial-inguinal-nodes": {
+"name": "Superomedial superficial inguinal nodes",
+"layer": "lymph"
+},
+"supra-orbital-artery": {
+"name": "Supra-orbital artery",
+"layer": "vessels"
+},
+"supraclavicular-nodes": {
+"name": "Supraclavicular nodes",
+"layer": "lymph"
+},
+"supramarginal-gyrus": {
+"name": "Supramarginal gyrus",
+"layer": "nerves"
+},
+"suprapyloric-node": {
+"name": "Suprapyloric node",
+"layer": "lymph"
+},
+"suprarenal-gland": {
+"name": "Suprarenal gland",
+"layer": "organs"
+},
+"suprascapular-artery": {
+"name": "Suprascapular artery",
+"layer": "vessels"
+},
+"suprascapular-nerve": {
+"name": "Suprascapular nerve",
+"layer": "nerves"
+},
+"suprascapular-vein": {
+"name": "Suprascapular vein",
+"layer": "vessels"
+},
+"supraspinous-ligament": {
+"name": "Supraspinous ligament",
+"layer": "joints"
+},
+"supratrochlear-artery": {
+"name": "Supratrochlear artery",
+"layer": "vessels"
+},
+"supratrochlear-nodes": {
+"name": "Supratrochlear nodes",
+"layer": "lymph"
+},
+"supreme-intercostal-artery": {
+"name": "Supreme intercostal artery",
+"layer": "vessels"
+},
+"sural-communicating-branch-of-common-fibular-nerve": {
+"name": "Sural communicating branch of common fibular nerve",
+"layer": "nerves"
+},
+"sural-nerve": {
+"name": "Sural nerve",
+"layer": "nerves"
+},
+"suspensory-ligament-of-eyeball": {
+"name": "Suspensory ligament of eyeball",
+"layer": "nerves"
+},
+"suspensory-ligament-of-ovary": {
+"name": "Suspensory ligament of ovary",
+"layer": "organs",
+"only": "female"
+},
+"suspensory-ligaments-of-breast": {
+"name": "Suspensory ligaments of breast",
+"layer": "organs",
+"only": "female"
+},
+"sympathetic-nerves": {
+"name": "Sympathetic nerves",
+"layer": "nerves"
+},
+"sympathetic-trunk": {
+"name": "Sympathetic trunk",
+"layer": "nerves"
+},
+"talocalcaneal-interosseous-ligament": {
+"name": "Talocalcaneal interosseous ligament",
+"layer": "joints"
+},
+"talonavicular-ligament": {
+"name": "Talonavicular ligament",
+"layer": "joints"
+},
+"talus": {
+"name": "Talus",
+"layer": "bones"
+},
+"tectospinal-tract": {
+"name": "Tectospinal tract",
+"layer": "nerves"
+},
+"temporal-bone": {
+"name": "Temporal bone",
+"layer": "bones"
+},
+"temporal-branches-of-middle-cerebral-artery": {
+"name": "Temporal branches of middle cerebral artery",
+"layer": "vessels"
+},
+"temporal-plane": {
+"name": "Temporal plane",
+"layer": "nerves"
+},
+"temporal-pole": {
+"name": "Temporal pole",
+"layer": "nerves"
+},
+"temporo-occipital-branch": {
+"name": "Temporo-occipital branch",
+"layer": "vessels"
+},
+"tenth-rib": {
+"name": "Tenth rib",
+"layer": "bones"
+},
+"tentorium-cerebelli": {
+"name": "Tentorium cerebelli",
+"layer": "nerves"
+},
+"testis": {
+"name": "Testis",
+"layer": "organs",
+"only": "male"
+},
+"thalamus": {
+"name": "Thalamus",
+"layer": "nerves"
+},
+"third-metacarpal-bone": {
+"name": "Third metacarpal bone",
+"layer": "bones"
+},
+"third-metatarsal-bone": {
+"name": "Third metatarsal bone",
+"layer": "bones"
+},
+"third-rib": {
+"name": "Third rib",
+"layer": "bones"
+},
+"third-ventricle": {
+"name": "Third ventricle",
+"layer": "nerves"
+},
+"thoracic-aorta": {
+"name": "Thoracic aorta",
+"layer": "vessels"
+},
+"thoraco-acromial-artery": {
+"name": "Thoraco-acromial artery",
+"layer": "vessels"
+},
+"thoracodorsal-artery": {
+"name": "Thoracodorsal artery",
+"layer": "vessels"
+},
+"thoracodorsal-nerve": {
+"name": "Thoracodorsal nerve",
+"layer": "nerves"
+},
+"thoracodorsal-vein": {
+"name": "Thoracodorsal vein",
+"layer": "vessels"
+},
+"thyrocervical-trunk": {
+"name": "Thyrocervical trunk",
+"layer": "vessels"
+},
+"thyroid-cartilage": {
+"name": "Thyroid cartilage",
+"layer": "bones"
+},
+"thyroid-gland": {
+"name": "Thyroid gland",
+"layer": "organs"
+},
+"thyroid-nodes": {
+"name": "Thyroid nodes",
+"layer": "lymph"
+},
+"tibia": {
+"name": "Tibia",
+"layer": "bones"
+},
+"tibial-nerve": {
+"name": "Tibial nerve",
+"layer": "nerves"
+},
+"tibiocalcaneal-ligament": {
+"name": "Tibiocalcaneal ligament",
+"layer": "joints"
+},
+"tibionavicular-ligament": {
+"name": "Tibionavicular ligament",
+"layer": "joints"
+},
+"tongue": {
+"name": "Tongue",
+"layer": "organs"
+},
+"tonsil-of-cerebellum": {
+"name": "Tonsil of cerebellum",
+"layer": "nerves"
+},
+"trachea": {
+"name": "Trachea",
+"layer": "organs"
+},
+"transverse-acetabular-ligament": {
+"name": "Transverse acetabular ligament",
+"layer": "joints"
+},
+"transverse-cervical-artery": {
+"name": "Transverse cervical artery",
+"layer": "vessels"
+},
+"transverse-colon": {
+"name": "Transverse colon",
+"layer": "organs"
+},
+"transverse-facial-artery": {
+"name": "Transverse facial artery",
+"layer": "vessels"
+},
+"transverse-frontopolar-gyrus-and-sulcus": {
+"name": "Transverse frontopolar gyrus and sulcus",
+"layer": "nerves"
+},
+"transverse-humeral-ligament": {
+"name": "Transverse humeral ligament",
+"layer": "joints"
+},
+"transverse-ligament-of-knee": {
+"name": "Transverse ligament of knee",
+"layer": "joints"
+},
+"transverse-occipital-sulcus": {
+"name": "Transverse occipital sulcus",
+"layer": "nerves"
+},
+"transverse-part-of-iliofemoral-ligament": {
+"name": "Transverse part of iliofemoral ligament",
+"layer": "joints"
+},
+"transverse-sinus": {
+"name": "Transverse sinus",
+"layer": "vessels"
+},
+"transverse-temporal-gyri": {
+"name": "Transverse temporal gyri",
+"layer": "nerves"
+},
+"transverse-tibiofibular-ligament": {
+"name": "Transverse tibiofibular ligament",
+"layer": "joints"
+},
+"trapeziotrapezoidal-interosseous-ligament": {
+"name": "Trapeziotrapezoidal interosseous ligament",
+"layer": "joints"
+},
+"trapezium-bone": {
+"name": "Trapezium bone",
+"layer": "bones"
+},
+"trapezoid-bone": {
+"name": "Trapezoid bone",
+"layer": "bones"
+},
+"trapezoid-ligament": {
+"name": "Trapezoid ligament",
+"layer": "joints"
+},
+"trapezoideocapitate-interosseous-ligament": {
+"name": "Trapezoideocapitate interosseous ligament",
+"layer": "joints"
+},
+"triangular-part-of-inferior-frontal-gyrus": {
+"name": "Triangular part of inferior frontal gyrus",
+"layer": "nerves"
+},
+"trigeminal-nerve-v": {
+"name": "Trigeminal nerve (V)",
+"layer": "nerves"
+},
+"trigone-of-urinary-bladder": {
+"name": "Trigone of urinary bladder",
+"layer": "organs",
+"only": "female"
+},
+"triquetrocapitate-ligament": {
+"name": "Triquetrocapitate ligament",
+"layer": "joints"
+},
+"triquetrohamate-ligament": {
+"name": "Triquetrohamate ligament",
+"layer": "joints"
+},
+"triquetrum-bone": {
+"name": "Triquetrum bone",
+"layer": "bones"
+},
+"trochlear-nerve-iv": {
+"name": "Trochlear nerve (IV)",
+"layer": "nerves"
+},
+"tuber-of-vermis": {
+"name": "Tuber of vermis",
+"layer": "nerves"
+},
+"twelfth-rib": {
+"name": "Twelfth rib",
+"layer": "bones"
+},
+"tympanic-membrane": {
+"name": "Tympanic membrane",
+"layer": "nerves"
+},
+"ulna": {
+"name": "Ulna",
+"layer": "bones"
+},
+"ulnar-artery": {
+"name": "Ulnar artery",
+"layer": "vessels"
+},
+"ulnar-collateral-ligament": {
+"name": "Ulnar collateral ligament",
+"layer": "joints"
+},
+"ulnar-collateral-ligament-of-wrist-joint": {
+"name": "Ulnar collateral ligament of wrist joint",
+"layer": "joints"
+},
+"ulnar-nerve": {
+"name": "Ulnar nerve",
+"layer": "nerves"
+},
+"ulnar-recurrent-artery": {
+"name": "Ulnar recurrent artery",
+"layer": "vessels"
+},
+"ulnar-veins": {
+"name": "Ulnar veins",
+"layer": "vessels"
+},
+"ulnocapitate-ligament": {
+"name": "Ulnocapitate ligament",
+"layer": "joints"
+},
+"ulnolunate-ligament": {
+"name": "Ulnolunate ligament",
+"layer": "joints"
+},
+"ulnopisiform-ligament": {
+"name": "Ulnopisiform ligament",
+"layer": "joints"
+},
+"ulnotriquetral-ligament": {
+"name": "Ulnotriquetral ligament",
+"layer": "joints"
+},
+"upper-canine": {
+"name": "Upper canine",
+"layer": "bones"
+},
+"upper-first-molar-tooth": {
+"name": "Upper first molar tooth",
+"layer": "bones"
+},
+"upper-first-premolar": {
+"name": "Upper first premolar",
+"layer": "bones"
+},
+"upper-lateral-incisor": {
+"name": "Upper lateral incisor",
+"layer": "bones"
+},
+"upper-medial-incisor": {
+"name": "Upper medial incisor",
+"layer": "bones"
+},
+"upper-second-molar-tooth": {
+"name": "Upper second molar tooth",
+"layer": "bones"
+},
+"upper-second-premolar": {
+"name": "Upper second premolar",
+"layer": "bones"
+},
+"ureter": {
+"name": "Ureter",
+"layer": "organs"
+},
+"urethra": {
+"name": "Urethra",
+"layer": "organs"
+},
+"urinary-bladder": {
+"name": "Urinary bladder",
+"layer": "organs"
+},
+"uterine-artery": {
+"name": "Uterine artery",
+"layer": "vessels",
+"only": "female"
+},
+"uterine-vein": {
+"name": "Uterine vein",
+"layer": "vessels",
+"only": "female"
+},
+"uterosacral-ligament": {
+"name": "Uterosacral ligament",
+"layer": "organs",
+"only": "female"
+},
+"uvula-of-palate": {
+"name": "Uvula of palate",
+"layer": "organs"
+},
+"uvula-of-vermis": {
+"name": "Uvula of vermis",
+"layer": "nerves"
+},
+"vagina": {
+"name": "Vagina",
+"layer": "organs",
+"only": "female"
+},
+"vagus-nerve-x": {
+"name": "Vagus nerve (X)",
+"layer": "nerves"
+},
+"vermiform-appendix": {
+"name": "Vermiform appendix",
+"layer": "organs"
+},
+"vertebra-c3": {
+"name": "Vertebra C3",
+"layer": "bones"
+},
+"vertebra-c4": {
+"name": "Vertebra C4",
+"layer": "bones"
+},
+"vertebra-c5": {
+"name": "Vertebra C5",
+"layer": "bones"
+},
+"vertebra-c6": {
+"name": "Vertebra C6",
+"layer": "bones"
+},
+"vertebra-c7": {
+"name": "Vertebra C7",
+"layer": "bones"
+},
+"vertebra-l1": {
+"name": "Vertebra L1",
+"layer": "bones"
+},
+"vertebra-l2": {
+"name": "Vertebra L2",
+"layer": "bones"
+},
+"vertebra-l3": {
+"name": "Vertebra L3",
+"layer": "bones"
+},
+"vertebra-l4": {
+"name": "Vertebra L4",
+"layer": "bones"
+},
+"vertebra-l5": {
+"name": "Vertebra L5",
+"layer": "bones"
+},
+"vertebra-t1": {
+"name": "Vertebra T1",
+"layer": "bones"
+},
+"vertebra-t10": {
+"name": "Vertebra T10",
+"layer": "bones"
+},
+"vertebra-t11": {
+"name": "Vertebra T11",
+"layer": "bones"
+},
+"vertebra-t12": {
+"name": "Vertebra T12",
+"layer": "bones"
+},
+"vertebra-t2": {
+"name": "Vertebra T2",
+"layer": "bones"
+},
+"vertebra-t3": {
+"name": "Vertebra T3",
+"layer": "bones"
+},
+"vertebra-t4": {
+"name": "Vertebra T4",
+"layer": "bones"
+},
+"vertebra-t5": {
+"name": "Vertebra T5",
+"layer": "bones"
+},
+"vertebra-t6": {
+"name": "Vertebra T6",
+"layer": "bones"
+},
+"vertebra-t7": {
+"name": "Vertebra T7",
+"layer": "bones"
+},
+"vertebra-t8": {
+"name": "Vertebra T8",
+"layer": "bones"
+},
+"vertebra-t9": {
+"name": "Vertebra T9",
+"layer": "bones"
+},
+"vertebral-artery": {
+"name": "Vertebral artery",
+"layer": "vessels"
+},
+"vertebral-vein": {
+"name": "Vertebral vein",
+"layer": "vessels"
+},
+"vesico-uterine-pouch": {
+"name": "Vesico-uterine pouch",
+"layer": "organs",
+"only": "female"
+},
+"vestibular-nerve": {
+"name": "Vestibular nerve",
+"layer": "nerves"
+},
+"vestibular-nuclei": {
+"name": "Vestibular nuclei",
+"layer": "nerves"
+},
+"vestibule-of-inner-ear": {
+"name": "Vestibule of inner ear",
+"layer": "nerves"
+},
+"vestibulocochlear-nerve-viii": {
+"name": "Vestibulocochlear nerve (VIII)",
+"layer": "nerves"
+},
+"vitreous-body": {
+"name": "Vitreous body",
+"layer": "nerves"
+},
+"vomer": {
+"name": "Vomer",
+"layer": "bones"
+},
+"white-matter-of-spinal-cord": {
+"name": "White matter of spinal cord",
+"layer": "nerves"
+},
+"white-matter-of-telencephalon": {
+"name": "White matter of telencephalon",
+"layer": "nerves"
+},
+"wing-of-central-lobule": {
+"name": "Wing of central lobule",
+"layer": "nerves"
+},
+"xiphoid-process": {
+"name": "Xiphoid process",
+"layer": "bones"
+},
+"zona-orbicularis": {
+"name": "Zona orbicularis",
+"layer": "joints"
+},
+"zonular-fibres": {
+"name": "Zonular fibres",
+"layer": "nerves"
+},
+"zygomatic-bone": {
+"name": "Zygomatic bone",
+"layer": "bones"
+}
+}

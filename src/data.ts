@@ -16,6 +16,12 @@ export interface Part {
   box: [number, number, number, number, number, number]
 }
 export interface Manifest { sex?: Sex; layers: LayerInfo[]; parts: Part[] }
+/** A common problem of a part, from content/conditions; `mark` draws where it is. */
+export interface Condition {
+  id: string; name: string; summary: string; change: string; signs: string[]; doctor: string; common: string; risk: string[]; sources: string[]
+  mark?: { at: string; kind: 'stone' | 'clot' | 'plaque' | 'bulge' | 'inflamed'; r: number }
+}
+export interface Conditions { parts: Record<string, string>; topics: Record<string, Condition[]> }
 export interface Content {
   summary: string; location: string; structure: string; function: string
   details: [string, string][]; clinical: string; url?: string

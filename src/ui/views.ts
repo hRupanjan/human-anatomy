@@ -1,12 +1,13 @@
-import type { ViewName } from '../stage'
+import type { Cut, CutAxis, ViewName } from '../stage'
 import { length } from '../life'
+import { FLOWS, type FlowKind } from '../flow'
 import { el, icon } from './dom'
 
 const SVG = 'http://www.w3.org/2000/svg'
 const TITLE: Record<ViewName, string> = { front: 'See the front', back: 'See the back', left: 'See the body’s left side', right: 'See the body’s right side' }
 
 /** The body from above, in a ring. The dot is where the visitor stands; pressing a side of the ring walks there. */
-export function viewControls(on: { view: (v: ViewName) => void; zoom: (f: number) => void; home: () => void }) {
+export function viewControls(on: { view: (v: ViewName) => void; zoom: (f: number) => void; home: () => void; cut: (c: Cut | undefined) => void; flow: (k: FlowKind | undefined) => void }) {
   const plan = document.createElementNS(SVG, 'svg')
   plan.setAttribute('viewBox', '-40 -40 80 80'); plan.setAttribute('aria-hidden', 'true')
   plan.innerHTML = '<circle class="ring" r="30"/><path class="person" d="M-17 1c0-5 5-7 10-7h14c5 0 10 2 10 7 0 3-2 5-5 4l-4-1H-8l-4 1c-3 1-5-1-5-4z"/><ellipse class="person head" cx="0" cy="1" rx="6" ry="7"/><circle class="eye" r="5.5"/>'
@@ -15,9 +16,41 @@ export function viewControls(on: { view: (v: ViewName) => void; zoom: (f: number
     el('button', { type: 'button', class: `at-${v}`, 'aria-label': TITLE[v], title: TITLE[v], onclick: () => on.view(v) })))
   dial.prepend(plan)
   const tool = (name: Parameters<typeof icon>[0], label: string, run: () => void) => el('button', { type: 'button', class: 'icon-button', 'aria-label': label, title: label, onclick: run }, icon(name))
+  // Cut open: a plane from the front, the side or the top, moved in with a slider.
+  let cut: Cut | undefined
+  const AXES: [CutAxis, string][] = [['front', 'From the front'], ['side', 'From the side'], ['top', 'From the top']]
+  const depth = el('input', { type: 'range', min: '0', max: '1', step: '.01', value: '.5', 'aria-label': 'How deep to cut' }) as HTMLInputElement
+  const ways = AXES.map(([a, t]) => el('button', { type: 'button', 'aria-pressed': 'false', text: t, onclick: () => set({ axis: a, at: +depth.value }) }))
+  const panel = el('div', { class: 'cut', role: 'group', 'aria-label': 'Cut open', hidden: true }, ...ways, depth)
+  const knife = tool('cut', 'Cut open', () => set(cut ? undefined : { axis: 'front', at: +depth.value }))
+  depth.addEventListener('input', () => { if (cut) set({ ...cut, at: +depth.value }) })
+  const show = (c: Cut | undefined) => {
+    cut = c; panel.hidden = !c; knife.setAttribute('aria-pressed', String(!!c))
+    if (c) depth.value = String(c.at)
+    ways.forEach((b, i) => b.setAttribute('aria-pressed', String(c?.axis === AXES[i]![0])))
+  }
+  const set = (c: Cut | undefined) => { show(c); if (c) flowPanel.hidden = true; on.cut(c) }
+  knife.setAttribute('aria-pressed', 'false')
+  // Flow: blood, lymph or brain fluid moving through the body.
+  let flow: FlowKind | undefined
+  const note = el('p')
+  const kinds = FLOWS.map(([k, t]) => el('button', { type: 'button', 'aria-pressed': 'false', text: t, onclick: () => pick(k) }))
+  const flowPanel = el('div', { class: 'cut flow', role: 'group', 'aria-label': 'Flow', hidden: true }, ...kinds, note)
+  const stream = tool('flow', 'Show flow', () => pick(flow ? undefined : 'blood'))
+  stream.setAttribute('aria-pressed', 'false')
+  const showFlow = (k: FlowKind | undefined) => {
+    flow = k; flowPanel.hidden = !k; stream.setAttribute('aria-pressed', String(!!k))
+    kinds.forEach((b, i) => b.setAttribute('aria-pressed', String(FLOWS[i]![0] === k))); note.textContent = FLOWS.find(f => f[0] === k)?.[2] ?? ''
+    if (k) { panel.hidden = true }
+  }
+  const pick = (k: FlowKind | undefined) => { showFlow(k); on.flow(k) }
   return {
     root: el('div', { class: 'views', role: 'group', 'aria-label': 'View' },
-      dial, el('div', { class: 'zoom' }, tool('plus', 'Zoom in', () => on.zoom(.7)), tool('minus', 'Zoom out', () => on.zoom(1.43)), tool('fit', 'Whole body', on.home))),
+      dial, el('div', { class: 'zoom' }, tool('plus', 'Zoom in', () => on.zoom(.7)), tool('minus', 'Zoom out', () => on.zoom(1.43)), tool('fit', 'Whole body', on.home), knife, stream), panel, flowPanel),
+    show: (c: Cut | undefined) => { show(c); if (c) flowPanel.hidden = true },
+    showFlow,
+    /** Flow paths exist for the adult bodies only. */
+    canFlow(yes: boolean) { stream.hidden = !yes; if (!yes) flowPanel.hidden = true },
     turn(theta: number) { eye.setAttribute('cx', (30 * Math.sin(theta)).toFixed(1)); eye.setAttribute('cy', (30 * Math.cos(theta)).toFixed(1)) },
   }
 }

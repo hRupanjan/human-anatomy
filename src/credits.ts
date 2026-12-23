@@ -40,11 +40,23 @@ export const CREDITS: Credit[] = [
   },
   {
     title: 'How exact is it?',
-    text: 'Each body is a composite, not one person. The female muscles, vessels, nerves and most bones are the male set fitted to a female skeleton and skin, so their course is right but fine detail is approximate. The inner ear and the female urethra are simplified shapes drawn for this site. Real anatomy varies from person to person.',
+    text: 'Each body is a composite, not one person. The female muscles, vessels, nerves and most bones are the male set fitted to a female skeleton and skin, so their course is right but fine detail is approximate; her hip and leg muscles are her own, from the Visible Human Female. The thoracic duct, cisterna chyli and right lymphatic duct are drawn from published descriptions. The flow of blood, lymph and brain fluid is shown along the centre of each vessel, in the usual direction, and much slower than in life. The common problems are for learning, not for diagnosis; they were written from NHS, Merck Manual and other public health pages, which each one cites, and checked by a second model. The inner ear and the female urethra are simplified shapes drawn for this site. Real anatomy varies from person to person.',
   },
   {
     title: 'Growing up and Before birth',
-    text: 'The skeleton and brain of children and babies are the adult ones, resized part by part to published average proportions. The fetus, uterus, cord and first cells are models built from published measurements, not scans. Each stage says how it was made under About this stage. Children are shown only as organs and skeleton inside a plain outline. Between stages the body is worked out from the models on either side: bones move from one to the other, organs change size and place, and height and weight follow the WHO growth standards and reference and the CDC growth charts.',
+    text: 'The skeleton and brain of children and babies are the adult ones, resized part by part to published average proportions. The embryos are scans, credited below. The fetus, uterus, cord and first cells are models built from published measurements, not scans. Each stage says how it was made under About this stage. Children are shown only as organs and skeleton inside a plain outline. Between stages the body is worked out from the models on either side: bones move from one to the other, organs change size and place, and height and weight follow the WHO growth standards and reference and the CDC growth charts.',
+  },
+  {
+    title: 'Embryos, weeks 5 to 10 of pregnancy',
+    text: 'Surface scans of embryos at Carnegie stages 12, 14, 16, 18, 20 and 23 from the Carnegie Collection, shared by NIH 3D. Changed here: turned upright and resized to the typical length for each stage.',
+    licence: 'CC BY 4.0',
+    url: 'https://3d.nih.gov/entries/3DPX-016950',
+  },
+  {
+    title: 'Female hip and leg muscles',
+    text: 'Visible Human Female lower limb models by T. E. Andreassen and colleagues, University of Denver, Scientific Data 2023, doi 10.1038/s41597-022-01905-2. Changed here: fitted onto this female skeleton bone by bone.',
+    licence: 'CC BY 4.0',
+    url: 'https://doi.org/10.56902/COB.vh.2022.0',
   },
   {
     title: 'Body fat',

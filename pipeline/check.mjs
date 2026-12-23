@@ -37,4 +37,16 @@ for (const sex of ['male', 'female']) {
   }
   console.log(sex, seen.size, 'parts checked');
 }
+// Flow paths and common problems point at parts that exist.
+for (const sex of ['male', 'female']) {
+  const f = `public/data/${sex}/flow.json`; if (!existsSync(f)) continue
+  const ids = new Set(JSON.parse(readFileSync(`public/data/${sex}/manifest.json`)).parts.map(p => p.id)), paths = JSON.parse(readFileSync(f)).paths
+  for (const k of ['a', 'v', 'l', 'f']) if (!paths.some(p => p.k === k)) bad(sex, 'no flow of kind', k)
+  for (const p of paths) if ((p.id && !ids.has(p.id)) || p.p.length < 6 || p.p.length % 3) bad(sex, 'flow path', p.id ?? p.k)
+}
+if (existsSync('public/data/content/conditions.json')) {
+  const c = JSON.parse(readFileSync('public/data/content/conditions.json')), slugs = new Set(['male', 'female'].flatMap(s => JSON.parse(readFileSync(`public/data/${s}/manifest.json`)).parts.map(p => p.slug)))
+  for (const [s, t] of Object.entries(c.parts)) if (!slugs.has(s) || !c.topics[t]) bad('conditions', s, t)
+  for (const v of Object.values(c.topics)) for (const x of v) if (x.mark && !slugs.has(x.mark.at)) bad('conditions mark', x.id)
+}
 console.log(fail ? `${fail} failures` : 'all checks passed'); process.exit(fail ? 1 : 0);

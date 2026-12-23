@@ -1,8 +1,9 @@
 import { Matrix4, Vector3 } from 'three'
 import { Body, type Growth } from './body'
-import { ALL_STOPS, ContentStore, DEPTH_STOPS, MAX_DEPTH, depthOf, depthOpacity, download, fullName, loadManifest, stopsOf, toDepth, toLocal, type LayerId, type LayerInfo, type ViewLayer, type Manifest, type Part, type Sex } from './data'
+import { ALL_STOPS, ContentStore, DEPTH_STOPS, MAX_DEPTH, depthOf, depthOpacity, download, fullName, loadManifest, stopsOf, toDepth, toLocal, type LayerId, type LayerInfo, type ViewLayer, type Manifest, type Part, type Sex, type Condition, type Conditions } from './data'
 import { PLACES, amid, between, folderOf, isAdult, loadLife, type LifeStage, type Place, type Step } from './life'
-import { Stage, type LayerMode } from './stage'
+import { Stage, type Cut, type LayerMode } from './stage'
+import { FLOWS, Flow, markOf, type FlowKind } from './flow'
 import { TOURS } from './tours'
 import { aboutDialog } from './ui/about'
 import { browsePanel } from './ui/browse'
@@ -92,7 +93,39 @@ export class App {
   })
   private card = tourCard({ go: n => this.goTour(this.tour!.t, this.tour!.s + n), end: () => this.endTour(), choose: id => this.reveal(id) })
   private stageUi = stagePanel({ step: n => this.goStep(n), choose: id => this.reveal(id) })
-  private views = viewControls({ view: v => { this.touched(); this.stage?.view(v) }, zoom: f => { this.touched(); this.stage?.zoom(f) }, home: () => this.stage?.home() })
+  private views = viewControls({ view: v => { this.touched(); this.stage?.view(v) }, zoom: f => { this.touched(); this.stage?.zoom(f) }, home: () => this.stage?.home(), cut: c => { this.cut = c; this.stage?.setCut(c); this.commit() }, flow: k => { this.flowKind = k; void this.applyFlow(); this.commit() } })
+  private cut?: Cut
+  private flowKind?: FlowKind
+  private flows = new Map<Sex, Promise<Flow>>()
+  /** Show the chosen flow on the adult body, or none. */
+  private async applyFlow() {
+    const t = this.target, k = this.flowKind, adult = t.place === 'body'; this.views.canFlow(adult)
+    if (!k || !adult) { this.stage?.setOverlay('flow', undefined); return }
+    let f = this.flows.get(t.sex); if (!f) { f = Flow.load(t.sex); this.flows.set(t.sex, f) }
+    const flow = await f.catch(() => undefined); if (!flow || this.flowKind !== k || this.target.sex !== t.sex || this.target.place !== 'body') return
+    flow.show(k); this.stage?.setOverlay('flow', flow.points, now => flow.tick(now))
+  }
+  // ---------- what can go wrong ----------
+  private ills?: Promise<Conditions | undefined>
+  private illFocus: string[] = []
+  private showIlls(p: Part) {
+    if (this.target.place !== 'body') return
+    this.ills ??= fetch('data/content/conditions.json').then(r => (r.ok ? r.json() as Promise<Conditions> : undefined)).catch(() => undefined)
+    void this.ills.then(c => { const t = c?.parts[p.slug]; if (t && c) this.details.ills(p, c.topics[t] ?? [], cond => this.showCondition(c.topics[t] ? t : '', cond)) })
+  }
+  /** Pick out the parts a problem affects against faint surroundings, with its mark if it has one. */
+  private async showCondition(topic: string, cond: Condition) {
+    const c = await this.ills; if (!c || !this.body) return
+    const slugs = new Set(Object.entries(c.parts).filter(([, t]) => t === topic).map(([s]) => s))
+    if (cond.mark) slugs.add(cond.mark.at)
+    this.illFocus = this.manifest!.parts.filter(p => slugs.has(p.slug) && this.body!.loaded.has(p.id)).map(p => p.id)
+    this.fade = true; this.autoFade = true; this.update()
+    this.stage?.show(this.illFocus, {})
+    const m = cond.mark, at = m && (this.body.loaded.get(`${m.at}.l`) ?? this.body.loaded.get(m.at) ?? this.body.loaded.get(`${m.at}.r`))
+    this.stage?.setOverlay('mark', m && at ? markOf(m, at.box.getCenter(new Vector3())) : undefined)
+    this.announce(`${cond.name} shown on the model`)
+  }
+  private clearCondition() { if (!this.illFocus.length) return; this.illFocus = []; this.stage?.setOverlay('mark', undefined) }
   private scale = scaleBar({ same: yes => { this.sameScale = yes; void this.frameStage().then(() => this.stage?.home()) } })
   private fatUi = fatControl({ fat: p => { this.touched(); this.setFat(p) }, peek: () => { this.touched(); this.glideTo(this.peeking ? 0 : .5) } })
   private time = timeline({ age: v => { this.touched(); this.stopPlay(); this.setAge(v); this.commit() }, stage: i => { this.touched(); this.stopPlay(); this.growTo(i) }, play: () => (this.playing ? this.stopPlay() : this.play()) })
@@ -298,7 +331,7 @@ export class App {
       for (const data of ready) await body.addLayer(data)
       if (signal.aborted) { thaw?.(); return }
       if (!same) this.stage.setBody(body)
-      this.applyFat(); this.applyAge()
+      this.applyFat(); this.applyAge(); void this.applyFlow()
       if (info?.steps?.length) { body.pose(between(info.steps[0]!, info.steps[0]!, 0)); this.stage.posed() }
       await this.frameStage()
       if (signal.aborted) { thaw?.(); return }
@@ -306,7 +339,7 @@ export class App {
     this.update(); this.measure()
     if (match) this.select(match, 'show', 'none', false)
     else {
-      if (!this.tour) this.stage?.home(moved ? 'front' : undefined, same)
+      if (!this.tour) this.stage?.home(moved && !this.cut ? 'front' : undefined, same)
       if (before) this.announce(`${fullName(before)} is not in this model.`)
     }
     if (this.tour) this.goTour(this.tour.t, this.tour.s, false)
@@ -436,6 +469,7 @@ export class App {
   /** `nudge` for something clicked in view, `show` for something chosen by name. */
   private select(p: Part, camera: 'nudge' | 'show', record: How = 'push', animate = true) {
     const changed = p.id !== this.selected?.id
+    if (changed) this.clearCondition()
     this.selected = p; this.hover(undefined, 0, 0)
     if (this.peel.hidden.has(p.id) || (this.peel.isolated && !this.peel.isolated.has(p.id))) {
       this.remember(); this.peel.hidden.delete(p.id); this.peel.isolated = undefined
@@ -444,7 +478,7 @@ export class App {
     const group = p.group?.at(-1), seen = new Set([p.slug])
     const near = group ? this.manifest!.parts.filter(o => o.layer !== 'outline' && o.system === p.system && o.group?.at(-1) === group && (!o.side || !p.side || o.side === p.side) && !seen.has(o.slug) && seen.add(o.slug)).slice(0, 8) : []
     this.details.show(p, { group: group ?? '', near, other: p.side ? this.body?.byId.get(`${p.slug}.${p.side === 'l' ? 'r' : 'l'}`) : undefined })
-    void this.content.get(p).then(c => this.details.text(p, c, this.stageInfo?.basis))
+    void this.content.get(p).then(c => { this.details.text(p, c, this.stageInfo?.basis); this.showIlls(p) })
     this.refreshAges()
     if (changed && phone.matches) this.expand(false)
     this.update(); this.measure()
@@ -463,7 +497,7 @@ export class App {
   }
   private deselect(record = true) {
     if (!this.selected) return
-    this.selected = undefined; this.pending = undefined; this.from = undefined
+    this.selected = undefined; this.pending = undefined; this.from = undefined; this.clearCondition()
     if (this.autoFade) { this.fade = false; this.autoFade = false; if (!this.tour) this.stage?.stepOut() }
     this.update(); this.measure(); if (record) this.commit('push', true)
   }
@@ -597,6 +631,7 @@ export class App {
     const next = this.stagesHere[Math.floor(this.age) + 1], mid = info && next && t.on && this.shown?.stage === t.stage ? { ...amid(info, next, t.on, t.sex), ends: `Worked out from the models before and after it, ${info.label.toLowerCase()} and ${next.label.toLowerCase()}.` } : undefined
     if (this.selected) focus.add(this.selected.id)
     if (this.tour) for (const id of TOURS[this.tour.t]!.stops[this.tour.s]!.ids) focus.add(id)
+    for (const id of this.illFocus) focus.add(id)
     this.stage?.setLook({ depth: this.depth, stops: this.stops, overrides: this.overrides, hidden: this.peel.hidden, isolated: this.peel.isolated, focus, selected: this.selected?.id, fade: this.fade && focus.size > 0 })
     this.depthUi.sync(this.depth)
     this.layersUi.sync(l => { const m = this.overrides.get(l); return m === 'show' ? 1 : m === 'hide' ? 0 : m ? .3 : depthOpacity(l, this.depth, this.stops) }, this.overrides)
@@ -663,6 +698,9 @@ export class App {
   private readHash(): { target: Target; depth: number; part?: string } {
     const q = new URLSearchParams(location.hash.slice(1)), fat = Number.parseFloat(q.get('fat') ?? '')
     if (!q.has('stage')) this.fat[q.get('sex') === 'female' ? 'female' : 'male'] = Number.isFinite(fat) ? Math.min(60, Math.max(3, fat)) : undefined
+    const [axis, at] = (q.get('cut') ?? '').split(':'), cut = (['front', 'side', 'top'] as const).find(a => a === axis)
+    this.flowKind = FLOWS.find(f => f[0] === q.get('flow'))?.[0]; this.views.showFlow(this.flowKind)
+    this.cut = cut ? { axis: cut, at: Math.min(1, Math.max(0, +(at ?? '') || .5)) } : undefined; this.views.show(this.cut); this.stage?.setCut(this.cut)
     const named = DEPTH_STOPS.findIndex(s => s.toLowerCase() === q.get('depth')?.toLowerCase())
     const n = named >= 0 ? named : Number.parseFloat(q.get('depth') ?? '0'), place = PLACES.find(p => p[0] === q.get('place'))?.[0] ?? 'body'
     return {
@@ -676,6 +714,8 @@ export class App {
     else if (this.fat[sex] !== undefined) q.set('fat', String(Math.round(this.fat[sex])))
     q.set('sex', sex); q.set('depth', String(+this.depths[place].toFixed(2)))
     if (this.selected) q.set('part', this.selected.id)
+    if (this.flowKind && place === 'body') q.set('flow', this.flowKind)
+    if (this.cut) q.set('cut', `${this.cut.axis}:${this.cut.at.toFixed(2)}`)
     return `#${q}`
   }
   /** Choices go into history at once; a depth drag is recorded once it comes to rest. */

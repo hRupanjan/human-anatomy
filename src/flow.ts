@@ -1,0 +1,77 @@
+import { BufferAttribute, BufferGeometry, CanvasTexture, Color, IcosahedronGeometry, Mesh, MeshStandardMaterial, Points, PointsMaterial, type Vector3 } from 'three'
+import type { Condition } from './data'
+import type { Sex } from './data'
+
+/** Moving dots for blood, lymph and the fluid around the brain, along paths made by pipeline/flow.py. */
+export type FlowKind = 'blood' | 'lymph' | 'fluid'
+export const FLOWS: [FlowKind, string, string][] = [
+  ['blood', 'Blood', 'Red is blood rich in oxygen, blue is blood that has given it up. It leaves the heart in the arteries and comes back in the veins.'],
+  ['lymph', 'Lymph', 'Fluid from the tissues drains through the lymph nodes into two ducts that empty into the large veins at the root of the neck.'],
+  ['fluid', 'Brain fluid', 'Made in the ventricles of the brain, it flows out around the brain and spinal cord and is taken back into the blood at the top of the head.'],
+]
+const OF: Record<FlowKind, string> = { blood: 'avc', lymph: 'l', fluid: 'f' }
+const RED = '#d8352c', BLUE = '#3d6fd6'
+const SPEED: Record<FlowKind, number> = { blood: .09, lymph: .025, fluid: .015 } // metres a second, far slower than life
+const GAP: Record<FlowKind, number> = { blood: .016, lymph: .009, fluid: .005 }
+const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+
+interface Path { k: string; id?: string; r: number; p: number[] }
+interface Track { p: Float32Array; n: number; len: number }
+
+const disc = () => {
+  const c = document.createElement('canvas'); c.width = c.height = 32; const g = c.getContext('2d')!
+  g.fillStyle = '#fff'; g.beginPath(); g.arc(16, 16, 14, 0, Math.PI * 2); g.fill()
+  return new CanvasTexture(c)
+}
+
+export class Flow {
+  readonly points = new Points(new BufferGeometry(), new PointsMaterial({ size: 5, sizeAttenuation: false, vertexColors: true, map: disc(), alphaTest: .5, depthTest: false, transparent: true }))
+  private tracks: Track[] = []
+  private dot: { t: number; u: number }[] = []
+  private kind?: FlowKind
+  private last = 0
+  private constructor(private paths: Path[]) { this.points.renderOrder = 10; this.points.frustumCulled = false }
+  static load(sex: Sex) { return fetch(`data/${sex}/flow.json`).then(r => r.json() as Promise<{ paths: Path[] }>).then(j => new Flow(j.paths)) }
+
+  show(kind: FlowKind) {
+    if (kind === this.kind) return
+    this.kind = kind; this.tracks = []; this.dot = []; const col: number[] = [], c = new Color()
+    for (const p of this.paths) {
+      if (!OF[kind].includes(p.k)) continue
+      const pts = Float32Array.from(p.p, v => v / 1000), n = pts.length / 3; let len = 0
+      for (let i = 3; i < pts.length; i += 3) len += Math.hypot(pts[i]! - pts[i - 3]!, pts[i + 1]! - pts[i - 2]!, pts[i + 2]! - pts[i - 1]!)
+      if (n < 2 || len < 1e-4) continue
+      const t = this.tracks.push({ p: pts, n, len }) - 1
+      // The pulmonary arteries carry blood low in oxygen to the lungs, the pulmonary veins bring it back full.
+      const hue = kind !== 'blood' ? { l: '#5fae3a', f: '#1fb4dc' }[p.k]! : /pulmonary-(trunk|artery)/.test(p.id ?? '') ? BLUE : /pulmonary-vein/.test(p.id ?? '') ? RED : { a: RED, v: BLUE, c: '#8e5bb8' }[p.k]!
+      c.set(hue)
+      for (let u = Math.random() * GAP[kind]; u < len; u += GAP[kind]) { this.dot.push({ t, u }); col.push(c.r, c.g, c.b) }
+    }
+    const g = new BufferGeometry(); g.setAttribute('position', new BufferAttribute(new Float32Array(this.dot.length * 3), 3)); g.setAttribute('color', new BufferAttribute(new Float32Array(col), 3))
+    this.points.geometry.dispose(); this.points.geometry = g; this.last = 0; this.step(0)
+  }
+
+  /** Move the dots on; returns whether anything moves. */
+  tick(now: number): boolean {
+    const dt = this.last ? Math.min(.1, (now - this.last) / 1000) : 0; this.last = now
+    this.step(reduced.matches || !this.kind ? 0 : dt * SPEED[this.kind]); return !reduced.matches
+  }
+  private step(d: number) {
+    const pos = this.points.geometry.getAttribute('position') as BufferAttribute, a = pos.array as Float32Array
+    this.dot.forEach((o, i) => {
+      const tr = this.tracks[o.t]!; o.u = (o.u + d) % tr.len
+      // Paths are spaced evenly, so a share of the length is a share of the points.
+      const s = o.u / tr.len * (tr.n - 1), j = Math.min(tr.n - 2, Math.floor(s)), f = s - j, p = tr.p
+      for (let k = 0; k < 3; k++) a[i * 3 + k] = p[j * 3 + k]! + (p[j * 3 + 3 + k]! - p[j * 3 + k]!) * f
+    })
+    pos.needsUpdate = true
+  }
+}
+
+const MARK = { stone: ['#e3c25a', 1], clot: ['#5b0f14', 1], plaque: ['#f1e3a2', 1], bulge: ['#c0392b', .45], inflamed: ['#ff6a3d', .5] } as const
+/** Where a problem is: a small shape drawn over the model, always in view. */
+export function markOf(m: NonNullable<Condition['mark']>, at: Vector3): Mesh {
+  const [color, alpha] = MARK[m.kind]
+  const mesh = new Mesh(new IcosahedronGeometry(m.r / 1000, 2), new MeshStandardMaterial({ color, roughness: .5, transparent: alpha < 1, opacity: alpha, depthTest: false, emissive: color, emissiveIntensity: .35 }))
+  mesh.position.copy(at); mesh.renderOrder = 11; return mesh
+}

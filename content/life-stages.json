@@ -93,6 +93,192 @@
   "basis": "A diagram built from published sizes, not a scan. Colours are chosen for clarity; real cells are nearly transparent."
  },
  {
+  "id": "cs12",
+  "place": "before-birth",
+  "label": "5 weeks",
+  "age": "26 days after fertilisation, 5 weeks into pregnancy",
+  "data": "cs12",
+  "size": {
+   "label": "Greatest length",
+   "mm": 4
+  },
+  "summary": "A curved embryo about the size of a grain of rice. The heart is already beating and the tube that becomes the brain and spinal cord has almost closed.",
+  "changes": [
+   [
+    "Stage",
+    "Carnegie stage 12"
+   ],
+   [
+    "Arms",
+    "The first small buds of the arms appear"
+   ],
+   [
+    "Neck region",
+    "Three or four ridges, the pharyngeal arches, which build the jaw, ear and throat"
+   ],
+   [
+    "Spinal cord",
+    "The lower opening of the neural tube closes about now"
+   ]
+  ],
+  "basis": "A surface scan of a real embryo of this stage from the Carnegie Collection, published by NIH 3D. Only the outside is shown, without the sac or cord, turned so the head is up, and resized to the typical greatest length for the stage, since each embryo differs a little."
+ },
+ {
+  "id": "cs14",
+  "place": "before-birth",
+  "label": "6 weeks",
+  "age": "32 days after fertilisation, 6 weeks into pregnancy",
+  "data": "cs14",
+  "size": {
+   "label": "Greatest length",
+   "mm": 6
+  },
+  "summary": "The brain grows fast and the head bends forward over the bulging heart. Buds of the legs have appeared.",
+  "changes": [
+   [
+    "Stage",
+    "Carnegie stage 14"
+   ],
+   [
+    "Eyes",
+    "The lens begins as a small pit in the skin over each eye cup"
+   ],
+   [
+    "Limbs",
+    "Arm buds lengthen and leg buds appear"
+   ],
+   [
+    "Brain",
+    "The future halves of the forebrain start to show"
+   ]
+  ],
+  "basis": "A surface scan of a real embryo of this stage from the Carnegie Collection, published by NIH 3D. Only the outside is shown, without the sac or cord, turned so the head is up, and resized to the typical greatest length for the stage, since each embryo differs a little."
+ },
+ {
+  "id": "cs16",
+  "place": "before-birth",
+  "label": "7 weeks",
+  "age": "37 days after fertilisation, 7 weeks into pregnancy",
+  "data": "cs16",
+  "size": {
+   "label": "Greatest length",
+   "mm": 9.5
+  },
+  "summary": "Paddle-shaped hands form at the ends of the arms and the face begins to take shape.",
+  "changes": [
+   [
+    "Stage",
+    "Carnegie stage 16"
+   ],
+   [
+    "Hands",
+    "A flat hand plate forms; the leg bud shows a thigh, leg and foot region"
+   ],
+   [
+    "Face",
+    "The nose starts as two pits that now face forward"
+   ],
+   [
+    "Ears",
+    "Small swellings around the first groove begin to build the outer ear"
+   ]
+  ],
+  "basis": "A surface scan of a real embryo of this stage from the Carnegie Collection, published by NIH 3D. Only the outside is shown, without the sac or cord, turned so the head is up, and resized to the typical greatest length for the stage, since each embryo differs a little."
+ },
+ {
+  "id": "cs18",
+  "place": "before-birth",
+  "label": "8 weeks",
+  "age": "44 days after fertilisation, 8 weeks into pregnancy",
+  "data": "cs18",
+  "size": {
+   "label": "Greatest length",
+   "mm": 15
+  },
+  "summary": "Grooves for the fingers appear in the hands, and the body becomes straighter and more box-like.",
+  "changes": [
+   [
+    "Stage",
+    "Carnegie stage 18"
+   ],
+   [
+    "Fingers and toes",
+    "Rays mark the fingers, and toe rays begin in the foot plate"
+   ],
+   [
+    "Elbows",
+    "The arms bend at the elbows"
+   ],
+   [
+    "Eyelids",
+    "Folds of the eyelids begin to form"
+   ]
+  ],
+  "basis": "A surface scan of a real embryo of this stage from the Carnegie Collection, published by NIH 3D. Only the outside is shown, without the sac or cord, turned so the head is up, and resized to the typical greatest length for the stage, since each embryo differs a little."
+ },
+ {
+  "id": "cs20",
+  "place": "before-birth",
+  "label": "9 weeks",
+  "age": "51 days after fertilisation, 9 weeks into pregnancy",
+  "data": "cs20",
+  "size": {
+   "label": "Greatest length",
+   "mm": 20
+  },
+  "summary": "Fingers are distinct and the arms bend at the elbows and turn inward over the chest. Part of the gut grows out into the umbilical cord for lack of room.",
+  "changes": [
+   [
+    "Stage",
+    "Carnegie stage 20"
+   ],
+   [
+    "Hands",
+    "Fingers are separate at the tips; hands curve in front of the body"
+   ],
+   [
+    "Gut",
+    "A loop of bowel lies inside the cord, a normal stage, and returns to the abdomen by about 12 weeks"
+   ],
+   [
+    "Scalp",
+    "Blood vessels form a band near the top of the head"
+   ]
+  ],
+  "basis": "A surface scan of a real embryo of this stage from the Carnegie Collection, published by NIH 3D. Only the outside is shown, without the sac or cord, turned so the head is up, and resized to the typical greatest length for the stage, since each embryo differs a little."
+ },
+ {
+  "id": "cs23",
+  "place": "before-birth",
+  "label": "10 weeks",
+  "age": "56 days after fertilisation, 10 weeks into pregnancy",
+  "data": "cs23",
+  "size": {
+   "label": "Greatest length",
+   "mm": 29
+  },
+  "summary": "The end of the embryonic period. All the main organs have begun to form and the embryo looks clearly human. From now on it is called a fetus.",
+  "changes": [
+   [
+    "Stage",
+    "Carnegie stage 23, the last embryonic stage"
+   ],
+   [
+    "Head",
+    "Rounded, and still about half the body length"
+   ],
+   [
+    "Eyelids",
+    "Meet over the eyes and stay closed until about 26 weeks"
+   ],
+   [
+    "Sex",
+    "The outer sex organs still look the same in boys and girls"
+   ]
+  ],
+  "basis": "A surface scan of a real embryo of this stage from the Carnegie Collection, published by NIH 3D. Only the outside is shown, without the sac or cord, turned so the head is up, and resized to the typical greatest length for the stage, since each embryo differs a little."
+ },
+ {
   "id": "w12",
   "place": "before-birth",
   "label": "12 weeks",

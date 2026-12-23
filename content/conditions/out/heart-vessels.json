@@ -1,0 +1,706 @@
+{
+  "heart": {
+    "parts": [
+      "left-atrium",
+      "right-atrium",
+      "left-ventricle",
+      "right-ventricle",
+      "anterior-papillary-muscle-of-right-ventricle",
+      "inferior-papillary-muscle-of-left-ventricle",
+      "inferior-papillary-muscle-of-right-ventricle",
+      "septal-papillary-muscle-of-right-ventricle"
+    ],
+    "conditions": [
+      {
+        "id": "heart-attack",
+        "name": "Heart attack",
+        "summary": "Part of the heart muscle is cut off from its blood supply and starts to die. The usual cause is a blood clot in a coronary artery.",
+        "change": "A patch of the heart wall, most often in the left ventricle, stops squeezing properly. If blood flow is not restored quickly, the dead muscle is replaced over the following weeks by a stiff, pale scar that cannot contract.",
+        "signs": [
+          "Chest pain that feels tight, heavy or squeezing",
+          "Pain spreading to the arms, neck, jaw, back or stomach",
+          "Sweating, feeling sick or light-headed",
+          "Shortness of breath"
+        ],
+        "doctor": "This is an emergency. Call an ambulance straight away for sudden chest pain that does not go away, or chest pain with sweating, sickness or breathlessness. Pain can be mild or missing, especially in older people and people with diabetes.",
+        "common": "Very common worldwide. Heart attack and stroke caused about 85 in every 100 of the 19.8 million deaths from heart and blood vessel disease in 2022.",
+        "risk": [
+          "Smoking",
+          "High blood pressure",
+          "High cholesterol",
+          "Diabetes",
+          "Older age",
+          "Close family history of heart disease"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/heart-attack/",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction",
+          "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+        ]
+      },
+      {
+        "id": "heart-failure",
+        "name": "Heart failure",
+        "summary": "The heart cannot pump blood around the body as well as it should. It does not mean the heart has stopped.",
+        "change": "The heart wall may become stretched and thin, so the chamber is large but squeezes weakly. Or it may become thick and stiff, so the chamber cannot fill properly. Blood backs up and fluid collects in the lungs and legs.",
+        "signs": [
+          "Breathlessness when active or lying flat",
+          "Swollen ankles and legs",
+          "Tiredness",
+          "Waking at night short of breath"
+        ],
+        "doctor": "See a doctor about breathlessness, swelling or tiredness that lasts or is getting worse. Call an ambulance for severe difficulty breathing, blue, grey or very pale lips or skin, or if someone collapses.",
+        "common": "More than 6 million adults in the United States have it. It is more common in older people.",
+        "risk": [
+          "High blood pressure",
+          "Coronary heart disease or a past heart attack",
+          "Heart valve disease",
+          "Diabetes",
+          "Obesity"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/heart-failure/",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/heart-failure/heart-failure-hf",
+          "https://www.nhlbi.nih.gov/health/heart-failure"
+        ]
+      },
+      {
+        "id": "atrial-fibrillation",
+        "name": "Atrial fibrillation",
+        "summary": "A heart rhythm problem that makes the heartbeat irregular and often fast.",
+        "change": "The two upper chambers (atria) quiver instead of squeezing in a steady beat. Blood can pool there and form clots, most often in a small pouch of the left atrium. A clot that breaks free can travel to the brain.",
+        "signs": [
+          "A fluttering or pounding heartbeat",
+          "Tiredness",
+          "Breathlessness",
+          "Dizziness",
+          "Sometimes no symptoms at all"
+        ],
+        "doctor": "See a doctor about a heartbeat that is often irregular or fast. Call an ambulance if this comes with chest pain, breathlessness or fainting, or with signs of a stroke: a drooping face, a weak arm or slurred speech.",
+        "common": "About 52 million people worldwide in 2021, counted together with a similar rhythm problem called atrial flutter. It becomes more common with age.",
+        "risk": [
+          "Older age",
+          "High blood pressure",
+          "Heart valve disease or coronary heart disease",
+          "Overactive thyroid",
+          "Drinking a lot of alcohol",
+          "Obesity"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/atrial-fibrillation/",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12133759/"
+        ]
+      }
+    ]
+  },
+  "heart-valves": {
+    "parts": [
+      "anterior-semilunar-leaflet-of-pulmonary-valve",
+      "inferior-leaflet-of-right-atrioventricular-valve",
+      "left-coronary-leaflet",
+      "left-semilunar-leaflet-of-pulmonary-valve",
+      "non-coronary-leaflet",
+      "posterior-leaflet-of-left-atrioventricular-valve",
+      "right-coronary-leaflet",
+      "right-semilunar-leaflet-of-pulmonary-valve",
+      "septal-leaflet-of-right-atrioventricular-valve"
+    ],
+    "conditions": [
+      {
+        "id": "aortic-stenosis",
+        "name": "Aortic stenosis",
+        "summary": "The valve between the heart and the aorta becomes narrow and does not open fully.",
+        "change": "The three thin leaflets of the aortic valve become thick and stiff with calcium. The opening shrinks to a narrow slit. The left ventricle has to push harder, and its wall thickens.",
+        "signs": [
+          "Often none for years",
+          "Breathlessness when active",
+          "Chest pain when active",
+          "Dizziness or fainting when active"
+        ],
+        "doctor": "See a doctor about breathlessness, chest pain or fainting during activity. Call an ambulance for sudden chest pain, severe difficulty breathing or collapse.",
+        "common": "Mostly affects older people. In more than 1 in 4 people over 65 the valve leaflets are thickened, and this can go on to narrow the valve.",
+        "risk": [
+          "Older age",
+          "Being born with a valve that has two leaflets instead of three",
+          "Past rheumatic fever"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/heart-valve-disorders/aortic-stenosis",
+          "https://www.nhs.uk/conditions/heart-valve-disease/"
+        ]
+      },
+      {
+        "id": "mitral-regurgitation",
+        "name": "Leaking mitral valve (mitral regurgitation)",
+        "summary": "The valve between the left atrium and left ventricle does not close tightly, so some blood leaks backwards.",
+        "change": "The mitral leaflets do not meet when the ventricle squeezes. A leaflet may be floppy, scarred or torn away from its cord. Blood jets back into the left atrium, which slowly becomes larger.",
+        "signs": [
+          "Often none when mild",
+          "Breathlessness",
+          "Tiredness",
+          "Feeling the heartbeat (palpitations)"
+        ],
+        "doctor": "See a doctor about lasting breathlessness, tiredness or palpitations. Call an ambulance for sudden severe difficulty breathing or chest pain.",
+        "common": "One of the more common heart valve problems. The exact number is not known.",
+        "risk": [
+          "A floppy valve (mitral valve prolapse)",
+          "A past heart attack",
+          "Past rheumatic fever",
+          "A heart infection"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/heart-valve-disorders/mitral-regurgitation",
+          "https://www.nhs.uk/conditions/heart-valve-disease/"
+        ]
+      },
+      {
+        "id": "rheumatic-heart-disease",
+        "name": "Rheumatic heart disease",
+        "summary": "Lasting damage to the heart valves caused by rheumatic fever, which can follow a throat infection with streptococcus bacteria.",
+        "change": "The body attacks its own valve tissue after the infection. The leaflets, most often of the mitral valve, become thick and scarred and their edges stick together. The valve can become narrow, leaky or both.",
+        "signs": [
+          "Breathlessness",
+          "Tiredness",
+          "Chest pain",
+          "Palpitations",
+          "Swollen legs"
+        ],
+        "doctor": "See a doctor about a bad sore throat, or about joint pain and fever a few weeks after one, especially in a child. Call an ambulance for severe difficulty breathing, chest pain or signs of a stroke.",
+        "common": "About 55 million people worldwide, mostly in low- and middle-income countries. It is the most common heart disease acquired by people under 25.",
+        "risk": [
+          "Repeated untreated streptococcus throat infections",
+          "Crowded housing",
+          "Poor access to health care",
+          "Having had rheumatic fever before"
+        ],
+        "sources": [
+          "https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease",
+          "https://www.nhs.uk/conditions/rheumatic-fever/"
+        ]
+      },
+      {
+        "id": "infective-endocarditis",
+        "name": "Endocarditis",
+        "summary": "An infection of the inner lining of the heart, usually on a valve.",
+        "change": "Germs from the blood settle on a valve and build small, rough clumps on the leaflets. The infection can eat holes in the leaflets so the valve leaks. Pieces of a clump can break off and block an artery elsewhere.",
+        "signs": [
+          "A high temperature that keeps coming back",
+          "Night sweats and chills",
+          "Tiredness and weight loss",
+          "Breathlessness"
+        ],
+        "doctor": "See a doctor urgently about a lasting fever, especially after valve surgery or with a known valve problem. Call an ambulance for severe breathlessness, or for a drooping face, a weak arm or slurred speech.",
+        "common": "Rare. It is more common in men and in people over 50.",
+        "risk": [
+          "An artificial heart valve",
+          "A damaged valve or a heart condition present from birth",
+          "Having had endocarditis before",
+          "Injecting drugs"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/endocarditis/",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/endocarditis/infective-endocarditis"
+        ]
+      }
+    ]
+  },
+  "coronary-arteries": {
+    "parts": [
+      "left-coronary-artery",
+      "right-coronary-artery",
+      "anterior-interventricular-artery",
+      "circumflex-artery-of-heart",
+      "marginal-artery",
+      "right-inferolateral-branch-of-right-coronary-artery",
+      "septal-branches-of-anterior-interventricular-artery"
+    ],
+    "conditions": [
+      {
+        "id": "coronary-heart-disease",
+        "name": "Coronary heart disease and angina",
+        "summary": "Fatty deposits narrow the arteries that feed the heart muscle. Angina is the chest pain this can cause.",
+        "change": "Fatty lumps called plaques build up inside the artery wall and make the channel narrower. At rest enough blood may still get through. During exercise the heart muscle needs more than the narrowed artery can carry.",
+        "signs": [
+          "Chest tightness or pain during activity or stress that eases with rest",
+          "Pain in the arm, neck, jaw or back",
+          "Breathlessness",
+          "Often no symptoms at first"
+        ],
+        "doctor": "See a doctor about chest pain that comes with activity and stops with rest. Call an ambulance if chest pain does not stop after a few minutes of rest, because it may be a heart attack.",
+        "common": "About 1 in 20 adults in the United States.",
+        "risk": [
+          "Smoking",
+          "High cholesterol",
+          "High blood pressure",
+          "Diabetes",
+          "Older age",
+          "Being inactive or having obesity"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/coronary-heart-disease/",
+          "https://www.nhs.uk/conditions/angina/",
+          "https://www.nhlbi.nih.gov/health/coronary-heart-disease"
+        ]
+      },
+      {
+        "id": "coronary-artery-blockage",
+        "name": "Sudden coronary artery blockage",
+        "summary": "A coronary artery is suddenly blocked by a clot. This is the event that causes most heart attacks.",
+        "change": "A plaque in the artery wall splits open and a blood clot forms on it. The clot partly or fully plugs the artery within minutes. The heart muscle beyond the plug no longer gets enough oxygen.",
+        "signs": [
+          "Sudden chest pain, pressure or tightness",
+          "Pain spreading to the arm, neck, jaw, back or stomach",
+          "Sweating",
+          "Feeling sick, faint or very breathless"
+        ],
+        "doctor": "This is an emergency. Call an ambulance straight away. The sooner the artery is reopened, the more heart muscle can be saved.",
+        "common": "Not known separately. It is the usual cause of heart attack, which is one of the most common causes of death worldwide.",
+        "risk": [
+          "Coronary heart disease",
+          "Smoking",
+          "High blood pressure",
+          "High cholesterol",
+          "Diabetes"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction",
+          "https://www.nhs.uk/conditions/heart-attack/",
+          "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+        ]
+      }
+    ]
+  },
+  "aorta": {
+    "parts": [
+      "ascending-aorta",
+      "aortic-arch",
+      "thoracic-aorta",
+      "abdominal-aorta"
+    ],
+    "conditions": [
+      {
+        "id": "abdominal-aortic-aneurysm",
+        "name": "Abdominal aortic aneurysm",
+        "summary": "A bulge in the main artery as it passes through the belly.",
+        "change": "A weak stretch of the aortic wall balloons outwards, usually below the arteries to the kidneys. It often grows slowly over years. The larger it gets, the more likely it is to burst.",
+        "signs": [
+          "Usually none",
+          "A throbbing feeling in the belly",
+          "Lasting belly or back pain"
+        ],
+        "doctor": "See a doctor about a throbbing lump in the belly. Call an ambulance for sudden, severe pain in the belly or back, especially with pale skin, fainting or difficulty breathing. This can mean the aneurysm has burst.",
+        "common": "Most common in older men. The exact number is not known, because most cause no symptoms.",
+        "risk": [
+          "Older age",
+          "Being male",
+          "Smoking",
+          "High blood pressure",
+          "A parent, brother or sister with one"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/abdominal-aortic-aneurysms"
+        ]
+      },
+      {
+        "id": "aortic-dissection",
+        "name": "Aortic dissection",
+        "summary": "A tear in the inner layer of the aorta that lets blood force its way into the wall.",
+        "change": "Blood enters through the tear and splits the layers of the wall apart. This makes a second, false channel beside the real one. The false channel can squeeze the real one shut, block branches or burst.",
+        "signs": [
+          "Sudden, very severe pain in the chest or between the shoulder blades",
+          "Pain that feels tearing and may move",
+          "Fainting",
+          "Weakness on one side or in the legs"
+        ],
+        "doctor": "This is an emergency. Call an ambulance straight away for sudden, severe chest or upper back pain.",
+        "common": "Rare: about 3 in every 100,000 people each year.",
+        "risk": [
+          "High blood pressure",
+          "Conditions that weaken connective tissue, such as Marfan syndrome",
+          "An aneurysm of the aorta",
+          "Injury to the chest"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
+          "https://medlineplus.gov/ency/article/000181.htm"
+        ]
+      }
+    ]
+  },
+  "carotid-arteries": {
+    "parts": [
+      "left-common-carotid-artery",
+      "right-common-carotid-artery",
+      "internal-carotid-artery",
+      "external-carotid-artery"
+    ],
+    "conditions": [
+      {
+        "id": "carotid-stenosis",
+        "name": "Narrowed carotid artery",
+        "summary": "Fatty deposits narrow one of the two large neck arteries that supply the brain.",
+        "change": "Plaque builds up in the artery wall, often where the common carotid splits in two. The channel narrows. Bits of plaque or clot can break off and travel up into an artery of the brain.",
+        "signs": [
+          "Usually none",
+          "A whooshing sound heard by a doctor through a stethoscope",
+          "A mini-stroke or stroke may be the first sign"
+        ],
+        "doctor": "Call an ambulance for any sign of a stroke, even if it passes. Use FAST: Face drooping, Arm weakness, Speech problems, Time to call.",
+        "common": "Not known. It is more common in older people and in people who smoke.",
+        "risk": [
+          "Smoking",
+          "High blood pressure",
+          "High cholesterol",
+          "Diabetes",
+          "Older age"
+        ],
+        "sources": [
+          "https://medlineplus.gov/ency/article/007427.htm",
+          "https://medlineplus.gov/carotidarterydisease.html"
+        ]
+      },
+      {
+        "id": "transient-ischaemic-attack",
+        "name": "Mini-stroke (TIA)",
+        "summary": "Blood flow to part of the brain is blocked for a short time. The symptoms are the same as a stroke but pass.",
+        "change": "A small clot, often from a narrowed carotid artery or from the heart, lodges in a brain artery and then breaks up or moves on. Blood flow returns before lasting damage is done.",
+        "signs": [
+          "Face drooping on one side",
+          "Weakness or numbness in one arm",
+          "Slurred or muddled speech",
+          "Sudden loss of sight in one eye"
+        ],
+        "doctor": "Call an ambulance straight away, even if the symptoms have stopped. A mini-stroke can be a warning that a full stroke is coming. It cannot be told apart from a stroke while it is happening.",
+        "common": "Not known exactly. It is most common in middle-aged and older people.",
+        "risk": [
+          "High blood pressure",
+          "Smoking",
+          "Atrial fibrillation",
+          "Diabetes",
+          "High cholesterol",
+          "Older age"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/",
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/transient-ischemic-attacks"
+        ]
+      }
+    ]
+  },
+  "brain-arteries": {
+    "parts": [
+      "anterior-cerebral-artery",
+      "anterior-communicating-artery",
+      "middle-cerebral-artery-m1-segment",
+      "middle-cerebral-artery-m3-segment",
+      "insular-branches-of-middle-cerebral-artery-m2-segment",
+      "posterior-cerebral-artery",
+      "posterior-communicating-artery",
+      "basilar-artery",
+      "vertebral-artery",
+      "anterior-inferior-cerebellar-artery",
+      "posterior-inferior-cerebellar-artery",
+      "superior-cerebellar-artery",
+      "pericallosal-artery",
+      "callosomarginal-artery",
+      "frontal-branches-of-callosomarginal-artery",
+      "orbitofrontal-branches-of-anterior-cerebral-artery",
+      "prefrontal-artery",
+      "artery-of-central-sulcus",
+      "artery-of-precentral-sulcus",
+      "postcentral-arterial-branch",
+      "parietal-branches-of-middle-cerebral-artery",
+      "posterior-parietal-artery",
+      "temporal-branches-of-middle-cerebral-artery",
+      "anterior-temporal-branch",
+      "posterior-temporal-branch",
+      "temporo-occipital-branch",
+      "branch-to-angular-gyrus",
+      "parieto-occipital-artery",
+      "lateral-occipital-artery",
+      "medial-occipital-artery",
+      "lateral-frontobasal-artery",
+      "proximal-lateral-striate-branches",
+      "distal-lateral-striate-branches",
+      "lateral-pontine-branches-of-basilar-artery",
+      "medial-pontine-branches-of-basilar-artery"
+    ],
+    "conditions": [
+      {
+        "id": "ischaemic-stroke",
+        "name": "Stroke caused by a clot",
+        "summary": "An artery in the brain is blocked, and the part of the brain it feeds starts to die.",
+        "change": "A clot or piece of plaque plugs the artery. No blood flows beyond it. The brain tissue there swells at first and later shrinks to leave a gap. What is lost depends on which artery is blocked.",
+        "signs": [
+          "Face: one side droops",
+          "Arms: one arm is weak or numb",
+          "Speech: slurred or muddled",
+          "Sudden loss of sight, balance or feeling on one side"
+        ],
+        "doctor": "This is an emergency. Remember FAST: Face, Arms, Speech, Time to call an ambulance. Call even if the symptoms go away. Early treatment can limit the damage.",
+        "common": "About 12 million new strokes of all types worldwide in 2021. About 8 in 10 strokes are caused by a blocked artery.",
+        "risk": [
+          "High blood pressure",
+          "Smoking",
+          "Atrial fibrillation",
+          "Diabetes",
+          "High cholesterol",
+          "Older age"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke",
+          "https://www.who.int/news-room/fact-sheets/detail/stroke"
+        ]
+      },
+      {
+        "id": "brain-haemorrhage",
+        "name": "Bleeding in the brain (haemorrhagic stroke)",
+        "summary": "A blood vessel inside the brain bursts and blood leaks into the brain tissue.",
+        "change": "Years of high blood pressure can weaken small arteries deep in the brain. When one bursts, blood collects in a pool that presses on the brain around it and raises the pressure in the skull.",
+        "signs": [
+          "Sudden severe headache",
+          "Weakness or numbness on one side",
+          "Confusion or drowsiness",
+          "Vomiting",
+          "Seizure"
+        ],
+        "doctor": "This is an emergency. Call an ambulance straight away for a sudden severe headache, a drooping face, a weak arm, slurred speech, a seizure or collapse.",
+        "common": "About 2 in 10 strokes are caused by bleeding in or around the brain.",
+        "risk": [
+          "High blood pressure",
+          "Older age",
+          "Smoking",
+          "Medicines that thin the blood",
+          "Weak or abnormal blood vessels in the brain"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/intracerebral-hemorrhage",
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke"
+        ]
+      },
+      {
+        "id": "brain-aneurysm",
+        "name": "Brain aneurysm",
+        "summary": "A weak spot in a brain artery that bulges out like a small berry. If it bursts it causes a dangerous bleed called a subarachnoid haemorrhage.",
+        "change": "The bulge usually forms where arteries branch at the base of the brain. Its wall is thin. If it splits, blood spreads into the space around the brain.",
+        "signs": [
+          "Usually none unless it bursts",
+          "A sudden, extremely painful headache",
+          "Stiff neck and dislike of light",
+          "Double vision or a drooping eyelid"
+        ],
+        "doctor": "Call an ambulance for a sudden headache that is the worst ever felt, or a headache with vomiting, a stiff neck, a seizure or collapse.",
+        "common": "About 1 in 50 people have a brain aneurysm. Most never burst.",
+        "risk": [
+          "High blood pressure",
+          "Smoking",
+          "Close relatives with a brain aneurysm",
+          "Some inherited conditions, such as polycystic kidney disease"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/brain-aneurysm/",
+          "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/",
+          "https://medlineplus.gov/ency/article/001414.htm"
+        ]
+      }
+    ]
+  },
+  "leg-arteries": {
+    "parts": [
+      "common-iliac-artery",
+      "external-iliac-artery",
+      "femoral-artery",
+      "deep-femoral-artery",
+      "perforating-femoral-arteries",
+      "lateral-circumflex-femoral-artery",
+      "medial-circumflex-femoral-artery",
+      "descending-branch-of-lateral-circumflex-femoral-artery",
+      "popliteal-artery",
+      "anterior-tibial-artery",
+      "posterior-tibial-artery",
+      "fibular-artery",
+      "dorsalis-pedis-artery",
+      "lateral-plantar-artery",
+      "medial-plantar-artery",
+      "superficial-branch-of-medial-plantar-artery",
+      "plantar-arch",
+      "deep-plantar-artery",
+      "arcuate-artery",
+      "lateral-tarsal-artery",
+      "patellar-anastomosis",
+      "dorsal-digital-arteries-of-foot",
+      "dorsal-metatarsal-arteries",
+      "plantar-metatarsal-arteries",
+      "perforating-branches-of-plantar-metatarsal-arteries",
+      "common-plantar-digital-arteries",
+      "proper-plantar-digital-arteries",
+      "calcaneal-branches-of-fibular-artery",
+      "calcaneal-branches-of-posterior-tibial-artery",
+      "inferior-lateral-genicular-artery",
+      "inferior-medial-genicular-artery",
+      "middle-genicular-artery",
+      "superior-lateral-genicular-artery",
+      "superior-medial-genicular-artery"
+    ],
+    "conditions": [
+      {
+        "id": "peripheral-arterial-disease",
+        "name": "Peripheral arterial disease",
+        "summary": "Fatty deposits narrow the arteries of the legs, so the leg muscles get too little blood.",
+        "change": "Plaque builds up in the artery walls, often in the thigh and behind the knee. The channel becomes narrow or blocked. Smaller side branches may widen to carry blood around the blockage.",
+        "signs": [
+          "Cramping calf, thigh or buttock pain when walking that eases with rest",
+          "Cold or numb feet",
+          "Sores on the feet that heal slowly",
+          "Shiny skin or hair loss on the legs"
+        ],
+        "doctor": "See a doctor about leg pain that comes with walking and stops with rest, or a foot sore that does not heal. Call an ambulance or go to an emergency department if a leg suddenly becomes very painful, pale, cold or numb.",
+        "common": "More than 8 million people aged 40 and over in the United States. Many have no symptoms.",
+        "risk": [
+          "Smoking",
+          "Diabetes",
+          "High blood pressure",
+          "High cholesterol",
+          "Older age"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/peripheral-artery-disease",
+          "https://www.nhlbi.nih.gov/health/peripheral-artery-disease"
+        ]
+      },
+      {
+        "id": "acute-limb-ischaemia",
+        "name": "Sudden blockage of a leg artery",
+        "summary": "Blood flow to the leg stops suddenly. Without quick treatment the leg can be lost.",
+        "change": "A clot forms on a damaged artery wall, or travels from the heart, and plugs a leg artery. The leg below the plug turns pale and cold and has no pulse. Nerves and muscles begin to be damaged within hours.",
+        "signs": [
+          "Sudden severe pain in the leg",
+          "Pale and cold skin",
+          "Numbness or pins and needles",
+          "Being unable to move the foot"
+        ],
+        "doctor": "This is an emergency. Call an ambulance straight away for a leg that is suddenly painful, pale, cold or numb.",
+        "common": "Not known. It is uncommon compared with slow narrowing of the leg arteries.",
+        "risk": [
+          "Peripheral arterial disease",
+          "Atrial fibrillation or another heart problem that forms clots",
+          "Smoking"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/acute-limb-ischemia",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/peripheral-artery-disease"
+        ]
+      }
+    ]
+  },
+  "leg-veins": {
+    "parts": [
+      "external-iliac-vein",
+      "femoral-vein",
+      "deep-femoral-vein",
+      "popliteal-vein",
+      "genicular-veins",
+      "anterior-tibial-veins",
+      "posterior-tibial-veins",
+      "fibular-veins",
+      "great-saphenous-vein",
+      "small-saphenous-vein",
+      "perforating-veins",
+      "lateral-circumflex-femoral-veins",
+      "medial-circumflex-femoral-veins",
+      "dorsal-venous-arch-of-foot",
+      "dorsal-digital-veins-of-foot",
+      "dorsal-metatarsal-veins",
+      "intercapitular-veins-of-foot",
+      "lateral-plantar-veins",
+      "medial-plantar-veins",
+      "plantar-venous-arch",
+      "plantar-digital-veins",
+      "plantar-metatarsal-veins"
+    ],
+    "conditions": [
+      {
+        "id": "varicose-veins",
+        "name": "Varicose veins",
+        "summary": "Swollen, twisted veins just under the skin, usually in the legs.",
+        "change": "Small one-way valves inside the vein stop closing properly. Blood falls back and pools. The vein stretches, bulges and becomes winding and blue or purple.",
+        "signs": [
+          "Lumpy, twisted veins on the legs",
+          "Aching or heavy legs",
+          "Swollen ankles",
+          "Itching over the vein"
+        ],
+        "doctor": "See a doctor if the veins ache, the skin over them changes colour or a sore appears. Press firmly on a bleeding vein and get urgent help if it does not stop. Sudden swelling and pain in one leg needs urgent care, as it may be a clot.",
+        "common": "Very common. The exact number is not known.",
+        "risk": [
+          "Older age",
+          "Being female",
+          "Pregnancy",
+          "Family history",
+          "Being overweight",
+          "Standing for long periods"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/varicose-veins/",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/varicose-veins"
+        ]
+      },
+      {
+        "id": "deep-vein-thrombosis",
+        "name": "Deep vein thrombosis (DVT)",
+        "summary": "A blood clot in a deep vein, usually in the calf or thigh.",
+        "change": "The clot partly or fully fills the vein, so blood cannot drain well and the leg swells. Part of the clot can break off and travel through the heart to the lungs.",
+        "signs": [
+          "Throbbing pain in one calf or thigh",
+          "Swelling, usually in one leg",
+          "Warm skin over the painful area",
+          "Red or darkened skin"
+        ],
+        "doctor": "Get medical help the same day for pain and swelling in one leg. Call an ambulance if there is also breathlessness or chest pain, because the clot may have reached the lungs (pulmonary embolism).",
+        "common": "Clots in the deep veins and lungs together cause up to 600,000 events a year in the United States.",
+        "risk": [
+          "A recent operation or hospital stay",
+          "Not moving for a long time",
+          "Cancer",
+          "Pregnancy and the weeks after birth",
+          "Some hormone medicines",
+          "Having had a clot before"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt",
+          "https://www.nhlbi.nih.gov/health/venous-thromboembolism"
+        ]
+      },
+      {
+        "id": "chronic-venous-insufficiency",
+        "name": "Poor vein drainage and leg ulcers",
+        "summary": "The leg veins cannot return blood to the heart well, so the lower leg swells and the skin becomes damaged.",
+        "change": "The valves in the veins are worn or were damaged by an old clot. Pressure stays high in the veins near the ankle. The skin there becomes brown, hard and thin, and can break open into a slow-healing sore.",
+        "signs": [
+          "Swollen ankles, worse by evening",
+          "Aching, heavy legs",
+          "Brown, itchy or hardened skin near the ankle",
+          "A sore on the lower leg that does not heal"
+        ],
+        "doctor": "See a doctor about a leg wound that has not healed after 2 weeks. Get urgent help if the wound becomes hot, swollen or smelly, or if there is a fever.",
+        "common": "Leg ulcers from poor vein drainage are more common in older people. Up to half of people who have had a deep vein clot develop lasting swelling or skin changes.",
+        "risk": [
+          "A past deep vein clot",
+          "Varicose veins",
+          "Older age",
+          "Obesity",
+          "Not being able to move around much"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/chronic-venous-insufficiency-and-post-thrombotic-syndrome",
+          "https://www.nhs.uk/conditions/venous-leg-ulcer/"
+        ]
+      }
+    ]
+  }
+}

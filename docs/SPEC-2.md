@@ -56,3 +56,11 @@ Layer `skin` in Before birth is the embryo's surface. In Growing up the child ha
 
 ## Done means
 Everything in SPEC.md's quality bar, plus: no more than one panel over the body at 1440x900; at 390x844 the body gets at least half the height with nothing selected; dev and build work; `npx tsc --noEmit` clean; checked in a real browser in light and dark.
+
+## Looking inside
+
+- **Cut open.** The scissors button cuts the body from the front, the side or the top, with a slider for depth. The view turns to face the cut, and inner faces show as flat cut surfaces. In the address as `cut=side:0.50`.
+- **Flow.** The wave button shows blood (red rich in oxygen, blue poor in it, through the heart chambers and the lungs), lymph (node to node into the thoracic and right lymphatic ducts) or brain fluid (choroid plexus, ventricles, aqueduct, around the brain and cord, out at the top). Adults only. Paths are the centre lines of the vessels (`pipeline/flow.py`); arteries are traced out from the aortic root and pulmonary trunk and veins back to the venae cavae, so directions follow the anatomy, not a measurement. In the address as `flow=blood`.
+- **What can go wrong.** 178 common problems across 62 topics, written by Claude Alt with sources and checked by Codex (one serious fix, the choking advice in pregnancy). Each can pick out the parts it affects, and 14 show a mark: a stone, clot, plaque, bulge or inflammation.
+- **Embryos.** Carnegie stages 12 to 23 (weeks 5 to 10 of pregnancy) are scans of real embryos from NIH 3D.
+- **Female legs.** Her hip and leg muscles are the Visible Human Female models from the University of Denver, fitted to her bones.

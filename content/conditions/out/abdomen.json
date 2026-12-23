@@ -1,0 +1,851 @@
+{
+  "stomach": {
+    "parts": [
+      "stomach",
+      "mucosa-of-stomach"
+    ],
+    "conditions": [
+      {
+        "id": "gastritis",
+        "name": "Gastritis",
+        "summary": "The lining of the stomach becomes inflamed.",
+        "change": "The normally pink, folded lining becomes red and swollen and may have small raw patches. If it lasts for years, the lining can become thin and make less acid.",
+        "signs": [
+          "Pain or burning in the upper belly",
+          "Feeling full or bloated",
+          "Feeling sick",
+          "Often no symptoms"
+        ],
+        "doctor": "See a doctor if indigestion lasts more than a week or keeps coming back. Call an ambulance for vomiting blood or something like coffee grounds, black sticky stools, or sudden severe pain.",
+        "common": "Not known exactly. It is most often caused by Helicobacter pylori, a very common stomach infection.",
+        "risk": [
+          "Infection with Helicobacter pylori bacteria",
+          "Regular use of anti-inflammatory painkillers or aspirin",
+          "Drinking a lot of alcohol",
+          "Severe illness"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/gastritis/",
+          "https://www.merckmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis",
+          "https://www.merckmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/helicobacter-pylori-infection"
+        ]
+      },
+      {
+        "id": "stomach-ulcer",
+        "name": "Stomach ulcer",
+        "summary": "An open sore in the lining of the stomach.",
+        "change": "Acid eats a small, round crater through the lining into the wall below. It can reach a blood vessel and bleed, or go right through the wall and make a hole.",
+        "signs": [
+          "Burning or gnawing pain in the upper belly",
+          "Indigestion",
+          "Feeling sick",
+          "Often no symptoms until it bleeds"
+        ],
+        "doctor": "See a doctor about upper belly pain that keeps coming back. Call an ambulance for vomiting blood, black sticky stools, or sudden sharp belly pain that gets worse.",
+        "common": "About 1 to 6 in 100 people in the United States have an ulcer of the stomach or duodenum.",
+        "risk": [
+          "Infection with Helicobacter pylori bacteria",
+          "Regular use of anti-inflammatory painkillers or aspirin",
+          "Smoking",
+          "Older age"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/stomach-ulcer/",
+          "https://www.merckmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/definition-facts"
+        ]
+      },
+      {
+        "id": "stomach-cancer",
+        "name": "Stomach cancer",
+        "summary": "A cancer that usually starts in the inner lining of the stomach.",
+        "change": "A lump or a sore with raised edges grows from the lining into the wall. In some types the whole wall becomes thick and stiff, so the stomach cannot stretch.",
+        "signs": [
+          "Heartburn or indigestion that does not go away",
+          "Feeling full after small meals",
+          "Weight loss",
+          "Feeling sick",
+          "Trouble swallowing"
+        ],
+        "doctor": "See a doctor about indigestion that lasts 3 weeks or more, trouble swallowing or weight loss. Call an ambulance for vomiting blood.",
+        "common": "The fifth most common cancer worldwide. It is most common in eastern Asia. In the United States about 1 in 125 people get it during their lifetime.",
+        "risk": [
+          "Long-term Helicobacter pylori infection",
+          "Older age",
+          "Being male",
+          "Smoking",
+          "A diet high in salted food",
+          "A close relative with stomach cancer"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/stomach-cancer/symptoms/",
+          "https://www.merckmanuals.com/home/cancer/tumors-of-the-digestive-system/stomach-cancer",
+          "https://seer.cancer.gov/statfacts/html/stomach.html"
+        ]
+      }
+    ]
+  },
+  "small-intestine": {
+    "parts": [
+      "duodenum",
+      "jejunum",
+      "ileum"
+    ],
+    "conditions": [
+      {
+        "id": "duodenal-ulcer",
+        "name": "Duodenal ulcer",
+        "summary": "An open sore in the first part of the small intestine, just beyond the stomach.",
+        "change": "Stomach acid wears a small crater in the wall of the duodenum, usually in the first few centimetres. It can bleed or make a hole. Scarring can narrow the way out of the stomach.",
+        "signs": [
+          "Burning pain in the upper belly",
+          "Pain that eases after eating and then returns",
+          "Pain that wakes the person at night",
+          "Feeling sick"
+        ],
+        "doctor": "See a doctor about upper belly pain that keeps coming back. Call an ambulance for vomiting blood, black sticky stools, or sudden severe belly pain.",
+        "common": "The most common type of peptic ulcer. About 1 to 6 in 100 people in the United States have a stomach or duodenal ulcer.",
+        "risk": [
+          "Infection with Helicobacter pylori bacteria",
+          "Regular use of anti-inflammatory painkillers or aspirin",
+          "Smoking"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/definition-facts"
+        ]
+      },
+      {
+        "id": "coeliac-disease",
+        "name": "Coeliac disease",
+        "summary": "The immune system damages the small intestine when gluten is eaten. Gluten is a protein in wheat, barley and rye.",
+        "change": "The lining is normally covered in tiny finger-like bumps called villi. In coeliac disease they shrink until the surface is almost flat. There is much less area to take in food. It heals slowly when gluten is avoided.",
+        "signs": [
+          "Diarrhoea or constipation",
+          "Bloating and belly pain",
+          "Tiredness",
+          "Weight loss",
+          "Poor growth in children"
+        ],
+        "doctor": "See a doctor about long-lasting bowel symptoms, tiredness or poor growth. Keep eating gluten until tests are done, because stopping early can make the results wrong.",
+        "common": "At least 1 in 100 people in the UK.",
+        "risk": [
+          "A parent, brother, sister or child with it",
+          "Type 1 diabetes",
+          "Autoimmune thyroid disease",
+          "Down's syndrome",
+          "Turner syndrome"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/coeliac-disease/",
+          "https://www.merckmanuals.com/home/digestive-disorders/malabsorption/celiac-disease"
+        ]
+      },
+      {
+        "id": "crohns-disease",
+        "name": "Crohn's disease",
+        "summary": "A lifelong condition in which parts of the gut become inflamed. It often affects the end of the small intestine.",
+        "change": "Patches of the wall become thick and ulcerated, with normal bowel in between. The channel can narrow. Deep ulcers may tunnel through to another loop of bowel or to the skin.",
+        "signs": [
+          "Diarrhoea",
+          "Belly pain and cramps",
+          "Blood in the stools",
+          "Tiredness and weight loss",
+          "Mouth ulcers"
+        ],
+        "doctor": "See a doctor about diarrhoea lasting more than 7 days, blood in the stools or weight loss. Call an ambulance for severe belly pain with vomiting and a swollen belly, or for heavy bleeding.",
+        "common": "About 1 million people in the United States. It often starts in teenagers and young adults.",
+        "risk": [
+          "A close relative with it",
+          "Smoking",
+          "Changes in the bacteria of the gut and in the immune system"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/crohns-disease/",
+          "https://www.merckmanuals.com/home/digestive-disorders/inflammatory-bowel-disease-ibd/crohn-disease",
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/crohns-disease/definition-facts"
+        ]
+      },
+      {
+        "id": "bowel-obstruction",
+        "name": "Blocked small intestine",
+        "summary": "Something stops food and fluid passing along the small intestine.",
+        "change": "The bowel is pinched or kinked, often by bands of scar tissue from an old operation or by a hernia. Above the block it swells with fluid and gas. Below it the bowel is empty and flat. If the blood supply is pinched too, the wall can die.",
+        "signs": [
+          "Cramping belly pain that comes in waves",
+          "Vomiting",
+          "A swollen belly",
+          "Not passing stools or gas"
+        ],
+        "doctor": "This is an emergency. Call an ambulance or go to an emergency department for belly pain with repeated vomiting, a swollen belly, and no stools or gas passed.",
+        "common": "Not known exactly. In nearly 1 in 4 people with it, the blood supply to the bowel is cut off.",
+        "risk": [
+          "Past surgery on the belly",
+          "Hernia",
+          "Crohn's disease",
+          "Tumour"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction",
+          "https://medlineplus.gov/ency/article/000260.htm"
+        ]
+      }
+    ]
+  },
+  "appendix": {
+    "parts": [
+      "vermiform-appendix",
+      "meso-appendix"
+    ],
+    "conditions": [
+      {
+        "id": "appendicitis",
+        "name": "Appendicitis",
+        "summary": "The appendix becomes swollen and infected.",
+        "change": "The opening of this narrow tube is blocked, often by hardened stool. It swells, turns red and fills with pus. If it bursts, infection spreads through the belly.",
+        "signs": [
+          "Pain that starts near the belly button and moves to the lower right side",
+          "Pain worse when moving, coughing or pressing",
+          "Loss of appetite and feeling sick",
+          "Fever"
+        ],
+        "doctor": "Get urgent medical help for belly pain that is getting worse. Call an ambulance for severe belly pain, or if the pain suddenly spreads across the belly, because the appendix may have burst.",
+        "common": "More than 1 in 20 people in the United States get it at some time. It is most common in the teens and twenties.",
+        "risk": [
+          "Being a teenager or young adult",
+          "It can happen to anyone, and usually no risk factor is found"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/appendicitis/",
+          "https://www.merckmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis"
+        ]
+      },
+      {
+        "id": "appendix-tumour",
+        "name": "Tumour of the appendix",
+        "summary": "A rare growth in the appendix. One type is a slow-growing neuroendocrine tumour, which starts in hormone-making cells.",
+        "change": "A small, firm lump forms, often near the tip. It may block the tube and cause appendicitis. Some other types make jelly-like mucus, which can leak into the belly.",
+        "signs": [
+          "Usually none",
+          "Signs of appendicitis",
+          "A swollen belly if it has spread"
+        ],
+        "doctor": "Most are found by chance when the appendix is removed. See a doctor about a belly that stays swollen or pain that does not go away. Severe pain in the lower right belly is an emergency.",
+        "common": "Very rare. Cancer of the appendix has been thought to affect about 1 or 2 people in every million each year in the United States.",
+        "risk": [
+          "Usually none known",
+          "Being in the fifties is more common for appendix cancer"
+        ],
+        "sources": [
+          "https://www.cancer.gov/pediatric-adult-rare-tumor/rare-tumors/rare-digestive-system-tumors/appendiceal-cancer",
+          "https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/gi-neuroendocrine-treatment-pdq"
+        ]
+      }
+    ]
+  },
+  "colon": {
+    "parts": [
+      "caecum",
+      "ascending-colon",
+      "transverse-colon",
+      "descending-colon",
+      "sigmoid-colon",
+      "free-taenia",
+      "mesocolic-taenia",
+      "omental-taenia"
+    ],
+    "conditions": [
+      {
+        "id": "irritable-bowel-syndrome",
+        "name": "Irritable bowel syndrome (IBS)",
+        "summary": "A long-term condition in which the bowel is over-sensitive and does not move food along evenly.",
+        "change": "The colon looks normal. Its muscle may squeeze too strongly or too weakly, and its nerves react more than usual to stretching and gas.",
+        "signs": [
+          "Belly pain that is often better after opening the bowels",
+          "Bloating",
+          "Diarrhoea, constipation or both",
+          "Mucus in the stools"
+        ],
+        "doctor": "See a doctor about bowel changes that last. Get checked soon if there is bleeding from the bottom, weight loss without trying, or a lump in the belly, because these are not signs of IBS.",
+        "common": "About 12 in 100 people in the United States.",
+        "risk": [
+          "Being female",
+          "Being under 50",
+          "A family history of IBS",
+          "A past gut infection",
+          "Stress"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/",
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts"
+        ]
+      },
+      {
+        "id": "diverticular-disease",
+        "name": "Diverticular disease and diverticulitis",
+        "summary": "Small pouches form in the wall of the colon. When a pouch becomes inflamed or infected it is called diverticulitis.",
+        "change": "Pea-sized pockets push out through weak spots in the wall, most often in the lower left part (sigmoid colon). An inflamed pouch is swollen and red, and may bleed or burst.",
+        "signs": [
+          "Often none",
+          "Pain in the lower left belly",
+          "Constipation or diarrhoea",
+          "Fever with constant pain in diverticulitis",
+          "Bleeding from the bottom"
+        ],
+        "doctor": "See a doctor about lasting belly pain or blood in the stools. Call an ambulance for severe pain with vomiting or a swollen belly, heavy bleeding, or confusion with a very high or low temperature.",
+        "common": "In the United States, more than 30 in 100 people in their fifties and more than 70 in 100 people over 80 have pouches. Fewer than 5 in 100 of them get diverticulitis.",
+        "risk": [
+          "Older age",
+          "Low-fibre diet",
+          "Obesity",
+          "Smoking",
+          "Regular use of anti-inflammatory painkillers"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/",
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/definition-facts"
+        ]
+      },
+      {
+        "id": "ulcerative-colitis",
+        "name": "Ulcerative colitis",
+        "summary": "A lifelong condition that inflames the lining of the colon and rectum.",
+        "change": "Inflammation starts in the rectum and spreads upwards without gaps. The lining is red and raw with many small bleeding ulcers. After years the colon can become short and smooth, like a pipe.",
+        "signs": [
+          "Diarrhoea with blood or mucus",
+          "Needing the toilet often and urgently",
+          "Belly cramps",
+          "Tiredness and weight loss"
+        ],
+        "doctor": "See a doctor about blood in the stools or diarrhoea lasting more than 7 days. Call an ambulance for severe belly pain, heavy bleeding, or a flare-up with fever and a fast heartbeat.",
+        "common": "About 600,000 to 900,000 people in the United States.",
+        "risk": [
+          "A close relative with inflammatory bowel disease",
+          "Being aged 15 to 30",
+          "Changes in the immune system"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/ulcerative-colitis/",
+          "https://www.merckmanuals.com/home/digestive-disorders/inflammatory-bowel-disease-ibd/ulcerative-colitis",
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/ulcerative-colitis/definition-facts"
+        ]
+      },
+      {
+        "id": "bowel-cancer",
+        "name": "Bowel cancer",
+        "summary": "A cancer that starts in the lining of the colon or rectum.",
+        "change": "Most start as a small growth on the lining called a polyp. Over years a polyp can turn into cancer, grow into the wall and form a ring that narrows the bowel.",
+        "signs": [
+          "A change in bowel habit",
+          "Blood in the stools or bleeding from the bottom",
+          "Belly pain or a lump",
+          "Weight loss",
+          "Tiredness from low iron"
+        ],
+        "doctor": "See a doctor about a change in bowel habit that lasts 3 weeks or more, or any blood in the stools. Call an ambulance for heavy bleeding, or for belly pain with vomiting and no stools or gas passed.",
+        "common": "The third most common cancer worldwide: about 1.9 million new cases in 2022.",
+        "risk": [
+          "Older age",
+          "A close relative with bowel cancer",
+          "A diet high in processed and red meat",
+          "Alcohol",
+          "Smoking",
+          "Obesity",
+          "Ulcerative colitis or Crohn's disease"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/bowel-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/bowel-cancer/causes/",
+          "https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer"
+        ]
+      }
+    ]
+  },
+  "rectum-anal-canal": {
+    "parts": [
+      "rectum",
+      "anal-canal"
+    ],
+    "conditions": [
+      {
+        "id": "haemorrhoids",
+        "name": "Piles (haemorrhoids)",
+        "summary": "Swollen blood vessels inside or around the anus.",
+        "change": "Cushions of blood vessels in the anal canal stretch and bulge. They may stay inside, or slip down and hang out as soft, purple or skin-coloured lumps.",
+        "signs": [
+          "Bright red blood after passing stools",
+          "Itching around the anus",
+          "A lump at the anus",
+          "Mucus after passing stools"
+        ],
+        "doctor": "See a doctor about bleeding, or if there is no improvement after a week. Call an ambulance for bleeding that does not stop, a lot of blood, or severe pain.",
+        "common": "About 1 in 20 people in the United States, and about half of adults over 50.",
+        "risk": [
+          "Constipation and straining",
+          "Pregnancy",
+          "Older age",
+          "Being overweight",
+          "Heavy lifting"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/piles-haemorrhoids/",
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/definition-facts"
+        ]
+      },
+      {
+        "id": "anal-fissure",
+        "name": "Anal fissure",
+        "summary": "A small tear in the lining of the anal canal.",
+        "change": "A short split opens in the thin lining, usually at the back. The ring of muscle around it goes into spasm, which reduces blood flow and slows healing.",
+        "signs": [
+          "Sharp pain when passing stools",
+          "Burning pain that can last for hours",
+          "A little bright red blood on the paper"
+        ],
+        "doctor": "See a doctor if the pain or bleeding does not go away. Get urgent help for heavy bleeding, or for severe pain with fever.",
+        "common": "Not known exactly. It is more common in young children and in people aged 15 to 40.",
+        "risk": [
+          "Constipation and hard stools",
+          "Long-lasting diarrhoea",
+          "Pregnancy and childbirth",
+          "Crohn's disease or ulcerative colitis"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/anal-fissure/",
+          "https://www.merckmanuals.com/home/digestive-disorders/anal-and-rectal-disorders/anal-fissure"
+        ]
+      },
+      {
+        "id": "rectal-cancer",
+        "name": "Rectal cancer",
+        "summary": "Bowel cancer that starts in the rectum, the last part of the bowel.",
+        "change": "A raised lump or an ulcer with hard edges grows on the lining and into the wall. It narrows the rectum and can make it feel full even when it is empty.",
+        "signs": [
+          "Bleeding when passing stools",
+          "Feeling that the bowel is not empty",
+          "Thinner stools or a change in bowel habit",
+          "Weight loss and tiredness"
+        ],
+        "doctor": "See a doctor about any bleeding from the bottom, even when piles seem likely. Call an ambulance for heavy bleeding or large clots.",
+        "common": "Counted with colon cancer, which together make the third most common cancer worldwide.",
+        "risk": [
+          "Older age",
+          "A close relative with bowel cancer",
+          "Polyps in the bowel",
+          "Smoking",
+          "Alcohol",
+          "Obesity"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/cancer/tumors-of-the-digestive-system/colorectal-cancer",
+          "https://www.nhs.uk/conditions/bowel-cancer/symptoms/",
+          "https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer"
+        ]
+      }
+    ]
+  },
+  "liver": {
+    "parts": [
+      "liver",
+      "anterior-lateral-segment-of-liver-vi",
+      "anterior-medial-segment-of-liver-v",
+      "left-anterior-lateral-segment-of-liver-iii",
+      "left-medial-segment-of-liver-iv",
+      "left-posterior-lateral-segment-of-liver-ii",
+      "posterior-lateral-segment-of-liver-vii",
+      "posterior-medial-segment-of-liver-viii",
+      "posterior-segment-of-liver-i"
+    ],
+    "conditions": [
+      {
+        "id": "fatty-liver",
+        "name": "Fatty liver disease",
+        "summary": "Too much fat builds up in the liver cells of people who drink little or no alcohol. Drinking a lot of alcohol can also cause a fatty liver.",
+        "change": "The liver becomes larger, paler and yellowish, with a rounded edge. In some people it also becomes inflamed, and over many years scars form.",
+        "signs": [
+          "Usually none",
+          "Tiredness",
+          "A dull ache in the upper right belly"
+        ],
+        "doctor": "It is often found by chance in a blood test or scan. See a doctor about lasting tiredness or belly pain. Get urgent help for yellow skin or eyes, vomiting blood or confusion.",
+        "common": "About 1 in 4 adults in the United States.",
+        "risk": [
+          "Obesity, especially fat around the waist",
+          "Type 2 diabetes",
+          "High cholesterol or other blood fats",
+          "High blood pressure"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/",
+          "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/definition-facts",
+          "https://www.merckmanuals.com/home/liver-and-gallbladder-disorders/manifestations-of-liver-disease/steatotic-liver-disease"
+        ]
+      },
+      {
+        "id": "viral-hepatitis",
+        "name": "Viral hepatitis",
+        "summary": "Infection of the liver by a virus. The main types are A, B, C, D and E. Types B and C can last for life.",
+        "change": "The liver becomes swollen and tender as its cells are damaged. With type B or C this may go on quietly for decades and leave the liver scarred.",
+        "signs": [
+          "Often none",
+          "Tiredness and loss of appetite",
+          "Feeling sick",
+          "Dark urine and pale stools",
+          "Yellow skin and eyes"
+        ],
+        "doctor": "See a doctor about yellow skin or eyes, or after possible contact with the virus. Call an ambulance for confusion, unusual drowsiness or vomiting blood in someone with hepatitis.",
+        "common": "About 240 million people worldwide had long-term hepatitis B in 2024, and about 47 million had long-term hepatitis C.",
+        "risk": [
+          "Being born to a mother with hepatitis B",
+          "Contact with infected blood or shared needles",
+          "Sex without a condom",
+          "Unsafe food or water (types A and E)",
+          "Not being vaccinated against A or B"
+        ],
+        "sources": [
+          "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+          "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c",
+          "https://www.nhs.uk/conditions/hepatitis/"
+        ]
+      },
+      {
+        "id": "cirrhosis",
+        "name": "Cirrhosis",
+        "summary": "Severe scarring of the liver after years of damage.",
+        "change": "The smooth liver becomes hard, shrunken and covered in small lumps. Scar tissue blocks blood flowing through it. Pressure rises in the vein from the gut, and fluid can collect in the belly.",
+        "signs": [
+          "None at first",
+          "Tiredness and weight loss",
+          "Yellow skin and eyes",
+          "Itchy skin and easy bruising",
+          "Swollen belly and legs"
+        ],
+        "doctor": "See a doctor about these signs, or for help with cutting down alcohol. Call an ambulance for vomiting blood, black stools, or sudden confusion or drowsiness.",
+        "common": "About 1 in 400 adults in the United States. The real number may be higher because many people do not know they have it.",
+        "risk": [
+          "Drinking a lot of alcohol for years",
+          "Hepatitis B or C",
+          "Fatty liver disease",
+          "Some inherited and autoimmune liver diseases"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/cirrhosis/",
+          "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/definition-facts",
+          "https://www.merckmanuals.com/home/liver-and-gallbladder-disorders/fibrosis-and-cirrhosis-of-the-liver/cirrhosis-of-the-liver"
+        ]
+      },
+      {
+        "id": "liver-cancer",
+        "name": "Liver cancer",
+        "summary": "A cancer that starts in the liver. Cancer that has spread to the liver from another organ is called secondary liver cancer.",
+        "change": "One or more firm lumps grow in the liver, usually in one already scarred by cirrhosis. They can press on or grow into its blood vessels and bile ducts.",
+        "signs": [
+          "Often none early on",
+          "Weight loss and loss of appetite",
+          "Pain or a lump in the upper right belly",
+          "Yellow skin and eyes",
+          "Swollen belly"
+        ],
+        "doctor": "See a doctor soon about yellow skin or eyes, a lump in the belly, or weight loss without trying. Call an ambulance for vomiting blood or sudden severe belly pain.",
+        "common": "About 1 in 90 people in the United States get liver or bile duct cancer during their lifetime. It is more common where hepatitis B is common.",
+        "risk": [
+          "Cirrhosis",
+          "Hepatitis B or C",
+          "Drinking a lot of alcohol",
+          "Obesity and diabetes",
+          "Smoking",
+          "Older age"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/liver-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/liver-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/livibd.html"
+        ]
+      }
+    ]
+  },
+  "gallbladder-bile-ducts": {
+    "parts": [
+      "gallbladder",
+      "bile-duct"
+    ],
+    "conditions": [
+      {
+        "id": "gallstones",
+        "name": "Gallstones",
+        "summary": "Small, hard stones that form in the gallbladder, mostly from cholesterol.",
+        "change": "Stones from the size of a grain of sand to a golf ball sit in the gallbladder. If one blocks the way out, the gallbladder squeezes against it and causes pain.",
+        "signs": [
+          "Usually none",
+          "Sudden pain in the upper middle or upper right belly that lasts for hours",
+          "Pain spreading to the back or right shoulder",
+          "Feeling sick"
+        ],
+        "doctor": "See a doctor about attacks of upper belly pain. Call an ambulance for sudden severe pain, or for pain with fever, shivering, or yellow skin or eyes.",
+        "common": "About 10 to 15 in 100 people in the United States.",
+        "risk": [
+          "Being female",
+          "Being over 40",
+          "Obesity",
+          "Losing weight very fast",
+          "Pregnancy",
+          "A family history of gallstones"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/gallstones/",
+          "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/definition-facts"
+        ]
+      },
+      {
+        "id": "acute-cholecystitis",
+        "name": "Inflamed gallbladder (acute cholecystitis)",
+        "summary": "Sudden swelling of the gallbladder, nearly always because a stone is stuck in its outlet.",
+        "change": "Bile is trapped, and the gallbladder becomes tense, red and thick-walled. Bacteria can grow in it. In severe cases part of the wall dies or bursts.",
+        "signs": [
+          "Severe pain in the upper right belly lasting many hours",
+          "Pain in the right shoulder",
+          "Fever",
+          "Feeling sick",
+          "Tenderness under the right ribs"
+        ],
+        "doctor": "This needs hospital care. Call an ambulance or go to an emergency department for sudden severe belly pain, especially with fever, vomiting or yellow skin or eyes.",
+        "common": "Not known exactly. At least 9 in 10 people with it have gallstones.",
+        "risk": [
+          "Gallstones",
+          "Being seriously ill in hospital",
+          "Older age"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/acute-cholecystitis/",
+          "https://www.merckmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/cholecystitis"
+        ]
+      },
+      {
+        "id": "bile-duct-infection",
+        "name": "Blocked or infected bile duct (cholangitis)",
+        "summary": "A stone or a narrowing blocks the bile duct, and bacteria grow in the trapped bile.",
+        "change": "The duct above the block swells with bile, which cannot reach the gut. Bile pigment passes into the blood and turns the skin and eyes yellow. Infection can spread from the duct into the blood.",
+        "signs": [
+          "Pain in the upper right belly",
+          "Fever and shivering",
+          "Yellow skin and eyes",
+          "Dark urine and pale stools"
+        ],
+        "doctor": "This is an emergency. Call an ambulance for belly pain with fever and yellow skin or eyes, or if there is also confusion.",
+        "common": "Not known. It is much less common than gallstones.",
+        "risk": [
+          "Gallstones",
+          "A narrowed bile duct",
+          "A tumour of the bile duct or pancreas",
+          "Past surgery on the bile ducts"
+        ],
+        "sources": [
+          "https://medlineplus.gov/ency/article/000290.htm",
+          "https://www.merckmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones"
+        ]
+      }
+    ]
+  },
+  "pancreas": {
+    "parts": [
+      "pancreas",
+      "pancreatic-duct",
+      "accessory-pancreatic-duct"
+    ],
+    "conditions": [
+      {
+        "id": "acute-pancreatitis",
+        "name": "Acute pancreatitis",
+        "summary": "The pancreas suddenly becomes inflamed.",
+        "change": "Digestive juices become active inside the gland and start to damage it. The pancreas swells and leaks fluid. In severe cases parts of it die.",
+        "signs": [
+          "Sudden severe pain in the upper belly",
+          "Pain spreading to the back",
+          "Feeling sick and vomiting",
+          "Fever"
+        ],
+        "doctor": "This is an emergency. Call an ambulance for sudden severe belly pain, especially if it spreads to the back or comes with vomiting, a fast heartbeat or breathlessness.",
+        "common": "Not known exactly. Gallstones and alcohol cause more than 7 in 10 cases.",
+        "risk": [
+          "Gallstones",
+          "Drinking a lot of alcohol",
+          "Very high levels of some blood fats",
+          "Some medicines",
+          "Smoking"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/acute-pancreatitis/",
+          "https://www.merckmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis"
+        ]
+      },
+      {
+        "id": "type-1-diabetes",
+        "name": "Type 1 diabetes",
+        "summary": "The immune system destroys the cells in the pancreas that make insulin. Without insulin, sugar stays in the blood.",
+        "change": "The pancreas looks nearly normal from the outside. Inside, tiny clusters called islets lose their insulin-making cells. The rest of the gland still makes digestive juice.",
+        "signs": [
+          "Great thirst",
+          "Passing a lot of urine",
+          "Losing weight without trying",
+          "Tiredness",
+          "Blurred sight"
+        ],
+        "doctor": "Get medical help the same day for thirst, frequent urination and weight loss, especially in a child. Call an ambulance if there is also vomiting, belly pain, fast deep breathing, drowsiness or confusion. This can be a dangerous acid build-up called diabetic ketoacidosis.",
+        "common": "About 9.5 million people worldwide in 2025.",
+        "risk": [
+          "A parent, brother or sister with it",
+          "Certain inherited genes",
+          "It often starts in childhood or the teens",
+          "It is not caused by diet"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/type-1-diabetes/symptoms/",
+          "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-1-diabetes-mellitus-dm",
+          "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+        ]
+      },
+      {
+        "id": "pancreatic-cancer",
+        "name": "Pancreatic cancer",
+        "summary": "A cancer that usually starts in the ducts of the pancreas.",
+        "change": "A hard lump forms, most often in the head of the gland. It can squeeze the bile duct shut, which causes yellow skin, and block the pancreatic duct. It often spreads before it is noticed.",
+        "signs": [
+          "Yellow skin or eyes",
+          "Pain in the upper belly or back",
+          "Weight loss",
+          "Dark urine and pale stools",
+          "New diabetes"
+        ],
+        "doctor": "See a doctor soon about yellow skin or eyes, weight loss without trying, or lasting belly or back pain. Call an ambulance for sudden severe belly pain or vomiting blood.",
+        "common": "About 1 in 60 people in the United States get it during their lifetime.",
+        "risk": [
+          "Smoking",
+          "Older age",
+          "Long-term inflammation of the pancreas",
+          "Obesity",
+          "Diabetes",
+          "A close relative with it"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/pancreatic-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/pancreatic-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/pancreas.html"
+        ]
+      }
+    ]
+  },
+  "spleen": {
+    "parts": [
+      "spleen"
+    ],
+    "conditions": [
+      {
+        "id": "enlarged-spleen",
+        "name": "Enlarged spleen",
+        "summary": "The spleen grows bigger than normal because of another illness.",
+        "change": "The spleen is usually about the size of a fist and hidden under the left ribs. When enlarged it can reach below the ribs. It traps and removes too many blood cells and tears more easily.",
+        "signs": [
+          "Often none",
+          "Fullness or pain in the upper left belly",
+          "Feeling full after small meals",
+          "Tiredness, infections or easy bleeding"
+        ],
+        "doctor": "See a doctor about lasting pain or fullness under the left ribs. Contact sports should be avoided. Call an ambulance for severe pain in the upper left belly, especially after a knock.",
+        "common": "Not known. It is a sign of many different diseases.",
+        "risk": [
+          "Infections such as glandular fever and malaria",
+          "Cirrhosis",
+          "Blood cancers and lymphoma",
+          "Some inherited blood conditions"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/blood-disorders/spleen-disorders/enlarged-spleen",
+          "https://medlineplus.gov/ency/article/003276.htm"
+        ]
+      },
+      {
+        "id": "ruptured-spleen",
+        "name": "Ruptured spleen",
+        "summary": "The spleen tears, usually after a hard blow to the left side of the belly or chest.",
+        "change": "The outer covering splits and the soft, blood-filled tissue bleeds. Blood may stay under the covering at first and then burst into the belly hours or days later.",
+        "signs": [
+          "Pain under the left ribs",
+          "Pain in the left shoulder",
+          "Dizziness or fainting",
+          "Pale, clammy skin",
+          "Fast heartbeat"
+        ],
+        "doctor": "This is an emergency. Call an ambulance for belly pain, dizziness or fainting after a blow, fall or crash, even if it starts some days later.",
+        "common": "Not known exactly. The spleen is the most often injured organ in the belly.",
+        "risk": [
+          "Road crashes and falls",
+          "Contact sports",
+          "Broken lower left ribs",
+          "An enlarged spleen, for example with glandular fever"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury",
+          "https://medlineplus.gov/ency/article/000041.htm",
+          "https://www.merckmanuals.com/home/blood-disorders/spleen-disorders/enlarged-spleen"
+        ]
+      }
+    ]
+  },
+  "omentum-belly-fat": {
+    "parts": [
+      "greater-omentum",
+      "lesser-omentum",
+      "mesocolon"
+    ],
+    "conditions": [
+      {
+        "id": "visceral-fat",
+        "name": "Too much fat inside the belly",
+        "summary": "Fat stored deep in the belly, around the organs, raises the risk of diabetes and heart disease more than fat elsewhere.",
+        "change": "The omentum, normally a thin apron of fat in front of the bowel, becomes thick and heavy. Fat also builds up around the bowel, liver and kidneys, and the waist gets wider.",
+        "signs": [
+          "A large waist",
+          "Often no other symptoms",
+          "High blood pressure or high blood sugar found on testing"
+        ],
+        "doctor": "See a doctor for a check of blood pressure, blood sugar and cholesterol if the waist is large. Chest pain or signs of a stroke are emergencies: call an ambulance.",
+        "common": "Not known on its own. About 1 in 3 adults in the United States have metabolic syndrome, a group of risks that often includes a large waist.",
+        "risk": [
+          "Eating more energy than the body uses",
+          "Being inactive",
+          "Family history",
+          "Older age",
+          "Poor sleep"
+        ],
+        "sources": [
+          "https://www.nhlbi.nih.gov/health/metabolic-syndrome",
+          "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/obesity-and-the-metabolic-syndrome/metabolic-syndrome",
+          "https://www.nhs.uk/conditions/overweight-and-obesity/"
+        ]
+      },
+      {
+        "id": "omental-cancer-spread",
+        "name": "Cancer spread to the omentum",
+        "summary": "Cancer from another organ, most often the ovary, settles on the omentum.",
+        "change": "Small seeds of tumour grow on the thin, fatty apron. They can join into a thick, firm sheet across the front of the bowel. Fluid often collects in the belly.",
+        "signs": [
+          "A swollen belly",
+          "Feeling full quickly",
+          "Belly pain",
+          "Loss of appetite",
+          "Change in bowel habit"
+        ],
+        "doctor": "See a doctor about bloating that does not go away, feeling full quickly or belly pain that happens often. Get emergency help for severe belly pain with vomiting.",
+        "common": "Common in advanced ovarian cancer. In one hospital study in Japan it was found in 36 of 56 women with stage 3 or 4 disease.",
+        "risk": [
+          "Ovarian cancer",
+          "Cancer of the stomach, bowel or pancreas"
+        ],
+        "sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8055622/",
+          "https://www.nhs.uk/conditions/ovarian-cancer/symptoms/"
+        ]
+      }
+    ]
+  }
+}

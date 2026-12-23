@@ -1,9 +1,9 @@
 import {
-  Color, DirectionalLight, Group, HemisphereLight, MathUtils, Mesh, MeshStandardMaterial, PerspectiveCamera, Raycaster, Scene, Sphere, Spherical,
-  Vector2, Vector3, WebGLRenderer, Box3, Ray, NoToneMapping, SRGBColorSpace,
+  Color, DirectionalLight, Group, type Object3D, HemisphereLight, MathUtils, Mesh, MeshStandardMaterial, PerspectiveCamera, Raycaster, Scene, Sphere, Spherical,
+  Vector2, Vector3, WebGLRenderer, Box3, Ray, NoToneMapping, SRGBColorSpace, Plane,
 } from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-import { tissue, type Body, type Hit, type Layer, type LoadedPart } from './body'
+import { cutting, tissue, type Body, type Hit, type Layer, type LoadedPart } from './body'
 import { ALL_STOPS, DEPTH_GROUPS, depthOpacity, type ViewLayer } from './data'
 
 export type LayerMode = 'show' | 'faint' | 'hide'
@@ -22,6 +22,10 @@ export interface Look {
   selected?: string
   fade: boolean
 }
+/** A cut through the body: which way, and how far in from the front, the left side or the top (0 to 1). */
+export type CutAxis = 'front' | 'side' | 'top'
+export interface Cut { axis: CutAxis; at: number }
+const CUT_DIR: Record<CutAxis, Vector3> = { front: new Vector3(0, 0, 1), side: new Vector3(1, 0, 0), top: new Vector3(0, 1, 0) }
 export interface Inset { left: number; top: number; right: number; bottom: number }
 
 const ORDER: ViewLayer[] = ['outline', ...DEPTH_GROUPS.flat()]
@@ -104,8 +108,33 @@ export class Stage {
     this.body = body
     this.controls.minDistance = .03 * this.unit
     for (const l of body?.layers.values() ?? []) this.scene.add(l.mesh)
-    this.setLook(this.look)
+    this.setLook(this.look); this.setCut(this.cut)
   }
+  /** Take away everything in front of a plane, to see inside. */
+  setCut(c: Cut | undefined) {
+    const was = !!this.cut, turn = c && this.body && c.axis !== this.faced; this.cut = c; if (this.body) this.faced = c?.axis; cutting.value = c && this.body ? 1 : 0
+    // Face the cut surface.
+    if (turn && this.body) { if (c.axis === 'top') { const s = this.spherical(); this.moveTo(this.controls.target.clone(), new Spherical(s.radius, .35, 0), true) } else this.view(c.axis === 'side' ? 'left' : 'front') }
+    if (was !== !!c && this.body) this.setLook(this.look)
+    if (c && this.body) {
+      const n = CUT_DIR[c.axis], b = this.body.bounds, hi = n.dot(b.max), lo = n.dot(b.min)
+      this.cutPlane.set(n.clone().negate(), hi - (hi - lo) * c.at)
+    }
+    this.renderer.clippingPlanes = cutting.value ? [this.cutPlane] : []
+    this.invalidate()
+  }
+  private cut?: Cut
+  private overlay = new Scene()
+  private ticks = new Map<string, (now: number) => boolean>()
+  /** Drawn over everything, such as the flow dots, under a name; `tick` returns true to keep animating. */
+  setOverlay(name: string, o: Object3D | undefined, tick?: (now: number) => boolean) {
+    for (const c of this.overlay.children.filter(c => c.name === name)) c.removeFromParent()
+    if (o) { o.name = name; this.overlay.add(o) }
+    if (o && tick) this.ticks.set(name, tick); else this.ticks.delete(name)
+    this.invalidate()
+  }
+  private faced?: CutAxis
+  private readonly cutPlane = new Plane()
   private get unit() { return this.body?.unit ?? 1 }
   setFrame(common: { size: Vector3; floor: boolean } | undefined) { this.common = common }
   /** Parts were moved by `body.pose`: bring the ones drawn on their own along. */
@@ -139,7 +168,7 @@ export class Stage {
       this.opacity.set(id, mode === 'show' ? 1 : mode === 'faint' ? FAINT : mode === 'hide' ? 0 : depthOpacity(id, look.depth, look.stops))
     }
     // Whole skin covers these, so they need no drawing. Eyes and genitals belong to other layers and stay.
-    if (this.opacity.get('skin') === 1 && body.layers.has('skin') && body.layers.has('fat') && !look.isolated && !look.hidden.size) for (const id of ['fat', 'fascia', 'muscles', 'vessels', 'lymph', 'joints', 'bones'] as const) this.opacity.set(id, 0)
+    if (this.opacity.get('skin') === 1 && body.layers.has('skin') && body.layers.has('fat') && !look.isolated && !look.hidden.size && !this.cut) for (const id of ['fat', 'fascia', 'muscles', 'vessels', 'lymph', 'joints', 'bones'] as const) this.opacity.set(id, 0)
     this.opacity.set('outline', GLASS)
     const want = new Set([...look.focus, ...(look.isolated ?? [])].filter(id => body.loaded.has(id) && !look.hidden.has(id)))
     if (look.isolated) for (const id of want) if (!look.isolated.has(id) && !look.focus.has(id)) want.delete(id)
@@ -212,6 +241,8 @@ export class Stage {
     const r = this.canvas.getBoundingClientRect()
     caster.setFromCamera(ndc.set((x - r.left) / r.width * 2 - 1, 1 - (y - r.top) / r.height * 2), this.camera)
     const ray = caster.ray
+    // Start past the cut, so what was cut away cannot be picked.
+    if (this.renderer.clippingPlanes.length && this.cutPlane.distanceToPoint(ray.origin) < 0) { const at = ray.intersectPlane(this.cutPlane, new Vector3()); if (!at) return; ray.origin.copy(at) }
     if (this.look.fade) { const h = this.body.pick(ray, lp => this.solid.has(lp.part.id)); if (h) return h }
     return this.body.pick(ray, this.solidAt)
   }
@@ -271,7 +302,9 @@ export class Stage {
     if (this.common?.floor) middle.y = this.body.bounds.min.y + this.common.size.y / 2
     this.controls.maxDistance = d * 2
     this.framed = true
-    this.moveTo(middle, new Spherical(d, view || !now.radius ? Math.PI / 2 - .03 : now.phi, view ? AZIMUTH[view] : now.theta), animate, ms)
+    // While cut open, face the cut.
+    const top = !view && this.cut?.axis === 'top', fresh = !view && (!now.radius || !!this.cut)
+    this.moveTo(middle, new Spherical(d, top ? .35 : view || fresh ? Math.PI / 2 - .03 : now.phi, view ? AZIMUTH[view] : fresh && this.cut ? AZIMUTH[this.cut.axis === 'side' ? 'left' : 'front'] : now.theta), animate, ms)
   }
   /** Turn to a side without losing the current subject. */
   view(name: ViewName) {
@@ -393,6 +426,7 @@ export class Stage {
       for (const l of shell) mode(l, true, alpha(l))
       only(shell, false)
     }
+    if (this.overlay.children.length) { if ([...this.ticks.values()].some(t => t(now))) this.invalidate(); this.renderer.render(this.overlay, this.camera) }
   }
 
   // ---------- input ----------

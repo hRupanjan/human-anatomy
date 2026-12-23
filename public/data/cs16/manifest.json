@@ -1,0 +1,1 @@
+{"sex":"cs16","layers":[{"id":"skin","label":"Skin","file":"skin.glb","bytes":36028,"parts":1,"tris":7488}],"parts":[{"id":"embryo","slug":"embryo","name":"Embryo","layer":"skin","system":"integumentary","group":["Early development"],"color":"#e2a996","src":"Carnegie Collection","box":[-0.0039,-0.0047,-0.0019,0.0039,0.0047,0.0019]}]}

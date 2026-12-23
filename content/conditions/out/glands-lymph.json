@@ -1,0 +1,705 @@
+{
+  "thyroid": {
+    "parts": [
+      "thyroid-gland"
+    ],
+    "conditions": [
+      {
+        "id": "hypothyroidism",
+        "name": "Underactive thyroid (hypothyroidism)",
+        "summary": "The thyroid does not make enough hormone, so the body works more slowly.",
+        "change": "The usual cause is an immune attack called Hashimoto's disease. The gland may first become firm and swollen. Later it can shrink and scar.",
+        "signs": [
+          "Tiredness",
+          "Weight gain",
+          "Feeling cold",
+          "Dry skin and hair",
+          "Low mood and slow thinking"
+        ],
+        "doctor": "See a doctor for a blood test if these signs last. Call an ambulance if someone with an underactive thyroid becomes very cold, confused or drowsy. This is rare but dangerous.",
+        "common": "Nearly 5 in 100 people aged 12 and over in the United States. It is more common in women and older people.",
+        "risk": [
+          "Being female",
+          "Older age",
+          "A close relative with thyroid disease",
+          "Another autoimmune disease",
+          "Past thyroid treatment",
+          "Too little iodine in the diet"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/",
+          "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism",
+          "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hypothyroidism"
+        ]
+      },
+      {
+        "id": "hyperthyroidism",
+        "name": "Overactive thyroid (hyperthyroidism)",
+        "summary": "The thyroid makes too much hormone, so the body runs too fast.",
+        "change": "In Graves' disease, the usual cause, the whole gland is evenly enlarged and has a rich blood flow. In other cases one or more lumps in the gland make the extra hormone.",
+        "signs": [
+          "Fast or uneven heartbeat",
+          "Weight loss",
+          "Feeling hot and sweating",
+          "Shaking hands",
+          "Worry, irritability and poor sleep",
+          "Bulging eyes in Graves' disease"
+        ],
+        "doctor": "See a doctor about these signs. Call an ambulance for a very fast heartbeat with high fever, confusion, chest pain or breathlessness.",
+        "common": "About 1 in 100 people aged 12 and over in the United States. It is about 10 times more common in women than in men.",
+        "risk": [
+          "Being female",
+          "A close relative with thyroid disease",
+          "Another autoimmune disease",
+          "Smoking",
+          "Too much iodine"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/",
+          "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism",
+          "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism"
+        ]
+      },
+      {
+        "id": "goitre",
+        "name": "Goitre",
+        "summary": "A swollen thyroid that shows as a lump at the front of the neck.",
+        "change": "The whole gland may be large and smooth, or full of round lumps called nodules. A big goitre can press on the windpipe and food pipe or grow down behind the breastbone.",
+        "signs": [
+          "A lump at the front of the neck that moves when swallowing",
+          "A tight feeling",
+          "Cough or hoarse voice",
+          "Trouble swallowing"
+        ],
+        "doctor": "See a doctor about any lump in the neck. Call an ambulance for difficulty breathing or noisy breathing.",
+        "common": "Not known exactly. It is more common where people get too little iodine.",
+        "risk": [
+          "Too little iodine in the diet",
+          "Being female",
+          "Being over 40",
+          "A family history",
+          "Overactive or underactive thyroid"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/goitre/",
+          "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/simple-nontoxic-goiter",
+          "https://medlineplus.gov/ency/article/001178.htm"
+        ]
+      },
+      {
+        "id": "thyroid-cancer",
+        "name": "Thyroid cancer",
+        "summary": "A cancer of the thyroid. The most common types grow slowly and can usually be treated.",
+        "change": "A firm, painless lump grows inside the gland. It may spread to lymph nodes in the neck. Some lumps press on the nerve to the voice box.",
+        "signs": [
+          "A lump at the front of the neck that slowly grows",
+          "Hoarse voice",
+          "Trouble swallowing",
+          "Pain in the neck"
+        ],
+        "doctor": "See a doctor soon about a neck lump or a hoarse voice that does not get better. Call an ambulance for difficulty breathing.",
+        "common": "About 1 in 90 people in the United States get it during their lifetime. Most thyroid lumps are not cancer.",
+        "risk": [
+          "Being female",
+          "Radiation to the neck, especially in childhood",
+          "A close relative with it",
+          "A thyroid condition such as goitre",
+          "Obesity"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/thyroid-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/thyroid-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/thyro.html"
+        ]
+      }
+    ]
+  },
+  "parathyroid": {
+    "parts": [
+      "inferior-parathyroid-gland",
+      "superior-parathyroid-gland"
+    ],
+    "conditions": [
+      {
+        "id": "primary-hyperparathyroidism",
+        "name": "Overactive parathyroid gland",
+        "summary": "One or more parathyroid glands make too much hormone, which raises calcium in the blood.",
+        "change": "Usually one of the four glands, normally about the size of a pea, grows into a small non-cancerous lump. The extra hormone pulls calcium out of the bones.",
+        "signs": [
+          "Often none",
+          "Tiredness and low mood",
+          "Thirst and passing a lot of urine",
+          "Constipation",
+          "Kidney stones or weak bones"
+        ],
+        "doctor": "See a doctor about these signs. Get emergency help for confusion, drowsiness or repeated vomiting, which can mean the calcium level is very high.",
+        "common": "About 100,000 new cases a year in the United States. Women get it 3 to 4 times more often than men.",
+        "risk": [
+          "Being a woman aged 50 to 60",
+          "Some rare inherited conditions, such as multiple endocrine neoplasia",
+          "Often no cause is found"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/hyperparathyroidism/",
+          "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism"
+        ]
+      },
+      {
+        "id": "hypoparathyroidism",
+        "name": "Underactive parathyroid glands",
+        "summary": "The glands make too little hormone, so calcium in the blood falls too low.",
+        "change": "The glands have usually been removed or damaged during a neck operation, or lost their blood supply. Less often the immune system destroys them.",
+        "signs": [
+          "Tingling in the fingers, toes or around the mouth",
+          "Muscle cramps and twitching",
+          "Tiredness",
+          "Dry skin and brittle nails"
+        ],
+        "doctor": "See a doctor about tingling and cramps, especially after neck surgery. Call an ambulance for a seizure, a fast or uneven heartbeat, or trouble breathing.",
+        "common": "Rare.",
+        "risk": [
+          "Surgery on the thyroid or neck",
+          "Autoimmune disease",
+          "Some genetic conditions, such as DiGeorge syndrome",
+          "Very low magnesium"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/hypoparathyroidism/",
+          "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/parathyroid-disorders/hypoparathyroidism"
+        ]
+      }
+    ]
+  },
+  "adrenal": {
+    "parts": [
+      "suprarenal-gland"
+    ],
+    "conditions": [
+      {
+        "id": "addisons-disease",
+        "name": "Addison's disease",
+        "summary": "The adrenal glands do not make enough of the hormones cortisol and aldosterone.",
+        "change": "The immune system slowly destroys the outer layer (cortex) of both glands, and they usually shrink. Where tuberculosis is the cause, they may be enlarged and later hardened with calcium.",
+        "signs": [
+          "Tiredness and weak muscles",
+          "Loss of appetite and weight",
+          "Dizziness on standing",
+          "Craving salt",
+          "Darker skin, especially in creases and scars"
+        ],
+        "doctor": "See a doctor about these signs. Call an ambulance if someone with it has severe weakness, vomiting, drowsiness, confusion or collapse. This is an adrenal crisis and can be fatal without quick treatment.",
+        "common": "Rare: about 100 to 140 people in every million in high-income countries.",
+        "risk": [
+          "Another autoimmune disease, such as type 1 diabetes or thyroid disease",
+          "Tuberculosis",
+          "Being aged 30 to 50",
+          "Damage to the glands from bleeding or cancer"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/addisons-disease/",
+          "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/definition-facts"
+        ]
+      },
+      {
+        "id": "cushings-syndrome",
+        "name": "Cushing's syndrome",
+        "summary": "The body has too much of the hormone cortisol for a long time.",
+        "change": "Long-term steroid medicine, the usual cause, makes the glands shrink because they are not needed. If a tumour of the pituitary drives them, both glands grow. A tumour in one gland makes a single lump.",
+        "signs": [
+          "Weight gain on the belly, face and upper back",
+          "Round, red face",
+          "Easy bruising",
+          "Wide purple stretch marks",
+          "Weak thighs and arms"
+        ],
+        "doctor": "See a doctor about these signs. Steroid medicine should never be stopped suddenly without medical advice, because that can cause collapse.",
+        "common": "Rare. When steroid medicine is not the cause, it affects about 40 to 70 people in every million.",
+        "risk": [
+          "Taking steroid medicine for a long time",
+          "A small pituitary tumour",
+          "An adrenal tumour",
+          "Being female"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/cushings-syndrome/",
+          "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome",
+          "https://medlineplus.gov/ency/article/000410.htm"
+        ]
+      },
+      {
+        "id": "phaeochromocytoma",
+        "name": "Phaeochromocytoma",
+        "summary": "A rare tumour of the adrenal gland that releases bursts of adrenaline and similar hormones.",
+        "change": "A round lump, usually on one side, grows in the inner part of the gland (medulla). About 9 in 10 do not spread.",
+        "signs": [
+          "Bouts of pounding headache",
+          "Heavy sweating",
+          "Fast, thumping heartbeat",
+          "High blood pressure",
+          "Pale face and shaking"
+        ],
+        "doctor": "See a doctor about repeated attacks like these. Call an ambulance for chest pain, a sudden severe headache, or signs of a stroke.",
+        "common": "Rare. About 1 in 1,000 people with high blood pressure has one.",
+        "risk": [
+          "An inherited condition, such as multiple endocrine neoplasia, neurofibromatosis type 1 or von Hippel-Lindau disease",
+          "A close relative with it"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/phaeochromocytoma/",
+          "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/adrenal-gland-disorders/pheochromocytoma"
+        ]
+      }
+    ]
+  },
+  "pituitary": {
+    "parts": [
+      "adenohypophysis",
+      "neurohypophysis"
+    ],
+    "conditions": [
+      {
+        "id": "pituitary-tumour",
+        "name": "Pituitary tumour",
+        "summary": "A growth in the pituitary gland, nearly always non-cancerous. Many are tiny and never noticed.",
+        "change": "A soft lump grows in the front part of the gland. A larger one pushes up out of its bony hollow and presses on the crossing of the optic nerves just above. Some make extra hormone.",
+        "signs": [
+          "Often none",
+          "Headache",
+          "Loss of sight at the outer edges",
+          "Missed periods or milky discharge from the breasts",
+          "Slowly growing hands, feet and face"
+        ],
+        "doctor": "See a doctor about changes in side vision, lasting headaches or changes in periods. Call an ambulance for a sudden severe headache with vomiting, loss of sight or a drooping eyelid, because the tumour may have bled.",
+        "common": "Small ones are common: up to 10 to 20 in 100 people have one. Most never cause symptoms.",
+        "risk": [
+          "Usually no known cause",
+          "Rarely an inherited condition, such as multiple endocrine neoplasia type 1"
+        ],
+        "sources": [
+          "https://medlineplus.gov/ency/article/000704.htm",
+          "https://www.niddk.nih.gov/health-information/endocrine-diseases/prolactinoma",
+          "https://www.nhs.uk/conditions/acromegaly/"
+        ]
+      },
+      {
+        "id": "hypopituitarism",
+        "name": "Underactive pituitary gland",
+        "summary": "The pituitary does not make enough of one or more hormones. Other glands then slow down because they lose their signal.",
+        "change": "The gland may be squeezed flat by a tumour, or damaged by surgery, radiation, bleeding or a loss of blood supply. It can end up small and scarred.",
+        "signs": [
+          "Tiredness and weakness",
+          "Feeling cold",
+          "Missed periods or low sex drive",
+          "Loss of appetite",
+          "Slow growth in children"
+        ],
+        "doctor": "See a doctor about these signs. Call an ambulance for severe weakness, vomiting, drowsiness or collapse, or for a sudden severe headache with loss of sight.",
+        "common": "Uncommon. The exact number is not known.",
+        "risk": [
+          "A pituitary tumour",
+          "Surgery or radiation near the gland",
+          "Head injury",
+          "Heavy bleeding in childbirth"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/pituitary-gland-disorders/hypopituitarism",
+          "https://medlineplus.gov/ency/article/000343.htm"
+        ]
+      },
+      {
+        "id": "arginine-vasopressin-deficiency",
+        "name": "AVP deficiency (once called cranial diabetes insipidus)",
+        "summary": "The body lacks the hormone that tells the kidneys to save water. It is not related to sugar diabetes.",
+        "change": "The hormone is made in the hypothalamus and stored in the back part of the pituitary. Damage to either place, or to the stalk between them, stops its release.",
+        "signs": [
+          "Passing large amounts of pale urine, day and night",
+          "Constant thirst",
+          "Tiredness and poor sleep"
+        ],
+        "doctor": "See a doctor about great thirst and passing a lot of urine. Get emergency help for confusion, dizziness or drowsiness, which can mean severe loss of water.",
+        "common": "Rare. All types of diabetes insipidus together affect about 1 in 25,000 people.",
+        "risk": [
+          "Brain surgery or head injury",
+          "A tumour near the pituitary",
+          "Brain infection",
+          "Sometimes no cause is found"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/diabetes-insipidus/",
+          "https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/pituitary-gland-disorders/arginine-vasopressin-deficiency-central-diabetes-insipidus"
+        ]
+      }
+    ]
+  },
+  "salivary-glands": {
+    "parts": [
+      "parotid-gland",
+      "accessory-parotid-gland",
+      "parotid-duct",
+      "submandibular-gland",
+      "submandibular-duct",
+      "sublingual-gland"
+    ],
+    "conditions": [
+      {
+        "id": "salivary-stones",
+        "name": "Salivary gland stones",
+        "summary": "A small hard stone blocks the flow of saliva from a gland.",
+        "change": "White, chalky stones form in a duct, most often the one from the gland under the jaw. Saliva backs up behind the stone and the gland swells, especially at meals.",
+        "signs": [
+          "Pain and swelling under the jaw when eating",
+          "Swelling that comes and goes",
+          "A hard lump under the tongue",
+          "Dry mouth"
+        ],
+        "doctor": "See a doctor or dentist if the swelling does not go away. Get medical help the same day for fever or pus. Call an ambulance if swelling makes it hard to breathe or swallow.",
+        "common": "Not known exactly. It is most common in adults.",
+        "risk": [
+          "Not drinking enough",
+          "Medicines that dry the mouth",
+          "Gout"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/salivary-gland-stones/",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/salivary-gland-disorders"
+        ]
+      },
+      {
+        "id": "mumps",
+        "name": "Mumps",
+        "summary": "A virus infection that makes the salivary glands swell.",
+        "change": "The parotid glands, in front of the ears, become puffy and tender on one or both sides. The face looks round, and the angle of the jaw is hidden.",
+        "signs": [
+          "Swollen, painful cheeks",
+          "Fever and headache",
+          "Pain when chewing or swallowing",
+          "Tiredness",
+          "Sometimes a swollen testicle"
+        ],
+        "doctor": "See a doctor if mumps is suspected, and phone first because it spreads easily. Call an ambulance for a very bad headache with a stiff neck, a seizure, confusion or fainting.",
+        "common": "Not known exactly. It is uncommon where most children are vaccinated.",
+        "risk": [
+          "Not being vaccinated",
+          "Close contact with someone who has it",
+          "Crowded places such as student housing"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/mumps/",
+          "https://medlineplus.gov/ency/article/001557.htm"
+        ]
+      },
+      {
+        "id": "salivary-gland-tumour",
+        "name": "Salivary gland tumour",
+        "summary": "A lump that grows in a salivary gland. Most are in the parotid gland and are not cancer.",
+        "change": "A firm, painless lump slowly gets bigger in front of or below the ear. Most have a clear edge and can be moved. A cancer may feel hard and fixed and can damage the facial nerve that runs through the gland.",
+        "signs": [
+          "A painless lump near the ear, jaw or in the mouth",
+          "Slow growth",
+          "Weakness on one side of the face if a nerve is affected"
+        ],
+        "doctor": "See a doctor about any lump in the face, jaw or mouth that lasts more than 2 to 3 weeks. Sudden face droop with a weak arm or slurred speech is a stroke warning: call an ambulance.",
+        "common": "Rare.",
+        "risk": [
+          "Often no cause is found"
+        ],
+        "sources": [
+          "https://medlineplus.gov/ency/article/001040.htm",
+          "https://www.merckmanuals.com/home/cancer/mouth-nose-and-throat-cancers/salivary-gland-cancer",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/salivary-gland-disorders"
+        ]
+      }
+    ]
+  },
+  "lymph-nodes": {
+    "parts": [
+      "anterior-axillary-nodes",
+      "anterior-inferior-jugular-nodes",
+      "anterior-tibial-node",
+      "apical-axillary-nodes",
+      "appendicular-nodes",
+      "brachial-nodes",
+      "brachiocephalic-nodes",
+      "bucinator-node",
+      "central-axillary-nodes",
+      "central-superior-mesenteric-nodes",
+      "coeliac-nodes",
+      "cubital-nodes",
+      "cystic-node",
+      "deep-popliteal-nodes",
+      "fibular-node",
+      "ileocolic-nodes",
+      "inferior-deep-lateral-cervical-nodes",
+      "inferior-diaphragmatic-nodes",
+      "inferior-epigastric-nodes",
+      "inferior-gluteal-nodes",
+      "inferior-pancreatic-nodes",
+      "inferior-superficial-inguinal-nodes",
+      "inferior-tracheobronchial-nodes",
+      "infra-auricular-nodes",
+      "infraclavicular-nodes",
+      "intercostal-nodes",
+      "intermediate-common-iliac-nodes",
+      "intermediate-deep-inguinal-node",
+      "intermediate-external-iliac-nodes",
+      "intermediate-lacunar-node",
+      "intermediate-lumbar-nodes",
+      "interpectoral-nodes",
+      "intraglandular-parotid-nodes",
+      "intrapulmonary-nodes",
+      "jugulodigastric-node",
+      "juxta-intestinal-mesenteric-nodes",
+      "juxta-oesophageal-nodes",
+      "lateral-aortic-nodes",
+      "lateral-axillary-nodes",
+      "lateral-caval-nodes",
+      "lateral-common-iliac-nodes",
+      "lateral-lacunar-node",
+      "lateral-pericardial-nodes",
+      "lateral-sacral-nodes",
+      "lateral-superior-jugular-node",
+      "lateral-vesical-nodes",
+      "left-colic-nodes",
+      "mandibular-node",
+      "mastoid-nodes",
+      "medial-common-iliac-nodes",
+      "medial-external-iliac-nodes",
+      "medial-lacunar-node",
+      "median-sacral-nodes",
+      "middle-colic-nodes",
+      "nasolabial-node",
+      "node-of-arch-of-azygos-vein",
+      "node-of-ligamentum-arteriosum",
+      "obturator-nodes",
+      "occipital-nodes",
+      "paracolic-superior-mesenteric-nodes",
+      "pararectal-nodes",
+      "parasternal-nodes",
+      "paratracheal-cervical-nodes",
+      "paratracheal-thoracic-nodes",
+      "posterior-axillary-nodes",
+      "posterior-tibial-node",
+      "postvesical-nodes",
+      "pre-aortic-nodes",
+      "pre-auricular-nodes",
+      "precaecal-nodes",
+      "precaval-nodes",
+      "prepericardial-nodes",
+      "pretracheal-nodes",
+      "prevertebral-nodes",
+      "prevesical-nodes",
+      "proximal-deep-inguinal-node",
+      "retro-aortic-nodes",
+      "retrocaecal-nodes",
+      "retrocaval-nodes",
+      "retropharyngeal-nodes",
+      "retropyloric-nodes",
+      "right-colic-nodes",
+      "right-gastric-nodes",
+      "right-gastro-omental-nodes",
+      "sigmoid-nodes",
+      "splenic-nodes",
+      "subaortic-nodes",
+      "submandibular-nodes",
+      "submental-nodes",
+      "subpyloric-nodes",
+      "superficial-anterior-cervical-nodes",
+      "superficial-lateral-cervical-nodes",
+      "superficial-parotid-nodes",
+      "superficial-popliteal-nodes",
+      "superior-diaphragmatic-nodes",
+      "superior-gluteal-nodes",
+      "superior-pancreatic-nodes",
+      "superior-pancreaticoduodenal-nodes",
+      "superior-tracheobronchial-nodes",
+      "superolateral-superficial-inguinal-nodes",
+      "superomedial-superficial-inguinal-nodes",
+      "supraclavicular-nodes",
+      "suprapyloric-node",
+      "supratrochlear-nodes",
+      "thyroid-nodes"
+    ],
+    "conditions": [
+      {
+        "id": "swollen-glands",
+        "name": "Swollen glands",
+        "summary": "Lymph nodes grow larger while they fight an infection nearby.",
+        "change": "A node is normally the size of a pea or a bean. It swells with extra immune cells, up to a few centimetres, and becomes soft and tender. It shrinks again in a week or two.",
+        "signs": [
+          "Tender lumps in the neck, armpit or groin",
+          "Sore throat, cough or fever at the same time"
+        ],
+        "doctor": "See a doctor if a lump grows, feels hard, does not move, lasts more than 2 weeks, or comes with night sweats or fever. Call an ambulance for trouble breathing or swallowing.",
+        "common": "Very common, especially in children. In a study of adults with swollen nodes, about 1 in 100 had cancer.",
+        "risk": [
+          "Colds, throat and ear infections",
+          "Glandular fever",
+          "Skin or tooth infections",
+          "Some immune diseases"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/swollen-glands/",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/lymphatic-disorders/swollen-lymph-nodes"
+        ]
+      },
+      {
+        "id": "lymphoma",
+        "name": "Lymphoma",
+        "summary": "A cancer of white blood cells called lymphocytes. The two main groups are Hodgkin and non-Hodgkin lymphoma.",
+        "change": "Nodes fill with cancer cells and become large, smooth and rubbery, usually without pain. Several can join into a mass. The spleen may be enlarged too.",
+        "signs": [
+          "A painless lump in the neck, armpit or groin",
+          "Heavy night sweats",
+          "Fever with no clear cause",
+          "Weight loss",
+          "Itchy skin"
+        ],
+        "doctor": "See a doctor soon about a painless lump that does not go away. Call an ambulance for severe breathlessness or swelling of the face and neck.",
+        "common": "About 1 in 50 people in the United States get non-Hodgkin lymphoma during their lifetime, and about 1 in 500 get Hodgkin lymphoma.",
+        "risk": [
+          "Older age, for most types",
+          "A weak immune system, including from HIV",
+          "Infection with Epstein-Barr virus",
+          "A close relative with lymphoma"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/cancer/lymphomas/non-hodgkin-lymphomas",
+          "https://seer.cancer.gov/statfacts/html/nhl.html",
+          "https://seer.cancer.gov/statfacts/html/hodg.html"
+        ]
+      },
+      {
+        "id": "cancer-spread-to-nodes",
+        "name": "Cancer spread to lymph nodes",
+        "summary": "Cancer cells from an organ travel in the lymph and settle in nearby nodes.",
+        "change": "Cells lodge at the edge of the node and grow until they replace it. The node becomes hard, uneven and fixed. The site gives a clue: breast cancer often reaches the armpit, and mouth cancer the neck.",
+        "signs": [
+          "A hard, painless lump",
+          "A lump that keeps growing",
+          "Swelling of an arm or leg",
+          "Symptoms of the first cancer"
+        ],
+        "doctor": "See a doctor soon about any hard lump in the neck, armpit, groin or above the collarbone. Call an ambulance for severe breathlessness.",
+        "common": "Not known as one number. Checking the nearest nodes is a routine part of finding the stage of many cancers.",
+        "risk": [
+          "Having a cancer that has not been treated",
+          "A larger or fast-growing tumour"
+        ],
+        "sources": [
+          "https://www.cancer.gov/about-cancer/diagnosis-staging/staging/sentinel-node-biopsy-fact-sheet",
+          "https://www.cancer.gov/types/metastatic-cancer",
+          "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/lymphatic-disorders/swollen-lymph-nodes"
+        ]
+      }
+    ]
+  },
+  "thymus": {
+    "parts": [
+      "left-lobe-of-thymus",
+      "right-lobe-of-thymus"
+    ],
+    "conditions": [
+      {
+        "id": "myasthenia-gravis",
+        "name": "Myasthenia gravis",
+        "summary": "The immune system blocks the signal from nerves to muscles, so muscles tire quickly. The thymus is often involved.",
+        "change": "The thymus normally shrinks after the teenage years. In many people with this condition it stays large and active. About 1 in 10 have a tumour of the thymus.",
+        "signs": [
+          "Drooping eyelids",
+          "Double vision",
+          "Trouble chewing, swallowing or speaking",
+          "Weak arms or legs, worse with use and better with rest"
+        ],
+        "doctor": "See a doctor about drooping eyelids, double vision or weakness that comes and goes. Call an ambulance for difficulty breathing or swallowing.",
+        "common": "Rare.",
+        "risk": [
+          "Being a woman under 40 or a man over 60",
+          "Another autoimmune disease",
+          "A tumour of the thymus"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/myasthenia-gravis/",
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/peripheral-nerve-and-related-disorders/myasthenia-gravis"
+        ]
+      },
+      {
+        "id": "thymoma",
+        "name": "Thymoma",
+        "summary": "A rare, usually slow-growing tumour of the thymus.",
+        "change": "A lump grows behind the breastbone, in front of the heart. It usually stays inside the thymus, but it can grow into nearby tissue in the chest.",
+        "signs": [
+          "Often none",
+          "Cough",
+          "Chest pain",
+          "Breathlessness",
+          "Muscle weakness from myasthenia gravis"
+        ],
+        "doctor": "See a doctor about a lasting cough or chest pain. Call an ambulance for severe breathlessness, sudden chest pain, or swelling of the face and neck.",
+        "common": "Rare.",
+        "risk": [
+          "No clear cause is known",
+          "It is linked with myasthenia gravis and some other autoimmune diseases"
+        ],
+        "sources": [
+          "https://www.cancer.gov/types/thymus-cancer/thymoma-thymic-carcinoma",
+          "https://medlineplus.gov/thymuscancer.html"
+        ]
+      }
+    ]
+  },
+  "tonsils": {
+    "parts": [
+      "palatine-tonsil"
+    ],
+    "conditions": [
+      {
+        "id": "tonsillitis",
+        "name": "Tonsillitis",
+        "summary": "Infection of the tonsils, the two pads of tissue at the back of the throat. A virus is the usual cause.",
+        "change": "Both tonsils become red and swollen and may nearly touch. White or yellow spots of pus can show on the surface.",
+        "signs": [
+          "Sore throat",
+          "Pain when swallowing",
+          "High temperature",
+          "Swollen glands in the neck",
+          "Bad breath"
+        ],
+        "doctor": "See a doctor if it is not better within a week. Get help the same day for spots of pus or if it is too painful to eat or drink. Call an ambulance for trouble breathing, being unable to swallow, or being unable to open the mouth.",
+        "common": "Very common in children and teenagers. The exact number is not known.",
+        "risk": [
+          "Being a child or teenager",
+          "Close contact with someone who is infected"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/tonsillitis/",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection"
+        ]
+      },
+      {
+        "id": "quinsy",
+        "name": "Quinsy (abscess beside the tonsil)",
+        "summary": "A pocket of pus forms next to a tonsil, usually after tonsillitis.",
+        "change": "Pus collects between the tonsil and the wall of the throat. The tonsil is pushed towards the middle, and the soft flap at the back of the mouth (uvula) is pushed to the other side.",
+        "signs": [
+          "Severe pain on one side of the throat",
+          "Trouble opening the mouth",
+          "Drooling",
+          "A muffled voice",
+          "Fever",
+          "Earache on the same side"
+        ],
+        "doctor": "This is an emergency. Go to an emergency department, and call an ambulance if there is trouble breathing or being unable to swallow.",
+        "common": "Uncommon. It is most often seen in teenagers and young adults.",
+        "risk": [
+          "Recent tonsillitis",
+          "Being a teenager or young adult"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/tonsillar-cellulitis-and-tonsillar-abscess",
+          "https://medlineplus.gov/ency/article/000986.htm",
+          "https://www.nhs.uk/conditions/tonsillitis/"
+        ]
+      }
+    ]
+  }
+}

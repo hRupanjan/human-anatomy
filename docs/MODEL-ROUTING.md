@@ -51,3 +51,7 @@ Signed off 2026-12-23. Not covered: a physical phone, Safari itself, a slow conn
 
 ## Growth and body fat engines, 2026-12-23
 - Written and checked by the orchestrator (Claude Opus), no delegate: the work was tightly coupled to the pipeline and viewer already in its context.
+
+## Common problems and embryo stages
+- Writer: Claude Alt (claude-opus-5-6, high), 178 conditions in 62 topics, each with 1 to 3 cited public sources, numbers checked against them.
+- Fact check: Codex (gpt-5.6-terra, high), different vendor. 1 serious finding (abdominal thrusts must not be used in pregnancy), applied through content/conditions/fixes.json. Embryo stage text: no findings.

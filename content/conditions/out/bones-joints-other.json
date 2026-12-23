@@ -1,0 +1,865 @@
+{
+  "bones": {
+    "parts": [
+      "femur",
+      "radius",
+      "atlas-c1",
+      "axis-c2",
+      "vertebra-c3",
+      "vertebra-c4",
+      "vertebra-c5",
+      "vertebra-c6",
+      "vertebra-c7",
+      "vertebra-l1",
+      "vertebra-l2",
+      "vertebra-l3",
+      "vertebra-l4",
+      "vertebra-l5",
+      "vertebra-t1",
+      "vertebra-t10",
+      "vertebra-t11",
+      "vertebra-t12",
+      "vertebra-t2",
+      "vertebra-t3",
+      "vertebra-t4",
+      "vertebra-t5",
+      "vertebra-t6",
+      "vertebra-t7",
+      "vertebra-t8",
+      "vertebra-t9"
+    ],
+    "conditions": [
+      {
+        "id": "osteoporosis",
+        "name": "Osteoporosis",
+        "summary": "Bones become thin and weak, so they break more easily.",
+        "change": "The outer shell of the bone gets thinner. The fine struts inside become fewer and break, which leaves larger gaps. The shape looks the same until the bone breaks.",
+        "signs": [
+          "None until a bone breaks",
+          "Broken wrist, hip or spine after a small fall",
+          "Loss of height",
+          "A stooped back"
+        ],
+        "doctor": "See a doctor about the risk after age 50, after the menopause, or after a break from a minor fall. Go to an emergency department or call an ambulance for severe pain after a fall or injury.",
+        "common": "In the United States, almost 1 in 5 women and 1 in 20 men aged 50 and over.",
+        "risk": [
+          "Older age",
+          "The menopause",
+          "A parent with osteoporosis",
+          "Long-term steroid medicine",
+          "Smoking and heavy drinking",
+          "Low body weight"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/osteoporosis/",
+          "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/osteoporosis/osteoporosis"
+        ]
+      },
+      {
+        "id": "hip-fracture",
+        "name": "Broken hip",
+        "summary": "A break near the top of the thigh bone (femur), usually after a fall in an older person.",
+        "change": "The bone snaps through its narrow neck or just below it. The leg often looks shorter and turns outwards. A break in the neck can cut the blood supply to the ball of the joint.",
+        "signs": [
+          "Severe pain in the hip or groin after a fall",
+          "Being unable to stand or lift the leg",
+          "A leg that looks shorter or turned out",
+          "Bruising and swelling"
+        ],
+        "doctor": "This is an emergency. Call an ambulance and keep the person still and warm.",
+        "common": "More than 300,000 people a year in the United States, most of them 65 or older.",
+        "risk": [
+          "Older age",
+          "Osteoporosis",
+          "Falls and poor balance",
+          "Poor eyesight",
+          "Medicines that cause dizziness",
+          "Being female"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/broken-hip/",
+          "https://www.orthoinfo.org/bodypart/hip-thigh/hip-fractures/",
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/fractures/hip-fractures"
+        ]
+      },
+      {
+        "id": "vertebral-fracture",
+        "name": "Crushed vertebra",
+        "summary": "The front of a spine bone collapses, usually because osteoporosis has weakened it.",
+        "change": "The block-shaped body of the vertebra is squashed into a wedge, lower at the front. Several together make the spine curve forward and reduce height.",
+        "signs": [
+          "Sudden or slowly growing back pain",
+          "Pain worse when standing and easier lying down",
+          "Loss of height",
+          "A stooped back",
+          "Often no symptoms"
+        ],
+        "doctor": "See a doctor about new back pain after age 50, or loss of height. Call an ambulance for back pain with weak or numb legs, loss of bladder or bowel control, or after a serious fall or crash.",
+        "common": "Not known exactly, because most are never diagnosed. They are common in women past the menopause and in older men.",
+        "risk": [
+          "Osteoporosis",
+          "Older age",
+          "Long-term steroid medicine",
+          "Cancer that has spread to the spine",
+          "A fall from a height"
+        ],
+        "sources": [
+          "https://medlineplus.gov/ency/article/000443.htm",
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/fractures/compression-fractures-of-the-spine",
+          "https://www.who.int/news-room/fact-sheets/detail/fragility-fractures"
+        ]
+      },
+      {
+        "id": "wrist-fracture",
+        "name": "Broken wrist",
+        "summary": "A break near the lower end of the radius, usually from falling on an outstretched hand.",
+        "change": "The radius snaps within a few centimetres of the wrist. The broken end is often pushed backwards, so the wrist looks bent like a dinner fork.",
+        "signs": [
+          "Sudden pain and swelling",
+          "A bent or odd-shaped wrist",
+          "Bruising",
+          "Trouble moving or gripping"
+        ],
+        "doctor": "Go to an emergency department for a wrist that is very painful, swollen or bent after a fall. Call an ambulance if bone shows through the skin, bleeding is heavy, or the hand is numb, pale or cold.",
+        "common": "Very common. About 1 in 6 broken bones treated in emergency departments in the United States is this break.",
+        "risk": [
+          "Falling on an outstretched hand",
+          "Osteoporosis",
+          "Older age",
+          "Sports such as skating, cycling and skiing"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/broken-arm-or-wrist/",
+          "https://www.orthoinfo.org/bodypart/hand-wrist/distal-radius-fractures-broken-wrist/"
+        ]
+      }
+    ]
+  },
+  "hip-joint": {
+    "parts": [
+      "hip-bone",
+      "acetabular-labrum",
+      "transverse-acetabular-ligament",
+      "articular-capsule-of-hip-joint",
+      "ligament-of-head-of-femur",
+      "ischiofemoral-ligament",
+      "pubofemoral-ligament",
+      "zona-orbicularis",
+      "descending-part-of-iliofemoral-ligament",
+      "transverse-part-of-iliofemoral-ligament"
+    ],
+    "conditions": [
+      {
+        "id": "hip-osteoarthritis",
+        "name": "Osteoarthritis of the hip",
+        "summary": "The smooth cartilage of the hip joint wears away over years.",
+        "change": "Cartilage on the ball and the socket becomes rough and thin, and the space between them narrows. In places bone rubs on bone. Bony lumps grow round the edge of the joint.",
+        "signs": [
+          "Pain in the groin, thigh or buttock",
+          "Stiffness, especially after rest",
+          "Trouble putting on socks and shoes",
+          "Limping"
+        ],
+        "doctor": "See a doctor about hip pain or stiffness that lasts. Get urgent help for a hot, very painful joint with fever. Call an ambulance for hip pain after a fall with being unable to stand.",
+        "common": "About 528 million people worldwide have osteoarthritis. The hip is one of the joints most often affected, after the knee.",
+        "risk": [
+          "Older age",
+          "Obesity",
+          "Past hip injury",
+          "Being born with a shallow hip socket",
+          "Family history"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/osteoarthritis/",
+          "https://www.who.int/news-room/fact-sheets/detail/osteoarthritis",
+          "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+        ]
+      },
+      {
+        "id": "hip-dysplasia",
+        "name": "Developmental dysplasia of the hip",
+        "summary": "The hip socket of a baby is too shallow, so the ball is loose or slips out.",
+        "change": "The socket is flat like a saucer instead of deep like a cup. The ball sits partly or fully outside it. If this is not treated early, the joint grows in the wrong shape.",
+        "signs": [
+          "Often none in newborns",
+          "One leg moves outwards less than the other",
+          "Uneven skin folds on the thigh",
+          "One leg looks shorter",
+          "Limping once walking"
+        ],
+        "doctor": "See a doctor if a baby's hips or legs move unevenly or a child limps. Newborn checks look for it. It is not usually an emergency.",
+        "common": "About 1 to 2 in every 1,000 babies in the United States.",
+        "risk": [
+          "Being a girl",
+          "Being a first child",
+          "Lying bottom-down (breech) in the womb",
+          "A parent, brother or sister with it"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/",
+          "https://medlineplus.gov/ency/article/000971.htm",
+          "https://www.orthoinfo.org/bodypart/hip-thigh/developmental-dislocation-dysplasia-of-the-hip-ddh/"
+        ]
+      },
+      {
+        "id": "hip-dislocation",
+        "name": "Dislocated hip",
+        "summary": "The ball of the thigh bone is forced out of its socket, usually in a car crash or a bad fall.",
+        "change": "The ball most often slips out backwards. The leg is stuck bent, turned inwards and looks shorter. The sciatic nerve and the blood supply to the ball can be damaged.",
+        "signs": [
+          "Severe hip pain",
+          "Being unable to move the leg",
+          "A leg that looks short and twisted",
+          "Numb foot"
+        ],
+        "doctor": "This is an emergency. Call an ambulance and do not try to push the joint back. It needs to be put back quickly to protect the bone.",
+        "common": "Not known. It is uncommon in a natural hip, because it takes great force.",
+        "risk": [
+          "Road crashes",
+          "Falls from a height",
+          "Contact sports",
+          "An artificial hip, which can slip out more easily"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/dislocations/hip-dislocations",
+          "https://www.orthoinfo.org/bodypart/hip-thigh/hip-dislocation/"
+        ]
+      }
+    ]
+  },
+  "knee-joint": {
+    "parts": [
+      "patella",
+      "lateral-meniscus",
+      "medial-meniscus",
+      "anterior-cruciate-ligament",
+      "posterior-cruciate-ligament",
+      "articular-capsule-of-knee-joint",
+      "fibular-collateral-ligament",
+      "infrapatellar-fat-pad",
+      "transverse-ligament-of-knee",
+      "meniscopatellar-ligament",
+      "arcuate-popliteal-ligament",
+      "oblique-popliteal-ligament",
+      "popliteofibular-ligament",
+      "anterior-meniscotibial-ligament-lateral-meniscus",
+      "anterior-meniscotibial-ligament-medial-meniscus",
+      "deep-part-of-tibial-collateral-ligament",
+      "posterior-meniscotibial-ligament-lateral-meniscus",
+      "posterior-meniscotibial-ligament-medial-meniscus",
+      "superficial-part-of-tibial-collateral-ligament"
+    ],
+    "conditions": [
+      {
+        "id": "knee-osteoarthritis",
+        "name": "Osteoarthritis of the knee",
+        "summary": "The cartilage of the knee wears away over years. The knee is the joint most often affected.",
+        "change": "Cartilage on the ends of the femur and tibia frays and thins, often more on the inner side. The gap between the bones narrows, the menisci wear out and bony spurs form. The leg may bow.",
+        "signs": [
+          "Pain when walking or on stairs",
+          "Stiffness after rest",
+          "Swelling",
+          "A grinding feeling",
+          "A knee that gives way"
+        ],
+        "doctor": "See a doctor about knee pain or stiffness that lasts. Get urgent help for a hot, swollen, very painful knee with fever.",
+        "common": "About 365 million people worldwide.",
+        "risk": [
+          "Older age",
+          "Obesity",
+          "Past knee injury",
+          "Being female",
+          "Jobs with a lot of kneeling and lifting"
+        ],
+        "sources": [
+          "https://www.who.int/news-room/fact-sheets/detail/osteoarthritis",
+          "https://www.nhs.uk/conditions/osteoarthritis/"
+        ]
+      },
+      {
+        "id": "meniscus-tear",
+        "name": "Torn meniscus",
+        "summary": "A tear in one of the two C-shaped pads of cartilage in the knee.",
+        "change": "The pad splits, often when a bent knee twists. A loose flap can fold into the joint and jam it. In older people the pad is worn and can tear with little force.",
+        "signs": [
+          "Pain along the side of the knee",
+          "Swelling over hours or days",
+          "The knee catches, locks or gives way",
+          "Being unable to straighten the knee"
+        ],
+        "doctor": "See a doctor about knee pain that does not improve or a knee that locks. Go to an emergency department if the knee has changed shape or the lower leg or foot is numb.",
+        "common": "One of the most common knee injuries. The exact number is not known.",
+        "risk": [
+          "Twisting sports such as football and basketball",
+          "Older age, when the pads are worn"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/meniscus-tear/",
+          "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/"
+        ]
+      },
+      {
+        "id": "acl-tear",
+        "name": "Torn anterior cruciate ligament (ACL)",
+        "summary": "A tear of a strong band in the middle of the knee that stops the shin bone sliding forward.",
+        "change": "The band snaps, usually through its middle, and its ends look like a frayed rope. The joint fills with blood within hours. The shin bone can then slide forward, and the knee feels loose.",
+        "signs": [
+          "A pop at the moment of injury",
+          "Fast swelling",
+          "Pain",
+          "A knee that feels unstable or gives way"
+        ],
+        "doctor": "See a doctor soon after a knee injury with quick swelling. Go to an emergency department if weight cannot be put on it, it looks out of shape, or the foot is cold, pale or numb.",
+        "common": "More than 200,000 people a year in the United States.",
+        "risk": [
+          "Sports with sudden stops, turns and jumps",
+          "Being a female athlete",
+          "A blow to the knee"
+        ],
+        "sources": [
+          "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/",
+          "https://medlineplus.gov/ency/article/001074.htm"
+        ]
+      },
+      {
+        "id": "septic-arthritis",
+        "name": "Infected joint (septic arthritis)",
+        "summary": "Germs, usually bacteria, infect a joint. The knee is the joint most often affected in adults.",
+        "change": "The joint swells with pus. Substances in the pus can destroy the smooth cartilage within days.",
+        "signs": [
+          "Sudden severe pain in one joint",
+          "Hot, swollen joint",
+          "Being unable to move it or put weight on it",
+          "Fever"
+        ],
+        "doctor": "Get medical help the same day for a hot, swollen, very painful joint. Call an ambulance if there is also confusion, fast breathing or collapse, which can mean sepsis.",
+        "common": "Uncommon. The exact number is not known.",
+        "risk": [
+          "An artificial joint",
+          "Rheumatoid arthritis",
+          "Recent joint surgery or injury",
+          "Diabetes",
+          "A weak immune system",
+          "Injecting drugs"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/septic-arthritis/",
+          "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/bone-and-joint-infections/infectious-arthritis"
+        ]
+      }
+    ]
+  },
+  "intervertebral-discs": {
+    "parts": [
+      "intervertebral-disc-c2-c3",
+      "intervertebral-disc-c3-c4",
+      "intervertebral-disc-c4-c5",
+      "intervertebral-disc-c5-c6",
+      "intervertebral-disc-c6-c7",
+      "intervertebral-disc-c7-t1",
+      "intervertebral-disc-l1-l2",
+      "intervertebral-disc-l2-l3",
+      "intervertebral-disc-l3-l4",
+      "intervertebral-disc-l4-l5",
+      "intervertebral-disc-l5-s1",
+      "intervertebral-disc-t1-t2",
+      "intervertebral-disc-t10-t11",
+      "intervertebral-disc-t11-t12",
+      "intervertebral-disc-t12-l1",
+      "intervertebral-disc-t2-t3",
+      "intervertebral-disc-t3-t4",
+      "intervertebral-disc-t4-t5",
+      "intervertebral-disc-t5-t6",
+      "intervertebral-disc-t6-t7",
+      "intervertebral-disc-t7-t8",
+      "intervertebral-disc-t8-t9",
+      "intervertebral-disc-t9-t10",
+      "nucleus-pulposus-c2-c3",
+      "nucleus-pulposus-c3-c4",
+      "nucleus-pulposus-c4-c5",
+      "nucleus-pulposus-c5-c6",
+      "nucleus-pulposus-c6-c7",
+      "nucleus-pulposus-c7-t1",
+      "nucleus-pulposus-l1-l2",
+      "nucleus-pulposus-l2-l3",
+      "nucleus-pulposus-l3-l4",
+      "nucleus-pulposus-l4-l5",
+      "nucleus-pulposus-l5-s1",
+      "nucleus-pulposus-t1-t2",
+      "nucleus-pulposus-t10-t11",
+      "nucleus-pulposus-t11-t12",
+      "nucleus-pulposus-t12-l1",
+      "nucleus-pulposus-t2-t3",
+      "nucleus-pulposus-t3-t4",
+      "nucleus-pulposus-t4-t5",
+      "nucleus-pulposus-t5-t6",
+      "nucleus-pulposus-t6-t7",
+      "nucleus-pulposus-t7-t8",
+      "nucleus-pulposus-t8-t9",
+      "nucleus-pulposus-t9-t10"
+    ],
+    "conditions": [
+      {
+        "id": "slipped-disc",
+        "name": "Slipped disc (herniated disc)",
+        "summary": "The soft centre of a disc pushes out through its outer ring.",
+        "change": "The jelly-like centre bulges backwards through a crack, usually in one of the lowest two discs of the back. It can press on a nerve root. The bulge often shrinks over weeks.",
+        "signs": [
+          "Lower back or neck pain",
+          "Pain, tingling or numbness down a leg or arm",
+          "Weakness in one leg or arm",
+          "Often no symptoms"
+        ],
+        "doctor": "See a doctor if pain does not ease within a few weeks. Call an ambulance or go to an emergency department for numbness around the bottom or genitals, trouble passing urine or stools, or weakness in both legs.",
+        "common": "Not known exactly. It is most common between the ages of 30 and 50.",
+        "risk": [
+          "Ageing",
+          "Lifting heavy objects badly",
+          "Being overweight or inactive",
+          "Sitting or driving for long periods"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/slipped-disc/",
+          "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc"
+        ]
+      },
+      {
+        "id": "disc-wear",
+        "name": "Worn discs",
+        "summary": "Discs lose water and height with age. This is normal, but in some people it goes with back or neck pain.",
+        "change": "A young disc is plump and springy. A worn one is thin, dry and cracked. The bones sit closer together and small bony spurs grow at their edges.",
+        "signs": [
+          "Often none",
+          "Stiff, aching back or neck",
+          "Pain worse after sitting or bending",
+          "Tingling in an arm or leg if a nerve is pressed"
+        ],
+        "doctor": "See a doctor if pain lasts more than a few weeks. Call an ambulance for back pain with weak or numb legs, loss of bladder or bowel control, or chest pain.",
+        "common": "Some wear is found in most older people. Low back pain, which has many causes, affected about 619 million people worldwide in 2020.",
+        "risk": [
+          "Older age",
+          "Smoking",
+          "Obesity",
+          "Heavy physical work",
+          "Past back injury",
+          "Family history"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/cervical-spondylosis/",
+          "https://www.who.int/news-room/fact-sheets/detail/low-back-pain",
+          "https://medlineplus.gov/ency/article/004015.htm"
+        ]
+      },
+      {
+        "id": "cauda-equina-syndrome",
+        "name": "Cauda equina syndrome",
+        "summary": "The bundle of nerves at the bottom of the spinal canal is squeezed. It is rare but needs urgent treatment.",
+        "change": "A large piece of disc usually fills the canal in the lower back and flattens the nerves. These nerves serve the bladder, bowel, genitals and legs. The harm can become permanent.",
+        "signs": [
+          "Numbness around the bottom, genitals and inner thighs",
+          "Being unable to pass or hold urine",
+          "Loss of bowel control",
+          "Weakness or pain in both legs"
+        ],
+        "doctor": "This is an emergency. Call an ambulance or go to an emergency department straight away. Delay can leave lasting loss of bladder control or weak legs.",
+        "common": "Rare.",
+        "risk": [
+          "A large slipped disc",
+          "A narrow spinal canal",
+          "A spinal tumour or infection",
+          "Injury or recent back surgery"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cauda-equina-syndrome",
+          "https://www.nhs.uk/conditions/sciatica/",
+          "https://www.nhs.uk/conditions/slipped-disc/"
+        ]
+      }
+    ]
+  },
+  "shoulder": {
+    "parts": [
+      "articular-capsule-of-glenohumeral-joint",
+      "glenoid-labrum",
+      "coracohumeral-ligament",
+      "coraco-acromial-ligament",
+      "transverse-humeral-ligament",
+      "inferior-glenohumeral-ligament",
+      "middle-glenohumeral-ligament",
+      "superior-glenohumeral-ligament"
+    ],
+    "conditions": [
+      {
+        "id": "rotator-cuff-injury",
+        "name": "Rotator cuff injury",
+        "summary": "The tendons that hold and lift the shoulder become sore, worn or torn.",
+        "change": "A tendon on top of the joint swells and rubs under the bony roof of the shoulder. It can fray and then tear away from the upper arm bone.",
+        "signs": [
+          "Pain at the top and outer side of the shoulder",
+          "Pain when lifting the arm above the head",
+          "Pain at night",
+          "Weak arm"
+        ],
+        "doctor": "See a doctor if pain lasts more than a few weeks, or if the arm is suddenly weak after an injury. Shoulder pain with chest tightness, sweating or breathlessness may be a heart attack: call an ambulance.",
+        "common": "Common. Almost 2 million people a year in the United States see a doctor about a tear.",
+        "risk": [
+          "Being over 40",
+          "Repeated overhead work or sport",
+          "A fall on the arm"
+        ],
+        "sources": [
+          "https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-tears/",
+          "https://www.nhs.uk/conditions/shoulder-impingement-syndrome/",
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/sports-injuries/rotator-cuff-injury-subacromial-bursitis"
+        ]
+      },
+      {
+        "id": "frozen-shoulder",
+        "name": "Frozen shoulder",
+        "summary": "The shoulder becomes painful and then very stiff for months or years. It usually gets better in time.",
+        "change": "The loose bag around the joint (capsule) becomes thick, tight and inflamed. Bands of tissue form and there is less fluid inside, so the ball can hardly turn.",
+        "signs": [
+          "Dull pain, often worse at night",
+          "Stiffness in every direction",
+          "Trouble dressing or reaching behind the back"
+        ],
+        "doctor": "See a doctor about shoulder pain and stiffness that does not go away. It is not an emergency, but sudden shoulder pain with chest pain or breathlessness is.",
+        "common": "Not known exactly. It mostly affects people aged 40 to 60, and women more than men.",
+        "risk": [
+          "Diabetes",
+          "Thyroid disease",
+          "Keeping the arm still after an injury or operation",
+          "Being female and aged 40 to 60"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/frozen-shoulder/",
+          "https://www.orthoinfo.org/bodypart/shoulder/frozen-shoulder/",
+          "https://medlineplus.gov/ency/article/000455.htm"
+        ]
+      },
+      {
+        "id": "shoulder-dislocation",
+        "name": "Dislocated shoulder",
+        "summary": "The ball of the upper arm bone comes out of its shallow socket.",
+        "change": "In more than 95 in 100 cases the ball slips out forwards and sits below the collarbone. The shoulder loses its round shape. The rim of the socket often tears.",
+        "signs": [
+          "Sudden severe pain",
+          "Being unable to move the arm",
+          "A shoulder that looks out of place",
+          "Numbness or tingling in the arm"
+        ],
+        "doctor": "Go to an emergency department or call an ambulance. Do not try to push it back. Support the arm and keep it still.",
+        "common": "The most often dislocated large joint. The exact number is not known.",
+        "risk": [
+          "Contact sports",
+          "Falls",
+          "Having dislocated it before"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/dislocated-shoulder/",
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/dislocations/shoulder-dislocation"
+        ]
+      }
+    ]
+  },
+  "wrist-hand": {
+    "parts": [
+      "capitate-bone",
+      "distal-phalanx-of-fifth-finger-of-hand",
+      "distal-phalanx-of-first-finger-of-hand",
+      "distal-phalanx-of-fourth-finger-of-hand",
+      "distal-phalanx-of-second-finger-of-hand",
+      "distal-phalanx-of-third-finger-of-hand",
+      "fifth-metacarpal-bone",
+      "first-metacarpal-bone",
+      "fourth-metacarpal-bone",
+      "hamate-bone",
+      "lunate-bone",
+      "middle-phalanx-of-fifth-finger-of-hand",
+      "middle-phalanx-of-fourth-finger-of-hand",
+      "middle-phalanx-of-second-finger-of-hand",
+      "middle-phalanx-of-third-finger-of-hand",
+      "pisiform-bone",
+      "proximal-phalanx-of-fifth-finger-of-hand",
+      "proximal-phalanx-of-first-finger-of-hand",
+      "proximal-phalanx-of-fourth-finger-of-hand",
+      "proximal-phalanx-of-second-finger-of-hand",
+      "proximal-phalanx-of-third-finger-of-hand",
+      "scaphoid-bone",
+      "second-metacarpal-bone",
+      "third-metacarpal-bone",
+      "trapezium-bone",
+      "trapezoid-bone",
+      "triquetrum-bone",
+      "articular-capsule-of-radiocarpal-joint",
+      "articular-capsules-of-distal-interphalangeal-joints",
+      "articular-capsules-of-metacarpophalangeal-joints",
+      "articular-capsules-of-proximal-interphalangeal-joints",
+      "capitohamate-interosseous-ligament",
+      "collateral-interphalangeal-ligaments-of-hand",
+      "collateral-metacarpophalangeal-ligaments",
+      "deep-transverse-metacarpal-ligament",
+      "dorsal-carpometacarpal-ligaments",
+      "dorsal-intercarpal-ligaments",
+      "dorsal-metacarpal-ligaments",
+      "dorsal-radiocarpal-ligament",
+      "dorsal-scaphotriquetral-ligament",
+      "dorsal-ulnocarpal-ligament",
+      "interosseous-metacarpal-ligaments",
+      "lunotriquetral-interosseous-ligament",
+      "palmar-capitohamate-ligament",
+      "palmar-carpometacarpal-ligaments",
+      "palmar-interphalangeal-ligaments",
+      "palmar-lunotriquetral-ligament",
+      "palmar-metacarpal-ligaments",
+      "palmar-scaphotriquetral-ligament",
+      "palmar-trapezoideocapitate-ligament",
+      "pisohamate-ligament",
+      "pisometacarpal-ligament",
+      "pisotriquetral-ligament",
+      "radial-collateral-ligament-of-wrist-joint",
+      "radiate-carpal-ligament",
+      "radiocapitate-ligament",
+      "radioscaphocapitate-ligament",
+      "scaphocapitate-ligament",
+      "scapholunate-interosseous-ligament",
+      "scaphotrapeziotrapezoidal-ligament",
+      "trapeziotrapezoidal-interosseous-ligament",
+      "trapezoideocapitate-interosseous-ligament",
+      "triquetrocapitate-ligament",
+      "triquetrohamate-ligament",
+      "ulnar-collateral-ligament-of-wrist-joint",
+      "ulnocapitate-ligament",
+      "ulnolunate-ligament",
+      "ulnopisiform-ligament",
+      "ulnotriquetral-ligament"
+    ],
+    "conditions": [
+      {
+        "id": "hand-osteoarthritis",
+        "name": "Osteoarthritis of the hand",
+        "summary": "Wear of the cartilage in the finger joints and at the base of the thumb.",
+        "change": "Hard bony bumps grow at the end and middle joints of the fingers. The joint at the base of the thumb can also become larger and stiff. Fingers may bend sideways.",
+        "signs": [
+          "Aching or stiff fingers",
+          "Bony lumps on the joints",
+          "Weak grip",
+          "Pain when opening jars or turning keys"
+        ],
+        "doctor": "See a doctor about joint pain or stiffness that lasts. Get urgent help for one hot, red, very painful joint with fever.",
+        "common": "Osteoarthritis affects about 528 million people worldwide. The hand is one of the joints most often affected.",
+        "risk": [
+          "Older age",
+          "Being female",
+          "Family history",
+          "Past joint injury",
+          "Obesity"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/osteoarthritis-of-the-hand",
+          "https://www.nhs.uk/conditions/osteoarthritis/",
+          "https://www.who.int/news-room/fact-sheets/detail/osteoarthritis"
+        ]
+      },
+      {
+        "id": "rheumatoid-arthritis",
+        "name": "Rheumatoid arthritis",
+        "summary": "The immune system attacks the lining of the joints, often the small joints of both hands.",
+        "change": "The lining becomes thick and swollen and eats into cartilage and bone. Without treatment, the knuckles can slip and the fingers drift towards the little finger side.",
+        "signs": [
+          "Swollen, painful joints on both sides of the body",
+          "Stiffness in the morning, often for more than an hour",
+          "Tiredness",
+          "Mild fever"
+        ],
+        "doctor": "See a doctor soon about swollen, stiff joints, because early treatment protects them. Get same-day help for one hot, very painful joint with fever. Call an ambulance for chest pain or severe breathlessness.",
+        "common": "About 18 million people worldwide in 2019. About 7 in 10 are women.",
+        "risk": [
+          "Being female",
+          "Middle or older age",
+          "Smoking",
+          "A close relative with it",
+          "Obesity"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/rheumatoid-arthritis/",
+          "https://www.who.int/news-room/fact-sheets/detail/rheumatoid-arthritis",
+          "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/rheumatoid-arthritis-ra"
+        ]
+      },
+      {
+        "id": "scaphoid-fracture",
+        "name": "Broken scaphoid",
+        "summary": "A break in a small wrist bone near the base of the thumb. It is easily mistaken for a sprain.",
+        "change": "The bone usually cracks across its narrow middle. Blood enters mostly from one end, so the other end can lose its supply, heal slowly or die.",
+        "signs": [
+          "Pain and swelling at the thumb side of the wrist",
+          "Tenderness in the hollow at the base of the thumb",
+          "Pain when gripping"
+        ],
+        "doctor": "Have a painful wrist checked the same day after a fall on the hand, even if it looks normal. The first X-ray can miss the break. Go to an emergency department if the hand is numb, pale or bent out of shape.",
+        "common": "The most often broken of the eight small wrist bones.",
+        "risk": [
+          "Falling on an outstretched hand",
+          "Contact sports, skating and cycling"
+        ],
+        "sources": [
+          "https://www.orthoinfo.org/bodypart/hand-wrist/scaphoid-fracture-of-the-wrist/",
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/fractures/wrist-fractures"
+        ]
+      }
+    ]
+  },
+  "skin": {
+    "parts": [],
+    "conditions": [
+      {
+        "id": "eczema",
+        "name": "Eczema (atopic dermatitis)",
+        "summary": "A long-term condition that makes the skin dry, itchy and inflamed.",
+        "change": "The outer layer lets water out and irritants in. Patches become dry, cracked and swollen. They look red on pale skin, and purple, grey or darker on brown or black skin. Long scratching makes the skin thick.",
+        "signs": [
+          "Strong itch",
+          "Dry, cracked skin",
+          "Patches on the inside of elbows and knees, hands and face",
+          "Flare-ups that come and go"
+        ],
+        "doctor": "See a doctor if the itch disturbs sleep or daily life. Get same-day help for skin that weeps, crusts or has pus. Fast-spreading, painful blisters with fever are an emergency.",
+        "common": "Very common. Each year up to 10 in 100 adults and 20 in 100 children have it.",
+        "risk": [
+          "Asthma, hay fever or eczema in the family",
+          "Being a young child",
+          "Soaps, wool, heat and stress, which can set off a flare"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/atopic-eczema/",
+          "https://www.merckmanuals.com/home/skin-disorders/itching-and-dermatitis/atopic-dermatitis-eczema"
+        ]
+      },
+      {
+        "id": "psoriasis",
+        "name": "Psoriasis",
+        "summary": "An immune condition that makes skin cells grow too fast.",
+        "change": "Skin cells reach the surface in days instead of weeks and pile up. They form raised patches with clear edges and silvery scales, most often on the elbows, knees, scalp and lower back.",
+        "signs": [
+          "Raised, scaly patches",
+          "Itching or soreness",
+          "Pitted or crumbly nails",
+          "Painful, swollen joints in some people"
+        ],
+        "doctor": "See a doctor about patches that last, or about joint pain. Go to an emergency department if most of the skin quickly becomes red and sore, or fills with pus spots, especially with fever.",
+        "common": "Common. The number varies widely between countries.",
+        "risk": [
+          "A parent, brother or sister with it",
+          "Throat infections",
+          "Stress",
+          "Smoking and alcohol",
+          "Some medicines",
+          "Skin injury"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/psoriasis/",
+          "https://www.merckmanuals.com/home/skin-disorders/psoriasis-and-scaling-disorders/psoriasis"
+        ]
+      },
+      {
+        "id": "melanoma",
+        "name": "Melanoma",
+        "summary": "A serious skin cancer that starts in the cells that make skin colour.",
+        "change": "A mole changes, or a new dark mark appears. It is often uneven in shape, with ragged edges and several colours, and wider than 6 millimetres. It can grow down into deeper skin and spread.",
+        "signs": [
+          "A new mole or a mole that changes shape, size or colour",
+          "Uneven edges",
+          "A mole that itches, bleeds or crusts",
+          "A dark streak under a nail"
+        ],
+        "doctor": "See a doctor soon about a new or changing mole. Finding melanoma early makes it much easier to treat.",
+        "common": "About 325,000 new cases worldwide in 2020. In the United States about 1 in 45 people get it during their lifetime.",
+        "risk": [
+          "Sunburn and strong sun",
+          "Sunbeds",
+          "Pale skin, freckles, and red or fair hair",
+          "Many moles",
+          "A close relative with it"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/melanoma-skin-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/melanoma-skin-cancer/causes/",
+          "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation"
+        ]
+      }
+    ]
+  },
+  "subcutaneous-fat": {
+    "parts": [],
+    "conditions": [
+      {
+        "id": "lipoma",
+        "name": "Lipoma",
+        "summary": "A soft, harmless lump of fat under the skin.",
+        "change": "Fat cells grow into a smooth, rounded lump in a thin covering. It sits between the skin and the muscle and slides a little when pressed. It can be as small as a pea or several centimetres wide.",
+        "signs": [
+          "A soft, squashy lump",
+          "Usually no pain",
+          "Slow growth",
+          "Most often on the shoulders, back, arms or thighs"
+        ],
+        "doctor": "See a doctor about any new lump, especially one that is hard, painful, growing or does not move.",
+        "common": "Very common. The exact number is not known.",
+        "risk": [
+          "Family history",
+          "Often no cause is found"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/lipoma/",
+          "https://www.merckmanuals.com/home/skin-disorders/noncancerous-skin-growths/lipomas"
+        ]
+      },
+      {
+        "id": "cellulitis",
+        "name": "Cellulitis",
+        "summary": "A bacterial infection of the deeper skin and the fat beneath it.",
+        "change": "Bacteria enter through a cut, a crack or a bite. The area swells, becomes hot and firm, and the edge spreads over hours or days. Pus or blisters may form.",
+        "signs": [
+          "Hot, painful, swollen skin",
+          "Redness that spreads, which may be harder to see on brown or black skin",
+          "Blisters",
+          "Fever"
+        ],
+        "doctor": "Get medical help the same day. Call an ambulance if there is also confusion, fast breathing, a fast heartbeat, faintness, purple patches or cold, clammy skin, which can mean sepsis.",
+        "common": "Common. The exact number is not known.",
+        "risk": [
+          "A cut, bite, ulcer or cracked skin",
+          "Swollen legs or lymphoedema",
+          "Diabetes",
+          "A weak immune system",
+          "Having had it before"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/cellulitis/",
+          "https://medlineplus.gov/ency/article/000855.htm"
+        ]
+      },
+      {
+        "id": "lipoedema",
+        "name": "Lipoedema",
+        "summary": "A long-term build-up of fat in the legs, and sometimes the arms. It affects almost only women.",
+        "change": "Fat under the skin thickens evenly on both legs from the hips to the ankles, but the feet stay their normal size. The skin feels soft and may look dimpled.",
+        "signs": [
+          "Large legs out of proportion to the upper body",
+          "Pain, tenderness or heaviness",
+          "Easy bruising"
+        ],
+        "doctor": "See a doctor about legs that are painful or out of proportion. Get urgent help if a leg becomes hot, red and swollen, which may be an infection or a clot.",
+        "common": "Not known. It is often mistaken for obesity.",
+        "risk": [
+          "Being female",
+          "Hormone changes such as puberty, pregnancy or the menopause"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/lipoedema/"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,772 @@
+{
+  "kidney": {
+    "parts": [
+      "capsule-of-kidney",
+      "renal-cortex",
+      "renal-columns",
+      "renal-pyramids",
+      "renal-papillae"
+    ],
+    "conditions": [
+      {
+        "id": "chronic-kidney-disease",
+        "name": "Chronic kidney disease",
+        "summary": "The kidneys slowly lose their ability to clean the blood, over months or years.",
+        "change": "The tiny filters in the outer layer (cortex) are lost and replaced by scars. In late disease the kidneys are usually small, with a thin, grainy surface.",
+        "signs": [
+          "None at first",
+          "Tiredness",
+          "Swollen ankles, feet or hands",
+          "Passing urine more often, especially at night",
+          "Itchy skin"
+        ],
+        "doctor": "See a doctor about these signs. People with diabetes or high blood pressure should have regular kidney checks. Call an ambulance for severe breathlessness, chest pain or confusion.",
+        "common": "More than 1 in 7 adults in the United States. Most have no symptoms and do not know.",
+        "risk": [
+          "Diabetes",
+          "High blood pressure",
+          "Heart disease",
+          "Close relatives with kidney disease",
+          "Older age"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/kidney-disease/",
+          "https://www.niddk.nih.gov/health-information/health-statistics/kidney-disease",
+          "https://www.merckmanuals.com/home/kidney-disorders/kidney-failure/chronic-kidney-disease"
+        ]
+      },
+      {
+        "id": "kidney-infection",
+        "name": "Kidney infection",
+        "summary": "Bacteria, usually from the bladder, infect one or both kidneys.",
+        "change": "The infected kidney becomes swollen and tender. Streaks of pus can run through it from the inside to the surface. If it is not treated, a pocket of pus or a scar can form.",
+        "signs": [
+          "Pain in the side or lower back",
+          "High temperature and shivering",
+          "Feeling sick or vomiting",
+          "Pain when passing urine",
+          "Cloudy or bloody urine"
+        ],
+        "doctor": "Get medical help the same day for fever with back or side pain. Call an ambulance if there is also confusion, drowsiness or trouble speaking, which can mean the infection has reached the blood (sepsis).",
+        "common": "Not known exactly. It is more common in women.",
+        "risk": [
+          "A bladder infection",
+          "Being female",
+          "Pregnancy",
+          "Kidney stones or another blockage",
+          "Diabetes"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/kidney-infection/",
+          "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/definition-facts"
+        ]
+      },
+      {
+        "id": "kidney-cancer",
+        "name": "Kidney cancer",
+        "summary": "A cancer that usually starts in the small tubes of the kidney.",
+        "change": "A round lump, often yellowish with areas of bleeding, grows from the outer part of the kidney and changes its outline. It can grow into the kidney vein.",
+        "signs": [
+          "Often none",
+          "Blood in the urine",
+          "Pain in the side that does not go away",
+          "A lump in the side or back",
+          "Weight loss or fever"
+        ],
+        "doctor": "See a doctor soon about any blood in the urine, even once and without pain.",
+        "common": "About 1 in 55 people in the United States get cancer of the kidney or renal pelvis during their lifetime.",
+        "risk": [
+          "Smoking",
+          "Obesity",
+          "High blood pressure",
+          "A close relative with it",
+          "Long-term dialysis"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/kidney-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/kidney-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/kidrp.html"
+        ]
+      },
+      {
+        "id": "polycystic-kidney-disease",
+        "name": "Polycystic kidney disease",
+        "summary": "An inherited condition in which many fluid-filled sacs (cysts) grow in both kidneys.",
+        "change": "Hundreds of round cysts swell inside the kidneys and push normal tissue aside. The kidneys can become several times their normal size, with a bumpy surface.",
+        "signs": [
+          "None for many years",
+          "Pain in the back or side",
+          "High blood pressure",
+          "Blood in the urine",
+          "Repeated urine infections"
+        ],
+        "doctor": "See a doctor if a parent has the condition, or about back pain or blood in the urine. Call an ambulance for a sudden, extremely painful headache, because brain aneurysms are more common in people with it.",
+        "common": "The usual form affects 1 in every 400 to 1,000 people worldwide.",
+        "risk": [
+          "A parent with the condition: each child has a 1 in 2 chance of inheriting it"
+        ],
+        "sources": [
+          "https://www.niddk.nih.gov/health-information/kidney-disease/polycystic-kidney-disease/what-is-pkd",
+          "https://www.nhs.uk/conditions/autosomal-dominant-polycystic-kidney-disease-adpkd/"
+        ]
+      }
+    ]
+  },
+  "renal-pelvis-ureter": {
+    "parts": [
+      "renal-pelvis",
+      "major-calyces",
+      "minor-calyces",
+      "ureter"
+    ],
+    "conditions": [
+      {
+        "id": "kidney-stones",
+        "name": "Kidney stones",
+        "summary": "Hard crystals form from minerals in the urine. They hurt when they move into the ureter.",
+        "change": "Stones form in the calyces and renal pelvis. A stone that enters the ureter can get stuck where the tube is narrow. The ureter squeezes against it, and urine backs up behind it.",
+        "signs": [
+          "Severe pain in the side or back that comes in waves",
+          "Pain spreading to the groin",
+          "Blood in the urine",
+          "Feeling sick",
+          "Being unable to lie still"
+        ],
+        "doctor": "Get urgent medical help for severe side pain. Go to an emergency department or call an ambulance if there is also a fever or shivering, if no urine is passed, or if the pain is unbearable.",
+        "common": "In the United States, about 11 in 100 men and 6 in 100 women get them at least once.",
+        "risk": [
+          "Not drinking enough water",
+          "Having had one before",
+          "Family history",
+          "Obesity",
+          "Some foods, medicines and bowel conditions"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/kidney-stones/",
+          "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/definition-facts"
+        ]
+      },
+      {
+        "id": "hydronephrosis",
+        "name": "Swollen kidney from trapped urine (hydronephrosis)",
+        "summary": "Urine cannot drain properly, so the inside of the kidney stretches.",
+        "change": "The renal pelvis and calyces balloon with urine. The sharp cups of the calyces become round. If it lasts, the kidney tissue around them is pressed thin.",
+        "signs": [
+          "Pain in the side, back or belly",
+          "Passing urine more often or with difficulty",
+          "Blood in the urine",
+          "Fever if infected",
+          "Sometimes no symptoms"
+        ],
+        "doctor": "Get medical help soon for these symptoms. Fever and shivering with side pain, or not being able to pass urine, needs emergency care.",
+        "common": "Not known exactly. It is also often seen on scans of unborn babies, where it usually clears without treatment.",
+        "risk": [
+          "Kidney stones",
+          "Enlarged prostate",
+          "Pregnancy",
+          "A narrow ureter",
+          "A tumour pressing on the ureter"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/hydronephrosis/",
+          "https://medlineplus.gov/ency/article/000506.htm"
+        ]
+      }
+    ]
+  },
+  "urinary-bladder": {
+    "parts": [
+      "urinary-bladder",
+      "trigone-of-urinary-bladder"
+    ],
+    "conditions": [
+      {
+        "id": "cystitis",
+        "name": "Bladder infection (cystitis)",
+        "summary": "Bacteria, usually from the bowel, enter the urethra and infect the bladder.",
+        "change": "The lining becomes red, swollen and sore and may bleed a little. The bladder feels full even when it holds only a small amount.",
+        "signs": [
+          "Burning or stinging when passing urine",
+          "Needing to go often and urgently",
+          "Cloudy urine",
+          "Blood in the urine",
+          "Lower belly pain"
+        ],
+        "doctor": "See a doctor if symptoms do not improve, or for any man, child or pregnant woman with them. Get same-day help for fever or back pain. Call an ambulance if there is confusion or drowsiness.",
+        "common": "About half of all women get one at some time. It is less common in men.",
+        "risk": [
+          "Being female",
+          "Sex",
+          "Menopause",
+          "Pregnancy",
+          "Not emptying the bladder fully",
+          "Diabetes",
+          "A urinary catheter"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+          "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults/definition-facts"
+        ]
+      },
+      {
+        "id": "urinary-incontinence",
+        "name": "Leaking urine (urinary incontinence)",
+        "summary": "Urine leaks out when it is not meant to.",
+        "change": "In one type, the muscles that hold the bladder and close its outlet are weak, so pressure from a cough pushes urine out. In another, the bladder wall squeezes at the wrong time.",
+        "signs": [
+          "Leaking when coughing, laughing or lifting",
+          "A sudden strong need to go",
+          "Not reaching the toilet in time"
+        ],
+        "doctor": "See a doctor, because it can often be improved. Get emergency help if leaking starts suddenly with back pain, leg weakness or numbness around the genitals or bottom.",
+        "common": "About half of all women, and up to 1 in 3 men over 65, at some time.",
+        "risk": [
+          "Pregnancy and vaginal birth",
+          "Menopause",
+          "Older age",
+          "Obesity",
+          "Prostate problems",
+          "Nerve conditions"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/urinary-incontinence/",
+          "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/definition-facts"
+        ]
+      },
+      {
+        "id": "bladder-cancer",
+        "name": "Bladder cancer",
+        "summary": "A cancer that usually starts in the inner lining of the bladder.",
+        "change": "A small growth, often shaped like a tiny frond or cauliflower, sticks out from the lining. Some grow inwards into the muscle wall, which is more serious.",
+        "signs": [
+          "Blood in the urine, usually without pain",
+          "Passing urine more often or urgently",
+          "Burning when passing urine",
+          "Repeated urine infections"
+        ],
+        "doctor": "See a doctor soon about any blood in the urine, even if it happens only once and does not hurt.",
+        "common": "About 1 in 50 people in the United States get it during their lifetime.",
+        "risk": [
+          "Smoking",
+          "Being over 60",
+          "Being male",
+          "Work with some industrial chemicals",
+          "The parasite infection schistosomiasis"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/bladder-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/bladder-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/urinb.html"
+        ]
+      }
+    ]
+  },
+  "urethra": {
+    "parts": [
+      "urethra"
+    ],
+    "conditions": [
+      {
+        "id": "urethritis",
+        "name": "Urethritis",
+        "summary": "Swelling and soreness of the tube that carries urine out of the body. Sexually transmitted infections are a common cause.",
+        "change": "The thin lining of the urethra becomes red and swollen and may make a white or yellow discharge. Repeated infection can leave a scar that narrows the tube.",
+        "signs": [
+          "Pain or burning when passing urine",
+          "Discharge from the penis or vagina",
+          "Soreness at the tip of the penis",
+          "Often no symptoms"
+        ],
+        "doctor": "See a doctor or a sexual health clinic about these symptoms, or if a partner has an infection. Sudden severe pain in a testicle needs emergency care.",
+        "common": "Not known on its own. Chlamydia, a common cause, led to about 128.5 million new infections worldwide in adults aged 15 to 49 in 2020.",
+        "risk": [
+          "Sex without a condom",
+          "A new partner or several partners",
+          "Irritation from soaps or a catheter"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/urethritis/",
+          "https://www.who.int/news-room/fact-sheets/detail/chlamydia"
+        ]
+      },
+      {
+        "id": "urethral-stricture",
+        "name": "Narrowed urethra (stricture)",
+        "summary": "Scar tissue makes part of the urethra too narrow.",
+        "change": "A ring or length of the tube becomes stiff and tight. The stream of urine is thin, and the bladder has to push harder to empty.",
+        "signs": [
+          "A weak or spraying stream",
+          "Straining to pass urine",
+          "Slow or incomplete emptying",
+          "Repeated urine infections"
+        ],
+        "doctor": "See a doctor about a weak stream or difficulty passing urine. Being suddenly unable to pass any urine is an emergency: go to an emergency department.",
+        "common": "Not known exactly. It mostly affects men and is rare in women.",
+        "risk": [
+          "Injury to the area between the legs",
+          "A past sexually transmitted infection",
+          "A past catheter or operation through the urethra"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/urethral-stricture",
+          "https://medlineplus.gov/ency/article/001271.htm"
+        ]
+      }
+    ]
+  },
+  "prostate": {
+    "parts": [
+      "prostate"
+    ],
+    "conditions": [
+      {
+        "id": "enlarged-prostate",
+        "name": "Enlarged prostate",
+        "summary": "The prostate grows larger with age. This is not cancer.",
+        "change": "Soft lumps grow in the inner part of the gland, around the urethra. They squeeze the tube and can push up into the bladder. The bladder wall thickens from pushing harder.",
+        "signs": [
+          "Weak or stop-start flow",
+          "Difficulty starting",
+          "Passing urine often, especially at night",
+          "Feeling that the bladder is not empty"
+        ],
+        "doctor": "See a doctor about these changes or about blood in the urine. Being suddenly unable to pass urine is an emergency: go to an emergency department.",
+        "common": "In the United States, about 5 to 6 in 100 men aged 40 to 64 and about 3 in 10 men aged 65 and over.",
+        "risk": [
+          "Older age",
+          "A close relative with it",
+          "Obesity",
+          "Diabetes",
+          "Being inactive"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/enlarged-prostate/",
+          "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia"
+        ]
+      },
+      {
+        "id": "prostate-cancer",
+        "name": "Prostate cancer",
+        "summary": "A cancer of the prostate gland that often grows slowly.",
+        "change": "Hard areas usually form in the outer part of the gland, away from the urethra. That is why there may be no early symptoms. It can spread to the bones and lymph nodes.",
+        "signs": [
+          "Often none early on",
+          "Weak flow or difficulty passing urine",
+          "Blood in the urine or semen",
+          "Lower back pain and weight loss when advanced"
+        ],
+        "doctor": "See a doctor about these symptoms, or to talk about testing if the risk is higher. Back pain with new leg weakness, numbness, or loss of bladder control is an emergency.",
+        "common": "About 1 in 8 men in the United States get it during their lifetime.",
+        "risk": [
+          "Being over 50",
+          "Being Black",
+          "A father or brother with it",
+          "A faulty BRCA2 gene"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/prostate-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/prostate-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/prost.html"
+        ]
+      },
+      {
+        "id": "prostatitis",
+        "name": "Prostatitis",
+        "summary": "Swelling or infection of the prostate.",
+        "change": "The whole gland becomes swollen and tender and presses on the urethra. In a sudden infection it can be hot and hold pus. In the long-lasting form it may look normal.",
+        "signs": [
+          "Pain between the legs, in the penis, testicles or lower back",
+          "Pain when passing urine",
+          "Difficulty passing urine",
+          "Fever in sudden infection"
+        ],
+        "doctor": "See a doctor about pelvic pain or pain when passing urine. Get emergency help for fever with being unable to pass urine, or for confusion, blotchy skin or severe difficulty breathing, which can mean sepsis.",
+        "common": "The long-lasting form affects about 10 to 15 in 100 men in the United States.",
+        "risk": [
+          "A urine infection",
+          "A urinary catheter",
+          "A recent prostate biopsy",
+          "Injury to the area"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/prostatitis/",
+          "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/prostatitis-inflammation-prostate"
+        ]
+      }
+    ]
+  },
+  "testis-epididymis": {
+    "parts": [
+      "testis",
+      "epididymis"
+    ],
+    "conditions": [
+      {
+        "id": "testicular-torsion",
+        "name": "Twisted testicle (testicular torsion)",
+        "summary": "The testicle turns on its cord, which cuts off its blood supply.",
+        "change": "The cord twists like a rope. The testicle sits higher than usual, often sideways, and swells. Without blood it turns dark and can die within hours.",
+        "signs": [
+          "Sudden severe pain in one testicle",
+          "Swelling of the scrotum",
+          "Feeling sick or vomiting",
+          "One testicle higher than the other"
+        ],
+        "doctor": "This is an emergency. Go straight to an emergency department or call an ambulance for sudden severe testicle pain. Surgery within about 6 hours gives the best chance of saving the testicle.",
+        "common": "Rare: about 4 in every 100,000 boys under 18 each year in the United States.",
+        "risk": [
+          "Being in the teenage years",
+          "A testicle that hangs loosely in the scrotum",
+          "Having had it before",
+          "A family history"
+        ],
+        "sources": [
+          "https://www.aafp.org/afp/2013/1215/p835",
+          "https://www.merckmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion",
+          "https://medlineplus.gov/ency/article/000517.htm"
+        ]
+      },
+      {
+        "id": "epididymitis",
+        "name": "Epididymitis",
+        "summary": "Swelling of the coiled tube behind the testicle, where sperm are stored. It is usually caused by an infection.",
+        "change": "The epididymis becomes thick, hot and tender. The swelling can spread to the testicle, and the skin of the scrotum may turn red.",
+        "signs": [
+          "Pain in one testicle that builds up over hours or days",
+          "Swollen, warm scrotum",
+          "Pain when passing urine",
+          "Discharge from the penis"
+        ],
+        "doctor": "See a doctor or sexual health clinic soon. Sudden, unbearable testicle pain may be a twisted testicle: go straight to an emergency department.",
+        "common": "Not known exactly.",
+        "risk": [
+          "A sexually transmitted infection, especially under 35",
+          "A urine infection",
+          "A urinary catheter",
+          "An enlarged prostate"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/epididymitis/",
+          "https://www.merckmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/epididymitis-and-epididymo-orchitis"
+        ]
+      },
+      {
+        "id": "testicular-cancer",
+        "name": "Testicular cancer",
+        "summary": "A cancer that starts in the testicle, mostly in younger men. Most cases can be cured.",
+        "change": "A firm, usually painless lump grows inside the testicle and replaces normal tissue. The testicle may become larger and feel heavy.",
+        "signs": [
+          "A lump or swelling in one testicle",
+          "A testicle that gets bigger",
+          "A dull ache or heavy feeling",
+          "Sometimes back or belly pain"
+        ],
+        "doctor": "See a doctor soon about any lump, swelling or change in a testicle. Sudden severe pain is an emergency, because it may be a twisted testicle.",
+        "common": "About 1 in 250 men in the United States get it during their lifetime. It is most common between the ages of 15 and 49.",
+        "risk": [
+          "A testicle that did not come down at birth",
+          "A father or brother with it",
+          "Having had it before",
+          "Being white"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/testicular-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/testicular-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/testis.html"
+        ]
+      }
+    ]
+  },
+  "ovary": {
+    "parts": [
+      "ovary"
+    ],
+    "conditions": [
+      {
+        "id": "ovarian-cyst",
+        "name": "Ovarian cyst",
+        "summary": "A fluid-filled sac on or in an ovary. Most are harmless and go away in a few months.",
+        "change": "A thin-walled, smooth sac forms, often from the small pouch that held the egg. It may be a few centimetres across. A large one can burst or make the ovary twist on its stalk.",
+        "signs": [
+          "Usually none",
+          "Dull ache or sudden pain low in the belly",
+          "Bloating",
+          "Pain during sex",
+          "Needing to pass urine often"
+        ],
+        "doctor": "See a doctor about pelvic pain or bloating that lasts. Get emergency help for sudden, severe pelvic pain, especially with vomiting, fever or fainting. This can mean a burst cyst or a twisted ovary.",
+        "common": "Very common. The exact number is not known.",
+        "risk": [
+          "Having monthly periods",
+          "Endometriosis",
+          "Polyendocrine metabolic ovarian syndrome",
+          "Pregnancy"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/ovarian-cyst/",
+          "https://www.merckmanuals.com/home/women-s-health-issues/miscellaneous-gynecologic-abnormalities/ovarian-cysts-and-other-benign-ovarian-masses",
+          "https://www.merckmanuals.com/home/women-s-health-issues/miscellaneous-gynecologic-abnormalities/adnexal-torsion"
+        ]
+      },
+      {
+        "id": "polyendocrine-metabolic-ovarian-syndrome",
+        "name": "Polyendocrine metabolic ovarian syndrome (PMOS, formerly PCOS)",
+        "summary": "A common hormone condition that affects periods, skin, hair and fertility. It was called polycystic ovary syndrome until recently.",
+        "change": "The ovaries may be larger than usual, with many small, unripe egg sacs around the edge. An egg may not be released each month. Some people with the condition have ovaries that look normal.",
+        "signs": [
+          "Irregular or missed periods",
+          "Extra hair on the face or body",
+          "Acne and oily skin",
+          "Difficulty getting pregnant",
+          "Weight gain"
+        ],
+        "doctor": "See a doctor about irregular periods, extra hair growth or trouble getting pregnant. It is not usually an emergency.",
+        "common": "About 10 to 13 in 100 women of reproductive age.",
+        "risk": [
+          "A mother or sister with it",
+          "Obesity",
+          "The body responding poorly to insulin",
+          "A family history of type 2 diabetes"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/",
+          "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+          "https://www.merckmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/polyendocrine-metabolic-ovarian-syndrome-pmos"
+        ]
+      },
+      {
+        "id": "ovarian-cancer",
+        "name": "Ovarian cancer",
+        "summary": "A cancer of the ovary. Many cases are now thought to begin in the uterine tube.",
+        "change": "A solid or partly fluid-filled lump grows on one or both ovaries. Cells can drop off and seed the lining of the belly and the omentum, and fluid collects.",
+        "signs": [
+          "Bloating that happens often",
+          "Feeling full quickly",
+          "Pelvic or belly pain",
+          "Needing to pass urine more often"
+        ],
+        "doctor": "See a doctor if these symptoms happen often, about 12 or more times a month, especially after age 50. Get emergency help for severe belly pain with vomiting.",
+        "common": "About 1 in 90 women in the United States get it during their lifetime.",
+        "risk": [
+          "Older age",
+          "Close relatives with ovarian or breast cancer",
+          "Faulty BRCA genes",
+          "Endometriosis",
+          "Obesity",
+          "Never having been pregnant"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/ovarian-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/ovarian-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/ovary.html"
+        ]
+      }
+    ]
+  },
+  "uterus": {
+    "parts": [
+      "body-of-uterus",
+      "fundus-of-uterus",
+      "isthmus-of-uterus"
+    ],
+    "conditions": [
+      {
+        "id": "fibroids",
+        "name": "Fibroids",
+        "summary": "Non-cancerous lumps of muscle and fibrous tissue in or on the uterus.",
+        "change": "Firm, round, pale lumps grow in the wall. They can bulge into the cavity or out from the surface. They range from the size of a pea to larger than a melon, and can make the uterus large and lumpy.",
+        "signs": [
+          "Often none",
+          "Heavy or painful periods",
+          "Belly pain or pressure",
+          "Passing urine often",
+          "Constipation"
+        ],
+        "doctor": "See a doctor about heavy periods, pelvic pain or trouble getting pregnant. Get emergency help for very heavy bleeding with dizziness or fainting, or sudden severe pain.",
+        "common": "In the United States, about 7 in 10 White women and 8 in 10 Black women have them by age 50.",
+        "risk": [
+          "Being in the thirties or forties",
+          "Being Black",
+          "Obesity",
+          "A mother or sister with fibroids"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/fibroids/",
+          "https://www.merckmanuals.com/home/women-s-health-issues/fibroids/uterine-fibroids"
+        ]
+      },
+      {
+        "id": "endometriosis",
+        "name": "Endometriosis",
+        "summary": "Tissue like the lining of the uterus grows outside it, often on the ovaries and in the pelvis.",
+        "change": "Small dark or pale patches form on the outside of the uterus, the ovaries and nearby surfaces. They become inflamed and can leave scars that stick organs together.",
+        "signs": [
+          "Very painful periods",
+          "Pelvic pain",
+          "Pain during or after sex",
+          "Pain when passing stools during a period",
+          "Difficulty getting pregnant"
+        ],
+        "doctor": "See a doctor about period pain that stops daily life, or pelvic pain. Get emergency help for sudden severe pain in the lower belly.",
+        "common": "About 1 in 10 women of reproductive age worldwide, or about 190 million.",
+        "risk": [
+          "A mother or sister with it",
+          "Periods starting early",
+          "Short cycles or heavy periods"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/endometriosis/",
+          "https://www.who.int/news-room/fact-sheets/detail/endometriosis"
+        ]
+      },
+      {
+        "id": "womb-cancer",
+        "name": "Womb cancer",
+        "summary": "A cancer that usually starts in the lining of the uterus.",
+        "change": "The thin lining becomes thick and uneven, and a soft growth fills part of the cavity. It can grow into the muscle wall and down to the cervix.",
+        "signs": [
+          "Bleeding after the menopause",
+          "Bleeding between periods",
+          "Unusually heavy periods",
+          "Change in vaginal discharge"
+        ],
+        "doctor": "See a doctor soon about any bleeding after the menopause, even a small amount once. Get emergency help for very heavy bleeding with faintness.",
+        "common": "About 1 in 30 women in the United States get it during their lifetime.",
+        "risk": [
+          "Being past the menopause",
+          "Obesity",
+          "Diabetes",
+          "Never having given birth",
+          "Some hormone medicines",
+          "Lynch syndrome, an inherited condition"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/womb-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/womb-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/corp.html"
+        ]
+      }
+    ]
+  },
+  "cervix": {
+    "parts": [
+      "cervix-of-uterus",
+      "external-os-of-uterus",
+      "internal-os-of-uterus",
+      "cervicovaginal-junction"
+    ],
+    "conditions": [
+      {
+        "id": "cervical-cell-changes",
+        "name": "Abnormal cells on the cervix",
+        "summary": "Changes in the surface cells caused by human papillomavirus (HPV). They are not cancer, but some could become cancer over years.",
+        "change": "A small area at the mouth of the cervix has cells that are crowded and oddly shaped. It cannot be seen or felt without special tests. Many mild changes go back to normal.",
+        "signs": [
+          "None",
+          "Usually found by a screening test"
+        ],
+        "doctor": "Go to cervical screening when invited, and go to follow-up visits. See a doctor about bleeding after sex, between periods or after the menopause.",
+        "common": "HPV is very common: about 8 in 10 sexually active people meet it at some time. In about 9 in 10 people the body clears it.",
+        "risk": [
+          "Infection with a high-risk type of HPV",
+          "Smoking",
+          "A weak immune system, including from HIV",
+          "Not having the HPV vaccine"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/cancer/cancers-of-the-female-reproductive-system/cervical-cancer-screening-and-prevention",
+          "https://www.merckmanuals.com/home/cancer/cancers-of-the-female-reproductive-system/cervical-cancer",
+          "https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer"
+        ]
+      },
+      {
+        "id": "cervical-cancer",
+        "name": "Cervical cancer",
+        "summary": "A cancer of the cervix. Nearly all cases are caused by long-lasting HPV infection.",
+        "change": "A sore or a rough, cauliflower-like growth forms at the mouth of the cervix and bleeds easily. It can spread into the vagina, the uterus and the walls of the pelvis.",
+        "signs": [
+          "Bleeding after sex, between periods or after the menopause",
+          "Unusual vaginal discharge",
+          "Pain during sex",
+          "Pelvic or lower back pain"
+        ],
+        "doctor": "See a doctor soon about any unusual bleeding, even if a recent screening test was normal. Get emergency help for very heavy bleeding.",
+        "common": "The fifth most common cancer in women worldwide: about 604,000 new cases in 2024.",
+        "risk": [
+          "Infection with a high-risk type of HPV",
+          "Never having had cervical screening",
+          "HIV",
+          "Smoking",
+          "Not having the HPV vaccine"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/cervical-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/cervical-cancer/causes/",
+          "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+        ]
+      }
+    ]
+  },
+  "uterine-tube": {
+    "parts": [
+      "ampulla-of-uterine-tube",
+      "fimbriae-of-uterine-tube",
+      "infundibulum-of-uterine-tube",
+      "isthmus-of-uterine-tube"
+    ],
+    "conditions": [
+      {
+        "id": "ectopic-pregnancy",
+        "name": "Ectopic pregnancy",
+        "summary": "A fertilised egg settles outside the uterus, usually in a uterine tube. The pregnancy cannot survive there.",
+        "change": "The tube is only a few millimetres wide inside. As the pregnancy grows, the tube swells into a bulge. If it splits, it bleeds heavily into the belly.",
+        "signs": [
+          "Pain low down on one side of the belly",
+          "Vaginal bleeding or brown discharge",
+          "A missed period",
+          "Pain in the tip of the shoulder"
+        ],
+        "doctor": "This can be an emergency. Call an ambulance for sudden, sharp belly pain with dizziness, fainting, sickness or very pale skin. Get urgent help for pain or bleeding in early pregnancy.",
+        "common": "About 1 in 90 pregnancies in the UK.",
+        "risk": [
+          "A past ectopic pregnancy",
+          "Past pelvic infection",
+          "Past surgery on the tubes",
+          "Fertility treatment",
+          "Smoking",
+          "Being over 35"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+          "https://www.merckmanuals.com/home/women-s-health-issues/early-pregnancy-disorders/ectopic-pregnancy"
+        ]
+      },
+      {
+        "id": "pelvic-inflammatory-disease",
+        "name": "Pelvic inflammatory disease",
+        "summary": "An infection of the uterus, uterine tubes and ovaries, usually from bacteria that travel up from the vagina.",
+        "change": "The tubes become red, swollen and may fill with pus. Healing can leave scars that narrow or block them, so an egg cannot pass.",
+        "signs": [
+          "Pain low in the belly",
+          "Pain during sex",
+          "Unusual discharge",
+          "Bleeding between periods or after sex",
+          "Fever"
+        ],
+        "doctor": "See a doctor or sexual health clinic soon. Get emergency help for severe or sudden lower belly pain, pain with vomiting or a high fever, or fainting.",
+        "common": "Nearly 1 million women a year in the United States.",
+        "risk": [
+          "A sexually transmitted infection such as chlamydia or gonorrhoea",
+          "Sex without a condom",
+          "Several partners",
+          "Having sex before the age of 20",
+          "Having had it before"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/",
+          "https://medlineplus.gov/ency/article/000888.htm"
+        ]
+      }
+    ]
+  }
+}

@@ -33,14 +33,17 @@ export interface Hit { part: LoadedPart; distance: number; point: Vector3 }
 
 /** Tissue material. Surfaces turning away from the viewer darken a little, which separates neighbouring muscles and vessels.
  * Skin hardly does, or the edges of its regions would show as seams. */
+/** 1 while the body is cut open: the inner faces then show as flat cut surfaces. Shared by every tissue material. */
+export const cutting = { value: 0 }
 export function tissue(id: ViewLayer): MeshStandardMaterial {
   const m = new MeshStandardMaterial({ roughness: ROUGH[id], metalness: 0, side: DoubleSide })
   m.forceSinglePass = true
   m.onBeforeCompile = s => {
+    s.uniforms['uCut'] = cutting; s.fragmentShader = 'uniform float uCut;\n' + s.fragmentShader
     s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', id === 'outline'
       // Like blown glass: clear where it faces the viewer, visible at its edge.
       ? 'diffuseColor.a *= mix(1., .12, smoothstep(0., .75, abs(dot(normal, normalize(vViewPosition)))));\n#include <opaque_fragment>'
-      : `outgoingLight *= mix(${id === 'skin' ? '.86' : '.5'}, 1., smoothstep(0., .8, abs(dot(normal, normalize(vViewPosition)))));\n#include <opaque_fragment>`)
+      : `outgoingLight *= mix(${id === 'skin' ? '.86' : '.5'}, 1., smoothstep(0., .8, abs(dot(normal, normalize(vViewPosition)))));\nif (uCut > .5 && !gl_FrontFacing) outgoingLight = diffuseColor.rgb * .6;\n#include <opaque_fragment>`)
   }
   return m
 }
