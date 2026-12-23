@@ -77,7 +77,7 @@ def pose(sex, S, R={}, c=1., drop=lambda m: False, bend=None, tw=lambda v: v):
     out = {i: (m, place(seg(m), face(v, J, c) if seg(m) == 'head' else v), f) for i, (m, v, f) in P.items() if not drop(m)}
     return out, {'place': place, 'T': T, 'curl': curl}
 
-def outline(parts, r, extra=None, k=.22, n=240, smooth=2.6):
+def outline(parts, r, extra=None, k=.22, n=240, smooth=2.6, apart=False):
     """plain, featureless body shape: a smooth skin at distance r(segment) around the bones (and organs). Nothing else is drawn on it."""
     by = C.defaultdict(list)
     size = max(np.ptp(np.concatenate([v for _, v, _ in parts.values()]), 0)); rng = np.random.default_rng(1)
@@ -86,9 +86,12 @@ def outline(parts, r, extra=None, k=.22, n=240, smooth=2.6):
         by['trunk' if seg(m) == 'neck' else seg(m)].append(np.concatenate([v[np.unique(f)], t[i, 0]+(t[i, 1]-t[i, 0])*u[:, :1]+(t[i, 2]-t[i, 0])*u[:, 1:]]))
     if extra is not None: by['trunk'].append(extra)
     A = np.concatenate([q for l in by.values() for q in l]); R = max(r.values()); lo, hi = A.min(0)-2*R, A.max(0)+2*R; d = (hi-lo).max()/n; sh = np.ceil((hi-lo)/d).astype(int); acc = np.zeros(sh, 'f4'); K = k*np.mean(list(r.values()))
+    # apart: each limb blends into the trunk but never into another limb, so legs and arms do not web together
+    limb = lambda s: ('arm.' if s.split('.')[0] in ('arm', 'fore', 'hand') else 'leg.')+s.split('.')[1] if apart and '.' in s else 'core'
+    accs = C.defaultdict(lambda: np.zeros(sh, 'f4'))
     for s, l in by.items():
-        g = np.ones(sh, bool); g[tuple(np.floor((np.concatenate(l)-lo)/d).astype(int).T)] = False; acc += np.exp(-np.clip((edt(g).astype('f4')*d-r[s.split('.')[0]])/K, -12, 30))
-    F_ = -np.log(acc+1e-12)*K; solid = F_ < 0; L = label(~solid); solid = L != L[0, 0, 0]; F_ = np.maximum(np.where(solid, np.minimum(F_, -d*.6), F_), -2.5*np.mean(list(r.values()))); F_ = gaussian_filter(F_, smooth)
+        g = np.ones(sh, bool); g[tuple(np.floor((np.concatenate(l)-lo)/d).astype(int).T)] = False; accs[limb(s)] += np.exp(-np.clip((edt(g).astype('f4')*d-r[s.split('.')[0]])/K, -12, 30))
+    core = accs.pop('core', acc); F_ = np.min([-np.log(core+a+1e-12)*K for a in accs.values()] or [-np.log(core+1e-12)*K], 0); solid = F_ < 0; L = label(~solid); solid = L != L[0, 0, 0]; F_ = np.maximum(np.where(solid, np.minimum(F_, -d*.6), F_), -2.5*np.mean(list(r.values()))); F_ = gaussian_filter(F_, smooth)
     v, f, _, _ = marching_cubes(F_, 0); return lo+(v+.5)*d, f
 
 def add(b, i, m, v, f, layer=None, **k):

@@ -4,9 +4,12 @@ from rig import *
 from children import mesh, PART, STAGE, ORG
 import pydicom
 from scipy.optimize import least_squares, brentq
+from scipy.spatial.transform import Rotation
 # stature, sitting height / stature, head circumference (m): WHO growth standards 0-5 y and reference 5-19 y, medians; last value: how small the face still is
 NORM = {'0y-m': (.499, .67, .345, .75), '0y-f': (.491, .67, .339, .75), '1y-m': (.757, .63, .461, .83), '1y-f': (.740, .63, .449, .83), '5y-m': (1.100, .56, .507, .87), '5y-f': (1.094, .56, .499, .87),
         '10y-m': (1.378, .53, .525, .93), '10y-f': (1.386, .53, .520, .93), '15y-m': (1.690, .515, .555, .98), '15y-f': (1.617, .525, .540, .98)}
+# legs and arms turned a little away from the body, so the outlines around them, thick on a small child, keep apart
+SPREAD = {f'{l}.{s}': Rotation.from_euler('z', a*k, degrees=True).as_matrix() for l, a in (('thigh', 7), ('arm', 7)) for s, k in (('l', 1), ('r', -1))}
 HC = {'m': .57, 'f': .55}; ARM = {'0y': .93, '1y': .94, '5y': .96, '10y': .98, '15y': 1.}
 FAT = {'0y': (.013, .0085), '1y': (.019, .012), '5y': (.026, .018), '10y': (.030, .022), '15y': (.034, .026)}     # outline distance: trunk and head, limbs
 # teeth not yet through and bones still wholly cartilage at each age (usual X-ray ages of appearance)
@@ -54,13 +57,13 @@ def build(st):
     lows = lambda Q, pat: min(v[:, 1].min() for i, (m, v, _) in Q.items() if re.search(pat, i)); tops = lambda Q: max(v[:, 1].max() for i, (m, v, _) in Q.items() if 'parietal' in i)
     def body(k, leg, arm):
         T = D*k; t = k*D.mean(); th = 1.08; n = (T+hs)/2
-        return pose(sex, dict(trunk=T, neck=(n[0], n[1]*.9, n[2]), head=(hs,)*3, arm=(arm*th, arm, arm*th), fore=(arm*th, arm, arm*th), hand=(arm,)*3, thigh=(leg*th, leg, leg*th), shank=(leg*th, leg, leg*th), foot=(leg,)*3), c=small, drop=lambda m: bool(late.search(m['slug'])), tw=tw)[0]
+        return pose(sex, dict(trunk=T, neck=(n[0], n[1]*.9, n[2]), head=(hs,)*3, arm=(arm*th, arm, arm*th), fore=(arm*th, arm, arm*th), hand=(arm,)*3, thigh=(leg*th, leg, leg*th), shank=(leg*th, leg, leg*th), foot=(leg,)*3), R=SPREAD, c=small, drop=lambda m: bool(late.search(m['slug'])), tw=tw)[0]
     sit = lambda k: (lambda Q: tops(Q)-lows(Q, 'hip-bone'))(body(k, 1, 1))-H*shr; k0, k1 = sit(.5), sit(1.5); k = .5-k0/(k1-k0); Q1 = body(k, 1., 1.); hip = tops(Q1)-H; leg = hip/lows(Q1, 'calcaneus'); arm = ARM[a]*H/(tops(P)-lows(P, 'calcaneus'))
     Q = body(k, leg, arm); b = Body(); R = rot(p[3]); O = {n: (((v-o-p[4:7]*.1)@R)*k, f) for n, (v, f) in G.items() if n != 'Bones'}
     top = tops(Q)-H
     for i, (m, v, f) in Q.items(): add(b, i, milk(m, a), v-[0, top, 0], f)
     for n, (v, f) in O.items(): nm, side, layer, system, g, col = PART[n]; v = v-[0, top, 0]; b.add(nm, side, layer, np.stack([v[:, 0], -v[:, 2], v[:, 1]], 1), f, g, 'Trunk', src='Pediatric-CT-SEG', system=system, col=col)
-    t, l = FAT[a]; v, f = outline(Q, dict(trunk=t, neck=t, head=t*.8, arm=l*1.1, fore=l*1.05, hand=l*.9, thigh=l*1.5, shank=l*1.2, foot=l*.85), np.concatenate([v for v, _ in O.values()])); v = v-[0, top, 0]
+    t, l = FAT[a]; v, f = outline(Q, dict(trunk=t, neck=t, head=t*.8, arm=l*1.1, fore=l*1.05, hand=l*.9, thigh=l*1.5, shank=l*1.2, foot=l*.85), np.concatenate([v for v, _ in O.values()]), apart=True); v = v-[0, top, 0]
     b.add('Body outline', None, 'outline', np.stack([v[:, 0], -v[:, 2], v[:, 1]], 1), f, [], src='derived', system='outline', col='#c9b8a8'); b.write(st)
     return st, f'fit {err:.1f} mm, trunk scale {np.round(D, 2)}, normalised x{k:.2f}, leg {leg:.2f}, arm {arm:.2f}'
 
