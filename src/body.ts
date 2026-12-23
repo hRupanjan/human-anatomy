@@ -171,6 +171,7 @@ export class Body {
       layer.parts.push(lp); this.loaded.set(part.id, lp)
       m.geometry.dispose()
     }
+    if (layer.soft) { weld(layer.soft); (mesh.geometry.getAttribute('normal').array as Int8Array).set(layer.soft.facing) }
     this.layers.set(id, layer)
     if (id !== 'outline') this.idle.push(...layer.parts)
     return layer
@@ -299,3 +300,19 @@ export class Body {
   }
 }
 const V = new Vector3(), R = new Ray(), C = new Color()
+
+/** The skin comes in named regions that meet along shared edges; give each shared point one normal so the borders do not show as seams. */
+function weld(s: Soft) {
+  const groups = new Map<string, number[]>(), at = s.at
+  for (let i = 0; i < at.length / 3; i++) {
+    const k = `${Math.round(at[i * 3]! * 1e5)},${Math.round(at[i * 3 + 1]! * 1e5)},${Math.round(at[i * 3 + 2]! * 1e5)}`
+    const g = groups.get(k); if (g) g.push(i); else groups.set(k, [i])
+  }
+  for (const f of [s.facing, ...s.goals.map(g => g.facing)]) for (const g of groups.values()) {
+    if (g.length < 2) continue
+    let x = 0, y = 0, z = 0
+    for (const i of g) { x += f[i * 4]!; y += f[i * 4 + 1]!; z += f[i * 4 + 2]! }
+    const l = Math.hypot(x, y, z) || 1
+    for (const i of g) { f[i * 4] = Math.round(x / l * 127); f[i * 4 + 1] = Math.round(y / l * 127); f[i * 4 + 2] = Math.round(z / l * 127) }
+  }
+}
