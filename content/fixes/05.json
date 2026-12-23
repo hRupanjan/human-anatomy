@@ -1,0 +1,756 @@
+{
+  "depressor-anguli-oris": {
+    "clinical": "Injury to the marginal mandibular branch of the facial nerve can weaken the muscles that depress the corner of the mouth and lower lip, making the smile asymmetrical."
+  },
+  "depressor-septi-nasi": {
+    "summary": "A small paired muscle beneath the nose that draws the mobile nasal septum and the tip of the nose downwards.",
+    "function": "It pulls the mobile septum and nasal tip downwards. Its effect on the nostril depends on how its fibres connect to the alar tissues.",
+    "details": [
+      [
+        "Origin",
+        "Incisive fossa of the maxilla, with variable fibres from orbicularis oris."
+      ],
+      [
+        "Insertion",
+        "Mobile nasal septum and adjacent alar tissues."
+      ],
+      [
+        "Nerve supply",
+        "Buccal branches of the facial nerve (CN VII)."
+      ],
+      [
+        "Action",
+        "Depresses the mobile septum and tip of the nose."
+      ]
+    ]
+  },
+  "palpebral-part-of-orbicularis-oculi": {
+    "clinical": "Weakness of this part in facial nerve palsy reduces blinking and may leave the cornea exposed and dry."
+  },
+  "procerus-muscle": {
+    "function": "It pulls the skin between the eyebrows downwards and produces transverse wrinkles over the bridge of the nose."
+  },
+  "risorius-muscle": {
+    "structure": "It arises from fascia over the parotid gland and masseter and passes forwards to the angle of the mouth. Its relations to platysma and its size vary, and it may be absent on one or both sides."
+  },
+  "iliocostalis-thoracis-muscle": {
+    "structure": "It arises by flattened tendons from the upper borders of the angles of the lower six ribs, medial to the insertions of iliocostalis lumborum. It attaches to the angles of the upper six ribs and the transverse process of C7.",
+    "details": [
+      [
+        "Origin",
+        "Upper borders of the angles of the lower six ribs."
+      ],
+      [
+        "Insertion",
+        "Angles of the upper six ribs and transverse process of C7."
+      ],
+      [
+        "Nerve supply",
+        "Dorsal rami of spinal nerves."
+      ],
+      [
+        "Action",
+        "Extends and laterally flexes the thoracic spine."
+      ]
+    ]
+  },
+  "obliquus-superior-capitis-muscle": {
+    "structure": "It arises from the transverse process of the atlas and runs upwards and backwards to the occipital bone between the superior and inferior nuchal lines.",
+    "details": [
+      [
+        "Origin",
+        "Transverse process of the atlas."
+      ],
+      [
+        "Insertion",
+        "Occipital bone between the superior and inferior nuchal lines."
+      ],
+      [
+        "Nerve supply",
+        "Suboccipital nerve, the dorsal ramus of C1."
+      ],
+      [
+        "Action",
+        "Extends the head and laterally flexes it to the same side."
+      ]
+    ],
+    "clinical": "In posterior approaches to the upper cervical spine, it helps identify the suboccipital triangle, where the vertebral artery lies on the posterior atlanto-occipital membrane."
+  },
+  "rectus-posterior-major-capitis-muscle": {
+    "function": "It extends the head at the atlanto-occipital joint and helps rotate it to the same side."
+  },
+  "multifidus-colli-muscle": {
+    "function": "It helps extend the neck and rotate it to the opposite side, and stabilises individual cervical motion segments."
+  },
+  "semispinalis-thoracis-muscle": {
+    "location": "It lies on the back of the thoracic spine, deep to erector spinae and superficial to multifidus, medial to longissimus thoracis."
+  },
+  "dorsal-parts-of-lateral-intertransversarii-lumborum-muscles": {
+    "details": [
+      [
+        "Origin",
+        "Accessory process of the lumbar vertebra above."
+      ],
+      [
+        "Insertion",
+        "Transverse process of the lumbar vertebra below."
+      ],
+      [
+        "Nerve supply",
+        "Ventral rami of lumbar spinal nerves."
+      ],
+      [
+        "Action",
+        "Laterally flexes the lumbar spine and stabilises the segment."
+      ]
+    ]
+  },
+  "levator-scapulae": {
+    "structure": "It arises from the transverse process of the atlas and the posterior aspects of the transverse processes of C2 to C4. It inserts on the medial border of the scapula from the superior angle to the root of the spine.",
+    "details": [
+      [
+        "Origin",
+        "Transverse processes of C1 to C4."
+      ],
+      [
+        "Insertion",
+        "Medial border of the scapula between the superior angle and the root of the spine."
+      ],
+      [
+        "Nerve supply",
+        "Branches of C3 and C4 and the dorsal scapular nerve (C5)."
+      ],
+      [
+        "Blood supply",
+        "Dorsal scapular artery."
+      ],
+      [
+        "Action",
+        "Elevates and downwardly rotates the scapula."
+      ]
+    ]
+  },
+  "serratus-posterior-inferior-muscle": {
+    "summary": "A thin sheet of muscle at the thoracolumbar junction that connects the lower spine to the lower four ribs.",
+    "function": "Its line of pull can draw the lower ribs downwards. Its importance in breathing is uncertain.",
+    "details": [
+      [
+        "Origin",
+        "Spinous processes of T11 to L2 or L3 via the thoracolumbar fascia."
+      ],
+      [
+        "Insertion",
+        "Inferior borders of the lower four ribs beyond their angles."
+      ],
+      [
+        "Nerve supply",
+        "Ventral rami of the lower thoracic spinal nerves."
+      ],
+      [
+        "Action",
+        "Can draw the lower ribs downwards."
+      ]
+    ]
+  },
+  "serratus-posterior-superior-muscle": {
+    "summary": "A thin muscle deep to the rhomboids that connects the lower neck and upper thoracic spine to the upper ribs.",
+    "function": "Its line of pull can elevate the upper ribs. Its importance during breathing is uncertain.",
+    "details": [
+      [
+        "Origin",
+        "Lower nuchal ligament and spinous processes of C7 to T2 or T3."
+      ],
+      [
+        "Insertion",
+        "Upper borders of ribs 2 to 5."
+      ],
+      [
+        "Nerve supply",
+        "Ventral rami of upper thoracic spinal nerves."
+      ],
+      [
+        "Action",
+        "Can elevate the upper ribs."
+      ]
+    ],
+    "clinical": ""
+  },
+  "ascending-part-of-trapezius-muscle": {
+    "function": "It depresses and steadies the scapula. It works with the upper fibres to rotate the scapula upwards during arm elevation."
+  },
+  "anterior-intermuscular-septum-of-leg": {
+    "location": "It lies on the lateral side of the leg and links the deep fascia to the anterior border of the fibula, between the anterior extensor muscles and the fibular muscles.",
+    "details": [
+      [
+        "Type",
+        "Intermuscular septum of the deep fascia."
+      ],
+      [
+        "Attachments",
+        "Deep fascia of the leg and anterior border of the fibula."
+      ],
+      [
+        "Separates",
+        "Anterior and lateral compartments."
+      ],
+      [
+        "Role",
+        "Provides attachment for adjacent muscles."
+      ]
+    ]
+  },
+  "dorsal-fascia-of-hand": {
+    "summary": "A thin sheet of deep fascia on the back of the hand that covers the extensor tendons.",
+    "function": "It provides a covering over the extensor tendons and separates them from the superficial veins and tissues of the back of the hand.",
+    "details": [
+      [
+        "Type",
+        "Deep fascia of the hand."
+      ],
+      [
+        "Continuities",
+        "Forearm fascia and extensor retinaculum proximally, palmar fascia at the sides."
+      ],
+      [
+        "Covers",
+        "Extensor tendons and dorsal interossei."
+      ]
+    ]
+  },
+  "lateral-femoral-intermuscular-septum": {
+    "summary": "A strong fibrous sheet on the outer side of the thigh that separates the anterior and posterior thigh compartments."
+  },
+  "posterior-intermuscular-septum-of-leg": {
+    "clinical": "It is a landmark when identifying the lateral and posterior compartments during fasciotomy and when approaching the fibula from the side."
+  },
+  "coccygeus-muscle": {
+    "details": [
+      [
+        "Origin",
+        "Ischial spine and sacrospinous ligament."
+      ],
+      [
+        "Insertion",
+        "Lateral margin of the coccyx and lower sacrum."
+      ],
+      [
+        "Nerve supply",
+        "Direct branches of the lower sacral nerves, usually S4 and S5."
+      ],
+      [
+        "Blood supply",
+        "Inferior gluteal and internal pudendal arteries."
+      ],
+      [
+        "Action",
+        "Supports the pelvic floor and flexes the coccyx."
+      ]
+    ],
+    "clinical": "The sacrospinous ligament lies directly behind coccygeus and is used for fixation in pelvic organ prolapse surgery. The nearby pudendal nerve can be injured by sutures."
+  },
+  "external-anal-sphincter": {
+    "structure": "It is commonly described as having subcutaneous, superficial and deep parts. The superficial fibres attach to the perineal body anteriorly and the anococcygeal ligament posteriorly. The deep part encircles the canal and blends with puborectalis."
+  },
+  "external-intercostal-muscles": {
+    "clinical": "The muscles are crossed during thoracotomy and chest drain insertion. The main intercostal neurovascular bundle runs in the costal groove along the inferior margin of the rib above.",
+    "function": "They elevate the ribs and stiffen the chest wall during inspiration. Their fibres pass downwards and forwards from the rib above."
+  },
+  "internal-intercostal-muscles": {
+    "details": [
+      [
+        "Origin",
+        "Costal groove of the rib above."
+      ],
+      [
+        "Insertion",
+        "Superior border of the rib below."
+      ],
+      [
+        "Nerve supply",
+        "Intercostal nerves, the ventral rami of thoracic spinal nerves."
+      ],
+      [
+        "Action",
+        "The interosseous part depresses the ribs. The intercartilaginous part can elevate them."
+      ]
+    ]
+  },
+  "pubo-analis-muscle": {
+    "location": "It lies in the medial part of levator ani, alongside the anal canal.",
+    "structure": "Its fibres arise from the pubis and pass backwards to the anal canal, where they blend with the longitudinal muscle in the plane between the internal and external anal sphincters.",
+    "function": "It supports the anal canal as part of the pelvic floor and helps maintain continence.",
+    "details": [
+      [
+        "Origin",
+        "Body of the pubis."
+      ],
+      [
+        "Insertion",
+        "Longitudinal muscle of the anal canal in the intersphincteric plane."
+      ],
+      [
+        "Nerve supply",
+        "Nerve to levator ani."
+      ],
+      [
+        "Action",
+        "Supports the anal canal and aids continence."
+      ]
+    ]
+  },
+  "tendinous-arch-of-levator-ani": {
+    "clinical": "It is a landmark when identifying the origin of levator ani during pelvic surgery. The nearby tendinous arch of the pelvic fascia supports the vaginal wall and is used in paravaginal repair."
+  },
+  "teres-major-muscle": {
+    "clinical": "It forms the inferior border of the quadrangular space and the upper triangular space. Isolated tears can occur in throwing athletes and weaken internal rotation and adduction."
+  },
+  "transversus-thoracis-muscle": {
+    "clinical": "Where the internal thoracic artery overlies transversus thoracis, the muscle is a landmark during harvest of the artery for coronary bypass surgery."
+  },
+  "iliotibial-tract": {
+    "clinical": "Iliotibial band syndrome causes lateral knee pain in runners and cyclists. Compression of sensitive tissues beneath the tract near the lateral femoral epicondyle can contribute to the pain."
+  },
+  "inferior-fibular-retinaculum": {
+    "summary": "A fibrous band on the lateral heel that holds the fibularis longus and brevis tendons against the calcaneus.",
+    "clinical": "Its attachment near the fibular trochlea can be involved in fibular tendon impingement. Tendon dislocation behind the lateral malleolus more often involves the superior fibular retinaculum."
+  },
+  "superficial-transverse-metatarsal-ligament": {
+    "summary": "A transverse thickening of the superficial fascia of the forefoot, at the bases of the toe webs.",
+    "location": "It lies in the subcutaneous tissue of the plantar forefoot, superficial to the deep transverse metatarsal ligament and the flexor tendons.",
+    "structure": "Its fibres run across the bases of the toes in the superficial fascia. The deeper ligament lies nearer the metatarsal heads and joins the plantar plates of the metatarsophalangeal joints.",
+    "function": "It helps maintain the shape of the toe webs and anchors the overlying skin and superficial fascia.",
+    "details": [
+      [
+        "Type",
+        "Band of superficial fascia."
+      ],
+      [
+        "Location",
+        "Plantar forefoot at the bases of the toe webs."
+      ],
+      [
+        "Relations",
+        "Superficial to the deep transverse metatarsal ligament and the flexor tendons."
+      ]
+    ],
+    "clinical": ""
+  },
+  "superior-extensor-retinaculum-of-ankle": {
+    "function": "It restrains the extensor tendons just above the ankle and prevents bowstringing during dorsiflexion."
+  },
+  "extensor-hallucis-longus": {
+    "function": "It extends the great toe at the metatarsophalangeal and interphalangeal joints and helps dorsiflex the ankle."
+  },
+  "fibularis-tertius-muscle": {
+    "details": [
+      [
+        "Origin",
+        "Lower third of the anterior fibula and adjacent interosseous membrane."
+      ],
+      [
+        "Insertion",
+        "Dorsal aspect of the base of the fifth metatarsal, sometimes extending onto the shaft."
+      ],
+      [
+        "Nerve supply",
+        "Deep fibular nerve (L5, S1)."
+      ],
+      [
+        "Blood supply",
+        "Anterior tibial artery."
+      ],
+      [
+        "Action",
+        "Dorsiflexes and everts the foot."
+      ]
+    ],
+    "clinical": "The muscle can be absent, and its tendon can resemble an additional extensor digitorum longus tendon during dissection or surgery."
+  },
+  "sartorius-muscle": {
+    "clinical": "The medial edge of the sartorius muscle forms the lateral boundary of the femoral triangle. Its tendon joins the pes anserinus, where inflammation of the underlying bursa can cause medial knee pain."
+  },
+  "vastus-lateralis-muscle": {
+    "clinical": "Vastus lateralis is a common site for intramuscular injection. In selected cases of lateral patellar compression the lateral retinaculum can be released surgically."
+  },
+  "obturator-internus": {
+    "clinical": "The pudendal canal lies in the fascia covering the pelvic surface of obturator internus. Its tendon and the gemelli are encountered separately behind the hip during posterior approaches."
+  },
+  "fibularis-brevis-muscle": {
+    "location": "It lies deep to fibularis longus in the lateral leg. Its tendon passes in front of the longus tendon behind the lateral malleolus and above it along the lateral calcaneus."
+  },
+  "adductor-brevis": {
+    "clinical": "The anterior and posterior divisions of the obturator nerve pass on opposite surfaces of adductor brevis, making it a landmark for obturator nerve blocks."
+  },
+  "adductor-longus": {
+    "summary": "A fan-shaped muscle of the medial thigh that adducts the hip and forms the medial border of the femoral triangle.",
+    "function": "It adducts the thigh and can assist hip flexion. Its effect on rotation depends on hip position.",
+    "details": [
+      [
+        "Origin",
+        "Body of the pubis inferior to the pubic crest and lateral to the pubic symphysis."
+      ],
+      [
+        "Insertion",
+        "Middle third of the linea aspera."
+      ],
+      [
+        "Nerve supply",
+        "Obturator nerve (L2 to L4), usually its anterior division."
+      ],
+      [
+        "Blood supply",
+        "Deep femoral and obturator arteries."
+      ],
+      [
+        "Action",
+        "Adducts the thigh and can assist hip flexion."
+      ]
+    ]
+  },
+  "adductor-magnus": {
+    "function": "Both parts adduct the thigh. The adductor part can assist hip flexion, and the hamstring part extends the hip."
+  },
+  "adductor-minimus": {
+    "structure": "It arises from the inferior pubic ramus and runs almost horizontally to the upper posterior femur, near the upper linea aspera and gluteal tuberosity.",
+    "details": [
+      [
+        "Origin",
+        "Inferior ramus of the pubis."
+      ],
+      [
+        "Insertion",
+        "Upper posterior femur near the gluteal tuberosity and proximal linea aspera."
+      ],
+      [
+        "Nerve supply",
+        "Usually the posterior division of the obturator nerve."
+      ],
+      [
+        "Blood supply",
+        "Obturator and deep femoral arteries."
+      ],
+      [
+        "Action",
+        "Adducts the thigh and assists lateral rotation."
+      ]
+    ]
+  },
+  "abductor-digiti-minimi-of-foot": {
+    "clinical": "The first branch of the lateral plantar nerve supplies this muscle. Entrapment can cause heel pain and denervation of the muscle."
+  },
+  "abductor-hallucis": {
+    "clinical": "The deep fascia of abductor hallucis forms part of the roof of the distal course of the plantar nerves. The medial plantar nerve can be compressed near this muscle, causing medial plantar pain in runners."
+  },
+  "extensor-digitorum-brevis": {
+    "summary": "A short muscle on the dorsum of the foot that helps extend the second to fourth toes. Its medial portion is named extensor hallucis brevis.",
+    "structure": "It arises from the upper lateral calcaneus near the inferior extensor retinaculum. Its three tendons join extensor digitorum longus for toes two to four, while the medial portion has a separate tendon to the great toe.",
+    "function": "It assists extension of the second to fourth toes at their metatarsophalangeal and interphalangeal joints.",
+    "details": [
+      [
+        "Origin",
+        "Upper lateral calcaneus and adjacent ligaments and retinaculum."
+      ],
+      [
+        "Insertion",
+        "Extensor digitorum longus tendons for toes two to four."
+      ],
+      [
+        "Nerve supply",
+        "Lateral terminal branch of the deep fibular nerve."
+      ],
+      [
+        "Blood supply",
+        "Branches of the dorsalis pedis artery."
+      ],
+      [
+        "Action",
+        "Assists extension of the second to fourth toes."
+      ]
+    ]
+  },
+  "extensor-hallucis-brevis": {
+    "details": [
+      [
+        "Origin",
+        "Anterior and lateral surface of the calcaneus and stem of the inferior extensor retinaculum."
+      ],
+      [
+        "Insertion",
+        "Dorsal surface of the base of the proximal phalanx of the great toe."
+      ],
+      [
+        "Nerve supply",
+        "Lateral terminal branch of the deep fibular nerve."
+      ],
+      [
+        "Blood supply",
+        "Dorsalis pedis artery."
+      ],
+      [
+        "Action",
+        "Extends the great toe at the metatarsophalangeal joint."
+      ]
+    ]
+  },
+  "lateral-head-of-flexor-hallucis-brevis": {
+    "structure": "It shares the proximal attachment of flexor hallucis brevis on the plantar cuboid and lateral cuneiform. Its tendon encloses the lateral sesamoid and blends with adductor hallucis at the lateral side of the base of the proximal phalanx.",
+    "details": [
+      [
+        "Origin",
+        "Plantar cuboid and lateral cuneiform as part of the shared origin of flexor hallucis brevis."
+      ],
+      [
+        "Insertion",
+        "Lateral side of the base of the proximal phalanx via the lateral sesamoid."
+      ],
+      [
+        "Nerve supply",
+        "Usually the medial plantar nerve, with variable supply from the lateral plantar nerve."
+      ],
+      [
+        "Action",
+        "Flexes the great toe at the metatarsophalangeal joint."
+      ]
+    ]
+  },
+  "medial-head-of-flexor-hallucis-brevis": {
+    "structure": "It shares the proximal attachment of flexor hallucis brevis on the plantar cuboid and lateral cuneiform, with fibres from the tibialis posterior tendon. Its tendon encloses the medial sesamoid and joins abductor hallucis at the medial base of the proximal phalanx.",
+    "details": [
+      [
+        "Origin",
+        "Plantar cuboid and lateral cuneiform and fibres from the tibialis posterior tendon."
+      ],
+      [
+        "Insertion",
+        "Medial side of the base of the proximal phalanx via the medial sesamoid."
+      ],
+      [
+        "Nerve supply",
+        "Medial plantar nerve (S1, S2)."
+      ],
+      [
+        "Blood supply",
+        "Medial plantar artery."
+      ],
+      [
+        "Action",
+        "Flexes the great toe at the metatarsophalangeal joint."
+      ]
+    ]
+  },
+  "quadratus-plantae-muscle": {
+    "details": [
+      [
+        "Origin",
+        "Medial surface and lateral border of the calcaneus and long plantar ligament."
+      ],
+      [
+        "Insertion",
+        "Lateral margin of the tendon of flexor digitorum longus."
+      ],
+      [
+        "Nerve supply",
+        "Lateral plantar nerve."
+      ],
+      [
+        "Blood supply",
+        "Lateral plantar artery."
+      ],
+      [
+        "Action",
+        "Assists flexion of the lesser toes and straightens their pull."
+      ]
+    ]
+  },
+  "transverse-head-of-adductor-hallucis": {
+    "structure": "It arises from the plantar plates of the lateral metatarsophalangeal joints and the deep transverse metatarsal ligament. It blends with the oblique head at the lateral base of the proximal phalanx of the great toe.",
+    "details": [
+      [
+        "Origin",
+        "Plantar plates of the lateral metatarsophalangeal joints and deep transverse metatarsal ligament."
+      ],
+      [
+        "Insertion",
+        "Lateral side of the base of the proximal phalanx of the great toe."
+      ],
+      [
+        "Nerve supply",
+        "Deep branch of the lateral plantar nerve (S2, S3)."
+      ],
+      [
+        "Blood supply",
+        "Plantar metatarsal arteries."
+      ],
+      [
+        "Action",
+        "Adducts the great toe and supports the transverse arch."
+      ]
+    ]
+  },
+  "calcaneal-tendon": {
+    "summary": "The calcaneal tendon, or Achilles tendon, is the thick shared tendon of gastrocnemius and soleus that transmits their pull to the heel.",
+    "structure": "It forms from the gastrocnemius and soleus aponeuroses and inserts on the back of the calcaneus. The plantaris tendon usually runs separately but can blend with it. The retrocalcaneal bursa lies between the tendon and the upper calcaneus.",
+    "function": "It transmits the pull of gastrocnemius and soleus to plantarflex the ankle during walking, running and jumping.",
+    "details": [
+      [
+        "Origin",
+        "Aponeuroses of gastrocnemius and soleus."
+      ],
+      [
+        "Insertion",
+        "Posterior surface of the calcaneus."
+      ],
+      [
+        "Action",
+        "Transmits force for ankle plantarflexion."
+      ]
+    ]
+  },
+  "lateral-head-of-gastrocnemius": {
+    "details": [
+      [
+        "Origin",
+        "Lateral condyle of the femur and adjacent supracondylar line."
+      ],
+      [
+        "Insertion",
+        "Calcaneus via the calcaneal tendon."
+      ],
+      [
+        "Nerve supply",
+        "Tibial nerve (S1, S2)."
+      ],
+      [
+        "Blood supply",
+        "Lateral sural branch of the popliteal artery."
+      ],
+      [
+        "Action",
+        "Plantarflexes the ankle and flexes the knee."
+      ]
+    ]
+  },
+  "medial-head-of-gastrocnemius": {
+    "details": [
+      [
+        "Origin",
+        "Medial condyle of the femur and adjacent popliteal surface."
+      ],
+      [
+        "Insertion",
+        "Calcaneus via the calcaneal tendon."
+      ],
+      [
+        "Nerve supply",
+        "Tibial nerve (S1, S2)."
+      ],
+      [
+        "Blood supply",
+        "Medial sural branch of the popliteal artery."
+      ],
+      [
+        "Action",
+        "Plantarflexes the ankle and flexes the knee."
+      ]
+    ]
+  },
+  "rectus-posterior-minor-capitis-muscle": {
+    "details": [
+      [
+        "Origin",
+        "Posterior tubercle of the atlas."
+      ],
+      [
+        "Insertion",
+        "Medial part of the inferior nuchal line and the occipital bone between that line and the posterior margin of the foramen magnum."
+      ],
+      [
+        "Nerve supply",
+        "Suboccipital nerve, the dorsal ramus of C1."
+      ],
+      [
+        "Action",
+        "Extends the head at the atlanto-occipital joint."
+      ]
+    ]
+  },
+  "rotatores": {
+    "structure": "Each fascicle passes upwards and medially from a transverse process to the lamina near the root of a spinous process. The short rotatores span one vertebral level and the long rotatores span two.",
+    "details": [
+      [
+        "Origin",
+        "Transverse process."
+      ],
+      [
+        "Insertion",
+        "Lamina and root of the spinous process one or two levels above."
+      ],
+      [
+        "Nerve supply",
+        "Dorsal rami of spinal nerves."
+      ],
+      [
+        "Action",
+        "Assist segmental stability and contralateral rotation."
+      ]
+    ]
+  },
+  "medial-femoral-intermuscular-septum": {
+    "summary": "A thin extension of fascia lata between the anterior and medial compartments of the thigh.",
+    "location": "It passes inward from the medial fascia lata towards the medial lip of the linea aspera, between the quadriceps and adductor muscles.",
+    "function": "It helps separate the anterior muscle compartment from the medial adductor compartment.",
+    "details": [
+      [
+        "Type",
+        "Intermuscular septum of fascia lata."
+      ],
+      [
+        "Attachments",
+        "Fascia lata and medial lip of the linea aspera."
+      ],
+      [
+        "Separates",
+        "Anterior and medial compartments of the thigh."
+      ]
+    ]
+  },
+  "plantaris-muscle": {
+    "location": "It lies at the back of the knee deep to the lateral head of gastrocnemius. Its long tendon passes between gastrocnemius and soleus towards the medial side of the heel.",
+    "structure": "It arises from the lower part of the lateral supracondylar line of the femur. Its long tendon usually passes along the medial side of the calcaneal tendon to the calcaneus. It can also blend with the calcaneal tendon or nearby fascia."
+  },
+  "semimembranosus-muscle": {
+    "clinical": "A popliteal cyst usually forms by distension of the bursa between the semimembranosus tendon and the medial head of gastrocnemius. The bursa often communicates with the knee joint."
+  },
+  "gluteus-medius-muscle": {
+    "structure": "It arises from the outer surface of the ilium between the anterior and posterior gluteal lines, below the iliac crest. Its fibres converge on a tendon that attaches to the greater trochanter.",
+    "details": [
+      [
+        "Origin",
+        "Outer surface of the ilium between the anterior and posterior gluteal lines and the gluteal aponeurosis."
+      ],
+      [
+        "Insertion",
+        "Lateral and superoposterior facets of the greater trochanter."
+      ],
+      [
+        "Nerve supply",
+        "Superior gluteal nerve (L4, L5, S1)."
+      ],
+      [
+        "Blood supply",
+        "Superior gluteal artery."
+      ],
+      [
+        "Action",
+        "Abducts the hip and stabilises the pelvis."
+      ]
+    ]
+  },
+  "levator-anguli-oris": {
+    "summary": "The levator anguli oris raises the corner of the mouth and helps deepen the nasolabial fold during a smile.",
+    "function": "It elevates the angle of the mouth and helps deepen the nasolabial fold."
+  },
+  "levatores-breves-costarum": {
+    "summary": "Short fan-shaped muscles that run from the transverse processes of C7 to T11 to the rib immediately below and help elevate it."
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "superior-trunk-of-brachial-plexus": {
+    "summary": "Upper trunk of the brachial plexus formed by the union of C5 and C6 roots, giving the subclavian and suprascapular nerves before dividing into anterior and posterior divisions.",
+    "location": "It forms in the posterior triangle of the neck by the union of the C5 and C6 roots, crosses the posterior triangle above the subclavian artery and passes behind the clavicle into the axilla.",
+    "structure": "It carries fibres from C5 and C6. Its branches from proximal to distal are the subclavian nerve, the suprascapular nerve, the anterior division, which contributes to the lateral cord, and the posterior division, which contributes to the posterior cord.",
+    "function": "Its fibres reach the axillary, radial, musculocutaneous and median nerves, supplying shoulder abduction and lateral rotation, elbow flexion and supination, wrist extension and sensation over the lateral shoulder and forearm.",
+    "details": [
+      ["Origin", "Union of the anterior rami of C5 and C6"],
+      ["Course", "Passes through the posterior triangle of the neck and behind the clavicle into the axilla"],
+      ["Branches", "Subclavian nerve, suprascapular nerve, anterior division and posterior division"],
+      ["Divisions", "Anterior division joins the middle trunk to form the lateral cord; posterior division joins the posterior cord"]
+    ],
+    "clinical": "Traction injury of the upper trunk, from shoulder trauma or difficult delivery, causes Erb palsy with weakness of shoulder abduction and lateral rotation and of elbow flexion and supination, and sensory loss over the lateral arm and forearm."
+  },
+  "ilio-inguinal-nerve": {
+    "summary": "Branch of L1 that pierces the abdominal muscles and traverses the inguinal canal to supply the skin of the groin, upper medial thigh and anterior scrotum or labia majora.",
+    "location": "It arises from the L1 anterior ramus with the iliohypogastric nerve, emerges from the lateral border of psoas major, crosses quadratus lumborum and iliacus, pierces transversus abdominis near the anterior iliac crest, and enters the inguinal canal through the superficial inguinal ring.",
+    "structure": "It carries fibres from L1. After piercing transversus abdominis it passes between transversus abdominis and internal oblique, pierces internal oblique, and accompanies the spermatic cord in males or the round ligament of the uterus in females through the superficial inguinal ring without passing through the deep inguinal ring. Its size varies inversely with that of the iliohypogastric nerve.",
+    "function": "It moves the lower fibres of internal oblique and carries sensation from the upper medial thigh and from the root of the penis and upper scrotum in males or the mons pubis and labia majora in females. Its sensory fibres form the afferent limb of the cremasteric reflex.",
+    "details": [
+      ["Origin", "Anterior ramus of L1"],
+      ["Course", "Crosses quadratus lumborum and iliacus, pierces transversus abdominis near the anterior iliac crest and travels through the inguinal canal to the superficial inguinal ring"],
+      ["Motor", "Internal oblique muscle"],
+      ["Sensory", "Skin of the upper medial thigh, root of the penis and upper scrotum in males, or mons pubis and labia majora in females"]
+    ],
+    "clinical": "It is at risk during inguinal herniorrhaphy, appendicectomy and low transverse abdominal incisions, so it is often blocked for inguinal surgery."
+  },
+  "iliohypogastric-nerve": {
+    "summary": "Branch of L1, with a contribution from T12, that supplies internal oblique and transversus abdominis and skin over the lateral gluteal and hypogastric regions.",
+    "location": "It arises from the L1 anterior ramus with the ilioinguinal nerve, emerges from the lateral border of psoas major, crosses quadratus lumborum above the iliac crest, and pierces transversus abdominis near the iliac crest before dividing between transversus abdominis and internal oblique.",
+    "structure": "It receives fibres from T12 through the subcostal nerve and divides into a lateral cutaneous branch, which pierces internal and external oblique above the iliac crest, and an anterior cutaneous branch, which pierces internal oblique and the external oblique aponeurosis about 2.5 cm above the superficial inguinal ring. The nerve may be absent in up to 20% of people.",
+    "function": "It moves internal oblique and transversus abdominis and carries sensation from the skin over the lateral gluteal region and the hypogastric region.",
+    "details": [
+      ["Origin", "Anterior ramus of L1, with a contribution from T12"],
+      ["Course", "Crosses quadratus lumborum and pierces transversus abdominis near the iliac crest, then runs between transversus abdominis and internal oblique"],
+      ["Motor", "Internal oblique and transversus abdominis"],
+      ["Sensory", "Skin over the lateral gluteal region and the hypogastric region"]
+    ],
+    "clinical": "Its lateral cutaneous branch is often injured during anterior iliac crest bone graft harvest, causing numbness or pain over the lateral gluteal region near the iliac crest."
+  },
+  "anterior-root-of-posterior-femoral-cutaneous-nerve": {
+    "summary": "One of the two roots that form the posterior femoral cutaneous nerve, arising from the anterior divisions of the S2 and S3 sacral roots.",
+    "location": "It forms in the pelvis from the anterior divisions of the S2 and S3 anterior rami on the anterior surface of piriformis and joins the other root of the posterior femoral cutaneous nerve before the nerve leaves the pelvis.",
+    "structure": "It is the smaller, lower root of the posterior femoral cutaneous nerve and carries fibres from S2 and S3. It unites with the root from the posterior divisions of S1 and S2 to form the single nerve, which then exits through the greater sciatic foramen below piriformis.",
+    "function": "It contributes sensory fibres to the posterior femoral cutaneous nerve for the skin of the posterior thigh, popliteal fossa and proximal posterior leg.",
+    "details": [
+      ["Origin", "Anterior divisions of the anterior rami of S2 and S3"],
+      ["Course", "Descends in the pelvis and joins the other root of the posterior femoral cutaneous nerve before it leaves through the greater sciatic foramen below piriformis"],
+      ["Motor", "None"],
+      ["Sensory", "Contributes to the cutaneous supply of the posterior thigh, popliteal fossa and proximal posterior leg"]
+    ],
+    "clinical": "Together with the other root it forms the posterior femoral cutaneous nerve, which can be compressed by prolonged sitting or cycling and cause pain and numbness down the back of the thigh."
+  },
+  "posterior-femoral-cutaneous-nerve": {
+    "summary": "Sensory nerve of the sacral plexus that supplies the skin of the lower buttock, perineum, posterior thigh, popliteal fossa and proximal posterior leg.",
+    "location": "It arises from the sacral plexus in the pelvis, leaves through the greater sciatic foramen below piriformis, lies deep to gluteus maximus and fascia lata, and descends down the back of the thigh to become superficial in the popliteal fossa.",
+    "structure": "It is formed by roots from S1 to S3 through posterior and anterior divisions of the sacral plexus. It gives inferior cluneal branches to the lower buttock, perineal branches to the skin of the perineum and upper medial thigh, and cutaneous branches to the back of the thigh and upper calf.",
+    "function": "It carries sensation from the skin of the lower buttock, perineum, upper medial thigh, posterior thigh, popliteal fossa and upper back of the leg.",
+    "details": [
+      ["Origin", "Sacral plexus, root values S1 to S3"],
+      ["Course", "Leaves the pelvis through the greater sciatic foramen below piriformis and descends deep to the fascia lata down the back of the thigh to the popliteal fossa"],
+      ["Motor", "None"],
+      ["Sensory", "Skin over the lower buttock, perineum, posterior thigh, popliteal fossa and upper back of the leg"]
+    ],
+    "clinical": "It can be stretched or compressed by prolonged sitting, cycling or posterior thigh surgery, causing numbness and burning pain down the back of the thigh while sparing motor power and ankle reflexes."
+  },
+  "femoral-branch-of-genitofemoral-nerve": {
+    "summary": "Branch of the genitofemoral nerve that passes under the inguinal ligament to supply the skin of the upper anterior and medial thigh.",
+    "location": "It arises from the genitofemoral nerve on psoas major, passes under the inguinal ligament within the femoral sheath, and pierces the cribriform fascia at the saphenous opening to reach the skin of the proximal thigh.",
+    "structure": "It carries fibres from L1 and L2 and lies lateral to the femoral artery in the lateral compartment of the femoral sheath. After piercing the cribriform fascia it divides into cutaneous branches for the upper anterior and medial thigh.",
+    "function": "It carries sensation from the skin of the upper anterior and medial thigh.",
+    "details": [
+      ["Origin", "Genitofemoral nerve, root values L1 and L2"],
+      ["Course", "Passes under the inguinal ligament within the femoral sheath and pierces the cribriform fascia of the saphenous opening"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the upper anterior and medial thigh"]
+    ],
+    "clinical": "It is at risk during femoral hernia repair or femoral artery procedures, and injury causes numbness over the upper anterior thigh."
+  },
+  "genital-branch-of-genitofemoral-nerve": {
+    "summary": "Branch of the genitofemoral nerve that supplies the cremaster muscle and scrotal skin in males or the mons pubis and labia majora in females.",
+    "location": "It arises from the genitofemoral nerve on psoas major, passes through the deep inguinal ring into the inguinal canal, and descends with the spermatic cord in males or the round ligament of the uterus in females to the superficial inguinal ring.",
+    "structure": "It carries fibres from L1 and L2. It lies within the spermatic cord in males and supplies the cremaster and dartos muscles and the skin of the anterior scrotum, while in females it accompanies the round ligament and ends in the skin of the mons pubis and labia majora.",
+    "function": "It moves the cremaster muscle, which elevates the testis, and carries sensation from the anterior scrotal skin in males and from the mons pubis and labia majora in females. It forms the efferent limb of the cremasteric reflex.",
+    "details": [
+      ["Origin", "Genitofemoral nerve, root values L1 and L2"],
+      ["Course", "Passes through the deep inguinal ring and travels in the inguinal canal with the spermatic cord or round ligament of the uterus"],
+      ["Motor", "Cremaster muscle and possibly dartos muscle"],
+      ["Sensory", "Anterior scrotal skin in males; mons pubis and labia majora in females"]
+    ],
+    "clinical": "It forms the efferent limb of the cremasteric reflex, and injury during inguinal hernia repair can cause numbness of the scrotum or labia majora and loss of the reflex."
+  },
+  "genitofemoral-nerve": {
+    "summary": "Branch of the lumbar plexus from L1 and L2 that divides into genital and femoral branches supplying the cremaster and the skin of the groin and upper thigh.",
+    "location": "It arises from the L1 and L2 roots within psoas major, pierces the muscle and emerges on its anterior surface, then descends on psoas major behind the peritoneum and divides into genital and femoral branches.",
+    "structure": "It carries fibres from L1 and L2 and occasionally receives L3 fibres. It pierces psoas major and divides into a genital branch, which enters the deep inguinal ring, and a femoral branch, which passes under the inguinal ligament within the femoral sheath.",
+    "function": "It moves the cremaster through the genital branch and supplies sensation to the upper anterior thigh through the femoral branch and to the anterior scrotum or mons pubis and labia majora through the genital branch.",
+    "details": [
+      ["Origin", "Anterior rami of L1 and L2"],
+      ["Course", "Pierces psoas major and emerges on its anterior surface, then divides into genital and femoral branches"],
+      ["Motor", "Cremaster muscle through the genital branch"],
+      ["Sensory", "Skin of the upper anterior thigh through the femoral branch and anterior scrotum or mons pubis and labia majora through the genital branch"]
+    ],
+    "clinical": "It is at risk during appendicectomy, inguinal hernia repair and other groin surgery, and its branches are often blocked for inguinal herniorrhaphy."
+  },
+  "obturator-nerve": {
+    "summary": "Nerve of the lumbar plexus from L2 to L4 that passes through the obturator canal to supply the adductor muscles of the thigh and skin of the medial thigh.",
+    "location": "It arises from the anterior divisions of L2 to L4, emerges from the medial border of psoas major near the pelvic brim, runs along the lateral wall of the lesser pelvis above the obturator vessels, and enters the thigh through the obturator canal.",
+    "structure": "It carries fibres from L2, L3 and L4, with the L3 contribution the largest. In the pelvis it passes behind the common iliac vessels and lateral to the internal iliac vessels, then divides at the obturator foramen into anterior and posterior branches separated by obturator externus and adductor brevis.",
+    "function": "It moves obturator externus, adductor longus, adductor brevis, gracilis and the adductor part of adductor magnus, and variably pectineus, producing adduction of the thigh. It also supplies sensation to the medial thigh and articular branches to the hip and knee joints.",
+    "details": [
+      ["Origin", "Anterior divisions of the anterior rami of L2, L3 and L4"],
+      ["Course", "Emerges from the medial border of psoas major, runs along the lateral wall of the pelvis and enters the thigh through the obturator canal"],
+      ["Motor", "Obturator externus, adductor longus, adductor brevis, gracilis and the adductor part of adductor magnus, and variably pectineus"],
+      ["Sensory", "Skin of the medial thigh and articular branches to the hip and knee joints"]
+    ],
+    "clinical": "It can be injured during pelvic lymph node dissection or by an obturator hernia, causing weakness of thigh adduction and numbness of the medial thigh, and it is blocked for bladder and knee surgery."
+  },
+  "anterior-branch-of-obturator-nerve": {
+    "summary": "Anterior branch of the obturator nerve that supplies adductor longus, gracilis and usually adductor brevis and skin of the medial thigh.",
+    "location": "It leaves the pelvis through the obturator canal in front of obturator externus and descends anterior to adductor brevis and posterior to pectineus and adductor longus.",
+    "structure": "It carries fibres from L2 to L4. Near the obturator foramen it gives an articular branch to the hip joint, supplies adductor longus, gracilis and usually adductor brevis and occasionally pectineus, and at the lower border of adductor longus communicates with branches of the femoral nerve to form the subsartorial plexus.",
+    "function": "It moves adductor longus, gracilis and usually adductor brevis, contributing to adduction and flexion of the thigh, and supplies sensation to the skin of the medial thigh and articular fibres to the hip joint.",
+    "details": [
+      ["Origin", "Obturator nerve, root values L2 to L4"],
+      ["Course", "Passes through the obturator canal in front of obturator externus and descends anterior to adductor brevis and posterior to pectineus and adductor longus"],
+      ["Motor", "Adductor longus, gracilis, usually adductor brevis and rarely pectineus"],
+      ["Sensory", "Cutaneous branch to the skin of the medial thigh and an articular branch to the hip joint"]
+    ],
+    "clinical": "Injury in the obturator canal weakens thigh adduction and causes numbness over the medial thigh, and its hip articular branch refers pain from hip disease to the knee."
+  },
+  "posterior-branch-of-obturator-nerve": {
+    "summary": "Posterior branch of the obturator nerve that supplies obturator externus, adductor brevis and adductor magnus and gives an articular branch to the knee.",
+    "location": "It pierces the anterior part of obturator externus, passes behind adductor brevis on the anterior surface of adductor magnus, and divides into muscular branches in the adductor compartment.",
+    "structure": "It carries fibres from L2 to L4. It supplies obturator externus and the adductor portion of adductor magnus, and usually gives off an articular filament to the knee joint that may perforate adductor magnus or accompany the femoral artery through the adductor hiatus into the popliteal fossa.",
+    "function": "It moves obturator externus, adductor brevis and the adductor part of adductor magnus, contributing to adduction and lateral rotation of the thigh, and carries articular fibres from the knee joint.",
+    "details": [
+      ["Origin", "Obturator nerve, root values L2 to L4"],
+      ["Course", "Pierces obturator externus and passes behind adductor brevis on the anterior surface of adductor magnus"],
+      ["Motor", "Obturator externus, adductor brevis and the adductor part of adductor magnus"],
+      ["Sensory", "Articular branch to the knee joint, sometimes absent, and articular filaments to the popliteal vessels"]
+    ],
+    "clinical": "Its articular branch to the knee helps explain why hip joint disease can be felt as knee pain, and the nerve may be blocked to relieve knee pain arising from hip pathology."
+  },
+  "lateral-femoral-cutaneous-nerve": {
+    "summary": "Purely sensory branch of the lumbar plexus that supplies the skin of the lateral and anterior thigh and whose compression causes meralgia paraesthetica.",
+    "location": "It arises from the dorsal divisions of L2 and L3, emerges from the lateral border of psoas major, crosses iliacus toward the anterior superior iliac spine, passes under the inguinal ligament through the muscular lacuna, and runs over sartorius into the thigh.",
+    "structure": "It carries fibres from L2 and L3. It passes under the inguinal ligament just medial to the anterior superior iliac spine and divides into an anterior branch, which supplies the skin of the anterior and lateral thigh to the knee, and a posterior branch, which supplies the lateral and posterior thigh from the greater trochanter to the middle of the thigh.",
+    "function": "It carries sensation from the skin on the lateral and anterior aspects of the thigh as far as the knee.",
+    "details": [
+      ["Origin", "Dorsal divisions of the anterior rami of L2 and L3"],
+      ["Course", "Emerges from the lateral border of psoas major, crosses iliacus and passes under the inguinal ligament near the anterior superior iliac spine"],
+      ["Motor", "None"],
+      ["Sensory", "Skin on the lateral and anterior aspects of the thigh down to the knee"]
+    ],
+    "clinical": "Entrapment near the anterior superior iliac spine, from tight belts, obesity, pregnancy or iliac crest bone graft, causes burning pain and numbness on the lateral thigh known as meralgia paraesthetica."
+  },
+  "anterior-cutaneous-branches-of-femoral-nerve": {
+    "summary": "Cutaneous branches of the femoral nerve that supply the skin of the anterior and anteromedial thigh.",
+    "location": "They arise from the anterior division of the femoral nerve in the femoral triangle and pierce the fascia lata at intervals below the inguinal ligament to supply the superficial tissues of the anterior thigh.",
+    "structure": "They consist mainly of the intermediate and medial femoral cutaneous nerves. The intermediate nerve supplies the skin of the anterior thigh down to the knee, and the medial nerve supplies the skin of the anteromedial thigh and communicates with the saphenous and obturator nerves.",
+    "function": "They carry sensation from the skin of the anterior and anteromedial thigh as far as the knee.",
+    "details": [
+      ["Origin", "Anterior division of the femoral nerve, root values L2 and L3"],
+      ["Course", "Pierce the fascia lata below the inguinal ligament and descend superficial to the anterior thigh muscles"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the anterior and anteromedial thigh as far as the knee"]
+    ],
+    "clinical": "They may be injured during inguinal surgery, femoral artery procedures or thigh lacerations, causing numbness over the anterior thigh."
+  },
+  "femoral-nerve": {
+    "summary": "Largest branch of the lumbar plexus that supplies the anterior thigh muscles, the hip and knee joints and sensation from the anterior thigh and medial leg.",
+    "location": "It arises from the dorsal divisions of L2 to L4 within psoas major, emerges from its lower lateral border, passes under the inguinal ligament lateral to the femoral artery in the muscular lacuna, and divides into anterior and posterior divisions in the femoral triangle.",
+    "structure": "It carries fibres from L2, L3 and L4. It lies in the groove between iliacus and psoas major, outside the femoral sheath and lateral to the femoral artery, and divides about 4 cm below the inguinal ligament into anterior and posterior divisions separated by the lateral circumflex femoral artery.",
+    "function": "It moves iliacus, pectineus, sartorius and the quadriceps femoris group, producing hip flexion and knee extension, and supplies sensation to the anterior and medial thigh and, through the saphenous nerve, the medial leg and foot.",
+    "details": [
+      ["Origin", "Dorsal divisions of the anterior rami of L2, L3 and L4"],
+      ["Course", "Emerges from the lower lateral border of psoas major and passes under the inguinal ligament lateral to the femoral artery outside the femoral sheath"],
+      ["Motor", "Iliacus, pectineus, sartorius, rectus femoris, vastus lateralis, vastus intermedius, vastus medialis and articularis genus"],
+      ["Sensory", "Anterior and medial thigh through anterior cutaneous branches and the medial leg and medial foot through the saphenous nerve"]
+    ],
+    "clinical": "Injury from retroperitoneal haematoma, pelvic surgery or prolonged hip flexion weakens hip flexion and knee extension, abolishes the knee jerk and causes numbness over the anterior thigh and medial leg."
+  },
+  "infrapatellar-branch-of-saphenous-nerve": {
+    "summary": "Branch of the saphenous nerve that pierces sartorius to supply the skin over the patella, anterior knee and proximal tibia.",
+    "location": "It arises from the saphenous nerve in the adductor canal or near the medial side of the knee, pierces sartorius and the fascia lata, and curves forwards over the medial and anterior knee below the patella.",
+    "structure": "It carries fibres from L3 and L4 and joins the peripatellar plexus with the anterior cutaneous branches of the femoral nerve and the lateral femoral cutaneous nerve. Its course and level of piercing sartorius vary.",
+    "function": "It carries sensation from the skin over the patella, patellar ligament and upper anterior tibia.",
+    "details": [
+      ["Origin", "Saphenous nerve in the adductor canal or near the medial side of the knee, root values L3 and L4"],
+      ["Course", "Pierces sartorius and the fascia lata and curves forwards over the medial and anterior knee below the patella"],
+      ["Motor", "None"],
+      ["Sensory", "Skin over the patella, patellar ligament and proximal anterior tibia"]
+    ],
+    "clinical": "It is at risk during knee arthroscopy, anterior cruciate ligament reconstruction with hamstring grafts and tibial nailing, leaving numbness or a painful neuroma over the anterior knee."
+  },
+  "medial-crural-cutaneous-branches-of-saphenous-nerve": {
+    "summary": "Branches of the saphenous nerve that descend along the medial side of the leg to supply the skin of the medial and anteromedial leg and medial foot.",
+    "location": "They arise from the saphenous nerve below the knee after it becomes superficial between the tendons of sartorius and gracilis, and descend along the medial border of the tibia with the great saphenous vein toward the ankle.",
+    "structure": "They carry fibres from L3 and L4. Several branches run along the medial side of the leg, and terminal branches pass in front of the ankle to the medial side of the foot, where they communicate with the medial branch of the superficial fibular nerve.",
+    "function": "They carry sensation from the skin of the anteromedial and medial leg, the medial ankle and the medial side of the foot as far as the ball of the great toe.",
+    "details": [
+      ["Origin", "Saphenous nerve below the knee, root values L3 and L4"],
+      ["Course", "Descend along the medial border of the tibia with the great saphenous vein to the ankle and medial foot"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the anteromedial and medial leg, medial ankle and medial side of the foot"]
+    ],
+    "clinical": "They are at risk during great saphenous vein stripping or harvesting, medial knee surgery and tibial procedures, causing numbness along the medial leg and ankle."
+  },
+  "medial-sural-cutaneous-nerve": {
+    "summary": "Sensory branch of the tibial nerve in the popliteal fossa that descends on the calf and joins the sural communicating fibres to form the sural nerve.",
+    "location": "It arises from the tibial nerve in the popliteal fossa, descends between the two heads of gastrocnemius, and pierces the deep fascia at about the middle of the back of the leg to become superficial.",
+    "structure": "It carries fibres from S1 and S2 and supplies the skin of the back of the leg. Around the middle of the calf it unites with the sural communicating branch of the common fibular nerve to form the sural nerve, though the level and occurrence of this union vary.",
+    "function": "It carries sensation from the skin of the posterior and medial calf and contributes to the sensory supply of the lateral ankle and foot through the sural nerve.",
+    "details": [
+      ["Origin", "Tibial nerve in the popliteal fossa, root values S1 and S2"],
+      ["Course", "Descends between the two heads of gastrocnemius, pierces the deep fascia at about the middle of the calf and unites with the lateral sural cutaneous nerve to form the sural nerve"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the posterior and medial calf and, through the sural nerve, the lateral ankle and foot"]
+    ],
+    "clinical": "It may be injured during surgery on the posterior calf or gastrocnemius flaps, and it is one of the sources of the sural nerve used for nerve grafts."
+  },
+  "saphenous-nerve": {
+    "summary": "Largest and longest cutaneous branch of the femoral nerve, purely sensory, supplying the skin of the medial knee, medial leg and medial side of the foot.",
+    "location": "It arises from the posterior division of the femoral nerve in the femoral triangle, descends through the adductor canal, diverges from the femoral artery at the adductor hiatus, pierces the fascia lata between sartorius and gracilis, and runs down the medial tibia with the great saphenous vein to the ankle and foot.",
+    "structure": "It carries fibres from L3 and L4 and has no motor function. It lies in front of the femoral artery behind the aponeurotic roof of the adductor canal, becomes subcutaneous around 10 cm above the medial epicondyle, and gives the infrapatellar branch and medial crural cutaneous branches before ending on the medial side of the foot.",
+    "function": "It carries sensation from the skin over the medial knee, the anteromedial and medial leg, the medial ankle and the medial side of the foot as far as the ball of the great toe, and gives articular branches to the knee.",
+    "details": [
+      ["Origin", "Posterior division of the femoral nerve, root values L3 and L4"],
+      ["Course", "Passes through the adductor canal in front of the femoral artery, pierces the fascia lata between sartorius and gracilis, and descends along the medial tibia with the great saphenous vein"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the medial knee, medial and anteromedial leg and medial side of the foot, and articular branches to the knee"]
+    ],
+    "clinical": "It is injured during great saphenous vein harvesting or stripping and medial knee surgery, causing numbness along the medial leg and foot, and it is blocked in the adductor canal for knee analgesia."
+  },
+  "sural-communicating-branch-of-common-fibular-nerve": {
+    "summary": "Small branch of the common fibular nerve in the popliteal fossa that joins the medial sural cutaneous nerve to form the sural nerve.",
+    "location": "It arises from the common fibular nerve in the popliteal fossa and runs down the posterolateral aspect of the calf to join the medial sural cutaneous nerve.",
+    "structure": "It carries fibres from S1 and S2 and connects the common fibular nerve with the sural nerve. It varies in size and may be absent, in which case the lateral sural cutaneous nerve or the medial sural cutaneous nerve may take its place.",
+    "function": "It contributes sensory fibres to the sural nerve for the skin of the posterolateral distal leg, lateral ankle and lateral foot.",
+    "details": [
+      ["Origin", "Common fibular nerve in the popliteal fossa, root values S1 and S2"],
+      ["Course", "Runs down the posterolateral calf and joins the medial sural cutaneous nerve to form the sural nerve"],
+      ["Motor", "None"],
+      ["Sensory", "Contributes to the sural nerve territory on the posterolateral distal leg, lateral ankle and lateral foot"]
+    ],
+    "clinical": "Its variable presence changes the relative contributions of the tibial and common fibular nerves to the sural nerve, which matters when interpreting sural nerve conduction studies or harvesting a graft."
+  },
+  "sural-nerve": {
+    "summary": "Purely sensory nerve formed in the calf that supplies the posterolateral leg, lateral ankle and lateral border of the foot.",
+    "location": "It is formed in the posterior calf by the union of the medial sural cutaneous nerve and the sural communicating branch from the common fibular nerve, descends posterolaterally, passes behind the lateral malleolus and continues along the lateral border of the foot.",
+    "structure": "It carries fibres from S1 and S2. It lies near the small saphenous vein in the calf, gives lateral calcaneal branches to the heel and continues as the lateral dorsal cutaneous nerve of the foot. The level and occurrence of its formation vary.",
+    "function": "It carries sensation from the skin of the posterolateral distal leg, lateral heel and ankle, lateral border of the foot and fifth toe.",
+    "details": [
+      ["Origin", "Union of the medial sural cutaneous nerve from the tibial nerve and sural communicating fibres or the lateral sural cutaneous nerve from the common fibular nerve, root values S1 and S2"],
+      ["Course", "Descends down the posterolateral calf, passes behind the lateral malleolus and continues along the lateral border of the foot"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the posterolateral distal leg, lateral heel and ankle, lateral border of the foot and fifth toe"]
+    ],
+    "clinical": "It is often used for nerve biopsy and as a cable graft because it is purely sensory, and it may be injured during Achilles tendon repair or fifth metatarsal surgery, causing numbness of the lateral foot."
+  },
+  "nerve-to-piriformis-muscle": {
+    "summary": "Small motor branch of the sacral plexus that supplies the piriformis muscle.",
+    "location": "It arises from the anterior rami of S1 and S2 in the pelvis and passes directly into the anterior surface of piriformis within the lesser pelvis.",
+    "structure": "It carries fibres from S1 and S2 and enters piriformis on its pelvic surface. It is one of the short muscular branches of the sacral plexus and may arise separately from each root or as a common trunk.",
+    "function": "It moves piriformis, which produces lateral rotation of the extended hip and abduction of the flexed hip and helps stabilise the hip joint.",
+    "details": [
+      ["Origin", "Sacral plexus, root values S1 and S2"],
+      ["Course", "Passes directly to the anterior surface of piriformis within the pelvis"],
+      ["Motor", "Piriformis"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "The nerve is at risk during posterior approaches to the hip and sacrum, leading to weakness of lateral rotation of the hip."
+  },
+  "sciatic-nerve": {
+    "summary": "Largest nerve in the body, arising from the sacral plexus, that supplies the posterior thigh muscles and all muscles of the leg and foot and most skin below the knee.",
+    "location": "It is formed in the pelvis from L4 to S3, leaves through the greater sciatic foramen below piriformis, descends in the posterior thigh deep to the long head of biceps femoris and superficial to adductor magnus, and divides in the popliteal fossa into tibial and common fibular nerves.",
+    "structure": "It carries fibres from L4 to S3 and consists of a tibial part from the anterior divisions and a common fibular part from the posterior divisions of the sacral plexus, both enclosed in one sheath. It has no cutaneous branches for the thigh and divides at the popliteal fossa into its two terminal branches, though the division may occur higher.",
+    "function": "It moves the hamstring muscles, the hamstring part of adductor magnus and all muscles of the leg and foot, and supplies sensation to the skin of the foot and most of the leg except the medial territory of the saphenous nerve.",
+    "details": [
+      ["Origin", "Sacral plexus, root values L4 to S3"],
+      ["Course", "Leaves the pelvis through the greater sciatic foramen below piriformis and descends in the posterior thigh deep to the long head of biceps femoris"],
+      ["Motor", "Semitendinosus, semimembranosus, long head of biceps femoris, hamstring part of adductor magnus and all muscles of the leg and foot through its tibial and common fibular branches"],
+      ["Sensory", "Skin of the foot and most of the leg through its tibial and common fibular branches, with no cutaneous supply to the thigh"]
+    ],
+    "clinical": "Compression of its roots by a lumbar disc herniation, or injury after posterior hip dislocation or a misplaced gluteal injection, causes shooting pain down the leg, weakness of knee flexion and ankle and foot movement, and sensory loss below the knee."
+  },
+  "superior-gluteal-nerve": {
+    "summary": "Branch of the sacral plexus that supplies gluteus medius, gluteus minimus and tensor fasciae latae and stabilises the pelvis during walking.",
+    "location": "It arises from L4, L5 and S1 in the pelvis, leaves through the greater sciatic foramen above piriformis with the superior gluteal vessels, and passes forwards between gluteus medius and gluteus minimus.",
+    "structure": "It carries fibres from L4, L5 and S1 and divides between gluteus medius and minimus into a superior branch to gluteus medius and an inferior branch to gluteus medius, gluteus minimus and tensor fasciae latae.",
+    "function": "It moves gluteus medius and minimus, which abduct and medially rotate the hip and hold the pelvis level during single-leg stance, and tensor fasciae latae, which flexes, abducts and medially rotates the hip and tenses the fascia lata.",
+    "details": [
+      ["Origin", "Sacral plexus, root values L4, L5 and S1"],
+      ["Course", "Leaves the pelvis through the greater sciatic foramen above piriformis and passes forwards between gluteus medius and gluteus minimus"],
+      ["Motor", "Gluteus medius, gluteus minimus and tensor fasciae latae"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "Injury after posterior hip dislocation, hip arthroplasty or a misplaced gluteal injection weakens hip abduction, so the pelvis dips to the opposite side during single-leg stance, producing a Trendelenburg gait."
+  },
+  "common-fibular-nerve": {
+    "summary": "Smaller terminal branch of the sciatic nerve that winds around the neck of the fibula and divides into the superficial and deep fibular nerves.",
+    "location": "It arises from the sciatic nerve in the popliteal fossa, passes along the medial border of biceps femoris to the lateral angle of the fossa, winds around the neck of the fibula and pierces fibularis longus, where it divides into its terminal branches.",
+    "structure": "It carries fibres from L4, L5, S1 and S2. In the popliteal fossa it gives the lateral sural cutaneous, sural communicating, superior and inferior lateral genicular and recurrent genicular nerves and the nerve to the short head of biceps femoris before dividing into the superficial and deep fibular nerves.",
+    "function": "It moves the short head of biceps femoris, the muscles of the lateral compartment through the superficial fibular nerve and the muscles of the anterior compartment through the deep fibular nerve, and supplies sensation to the upper lateral calf, the lateral foot through its sural connection and the dorsum of the foot and first web space.",
+    "details": [
+      ["Origin", "Sciatic nerve in the popliteal fossa, root values L4, L5, S1 and S2"],
+      ["Course", "Runs along the medial border of biceps femoris, winds around the neck of the fibula and enters fibularis longus, where it divides into its terminal branches"],
+      ["Motor", "Short head of biceps femoris, muscles of the lateral compartment through the superficial fibular nerve and muscles of the anterior compartment through the deep fibular nerve"],
+      ["Sensory", "Skin of the upper lateral calf, the lateral foot through its sural connection and the dorsum of the foot and first web space through its terminal branches"]
+    ],
+    "clinical": "Its superficial position at the fibular neck makes it the commonest nerve injured in the lower limb, from fibular fractures, tight casts or prolonged leg crossing, causing foot drop and a high-stepping gait."
+  },
+  "deep-fibular-nerve": {
+    "summary": "Terminal branch of the common fibular nerve that supplies the anterior compartment muscles of the leg, the short toe extensors and the skin of the first web space.",
+    "location": "It begins at the division of the common fibular nerve at the neck of the fibula, passes through fibularis longus, pierces the anterior intermuscular septum into the anterior compartment, runs with the anterior tibial artery on the interosseous membrane to the ankle, and divides into medial and lateral terminal branches on the dorsum of the foot.",
+    "structure": "It carries fibres from L4, L5 and S1. In the leg it supplies tibialis anterior, extensor hallucis longus, extensor digitorum longus and fibularis tertius. Its lateral terminal branch supplies extensor digitorum brevis and extensor hallucis brevis, and its medial terminal branch accompanies the dorsalis pedis artery and ends as dorsal digital nerves to the adjacent sides of the great and second toes.",
+    "function": "It dorsiflexes the ankle and extends the toes, assists inversion of the foot and extends the toes at the metatarsophalangeal joints through the short extensors. It carries sensation from the skin of the first web space between the great and second toes.",
+    "details": [
+      ["Origin", "Common fibular nerve at the neck of the fibula, root values L4, L5 and S1"],
+      ["Course", "Enters the anterior compartment of the leg, descends with the anterior tibial artery and passes across the ankle to divide into medial and lateral terminal branches"],
+      ["Motor", "Tibialis anterior, extensor hallucis longus, extensor digitorum longus, fibularis tertius, extensor digitorum brevis and extensor hallucis brevis"],
+      ["Sensory", "Skin of the first web space between the great and second toes via its medial terminal branch"]
+    ],
+    "clinical": "Compression at the ankle by tight footwear, or involvement in anterior compartment syndrome, can weaken ankle dorsiflexion and toe extension or cause isolated numbness in the first web space."
+  }
+}

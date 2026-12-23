@@ -1,0 +1,306 @@
+{
+  "stylohyoid-ligament": {
+    "summary": "A slender ligament from the styloid process of the temporal bone to the lesser horn of the hyoid bone.",
+    "location": "It lies in the upper neck, descending from the temporal styloid process to the hyoid bone.",
+    "structure": "It connects the tip of the styloid process of the temporal bone to the lesser horn of the hyoid bone. It may contain cartilage and is derived from the cartilage of the second pharyngeal arch.",
+    "function": "It suspends the hyoid bone and provides attachment for muscles of the pharynx and tongue; with the styloid process and stylohyoid muscle it forms the stylohyoid chain.",
+    "details": [
+      ["Type", "Cranial ligament (syndesmosis)"],
+      ["Connects", "Styloid process of temporal bone and lesser horn of hyoid"],
+      ["Relations", "Adjacent to the carotid arteries and glossopharyngeal nerve"]
+    ],
+    "clinical": "Partial or complete ossification of the stylohyoid ligament can cause Eagle syndrome, with throat pain, dysphagia or pain on turning the head."
+  },
+  "stylomandibular-ligament": {
+    "summary": "A thickened band of cervical fascia from the styloid process to the angle of the mandible, limiting jaw movement.",
+    "location": "It lies between the parotid and submandibular regions, deep to the parotid gland, between the styloid process and the mandibular angle.",
+    "structure": "It is the thickened posterior portion of the investing layer of deep cervical fascia, extending from near the apex of the styloid process to the angle and posterior border of the mandible. It lies between the masseter and medial pterygoid muscles.",
+    "function": "It acts as an accessory ligament of the temporomandibular joint and limits excessive opening and protrusion of the mandible.",
+    "details": [
+      ["Type", "Accessory ligament of temporomandibular joint (fascial band)"],
+      ["Connects", "Styloid process and angle or posterior border of mandible"],
+      ["Resists", "Excessive opening and protrusion of the mandible"]
+    ],
+    "clinical": "It helps maintain mandibular stability after maxillofacial surgery and separates the parotid gland from the submandibular gland."
+  },
+  "articular-capsule-of-temporomandibular-joint": {
+    "summary": "The thin loose capsule around the temporomandibular joint, attached to the temporal bone and mandibular neck.",
+    "location": "It surrounds the temporomandibular joint, attaching above to the mandibular fossa and articular tubercle and below to the neck of the mandible.",
+    "structure": "It is a thin, loose fibrous envelope attached above to the circumference of the mandibular fossa and articular tubercle and below to the neck of the condyle. It is lined by synovial membrane and reinforced mainly by the lateral temporomandibular ligament.",
+    "function": "It encloses the joint cavities and synovial fluid and allows the wide range of movement of the jaw while restraining extreme displacement.",
+    "details": [
+      ["Type", "Synovial joint capsule"],
+      ["Connects", "Temporal bone and neck of mandible"],
+      ["Resists", "Extreme displacement of the mandibular condyle"],
+      ["Relations", "Contains the articular disc and lateral pterygoid insertion"]
+    ],
+    "clinical": "It can be stretched or inflamed in temporomandibular joint disorder, and its laxity contributes to condylar dislocation."
+  },
+  "articular-disc-of-temporomandibular-joint": {
+    "summary": "A fibrocartilaginous oval plate dividing the temporomandibular joint into upper and lower compartments.",
+    "location": "It sits between the head of the mandibular condyle and the mandibular fossa and articular tubercle of the temporal bone.",
+    "structure": "It is a thin oval plate with a concavo-convex upper surface and a concave lower surface, thicker at its periphery than at its centre. Its circumference blends with the capsule and anteriorly with the lateral pterygoid tendon, and its posterior attachment forms the bilaminar zone.",
+    "function": "It divides the joint into two synovial cavities, allows the two stages of jaw opening and prevents the mandible from moving posteriorly.",
+    "details": [
+      ["Type", "Fibrocartilaginous articular disc"],
+      ["Connects", "Condyle with temporal fossa and capsule"],
+      ["Role", "Separates upper sliding and lower hinge compartments of the joint"]
+    ],
+    "clinical": "Anterior displacement of the disc is a common cause of temporomandibular clicking, pain and limited opening, and the disc may be perforated in advanced joint disease."
+  },
+  "lateral-temporomandibular-ligament": {
+    "summary": "The main intrinsic ligament of the temporomandibular joint, running from the zygomatic arch to the mandibular neck.",
+    "location": "It lies on the lateral side of the temporomandibular joint, covered by the parotid gland.",
+    "structure": "It arises from the lower articular tubercle of the zygomatic arch and passes obliquely downwards and backwards to the lateral and posterior border of the neck of the mandible. It consists of two short, narrow fasciculi, one in front of the other.",
+    "function": "It prevents posterior displacement of the mandible, keeps the condyle close to the joint during opening and prevents the condyle from being driven upwards.",
+    "details": [
+      ["Type", "Intrinsic ligament of temporomandibular joint"],
+      ["Connects", "Articular tubercle of zygomatic arch and neck of mandible"],
+      ["Resists", "Posterior displacement of the mandible"]
+    ],
+    "clinical": "It is palpated and assessed in temporomandibular joint examination and helps protect against condylar displacement in jaw trauma."
+  },
+  "oblique-cord": {
+    "summary": "A small fibrous band between the ulna and radius near the elbow, running opposite to the interosseous membrane fibres.",
+    "location": "It lies in the upper forearm, from the lateral side of the ulnar tuberosity to the radius below the radial tuberosity.",
+    "structure": "It is a small, flattened band extending downwards and laterally from the ulnar tuberosity to the radius just below the radial tuberosity, with fibres running opposite to those of the interosseous membrane. It varies in form and may be absent.",
+    "function": "Its function is uncertain; it may help tie the proximal radius and ulna together or restrain rotation, but it can be divided without apparent consequence.",
+    "details": [
+      ["Type", "Radio-ulnar syndesmotic ligament"],
+      ["Connects", "Lateral ulnar tuberosity and radius below radial tuberosity"],
+      ["Resists", "Uncertain; possibly a weak restraint to forearm rotation"]
+    ],
+    "clinical": "It is variable and absent in a proportion of people, and it is not a significant structure in surgical approaches to the proximal forearm."
+  },
+  "articular-capsule-of-radiocarpal-joint": {
+    "summary": "The lax fibrous capsule enclosing the radiocarpal joint between the distal radius and the carpal bones.",
+    "location": "It surrounds the wrist joint between the distal radius and articular disc proximally and the scaphoid, lunate and triquetrum distally.",
+    "structure": "It is thin and lax, especially on the dorsal side, and attaches above to the distal radius and articular disc and below to the proximal carpal row. It is strengthened by the palmar and dorsal radiocarpal ligaments and radial and ulnar collateral ligaments.",
+    "function": "It encloses the synovial cavity of the wrist joint, permits wide movement and stabilises the joint through its ligaments.",
+    "details": [
+      ["Type", "Synovial joint capsule"],
+      ["Connects", "Distal radius and articular disc to proximal carpal row"],
+      ["Resists", "Excessive wrist movement"],
+      ["Relations", "Continuous with the midcarpal joint capsule"]
+    ],
+    "clinical": "It can become thickened and contracted after wrist injury or arthritis, leading to stiffness, and it is the structure distended in wrist effusion."
+  },
+  "articular-disc-of-distal-radio-ulnar-joint": {
+    "summary": "A triangular fibrocartilaginous disc between the distal ulna and the carpal bones, stabilising the wrist.",
+    "location": "It lies between the head of the ulna and the proximal carpal row, separating the distal radioulnar joint from the radiocarpal joint.",
+    "structure": "It is a triangular fibrocartilage attached by its base to the ulnar notch of the radius and by its apex to the styloid process of the ulna. Its central part is thin and avascular and its peripheral margins blend with the joint capsule.",
+    "function": "It stabilises the distal radioulnar joint, separates it from the radiocarpal joint and cushions load between the ulna and the carpus.",
+    "details": [
+      ["Type", "Articular disc (fibrocartilage) of wrist"],
+      ["Connects", "Ulnar notch of radius and ulnar styloid"],
+      ["Resists", "Distal ulnar displacement and radioulnar joint instability"]
+    ],
+    "clinical": "It is commonly torn in wrist injuries and is repaired or debrided in surgery for triangular fibrocartilage complex (TFCC) tears."
+  },
+  "dorsal-radio-ulnar-ligament": {
+    "summary": "A ligament on the back of the wrist connecting the distal radius to the head of the ulna.",
+    "location": "It lies on the dorsal aspect of the distal radioulnar joint, between the posterior margin of the ulnar notch of the radius and the ulnar head.",
+    "structure": "It connects the posterior surfaces of the distal radius and the head of the ulna and blends with the dorsal capsule of the distal radioulnar joint and the apex of the articular disc.",
+    "function": "It stabilises the distal radioulnar joint and resists excessive movement of the radius on the ulna.",
+    "details": [
+      ["Type", "Ligament of distal radioulnar joint"],
+      ["Connects", "Posterior distal radius and ulnar head"],
+      ["Resists", "Excessive dorsal translation at the distal radioulnar joint"]
+    ],
+    "clinical": "It may be injured in distal radius fractures or wrist sprains causing distal radioulnar joint instability."
+  },
+  "palmar-radio-ulnar-ligament": {
+    "summary": "A narrow ligament on the front of the wrist connecting the distal radius to the head of the ulna.",
+    "location": "It lies on the palmar aspect of the distal radioulnar joint, between the anterior margin of the ulnar notch of the radius and the ulnar head.",
+    "structure": "It is a narrow band of fibres extending from the anterior margin of the ulnar notch of the radius to the front of the head of the ulna. It blends with the palmar capsule and the articular disc.",
+    "function": "It provides stability to the distal radioulnar joint and resists excessive palmar translation of the radius.",
+    "details": [
+      ["Type", "Ligament of distal radioulnar joint"],
+      ["Connects", "Anterior distal radius and ulnar head"],
+      ["Resists", "Excessive palmar movement at the distal radioulnar joint"]
+    ],
+    "clinical": "It can be sprained in wrist injuries and contributes to stability after distal radius fracture."
+  },
+  "annular-ligament-of-radius": {
+    "summary": "A strong band encircling the head of the radius and holding it against the radial notch of the ulna.",
+    "location": "It lies at the elbow, around the head of the radius, attached to the anterior and posterior margins of the radial notch of the ulna.",
+    "structure": "It attaches by both ends to the radial notch of the ulna and forms a flexible ring around the radial head and neck. It is supported above by the radial collateral ligament and capsule and below by fibres attached to the radial neck.",
+    "function": "It holds the radial head in the radial notch, prevents distal displacement of the radius and permits free rotation during pronation and supination.",
+    "details": [
+      ["Type", "Ligament of proximal radioulnar joint"],
+      ["Connects", "Anterior and posterior margins of radial notch of ulna"],
+      ["Resists", "Distal displacement of the radial head"]
+    ],
+    "clinical": "In young children a sudden pull on the arm can slip the radial head partly out of the annular ligament, causing pulled elbow (nursemaid's elbow)."
+  },
+  "articular-capsule-of-elbow-joint": {
+    "summary": "The fibrous capsule enclosing the elbow joint and the proximal radioulnar joint.",
+    "location": "It surrounds the humeroulnar, humeroradial and proximal radioulnar joints, attaching to the distal humerus and proximal radius and ulna.",
+    "structure": "It is a single capsule attached above to the humerus around the olecranon and coronoid fossae and below to the olecranon, coronoid process and annular ligament of the radius. It is thin in front and behind and strengthened at the sides by the collateral ligaments.",
+    "function": "It encloses the joint cavity and synovial membrane, stabilises the elbow and allows flexion, extension and forearm rotation.",
+    "details": [
+      ["Type", "Synovial joint capsule"],
+      ["Connects", "Distal humerus and proximal ulna and radius"],
+      ["Resists", "Excessive varus and valgus movement"],
+      ["Relations", "Reinforced by ulnar and radial collateral ligaments and annular ligament"]
+    ],
+    "clinical": "It is the site of joint effusion after elbow trauma, and capsular contracture after immobilisation limits elbow movement."
+  },
+  "quadrate-ligament": {
+    "summary": "A small ligament from the inferior border of the radial notch of the ulna to the neck of the radius.",
+    "location": "It lies at the proximal radioulnar joint, deep to the annular ligament, between the ulna and the radial neck.",
+    "structure": "It is a fibrous band attached to the inferior border of the radial notch of the ulna and to the neck of the radius. Its borders are strengthened by fibres from the annular ligament and its presence and thickness vary.",
+    "function": "It reinforces the inferior capsule of the proximal radioulnar joint and helps stabilise the proximal radius, limiting excessive supination and pronation.",
+    "details": [
+      ["Type", "Ligament of proximal radioulnar joint"],
+      ["Connects", "Inferior radial notch of ulna and neck of radius"],
+      ["Resists", "Excessive supination and, to a lesser extent, pronation"]
+    ],
+    "clinical": "Its anatomy is variable and its role is debated; it is not a commonly injured structure and is mainly of anatomical interest."
+  },
+  "radial-collateral-ligament": {
+    "summary": "A triangular ligament on the lateral side of the elbow, running from the lateral epicondyle to the annular ligament.",
+    "location": "It lies on the lateral aspect of the elbow, deep to the common extensor tendon.",
+    "structure": "It arises from the lateral epicondyle of the humerus and blends distally with the annular ligament and joint capsule. It is part of the lateral collateral ligament complex, which also includes the lateral ulnar collateral ligament.",
+    "function": "It resists varus stress across the elbow and stabilises the lateral side of the joint.",
+    "details": [
+      ["Type", "Collateral ligament of elbow joint"],
+      ["Connects", "Lateral epicondyle of humerus and annular ligament"],
+      ["Resists", "Varus stress and posterolateral rotatory instability"]
+    ],
+    "clinical": "It may be involved in lateral epicondylitis and posterolateral rotatory instability of the elbow; the lateral ulnar collateral component is especially important for stability."
+  },
+  "ulnar-collateral-ligament": {
+    "summary": "A thick triangular ligament on the medial side of the elbow, connecting the humerus to the ulna.",
+    "location": "It lies on the medial aspect of the elbow, from the medial epicondyle of the humerus to the coronoid process and olecranon of the ulna.",
+    "structure": "It has an anterior band from the medial epicondyle to the coronoid process, a posterior band to the olecranon and a thinner intermediate portion uniting them. It is closely related to the ulnar nerve and gives origin to part of flexor digitorum superficialis.",
+    "function": "It stabilises the medial side of the elbow and resists valgus stress, especially during throwing.",
+    "details": [
+      ["Type", "Collateral ligament of elbow joint"],
+      ["Connects", "Medial epicondyle of humerus and coronoid process or olecranon of ulna"],
+      ["Resists", "Valgus stress at the elbow"]
+    ],
+    "clinical": "It is subject to extreme tension in overhead throwing, and acute or chronic tears cause medial elbow pain and valgus instability; it may be reconstructed surgically."
+  },
+  "articular-capsule-of-glenohumeral-joint": {
+    "summary": "The loose fibrous capsule of the shoulder joint, enclosing the joint between the glenoid cavity and humeral head.",
+    "location": "It surrounds the glenohumeral joint, attaching to the glenoid margin and the anatomical neck of the humerus.",
+    "structure": "It is a loose fibrous sleeve attached medially to the glenoid cavity and labrum and laterally to the anatomical neck of the humerus, with the tendon of the long head of biceps passing through and the subscapularis bursa beneath it. It is reinforced by the glenohumeral and coracohumeral ligaments and rotator cuff tendons.",
+    "function": "It encloses the synovial cavity, allows the wide range of shoulder movement and provides passive stability through its ligaments.",
+    "details": [
+      ["Type", "Synovial joint capsule"],
+      ["Connects", "Glenoid margin and anatomical neck of humerus"],
+      ["Resists", "Dislocation and extreme movement of the shoulder"],
+      ["Relations", "Reinforced by glenohumeral ligaments and rotator cuff tendons"]
+    ],
+    "clinical": "Laxity of the capsule may cause multidirectional instability, while thickening and contracture in adhesive capsulitis causes painful restriction of shoulder movement."
+  },
+  "coracohumeral-ligament": {
+    "summary": "A broad ligament from the coracoid process to the greater and lesser tubercles of the humerus, strengthening the upper shoulder capsule.",
+    "location": "It lies on the upper part of the shoulder joint, from the lateral border of the coracoid process to the proximal humerus.",
+    "structure": "It arises from the lateral border of the coracoid process and passes obliquely downwards and laterally to the greater tubercle and lesser tubercle of the humerus. It blends with the capsule, supraspinatus tendon and subscapularis.",
+    "function": "It strengthens the upper capsule and helps resist inferior displacement and external rotation of the humeral head.",
+    "details": [
+      ["Type", "Intrinsic ligament of glenohumeral joint"],
+      ["Connects", "Coracoid process and greater or lesser tubercles of humerus"],
+      ["Resists", "Inferior displacement and external rotation of the humeral head"]
+    ],
+    "clinical": "It is thickened and contracted in adhesive capsulitis and is released during shoulder surgery for frozen shoulder."
+  },
+  "glenoid-labrum": {
+    "summary": "A fibrocartilaginous rim around the glenoid cavity that deepens the shoulder socket and stabilises the humeral head.",
+    "location": "It is attached to the margin of the glenoid cavity of the scapula, inside the shoulder joint capsule.",
+    "structure": "It is a triangular fibrocartilaginous rim attached to the glenoid rim, thick at its base and thin at its free edge. Above it is continuous with the tendon of the long head of biceps brachii.",
+    "function": "It deepens and enlarges the shallow glenoid cavity, improves contact with the humeral head and helps stabilise the shoulder.",
+    "details": [
+      ["Type", "Fibrocartilaginous labrum"],
+      ["Connects", "Glenoid rim and long head of biceps tendon"],
+      ["Function", "Deepens the glenoid cavity and stabilises the humeral head"]
+    ],
+    "clinical": "Tears may follow acute trauma or repetitive overhead activity; a SLAP lesion affects the superior labrum at the biceps attachment and causes pain and clicking."
+  },
+  "transverse-humeral-ligament": {
+    "summary": "A broad band bridging the greater and lesser tubercles of the humerus and holding the long head of biceps tendon in place.",
+    "location": "It lies at the upper end of the bicipital groove of the humerus, between the greater and lesser tubercles.",
+    "structure": "It is a broad fibrous band attached to the lesser and greater tubercles of the humerus above the epiphyseal line. It bridges the intertubercular groove and converts it into a canal for the tendon of the long head of biceps brachii.",
+    "function": "It holds the long head of the biceps tendon within the bicipital groove and prevents its displacement during shoulder movement.",
+    "details": [
+      ["Type", "Ligament of the bicipital groove"],
+      ["Connects", "Greater and lesser tubercles of humerus"],
+      ["Role", "Holds the long head of biceps tendon in the intertubercular groove"]
+    ],
+    "clinical": "It may be torn with biceps tendon instability or subluxation, causing anterior shoulder pain and a painful snap on movement."
+  },
+  "inferior-glenohumeral-ligament": {
+    "summary": "The strongest glenohumeral ligament, reinforcing the inferior capsule and stabilising the shoulder during abduction.",
+    "location": "It lies on the lower and anterior part of the glenohumeral capsule, from the inferior glenoid margin to the humeral neck.",
+    "structure": "It extends from the lower edge of the glenoid cavity and labrum to the anatomical neck of the humerus. It forms a hammock-like band with anterior and posterior bands and is the most important passive stabiliser of the shoulder.",
+    "function": "It becomes taut in abduction and external rotation, resisting anterior and inferior displacement of the humeral head.",
+    "details": [
+      ["Type", "Glenohumeral ligament"],
+      ["Connects", "Inferior glenoid and labrum to anatomical neck of humerus"],
+      ["Resists", "Anterior and inferior shoulder dislocation in abduction"]
+    ],
+    "clinical": "It is the main restraint against anterior shoulder dislocation, and avulsion of its labral attachment is associated with Bankart lesions."
+  },
+  "middle-glenohumeral-ligament": {
+    "summary": "A glenohumeral ligament from the upper glenoid margin to the lesser tubercle of the humerus.",
+    "location": "It lies on the anterior part of the shoulder capsule, between the superior and inferior glenohumeral ligaments.",
+    "structure": "It arises from the medial edge of the glenoid cavity and passes laterally to the lower part of the lesser tubercle of the humerus. It varies in thickness and may be absent.",
+    "function": "It reinforces the anterior capsule and resists anterior displacement of the humeral head in mid-range abduction and external rotation.",
+    "details": [
+      ["Type", "Glenohumeral ligament"],
+      ["Connects", "Anterosuperior glenoid margin and lesser tubercle of humerus"],
+      ["Resists", "Anterior humeral translation in abduction"]
+    ],
+    "clinical": "It is assessed on shoulder MRI and arthroscopy; its absence or variation is common and it may be involved in anterior capsular laxity."
+  },
+  "superior-glenohumeral-ligament": {
+    "summary": "The uppermost glenohumeral ligament, running from the supraglenoid region to the lesser tubercle of the humerus.",
+    "location": "It lies in the upper anterior part of the shoulder capsule, near the root of the coracoid process and biceps tendon.",
+    "structure": "It is attached above to the apex of the glenoid near the root of the coracoid process and passes down along the medial edge of the long head of biceps tendon to the depression above the lesser tubercle. It blends with the coracohumeral ligament.",
+    "function": "It reinforces the superior anterior capsule, supports the long head of biceps tendon and resists inferior translation of the humeral head in the adducted arm.",
+    "details": [
+      ["Type", "Glenohumeral ligament"],
+      ["Connects", "Supraglenoid region and lesser tubercle of humerus"],
+      ["Resists", "Inferior displacement of the humeral head in adduction"]
+    ],
+    "clinical": "It is part of the biceps pulley system and its injury can lead to biceps tendon instability and anterior shoulder pain."
+  },
+  "dorsal-carpometacarpal-ligaments": {
+    "summary": "Strong fibrous bands on the back of the hand connecting the carpal bones to the bases of the metacarpals.",
+    "location": "They lie on the dorsal surface of the carpometacarpal joints, deep to the extensor tendons.",
+    "structure": "They are the strongest and most distinct carpometacarpal ligaments and connect the carpal and metacarpal bones on their dorsal surfaces. The second metacarpal receives two bands from the trapezium and trapezoid, the third from the trapezoid and capitate, the fourth from the capitate and hamate, and the fifth a single band from the hamate.",
+    "function": "They stabilise the carpometacarpal joints from behind and resist dorsal displacement of the metacarpal bases.",
+    "details": [
+      ["Type", "Dorsal carpometacarpal ligaments"],
+      ["Connects", "Carpal bones and bases of metacarpals 2 to 5"],
+      ["Resists", "Dorsal displacement of the metacarpal bases"]
+    ],
+    "clinical": "They are part of the dorsal capsule of the carpometacarpal joints and are injured in high-energy hand trauma or carpometacarpal dislocation."
+  },
+  "palmar-carpometacarpal-ligaments": {
+    "summary": "Fibrous bands on the palm connecting the carpal bones to the second to fifth metacarpals.",
+    "location": "They lie on the palmar surface of the carpometacarpal joints, deep to the flexor tendons.",
+    "structure": "They form a series of bands connecting the carpal bones to the bases of the second to fifth metacarpals. The second metacarpal is connected to the trapezium, the third to the trapezium, capitate and hamate, and the fourth and fifth to the hamate.",
+    "function": "They stabilise the carpometacarpal joints from the palm and resist dorsal displacement of the metacarpal bases.",
+    "details": [
+      ["Type", "Palmar carpometacarpal ligaments"],
+      ["Connects", "Carpal bones and bases of metacarpals 2 to 5"],
+      ["Resists", "Dorsal displacement of the metacarpal bases"]
+    ],
+    "clinical": "Together with the dorsal ligaments they stabilise the metacarpal bases, which can be dislocated in severe hand injuries."
+  },
+  "radiate-carpal-ligament": {
+    "summary": "A fan of fibrous bands on the palm radiating from the capitate to the surrounding carpal bones.",
+    "location": "It lies on the palmar surface of the carpus, deep to the flexor tendons and the long flexor of the thumb.",
+    "structure": "It consists of about seven fibrous bands that diverge from the capitate to the scaphoid, lunate and triquetrum, with some fibres to the adjacent carpal bones. It forms the central part of the palmar intercarpal ligament complex.",
+    "function": "It stabilises the midcarpal joint on the palmar side and helps maintain the carpal arches.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Capitate and surrounding carpal bones"],
+      ["Resists", "Midcarpal instability and collapse of the carpal arch"]
+    ],
+    "clinical": "It contributes to palmar carpal stability and its injury or laxity can be associated with midcarpal instability."
+  }
+}

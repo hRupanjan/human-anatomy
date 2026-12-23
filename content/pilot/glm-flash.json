@@ -1,0 +1,163 @@
+{
+ "long-head-of-biceps-femoris": {
+  "summary": "One of the two heads of the biceps femoris and the only hamstring muscle to cross the knee laterally, it bends the knee and helps extend the hip during walking and running.",
+  "location": "It occupies the posterior thigh on its lateral side, running from the ischial tuberosity of the pelvis down to the back of the knee, where it forms the lateral hamstring.",
+  "structure": "The long head arises with the semitendinosus from the ischial tuberosity and from the lower part of the sacrotuberous ligament. Its fusiform belly passes obliquely downward and laterally across the sciatic nerve, and it blends with the shorter head, which arises from the linea aspera of the femur, to form a single tendon.",
+  "function": "It flexes the knee and, with the knee bent, rotates the leg laterally; it also extends the hip when the trunk is being raised from a stoop or during pushing off in gait.",
+  "details": [
+   ["Origin", "Ischial tuberosity, in common with semitendinosus, and the sacrotuberous ligament"],
+   ["Insertion", "Lateral side of the head of the fibula, with a small slip to the lateral condyle of the tibia"],
+   ["Nerve supply", "Tibial division of the sciatic nerve"],
+   ["Blood supply", "Perforating branches of the deep artery of the thigh"],
+   ["Action", "Flexes the knee, laterally rotates the flexed knee and extends the hip"]
+  ],
+  "clinical": "Overloading the muscle during sprinting causes a proximal hamstring strain or avulsion at the ischial tuberosity, a well recognised sports injury. The common fibular nerve runs down along the medial border of its tendon and can be injured by surgery or trauma at this site."
+ },
+ "femur": {
+  "summary": "The thigh bone, the longest and heaviest bone in the body, carries the weight of the trunk from the hip socket down to the knee and anchors the powerful muscles that move the leg.",
+  "location": "It lies in the thigh as the only bone of the upper leg, with its rounded head sitting in the acetabulum at the hip and its two condyles sitting on the tibia and behind the patella at the knee.",
+  "structure": "A typical long bone, it has a head, neck and two trochanters at the upper end, a shaft marked behind by the linea aspera, and two large condyles at the lower end. The two femurs slope inward toward the knees, so the shafts are not vertical even in an upright stance.",
+  "function": "It transmits body weight between the hip and knee joints and provides origin and insertion for most of the muscles of the thigh, so its angulation and strength determine how loads are shared at both joints.",
+  "details": [
+   ["Type", "Long bone"],
+   ["Articulates with", "The acetabulum of the hip bone, and with the tibia and patella at the knee"],
+   ["Key landmarks", "Head and neck, greater and lesser trochanters, linea aspera, medial and lateral condyles"]
+  ],
+  "clinical": "Fractures of the femoral neck are common in osteoporotic elderly people after a fall, and because the fracture line lies inside the hip joint capsule the blood supply to the head may be cut off, risking avascular necrosis and the need for joint replacement."
+ },
+ "scaphoid-bone": {
+  "summary": "A boat shaped carpal bone on the thumb side of the wrist, it links the proximal and distal rows of carpals and moves the most of any wrist bone during normal hand use.",
+  "location": "It sits at the base of the thumb on the radial side of the wrist, spanning the proximal and distal rows of carpal bones, and its tubercle can be felt in the floor of the anatomical snuffbox.",
+  "structure": "Most of the bone is covered in articular cartilage, with surfaces meeting the radius, lunate, capitate, trapezium and trapezoid. Its palmar surface bears a small tubercle that gives attachment to the flexor retinaculum, and it forms the radial border of the carpal tunnel.",
+  "function": "It stabilises the wrist by bridging the two carpal rows, so that the rows move together rather than shearing apart when the hand is loaded.",
+  "details": [
+   ["Type", "Carpal bone of the proximal row, the largest in that row"],
+   ["Articulates with", "Radius, lunate, capitate, trapezium and trapezoid"],
+   ["Key landmarks", "Tubercle on the palmar surface, attachment for the radial collateral ligament and flexor retinaculum"]
+  ],
+  "clinical": "A fall on the outstretched hand commonly fractures the scaphoid, and tenderness in the anatomical snuffbox should raise suspicion even when initial radiographs look normal. Because the blood supply reaches the bone distally and flows backwards, the proximal fragment is at risk of avascular necrosis and non union."
+ },
+ "left-ventricle": {
+  "summary": "The thickest walled pumping chamber of the heart, it drives oxygenated blood into the aorta and around the whole systemic circulation.",
+  "location": "It forms the left lower portion of the heart, sitting behind and to the left of the right ventricle, and much of its surface forms the left border and the diaphragmatic surface of the organ.",
+  "structure": "Its wall is roughly three times thicker than that of the right ventricle, and its interior carries trabeculae carneae and two papillary muscles whose chordae tendineae hold the cusps of the mitral valve. Blood enters through the mitral valve and leaves through the aortic valve.",
+  "function": "It receives oxygenated blood from the left atrium and ejects it at high pressure through the aorta to supply every organ of the body, generating pressures far higher than those of the right ventricle.",
+  "details": [
+   ["Receives", "Oxygenated blood from the left atrium through the mitral valve"],
+   ["Role", "Pump of the systemic circulation, ejecting blood through the aortic valve into the aorta"],
+   ["Blood supply", "Left coronary artery, through the anterior interventricular and circumflex branches"]
+  ],
+  "clinical": "Death of heart muscle after blockage of a coronary artery weakens the left ventricle and causes left sided heart failure, with fluid backing up into the lungs. Chronic high blood pressure forces the wall to thicken, left ventricular hypertrophy, which itself predisposes to arrhythmia and heart failure."
+ },
+ "median-nerve": {
+  "summary": "The main nerve of the front of the forearm and hand, it powers most of the long finger flexors and the thenar muscles and gives sensation to the thumb side of the palm.",
+  "location": "It runs from the brachial plexus in the axilla down the medial side of the upper arm, crosses in front of the elbow into the forearm, and passes through the carpal tunnel at the wrist to reach the hand.",
+  "structure": "Formed by roots from the lateral and medial cords of the brachial plexus, it first lies lateral to the brachial artery and then crosses to its medial side before the elbow. In the forearm it passes between the two heads of pronator teres and runs deep between the superficial and deep finger flexors before entering the carpal tunnel.",
+  "function": "It innervates most forearm flexor muscles, the muscles of the thenar eminence and the radial two lumbricals, and it carries sensation from the palmar skin of the lateral three and a half digits.",
+  "details": [
+   ["Origin", "Lateral and medial cords of the brachial plexus, from ventral roots C5 to T1"],
+   ["Motor", "Most forearm flexors, the thenar muscles and the lateral two lumbricals"],
+   ["Sensory", "Palmar skin of the thumb, index, middle and the radial half of the ring finger"],
+   ["Course", "Through the cubital fossa, between the heads of pronator teres, and the only nerve through the carpal tunnel"]
+  ],
+  "clinical": "Compression of the nerve under the flexor retinaculum causes carpal tunnel syndrome, with tingling and weakness in the thumb side of the hand that classically wakes patients at night. Injury higher up produces the so called hand of benediction when the patient tries to make a fist."
+ },
+ "popliteal-artery": {
+  "summary": "The continuation of the femoral artery behind the knee, it supplies the knee joint and splits into the arteries that feed the leg and foot.",
+  "location": "It runs through the popliteal fossa at the back of the knee, where it is the deepest structure, lying against the joint capsule with the popliteal vein and tibial nerve behind it.",
+  "structure": "It begins at the opening in the adductor magnus, where the femoral artery changes name, crosses the intercondylar fossa of the femur and ends at the lower border of popliteus by dividing into the anterior and posterior tibial arteries.",
+  "function": "It supplies the muscles of the posterior compartment of the thigh and leg and, through its five genicular branches, the capsule and ligaments of the knee, whose anastomoses keep blood flowing when the knee is fully flexed.",
+  "details": [
+   ["Origin", "Continuation of the femoral artery through the adductor hiatus"],
+   ["Course", "Through the popliteal fossa to the lower border of popliteus"],
+   ["Branches", "Anterior and posterior tibial arteries, sural and muscular branches, and five genicular arteries"],
+   ["Supplies", "The knee joint and the muscles of the posterior compartment of the leg"]
+  ],
+  "clinical": "It is prone to atherosclerotic aneurysm behind the knee, which may throw clots into the leg and threaten the limb. Knee dislocation can tear the artery because it is tethered at the adductor hiatus and under the soleal arch, so circulation must be checked in every such injury."
+ },
+ "anterior-cruciate-ligament": {
+  "summary": "One of the two crossed ligaments inside the knee joint, it stops the tibia from sliding forwards and controls rotation, making it central to knee stability.",
+  "location": "It lies within the knee joint capsule, in the intercondylar notch between the femoral condyles, crossing the posterior cruciate ligament so that the two form an X when seen from the side.",
+  "structure": "It runs from the medial wall of the lateral femoral condyle down to the front of the intercondylar area of the tibia, blending with the anterior horn of the medial meniscus. Two functional bundles, anteromedial and posterolateral, are named for where they attach on the tibial plateau.",
+  "function": "It resists forward translation of the tibia on the femur and limits excessive internal rotation, providing most of the restraint to anterior tibial displacement during sport.",
+  "details": [
+   ["Type", "Intracapsular ligament of the knee joint, one of the cruciate pair"],
+   ["Connects", "Medial surface of the lateral femoral condyle to the anterior intercondylar area of the tibia"],
+   ["Resists", "Anterior translation of the tibia and internal rotation of the knee"]
+  ],
+  "clinical": "Rupture is a classic injury of football, netball and skiing, often from a pivoting or landing manoeuvre with a pop and immediate swelling, and it is detected clinically with the Lachman test. Reconstructed knees are still at risk of earlier osteoarthritis."
+ },
+ "spleen": {
+  "summary": "A large blood filtering organ of the lymphoid system, it destroys worn out red cells, recycles their iron and mounts immune responses against blood borne organisms.",
+  "location": "It lies in the left upper part of the abdomen under ribs nine to eleven, tucked beneath the left dome of the diaphragm behind the stomach.",
+  "structure": "Purple and roughly fist sized, it has a smooth convex diaphragmatic surface and a concave medial surface facing the stomach and left kidney, with the splenic hilum towards the tail of the pancreas. Inside, red pulp filters the blood while white pulp houses lymphocytes around the arteries.",
+  "function": "As blood trickles through the red pulp, old and damaged red cells are removed and their haemoglobin is broken down for reuse of iron, while white pulp adds antibodies and filtered monocytes to the defence against encapsulated bacteria.",
+  "details": [
+   ["Blood supply", "Splenic artery, a branch of the coeliac trunk"],
+   ["Venous drainage", "Splenic vein, joining the superior mesenteric vein to form the portal vein"],
+   ["Nerve supply", "Coeliac plexus"],
+   ["Relations", "Stomach, tail of pancreas, left kidney and left colic flexure, held by the gastrosplenic and splenorenal ligaments"]
+  ],
+  "clinical": "Because it is friable and fixed under the left lower ribs, blunt trauma to the abdomen can rupture the spleen and cause major internal bleeding, often requiring splenectomy. Patients without a spleen are given vaccination against pneumococcus and meningococcus because of the lifelong risk of severe infection."
+ },
+ "lateral-spinothalamic-tract": {
+  "summary": "An ascending tract of the spinal cord that carries pain and temperature signals from the opposite side of the body up to the thalamus and on to conscious awareness.",
+  "location": "It occupies the lateral white column of the spinal cord, in front of and below the posterior horn, and continues upward through the brainstem as part of the spinal lemniscus.",
+  "structure": "Its fibres are second order axons whose cell bodies sit in the posterior horn, mainly in laminae I and V. They cross the midline through the anterior white commissure and ascend through medulla, pons and midbrain to the ventral posterolateral nucleus of the thalamus.",
+  "function": "It conveys fast sharp pain carried by A delta fibres and slow burning pain and temperature carried by C fibres, so a lesion produces loss of pain and temperature on the opposite side of the body beginning one or two segments below the damage.",
+  "details": [
+   ["Connections", "Posterior horn of the spinal cord to the ventral posterolateral nucleus of the thalamus, then to the somatosensory cortex"],
+   ["Role", "Transmits pain and temperature from the opposite side of the body"],
+   ["Origin", "Second order neurons in laminae I and V of the posterior horn, decussating in the anterior white commissure"]
+  ],
+  "clinical": "Syringomyelia, a cyst expanding in the centre of the cord, interrupts the decussating fibres and strips pain and temperature from the shoulders and arms in a cape like pattern while sparing touch. Neurosurgeons can deliberately cut the tract, cordotomy, to relieve intractable cancer pain on one side of the body."
+ },
+ "rotatores": {
+  "summary": "The deepest and shortest muscles of the transversospinal group, small quadrilateral slips that connect one vertebra to the next and are packed with sensory receptors for spinal position sense.",
+  "location": "They lie deep in the groove beside the midline of the back, beneath the multifidus and alongside the spinous processes, in all spinal regions but best developed in the thoracic spine.",
+  "structure": "Each short rotator passes from the transverse process of one vertebra to the lamina of the vertebra immediately above, while the longer rotators skip one vertebra. They are present throughout the spine, though one or more may be missing at either end of the column.",
+  "function": "They help rotate the vertebral column and steady it against unwanted movement, and their dense supply of proprioceptors is thought to feed segmental position information that guides postural control.",
+  "details": [
+   ["Origin", "Superior and posterior part of a transverse process"],
+   ["Insertion", "Lower border and lateral surface of the lamina of the vertebra above, extending to the root of the spinous process"],
+   ["Nerve supply", "Posterior rami of the segmental spinal nerves"],
+   ["Action", "Rotates and stabilises individual vertebral segments"]
+  ],
+  "clinical": "Because they are so small and deep, they cannot be tested in isolation and are usually assessed together with the other paraspinal muscles; strain and spasm of the deep spinal muscles contribute to segmental stiffness and localised mechanical back or neck pain."
+ },
+ "inferior-petrosal-sinus": {
+  "summary": "One of the paired dural venous sinuses of the skull base, it carries venous blood from the cavernous sinus down through the jugular foramen into the internal jugular vein.",
+  "location": "It runs in a groove on the lower border of the petrous temporal bone where that bone meets the basilar part of the occipital bone, behind the clivus and deep to the skull base.",
+  "structure": "Begun below and behind the cavernous sinus, each sinus lies in the inferior petrosal sulcus and passes through the anterior part of the jugular foramen before ending in the superior bulb of the internal jugular vein.",
+  "function": "It drains the cavernous sinus, along with the internal auditory veins and veins from the medulla, pons and under surface of the cerebellum, providing one of the main outflow routes for the cranial cavity.",
+  "details": [
+   ["Drains", "The cavernous sinus, internal auditory veins and veins of the medulla oblongata, pons and cerebellum"],
+   ["Drains into", "The superior bulb of the internal jugular vein via the jugular foramen"]
+  ],
+  "clinical": "Radiologists catheterise the inferior petrosal sinuses to sample blood for adrenocorticotropic hormone, a test that distinguishes pituitary Cushing disease from ectopic hormone production elsewhere when standard testing is inconclusive."
+ },
+ "lateral-segmental-artery-of-right-lung": {
+  "summary": "A pulmonary artery branch that carries deoxygenated blood to the lateral segment of the middle lobe of the right lung, where carbon dioxide is exchanged for oxygen.",
+  "location": "It lies within the lateral segment of the middle lobe, a wedge of lung against the lateral chest wall between the oblique and horizontal fissures on the right side.",
+  "structure": "It arises from the middle lobar branch of the right pulmonary artery and enters the segment alongside the lateral segmental bronchus, its branches following the bronchial tree so that the artery, bronchus and lymphatics define one bronchopulmonary segment.",
+  "function": "It delivers the entire blood flow of the lateral middle lobe segment to the alveolar capillaries, where the blood unloads carbon dioxide and takes up oxygen before returning through pulmonary veins to the heart.",
+  "details": [
+   ["Type", "Segmental branch of the pulmonary arterial system"],
+   ["Origin", "Middle lobar artery, from the right pulmonary artery"],
+   ["Supplies", "The lateral segment of the middle lobe of the right lung, running with its segmental bronchus"]
+  ],
+  "clinical": "Because each segmental artery feeds a discrete bronchopulmonary segment, blockage by a pulmonary embolus produces a sharply wedged area of dead lung, and the same segmental anatomy allows surgeons to remove a single segment rather than a whole lobe."
+ },
+ "anterior-region-of-elbow": {
+  "summary": "The surface region at the front of the elbow, best known as the skin over the cubital fossa and the usual place where blood is taken from a vein.",
+  "location": "It forms the anterior surface of the elbow joint, spanning the crease between the lower arm above and the forearm below, bounded at the sides by the muscle bellies of the brachioradialis laterally and the flexor group medially.",
+  "structure": "Its skin and superficial fascia contain the median cubital, cephalic and basilic veins and cutaneous nerves of the forearm, and the deep fascia here is reinforced by the bicipital aponeurosis. Beneath the fascia lies the cubital fossa with the biceps tendon, brachial artery and median nerve.",
+  "function": "It is a practical window onto the deep elbow structures: the superficial veins are accessible for needles, the brachial artery can be palpated medial to the biceps tendon, and the bony and muscular borders of the fossa guide clinical examination of the elbow.",
+  "details": [
+   ["Overlies", "The cubital fossa, containing the biceps tendon, brachial artery and median nerve"],
+   ["Surface veins", "Median cubital, cephalic and basilic veins in the superficial fascia"],
+   ["Common use", "The standard site for venepuncture and intravenous cannulation"]
+  ],
+  "clinical": "The median cubital vein in this region is the preferred vein for taking blood because it is large, superficial and relatively fixed, away from major nerves. Fractures of the distal humerus in children can damage the brachial artery here, threatening the forearm's blood supply."
+ }
+}

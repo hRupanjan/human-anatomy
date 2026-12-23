@@ -1,0 +1,584 @@
+{
+  "suprarenal-gland": {
+    "clinical": "Adrenal masses are often found incidentally on imaging. Excess cortisol causes Cushing syndrome, while destruction or dysfunction of the adrenal cortex can cause primary adrenal insufficiency, also called Addison disease."
+  },
+  "corpus-spongiosum-of-penis": {
+    "summary": "The single midline erectile column surrounding the spongy urethra. It engorges during erection and remains pliable enough for semen to pass.",
+    "structure": "Proximally it expands into the bulb of the penis, and distally it forms the glans over the ends of the corpora cavernosa. Its tunica albuginea is thinner than that of the cavernous bodies."
+  },
+  "ductus-deferens": {
+    "function": "Peristaltic contractions propel sperm from the epididymis into the ejaculatory duct during emission, where they mix with fluid from the seminal gland."
+  },
+  "ejaculatory-duct": {
+    "function": "During emission it delivers sperm and seminal gland fluid into the prostatic urethra. Prostatic secretions enter the urethra through separate ducts.",
+    "clinical": "Obstruction of both ejaculatory ducts can cause low-volume semen with no sperm. In selected cases the obstruction can be treated by transurethral resection at the duct openings."
+  },
+  "glans-penis": {
+    "details": [
+      [
+        "Blood supply",
+        "Dorsal arteries of the penis and the urethral artery"
+      ],
+      [
+        "Nerve supply",
+        "Dorsal nerve of the penis, a branch of the pudendal nerve"
+      ],
+      [
+        "Lymph drainage",
+        "Chiefly to deep inguinal nodes, with drainage onwards to pelvic nodes"
+      ]
+    ]
+  },
+  "prostate": {
+    "summary": "A chestnut-sized gland below the bladder. Its muscular and glandular tissue surrounds the prostatic urethra and supplies part of the fluid in semen.",
+    "location": "It lies below the bladder neck, behind the pubic symphysis and in front of the rectum. Its apex rests on the external urethral sphincter above the perineal membrane.",
+    "structure": "The peripheral zone forms most of the posterior and lateral gland. The central zone surrounds the ejaculatory ducts, and the transition zone surrounds the proximal prostatic urethra.",
+    "function": "Its glands secrete a milky fluid containing citrate, zinc and enzymes including prostate-specific antigen. Smooth muscle helps expel the fluid through prostatic ducts into the urethra during emission.",
+    "clinical": "Benign enlargement usually starts in the transition zone and can obstruct urination. Most prostate cancers arise in the peripheral zone, where some are palpable on rectal examination."
+  },
+  "pleura": {
+    "summary": "A continuous serous membrane on each side of the chest lines the thoracic wall and covers the lung, with a potential space between its two layers.",
+    "function": "A thin film of pleural fluid lets the layers slide while keeping them apposed. Negative pressure in the pleural space helps keep the lung expanded.",
+    "details": [
+      [
+        "Blood supply",
+        "Systemic vessels supply the parietal pleura. Bronchial arteries supply the visceral pleura."
+      ],
+      [
+        "Nerve supply",
+        "Intercostal and phrenic nerves supply the parietal pleura. Autonomic fibres reach the visceral pleura, which is insensitive to ordinary pain."
+      ]
+    ],
+    "clinical": "Air in the pleural cavity can allow the lung to recoil and collapse. A large effusion can compress it. Inflammation of the parietal pleura causes sharp pain with breathing."
+  },
+  "inferior-lobe-of-left-lung": {
+    "structure": "A superior segment lies above the basal segments. The lateral and posterior basal segments are usually distinct, while the anterior and medial territories commonly share an anteromedial basal bronchus.",
+    "function": "It exchanges gases, and portions of it are dependent when a person lies on their back.",
+    "details": [
+      [
+        "Blood supply",
+        "Pulmonary and bronchial arterial branches"
+      ],
+      [
+        "Venous drainage",
+        "Mainly the left inferior pulmonary vein"
+      ],
+      [
+        "Supplied by",
+        "Left inferior lobar bronchus"
+      ],
+      [
+        "Lymph drainage",
+        "Bronchopulmonary nodes and then chiefly inferior tracheobronchial nodes"
+      ]
+    ]
+  },
+  "inferior-lobe-of-right-lung": {
+    "summary": "The largest lobe of the right lung lies below and behind the oblique fissure and forms most of the base over the right hemidiaphragm.",
+    "details": [
+      [
+        "Blood supply",
+        "Pulmonary and bronchial arterial branches"
+      ],
+      [
+        "Venous drainage",
+        "Mainly the right inferior pulmonary vein"
+      ],
+      [
+        "Supplied by",
+        "Right inferior lobar bronchus"
+      ],
+      [
+        "Lymph drainage",
+        "Bronchopulmonary and inferior tracheobronchial nodes"
+      ]
+    ]
+  },
+  "middle-lobe-of-right-lung": {
+    "details": [
+      [
+        "Blood supply",
+        "Pulmonary and bronchial arterial branches"
+      ],
+      [
+        "Venous drainage",
+        "Usually the right superior pulmonary vein"
+      ],
+      [
+        "Supplied by",
+        "Right middle lobar bronchus"
+      ],
+      [
+        "Lymph drainage",
+        "Bronchopulmonary and tracheobronchial nodes"
+      ]
+    ]
+  },
+  "superior-lobe-of-left-lung": {
+    "details": [
+      [
+        "Blood supply",
+        "Pulmonary and bronchial arterial branches"
+      ],
+      [
+        "Venous drainage",
+        "Mainly the left superior pulmonary vein"
+      ],
+      [
+        "Supplied by",
+        "Left superior lobar bronchus"
+      ],
+      [
+        "Lymph drainage",
+        "Bronchopulmonary and superior tracheobronchial nodes"
+      ]
+    ]
+  },
+  "superior-lobe-of-right-lung": {
+    "summary": "The upper lobe of the right lung lies above the horizontal and oblique fissures and contains the apex.",
+    "structure": "The right superior lobar bronchus enters above the right pulmonary artery and is therefore called eparterial. It gives rise to the apical, posterior and anterior segmental bronchi.",
+    "details": [
+      [
+        "Blood supply",
+        "Pulmonary and bronchial arterial branches"
+      ],
+      [
+        "Venous drainage",
+        "Mainly the right superior pulmonary vein"
+      ],
+      [
+        "Supplied by",
+        "Right superior lobar bronchus"
+      ],
+      [
+        "Lymph drainage",
+        "Bronchopulmonary and superior tracheobronchial nodes"
+      ]
+    ]
+  },
+  "anterior-basal-segmental-bronchus-of-left-lung-bviii": {
+    "location": "It branches from the basal stem of the left inferior lobar bronchus, often sharing a trunk with the medial basal bronchus. It passes forwards and downwards into the left lung base."
+  },
+  "anterior-segmental-bronchus-of-right-lung-biii": {
+    "location": "It branches from the right superior lobar bronchus and runs forwards. The branching pattern of the right superior lobar bronchus varies."
+  },
+  "apicoposterior-segmental-bronchus-of-left-lung-bi-bii": {
+    "structure": "The common stem typically divides into apical and posterior branches within the left superior lobe. The branching pattern can vary between individuals."
+  },
+  "lateral-basal-segmental-bronchus-of-left-lung-bix": {
+    "clinical": "A mucus plug in this bronchus can cause collapse limited to the lateral basal segment of the left lower lobe."
+  },
+  "lateral-segmental-bronchus-of-right-lung-biv": {
+    "summary": "One of the two right middle lobe bronchi, carrying air to the lateral segment.",
+    "structure": "It gives subsegmental branches within the lateral part of the middle lobe.",
+    "clinical": "A mucus plug here can collapse the lateral segment of the middle lobe."
+  },
+  "left-main-bronchus": {
+    "location": "It passes under the aortic arch and in front of the oesophagus and descending aorta. At the left hilum the left pulmonary artery arches above it."
+  },
+  "medial-basal-segmental-bronchus-of-right-lung-bvii": {
+    "summary": "The bronchus that supplies the medial basal segment on the inner side of the right lower lobe.",
+    "structure": "It is a short third-order bronchus, also called the cardiac basal bronchus. Its origin may be shared with another basal bronchus."
+  },
+  "medial-segmental-bronchus-of-right-lung-bv": {
+    "summary": "One of the two right middle lobe bronchi, supplying the medial segment next to the right heart border."
+  },
+  "middle-lobar-bronchus": {
+    "structure": "It is a short and relatively narrow bronchus. It divides into the lateral and medial segmental bronchi, and hilar lymph nodes lie close to its origin."
+  },
+  "posterior-basal-segmental-bronchus-of-left-lung-bx": {
+    "clinical": "Aspirated material can reach the posterior basal segment in an upright patient. A mucus plug here can cause segmental collapse."
+  },
+  "posterior-basal-segmental-bronchus-of-right-lung-bx": {
+    "clinical": "The posterior basal segment is among the dependent sites for aspiration in an upright patient."
+  },
+  "posterior-segmental-bronchus-of-right-lung-bii": {
+    "location": "It branches from the right superior lobar bronchus and runs backwards into the posterior segment.",
+    "structure": "It may arise separately or share a trunk with another upper lobe segmental bronchus. It then divides into subsegmental branches within the posterior segment."
+  },
+  "right-superior-lobar-bronchus": {
+    "summary": "The lobar bronchus that supplies the right upper lobe. It is called eparterial because it arises above the right pulmonary artery.",
+    "structure": "It gives apical, posterior and anterior segmental bronchi. These commonly arise as three branches, although two may share a trunk."
+  },
+  "superior-segmental-bronchus-of-right-lung-bvi": {
+    "structure": "It usually branches above the basal stem and divides within the superior segment, behind the oblique fissure."
+  },
+  "ureter": {
+    "location": "It descends on psoas major, crosses the pelvic brim near the iliac vessels and enters the bladder obliquely at a posterolateral corner of the base.",
+    "structure": "Its wall is lined with urothelium and contains smooth muscle. The junction with the renal pelvis and the passage through the bladder wall are relatively narrow. The ureter also changes course where it crosses the iliac vessels.",
+    "clinical": "A ureteric stone can obstruct urine flow and cause colicky pain radiating from the loin towards the groin."
+  },
+  "urethra": {
+    "location": "In females it runs from the bladder neck to an opening in the vestibule in front of the vaginal opening. In males it passes through the prostate, external urethral sphincter and corpus spongiosum.",
+    "structure": "In males it has intramural, prostatic, membranous and spongy parts. In females it is a much shorter tube that runs along the anterior vaginal wall.",
+    "function": "It carries urine when the bladder contracts and urethral resistance falls. Smooth muscle and the external striated urethral sphincter contribute to continence.",
+    "details": [
+      [
+        "Type",
+        "Fibromuscular tube with a lining that varies along its length"
+      ],
+      [
+        "Sphincters",
+        "Smooth muscle at the bladder neck and urethra, and an external striated sphincter around the urethra"
+      ]
+    ]
+  },
+  "major-calyces": {
+    "location": "They lie inside the renal sinus, between the minor calyces and the renal pelvis."
+  },
+  "renal-columns": {
+    "summary": "Extensions of the renal cortex between the medullary pyramids that provide a route for interlobar blood vessels.",
+    "structure": "They consist of cortical tissue and contain interlobar arteries and veins running between adjacent pyramids.",
+    "details": [
+      [
+        "Type",
+        "Extensions of the renal cortex between pyramids"
+      ],
+      [
+        "Contains",
+        "Cortical tissue and interlobar arteries and veins"
+      ]
+    ],
+    "clinical": "A prominent renal column can look like a mass on ultrasound. Its continuity with the cortex and similar enhancement on contrast imaging help identify it."
+  },
+  "renal-cortex": {
+    "function": "Ultrafiltration begins in the glomeruli, and cortical tubules reabsorb water, glucose and ions. Interstitial cells in the cortex and outer medulla produce erythropoietin.",
+    "clinical": "Cortical thinning is a sign of chronic kidney disease. Severe ischaemia can cause renal cortical necrosis."
+  },
+  "renal-pyramids": {
+    "function": "The loops of Henle and vasa recta help establish and preserve an osmotic gradient. Water reabsorption from collecting ducts can use this gradient to concentrate urine.",
+    "clinical": "Urinary obstruction can dilate the calyces and flatten the papillae. Longstanding obstruction can thin the renal parenchyma."
+  },
+  "eyelashes": {
+    "location": "They grow in several irregular rows along the front of the upper and lower eyelid margins and curve away from the eye."
+  },
+  "perionyx-foot": {
+    "clinical": "Damage to the seal during nail care can allow inflammation or infection of the nail fold, called paronychia."
+  },
+  "nail-plate-foot": {
+    "summary": "The hard keratin plate on the dorsal surface of the end of each toe, where it protects the nail bed and toe tip.",
+    "structure": "It is made by the nail matrix beneath the proximal nail fold. Toenails usually grow more slowly and are often thicker than fingernails.",
+    "function": "It protects the nail bed and the tip of the toe from pressure and injury."
+  },
+  "hypochondriac-region": {
+    "structure": "The lower ribs and costal cartilages cover the upper part of each region. Below the costal margins, the anterolateral abdominal muscles form the wall over the abdominal organs.",
+    "clinical": "An enlarged liver may be felt below the right costal margin. An enlarged spleen can extend below the left costal margin towards the right iliac fossa."
+  },
+  "infraclavicular-fossa": {
+    "summary": "A surface depression immediately below the clavicle, over the upper pectoral region and the underlying axillary vessels.",
+    "structure": "The depression overlies pectoralis major and the clavipectoral fascia. Its lateral side approaches the deltopectoral groove, which contains the cephalic vein.",
+    "function": "It marks the surface position of deeper neurovascular structures below the clavicle.",
+    "details": [
+      [
+        "Boundaries",
+        "Clavicle above, deltoid laterally and midclavicular line medially"
+      ],
+      [
+        "Beneath",
+        "Pectoralis major, clavipectoral fascia and axillary vessels"
+      ]
+    ],
+    "clinical": "The region is used for infraclavicular vascular access. The pleura is nearby, and inadvertent puncture can cause pneumothorax."
+  },
+  "infrascapular-region": {
+    "summary": "The area of the back below the scapula, over the lower ribs and posterior chest wall.",
+    "location": "It lies below the inferior angle of the scapula on each side of the back, over the lower part of the posterior thoracic wall.",
+    "structure": "Latissimus dorsi covers much of the region superficially. The lower ribs and intercostal muscles form the chest wall beneath it.",
+    "details": [
+      [
+        "Bony landmarks",
+        "Inferior angle of the scapula and lower ribs"
+      ],
+      [
+        "Beneath",
+        "Latissimus dorsi, lower ribs, intercostal muscles and lower lung above the diaphragm"
+      ]
+    ]
+  },
+  "inguinal-region": {
+    "structure": "The inguinal ligament runs from the anterior superior iliac spine to the pubic tubercle. It forms part of the floor of the inguinal canal and the superior boundary of the femoral triangle. Superficial inguinal nodes lie in subcutaneous tissue, while deep nodes accompany the femoral vein."
+  },
+  "interscapular-region": {
+    "summary": "The upper back between the scapulae, over the thoracic spine and the trapezius and rhomboid muscles.",
+    "location": "It lies on either side of the thoracic spine between the medial borders of the scapulae.",
+    "structure": "Trapezius and the rhomboids lie superficially to the posterior chest wall. Protracting the scapulae moves their medial borders apart and exposes more of the region.",
+    "details": [
+      [
+        "Bony landmarks",
+        "Thoracic spinous processes and medial borders of the scapulae"
+      ],
+      [
+        "Beneath",
+        "Trapezius, rhomboids, thoracic spine and posterior ribs"
+      ]
+    ]
+  },
+  "lateral-region-of-abdomen": {
+    "location": "Each lateral region lies between the costal margin and iliac crest, beside the central abdomen and in front of the lumbar muscles."
+  },
+  "sacral-region": {
+    "summary": "The midline area of the lower back over the sacrum, above the natal cleft and between the buttocks.",
+    "structure": "Skin and subcutaneous tissue overlie the sacrum. The sacral hiatus is an opening at the lower end of the sacral canal, between the sacral cornua.",
+    "details": [
+      [
+        "Bony landmarks",
+        "Posterior superior iliac spines, median sacral crest and sacral hiatus"
+      ],
+      [
+        "Beneath",
+        "Sacrum, sacral canal and adjacent sacroiliac joints"
+      ]
+    ]
+  },
+  "scapular-region": {
+    "location": "It lies on the upper back on each side of the thoracic spine, over the scapula from its superior border to its inferior angle.",
+    "structure": "Trapezius covers part of the scapula. Supraspinatus lies above its spine and infraspinatus lies below it. Teres minor lies along the lateral border."
+  },
+  "triangle-of-auscultation": {
+    "summary": "A small space between muscles beside the scapula where less muscle covers the posterior chest wall and breath sounds can be heard.",
+    "structure": "The floor is formed mainly by rhomboid major and the underlying ribs and intercostal space.",
+    "function": "With less muscle over the chest wall, it provides a window for listening to posterior breath sounds."
+  },
+  "umbilical-region": {
+    "function": "It overlies loops of small intestine and often part of the transverse colon. It is the central region of the nine-region abdominal scheme.",
+    "details": [
+      [
+        "Boundaries",
+        "Lumbar regions either side, epigastric region above and hypogastric region below"
+      ],
+      [
+        "Beneath",
+        "Small intestine and often the transverse colon"
+      ]
+    ]
+  },
+  "vertebral-region": {
+    "details": [
+      [
+        "Bony landmarks",
+        "Spinous processes from the cervical to the lumbar vertebrae"
+      ],
+      [
+        "Beneath",
+        "Vertebrae and ligaments, with the spinal cord and, below its end, the roots of the cauda equina in the vertebral canal"
+      ]
+    ]
+  },
+  "antihelix": {
+    "location": "It lies between the scapha and the concha. Its two upper branches enclose the triangular fossa.",
+    "structure": "It is a Y-shaped fold of elastic cartilage, covered by skin. The upper and lower crura bound the triangular fossa."
+  },
+  "antitragus": {
+    "structure": "It is a rounded eminence of elastic cartilage covered by skin. The small antitragicus muscle can run from it towards the tail of the helix and the antihelix.",
+    "function": "It forms part of the lower border of the concha and helps shape the lower auricle."
+  },
+  "apex-of-auricle": {
+    "location": "It is the highest point of the auricle, on the upper curve of the helix above the triangular fossa."
+  },
+  "crura-of-antihelix": {
+    "location": "They branch at the upper end of the antihelix. The superior crus runs upwards and the inferior crus runs forwards.",
+    "clinical": ""
+  },
+  "eminentia-conchae": {
+    "clinical": "The eminence can be felt from behind the auricle when locating the conchal cartilage for grafting."
+  },
+  "eminentia-fossae-triangularis": {
+    "clinical": ""
+  },
+  "fossa-antihelica": {
+    "clinical": ""
+  },
+  "helix": {
+    "structure": "It is a rounded fold of elastic cartilage covered by skin. Its root, the crus of the helix, projects into the concha and separates its upper and lower hollows."
+  },
+  "posterior-auricular-groove": {
+    "structure": "It is a shallow skin fold at the junction of the posterior surface of the auricle with the side of the head. The posterior auricular vessels and nerve run in the tissues deep to it.",
+    "details": [
+      [
+        "Part of",
+        "Posterior junction of the auricle and scalp"
+      ],
+      [
+        "Beneath",
+        "Posterior auricular vessels and nerve"
+      ]
+    ],
+    "clinical": "Swelling from mastoiditis can efface this groove and push the auricle forwards. Nearby posterior auricular lymph nodes may enlarge with scalp infection."
+  },
+  "triangular-fossa": {
+    "location": "It lies between the superior and inferior crura of the antihelix, in front of the scapha and above the concha.",
+    "clinical": ""
+  },
+  "cavity-of-concha": {
+    "location": "It lies below the crus of the helix, behind the tragus and above the antitragus. It leads medially into the external acoustic meatus."
+  },
+  "cymba-conchae": {
+    "function": "It forms the upper recess of the concha. Together with the rest of the auricle, its shape helps modify sound before sound enters the ear canal."
+  },
+  "temporal-region": {
+    "structure": "The temporal fascia covers the fan-shaped temporalis muscle over the bones of the temporal fossa. The superficial temporal artery crosses the zygomatic arch in front of the ear and runs in the superficial tissues.",
+    "details": [
+      [
+        "Bony landmarks",
+        "Temporal line and zygomatic arch"
+      ],
+      [
+        "Beneath",
+        "Temporalis, the bones of the temporal fossa and the intracranial middle meningeal artery"
+      ]
+    ]
+  },
+  "buccal-region": {
+    "structure": "Buccinator forms the muscular wall of the cheek and is covered by the buccal fat pad. The parotid duct pierces buccinator and opens into the oral vestibule opposite the upper second molar."
+  },
+  "mentolabial-sulcus": {
+    "location": "It lies below the lower lip and above the central prominence of the chin.",
+    "structure": "It is a shallow crease at the junction of the lower lip and chin, over the region where orbicularis oris and mentalis meet.",
+    "function": "It marks the transition between the lower lip and the prominence of the chin and changes shape with movements of the lower lip.",
+    "details": [
+      [
+        "Part of",
+        "Lower face between the lower lip and chin"
+      ],
+      [
+        "Beneath",
+        "Orbicularis oris and mentalis"
+      ]
+    ],
+    "clinical": "The depth and position of the crease are assessed when planning lower lip or chin surgery."
+  },
+  "parotideomasseteric-region": {
+    "structure": "The parotid gland overlies the posterior part of masseter. Its duct runs forwards across masseter before turning inwards to pierce buccinator. Branches of the facial nerve spread through the gland and leave its borders."
+  },
+  "zygomatic-region": {
+    "clinical": "A displaced zygomatic arch fracture can restrict mouth opening by impinging on the coronoid process of the mandible."
+  },
+  "nasal-region": {
+    "function": "It forms the entrance to the nasal airway. Most warming, humidification and filtration take place deeper in the nasal cavity.",
+    "clinical": "The usual source of an anterior nosebleed is Little's area on the anterior nasal septum, where several small arteries anastomose."
+  },
+  "philtrum": {
+    "structure": "It is a shallow depression bounded by two ridges. Its central upper lip tissue develops from the intermaxillary segment formed by the merged medial nasal prominences.",
+    "function": "It forms the central contour of the upper lip and leads down to the central tubercle between the peaks of the Cupid's bow.",
+    "details": [
+      [
+        "Part of",
+        "Upper lip, in the midline"
+      ],
+      [
+        "Development",
+        "Intermaxillary segment derived from the medial nasal prominences"
+      ]
+    ],
+    "clinical": "A typical cleft lip forms where a maxillary prominence fails to unite with the medial nasal prominence. A smooth philtrum is a recognised feature of fetal alcohol syndrome."
+  },
+  "posterior-region-of-thigh": {
+    "function": "It marks the course of the sciatic nerve and the hamstrings. The hamstrings flex the knee, and those arising from the ischial tuberosity also extend the hip.",
+    "clinical": "Sprint-related hamstring strains often affect the proximal musculotendinous region. Sudden forceful hip flexion with the knee extended can avulse the proximal hamstring tendons."
+  },
+  "anterior-region-of-thigh": {
+    "location": "It extends from the groin above to the front of the knee below. The femoral triangle lies within its upper part."
+  },
+  "femoral-triangle": {
+    "structure": "Its roof contains skin, superficial fascia and fascia lata. Iliopsoas and pectineus form most of its floor. The femoral sheath surrounds the artery, vein and femoral canal. The femoral nerve lies lateral to the sheath."
+  },
+  "gluteal-fold": {
+    "clinical": "Asymmetry of the gluteal folds may be noted during infant hip examination, but on its own it is a poor indicator of developmental dysplasia of the hip."
+  },
+  "gluteal-region": {
+    "structure": "Gluteus maximus forms most of the buttock. Gluteus medius lies partly deep to it, with gluteus minimus deeper still. The sciatic nerve usually leaves the pelvis below piriformis and passes deep to gluteus maximus.",
+    "clinical": "Sciatic nerve injury can complicate injections in the buttock. Deep gluteal entrapment of the nerve can cause buttock pain radiating down the thigh."
+  },
+  "anterior-region-of-knee": {
+    "structure": "The patella is enclosed in the extensor mechanism. The patellar ligament runs from its apex to the tibial tuberosity, with the infrapatellar fat pad lying behind the ligament."
+  },
+  "posterior-region-of-knee": {
+    "structure": "Skin, superficial fascia and dense popliteal fascia cover the fossa. Hamstring tendons border its upper sides, and the gastrocnemius heads form the lower borders."
+  },
+  "popliteal-fossa": {
+    "location": "It lies behind the knee joint, between the hamstring tendons above and the heads of gastrocnemius below.",
+    "function": "The popliteal vessels and tibial nerve pass through it towards the leg. The common fibular nerve follows its lateral border, and its lymph nodes receive drainage from deep tissues and part of the superficial foot.",
+    "clinical": "A popliteal artery aneurysm can present as a pulsatile swelling behind the knee and threaten blood flow to the leg."
+  },
+  "posterior-region-of-leg": {
+    "structure": "The two heads of gastrocnemius give the upper calf its contour. Gastrocnemius and soleus contribute to the calcaneal tendon. The tibial nerve and posterior tibial vessels run in the deep posterior compartment, beneath the transverse septum."
+  },
+  "medial-border-of-foot": {
+    "structure": "The medial longitudinal arch runs along this side of the foot, from the calcaneus through the talus, navicular and cuneiforms to the first three metatarsals. Abductor hallucis lies along the medial edge of the sole.",
+    "clinical": "A lowered medial arch can cause pain along this border. Prominence or tenderness over the navicular tuberosity can accompany tibialis posterior tendon disorders."
+  },
+  "hallucial-eminence": {
+    "structure": "It is a fibrofatty pad under the first metatarsal head. Deep to it, two sesamoids lie in the tendons of flexor hallucis brevis."
+  },
+  "metatarsal-region": {
+    "summary": "The region of the foot occupied by the metatarsals, between the tarsus and the toes. The metatarsal heads form the ball of the foot.",
+    "location": "It spans the dorsum and sole from the tarsometatarsal joints to the metatarsophalangeal joints.",
+    "details": [
+      [
+        "Bony landmarks",
+        "Bases, shafts and heads of the metatarsals"
+      ],
+      [
+        "Beneath",
+        "Extensor tendons dorsally, interossei between the metatarsals, and flexor tendons and digital nerves on the sole"
+      ]
+    ],
+    "clinical": "Metatarsalgia is pain under the metatarsal heads and has several causes, including overload. A plantar digital nerve can become painful between the heads in Morton neuroma."
+  },
+  "plantar-surfaces-of-digits-of-foot": {
+    "structure": "Thick ridged skin covers the toe pads. Fibrous septa anchor the pads to deeper tissues and compartmentalise the fat."
+  },
+  "distal-transverse-arch-of-foot": {
+    "summary": "The transverse contour across the metatarsal heads at the ball of the foot. Its shape changes as the forefoot takes weight.",
+    "structure": "The metatarsal heads can form a shallow curve across the forefoot. The deep transverse metatarsal ligament links adjacent plantar plates and helps limit excessive separation.",
+    "clinical": "Changes in forefoot loading can cause pain and callus formation beneath individual metatarsal heads."
+  },
+  "proximal-transverse-arch-of-foot": {
+    "summary": "A transverse arch of the midfoot formed by the cuneiforms, cuboid and adjacent metatarsal bases.",
+    "location": "It crosses the midfoot around the tarsometatarsal joints, behind the metatarsal heads.",
+    "structure": "The shape of the bones and their interosseous ligaments support the arch. Tibialis posterior and fibularis longus help stabilise it.",
+    "details": [
+      [
+        "Bony landmarks",
+        "Cuneiforms, cuboid and metatarsal bases"
+      ],
+      [
+        "Supported by",
+        "Interosseous ligaments and tendons of tibialis posterior and fibularis longus"
+      ]
+    ]
+  },
+  "sole": {
+    "summary": "The undersurface of the foot, including the plantar skin and the deeper tissues that support weight and absorb shock.",
+    "location": "It extends from the heel behind to the toes in front, between the medial and lateral borders of the foot.",
+    "structure": "Thick hairless skin overlies fibrofatty pads and the plantar aponeurosis. The intrinsic muscles, vessels and nerves lie deeper."
+  },
+  "lateral-part-of-longitudinal-arch-of-foot": {
+    "location": "It lies on the lateral side of the sole and is formed by the calcaneus, cuboid and fourth and fifth metatarsals.",
+    "structure": "It is lower and flatter than the medial arch. The long and short plantar ligaments and the plantar aponeurosis support it, and the fibular tendons contribute to its stability.",
+    "details": [
+      [
+        "Bony landmarks",
+        "Calcaneus, cuboid and fourth and fifth metatarsals"
+      ],
+      [
+        "Supported by",
+        "Long and short plantar ligaments, plantar aponeurosis and fibular tendons"
+      ]
+    ]
+  },
+  "medial-part-of-longitudinal-arch-of-foot": {
+    "location": "It runs from the calcaneus through the talus, navicular and cuneiforms to the first three metatarsals.",
+    "function": "It deforms under load and recoils during gait, helping distribute weight and return stored energy.",
+    "details": [
+      [
+        "Bony landmarks",
+        "Calcaneus, talus, navicular, cuneiforms and first three metatarsals"
+      ],
+      [
+        "Supported by",
+        "Spring ligament, plantar aponeurosis and the tibialis posterior tendon"
+      ]
+    ]
+  }
+}

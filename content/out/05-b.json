@@ -1,0 +1,331 @@
+{
+  "iliocostalis-colli-muscle": {
+    "summary": "The cervical part of iliocostalis, the lateral column of erector spinae, runs from the upper ribs to the cervical transverse processes and extends and side-bends the neck.",
+    "location": "It lies in the back of the neck lateral to longissimus cervicis, deep to splenius and trapezius.",
+    "structure": "It arises from the angles of the third to sixth ribs and ascends to insert into the posterior tubercles of the transverse processes of C4 to C6.",
+    "function": "Acting bilaterally it extends the cervical spine; acting unilaterally it flexes the neck to the same side.",
+    "details": [
+      ["Origin", "Angles of ribs 3 to 6."],
+      ["Insertion", "Posterior tubercles of transverse processes of C4 to C6."],
+      ["Nerve supply", "Dorsal rami of cervical spinal nerves."],
+      ["Action", "Extends the neck and laterally flexes it to the same side."]
+    ],
+    "clinical": "It is a common site of myofascial trigger points and neck pain in people who hold the head forward for long periods."
+  },
+  "iliocostalis-lumborum-muscle": {
+    "summary": "The lumbar part of iliocostalis is the most lateral mass of erector spinae in the lower back, extending and side-bending the lumbar spine and keeping the trunk upright.",
+    "location": "It lies in the lower back lateral to longissimus lumborum, deep to the thoracolumbar fascia and serratus posterior inferior.",
+    "structure": "It arises from the common erector spinae origin on the iliac crest, sacrum and thoracolumbar fascia and inserts by flattened tendons into the inferior borders of the angles of the lower ribs.",
+    "function": "It extends the lumbar spine when both sides work together and laterally flexes it to the same side when one side contracts.",
+    "details": [
+      ["Origin", "Iliac crest, sacrum, thoracolumbar fascia and spinous processes of T11 to L5."],
+      ["Insertion", "Inferior borders of the angles of the lower ribs."],
+      ["Nerve supply", "Dorsal rami of lumbar spinal nerves."],
+      ["Action", "Extends and laterally flexes the lumbar spine."]
+    ],
+    "clinical": "It is strained in heavy lifting and is a source of low back pain; it is among the muscles treated by local anaesthetic and steroid injection for myofascial lumbar pain."
+  },
+  "iliocostalis-thoracis-muscle": {
+    "summary": "The thoracic part of iliocostalis connects the lower ribs to the upper ribs and cervical spine, extending the thorax and side-bending the trunk.",
+    "location": "It lies over the back of the rib cage lateral to longissimus thoracis and deep to the rhomboids and serratus posterior.",
+    "structure": "It arises by flattened tendons from the upper borders of the angles of the lower six ribs medial to the insertions of iliocostalis lumborum, and inserts into the upper borders of the angles of the upper six ribs and the transverse process of C7.",
+    "function": "It extends the thoracic spine bilaterally and laterally flexes it to the same side unilaterally.",
+    "details": [
+      ["Origin", "Upper borders of the angles of the lower six ribs."],
+      ["Insertion", "Upper borders of the angles of the upper six ribs and transverse process of C7."],
+      ["Nerve supply", "Dorsal rami of thoracic spinal nerves."],
+      ["Action", "Extends and laterally flexes the thoracic spine."]
+    ],
+    "clinical": "It lies under the latissimus dorsi and trapezius and is reached through them in posterior thoracic surgery; spasm contributes to thoracic back pain."
+  },
+  "longissimus-capitis-muscle": {
+    "summary": "The longissimus capitis is a slender muscle of the neck that connects the upper thoracic and lower cervical vertebrae to the mastoid process and extends and rotates the head.",
+    "location": "It lies in the upper back of the neck between longissimus cervicis laterally and semispinalis capitis medially, deep to splenius capitis and sternocleidomastoid.",
+    "structure": "It arises by tendons from the transverse processes of the upper four or five thoracic vertebrae and the articular processes of the lower three or four cervical vertebrae, and inserts into the posterior margin of the mastoid process.",
+    "function": "It extends the head and rotates it to the same side.",
+    "details": [
+      ["Origin", "Transverse processes of upper four or five thoracic vertebrae and articular processes of lower three or four cervical vertebrae."],
+      ["Insertion", "Posterior margin of the mastoid process."],
+      ["Nerve supply", "Dorsal rami of middle and lower cervical spinal nerves."],
+      ["Action", "Extends and rotates the head to the same side."]
+    ],
+    "clinical": "It is rarely injured alone; its tendon is at risk during retrolabyrinthine approaches to the skull base and during mastoid surgery."
+  },
+  "longissimus-colli-muscle": {
+    "summary": "Longissimus colli, or longissimus cervicis, is the cervical portion of the longissimus column, running from upper thoracic transverse processes to the cervical transverse processes.",
+    "location": "It lies in the back of the neck medial to longissimus thoracis and lateral to semispinalis cervicis, deep to splenius.",
+    "structure": "It arises by thin tendons from the transverse processes of T1 to T5 and inserts by similar tendons into the posterior tubercles of the transverse processes of C2 to C6.",
+    "function": "It extends the cervical spine and, acting on one side, laterally flexes the neck.",
+    "details": [
+      ["Origin", "Transverse processes of T1 to T5."],
+      ["Insertion", "Posterior tubercles of transverse processes of C2 to C6."],
+      ["Nerve supply", "Dorsal rami of cervical spinal nerves."],
+      ["Action", "Extends and laterally flexes the cervical spine."]
+    ],
+    "clinical": "It is a deep paraspinal muscle reached in ultrasound-guided cervical myofascial procedures, and spasm here is associated with mechanical neck pain."
+  },
+  "longissimus-thoracis-muscle": {
+    "summary": "Longissimus thoracis is the largest part of erector spinae in the back, running from the lumbar region to the thoracic transverse processes and ribs.",
+    "location": "It occupies the groove beside the spinous processes of the thoracic and lumbar vertebrae, between iliocostalis laterally and spinalis medially, deep to the thoracolumbar fascia.",
+    "structure": "It shares the common origin from the iliac crest, sacrum and lumbar spinous processes, and inserts by rounded tendons into the transverse processes of all thoracic vertebrae and by fleshy slips into the lower nine or ten ribs between their tubercles and angles.",
+    "function": "It extends the thoracic and lumbar spine when both sides contract and laterally flexes it to the same side; it also steadies the ribs during respiration.",
+    "details": [
+      ["Origin", "Iliac crest, sacrum, lumbar spinous processes and thoracolumbar fascia."],
+      ["Insertion", "Transverse processes of all thoracic vertebrae and lower nine or ten ribs."],
+      ["Nerve supply", "Dorsal rami of thoracic and lumbar spinal nerves."],
+      ["Action", "Extends and laterally flexes the vertebral column."]
+    ],
+    "clinical": "It forms the main paraspinal bulk felt in lumbar back spasm and is traversed in the paraspinal approach to the spine; it atrophies with age and immobilisation."
+  },
+  "spinalis-capitis-muscle": {
+    "summary": "Spinalis capitis is an inconstant muscle of the back of the neck that passes from the lower cervical and upper thoracic spinous processes to the occiput, blended with semispinalis capitis.",
+    "location": "It lies close to the midline of the upper back and neck, medial to longissimus and deep to trapezius and rhomboids.",
+    "structure": "It is often not separable from semispinalis capitis, appearing as fibres that arise from the spinous processes of C7 and T1 and ascend to the occipital bone.",
+    "function": "It extends the head and neck and helps maintain upright posture.",
+    "details": [
+      ["Origin", "Spinous processes of the seventh cervical and first thoracic vertebrae."],
+      ["Insertion", "Occipital bone, blending with semispinalis capitis."],
+      ["Nerve supply", "Dorsal rami of upper cervical spinal nerves."],
+      ["Action", "Extends the head and neck."]
+    ],
+    "clinical": "It is often omitted from anatomy texts because it is blended with semispinalis capitis, so its absence or separate belly is a normal finding at dissection."
+  },
+  "spinalis-colli-muscle": {
+    "summary": "Spinalis colli, or spinalis cervicis, is an inconstant muscle near the midline of the neck that connects lower cervical and upper thoracic spinous processes to the axis.",
+    "location": "It lies beside the midline in the back of the neck, medial to semispinalis cervicis and deep to the nuchal ligament and trapezius.",
+    "structure": "It arises from the lower part of the nuchal ligament and the spinous process of C7, sometimes with T1 and T2, and inserts into the spinous process of the axis and sometimes the two vertebrae below.",
+    "function": "It extends the cervical spine and steadies the upper cervical segments.",
+    "details": [
+      ["Origin", "Nuchal ligament and spinous process of C7, sometimes T1 and T2."],
+      ["Insertion", "Spinous process of the axis (C2), occasionally C3 and C4."],
+      ["Nerve supply", "Dorsal rami of cervical spinal nerves."],
+      ["Action", "Extends the cervical spine."]
+    ],
+    "clinical": "It is frequently absent or rudimentary and is not a reliable landmark in cervical surgery; its variable presence is a normal anatomical finding."
+  },
+  "spinalis-thoracis-muscle": {
+    "summary": "Spinalis thoracis is the medial part of erector spinae in the thorax, passing from the lower thoracic and upper lumbar spinous processes to the upper thoracic spine.",
+    "location": "It lies next to the spinous processes of the thoracic vertebrae, medial to longissimus thoracis and deep to trapezius and rhomboids.",
+    "structure": "It arises by three or four tendons from the spinous processes of the upper two lumbar and lower two thoracic vertebrae and inserts by separate tendons into the spinous processes of the upper four to eight thoracic vertebrae.",
+    "function": "It extends the thoracic spine and is the weakest and most medial column of erector spinae.",
+    "details": [
+      ["Origin", "Spinous processes of L1, L2 and the lower two thoracic vertebrae."],
+      ["Insertion", "Spinous processes of the upper thoracic vertebrae."],
+      ["Nerve supply", "Dorsal rami of thoracic spinal nerves."],
+      ["Action", "Extends the thoracic spine."]
+    ],
+    "clinical": "Because it is poorly separated from longissimus and semispinalis, it is rarely identified as a separate structure in imaging; spasm contributes to thoracic back stiffness."
+  },
+  "obliquus-inferior-capitis-muscle": {
+    "summary": "The obliquus capitis inferior is the larger oblique suboccipital muscle, rotating the atlas and head to the same side at the atlanto-axial joint.",
+    "location": "It lies deep in the upper posterior neck from the spinous process of C2 to the transverse process of C1, forming the lower border of the suboccipital triangle.",
+    "structure": "It arises from the apex of the spinous process of the axis and passes laterally and slightly upward to insert into the lower and back part of the transverse process of the atlas; it is deep to semispinalis capitis and trapezius.",
+    "function": "It rotates the atlas and head to the same side at the atlanto-axial joint and is the only suboccipital muscle that does not attach to the skull.",
+    "details": [
+      ["Origin", "Apex of the spinous process of C2 (axis)."],
+      ["Insertion", "Lower and back part of transverse process of C1 (atlas)."],
+      ["Nerve supply", "Suboccipital nerve (dorsal ramus of C1)."],
+      ["Action", "Rotates the atlas and head to the same side."]
+    ],
+    "clinical": "It is supplied by the suboccipital nerve and borders the suboccipital triangle; its spasm contributes to cervicogenic headache and restricted neck rotation."
+  },
+  "obliquus-superior-capitis-muscle": {
+    "summary": "The obliquus capitis superior is a small suboccipital muscle from the atlas to the occiput that extends the head and tilts it to the same side.",
+    "location": "It lies deep in the upper neck between the transverse process of the atlas and the occipital bone, forming the superolateral border of the suboccipital triangle.",
+    "structure": "It arises from the lateral mass and transverse process of the atlas and passes upward and backward to insert into the lateral half of the inferior nuchal line of the occipital bone.",
+    "function": "It extends the head at the atlanto-occipital joint and flexes it to the same side.",
+    "details": [
+      ["Origin", "Lateral mass and transverse process of the atlas."],
+      ["Insertion", "Lateral half of the inferior nuchal line of the occipital bone."],
+      ["Nerve supply", "Suboccipital nerve (dorsal ramus of C1)."],
+      ["Action", "Extends the head and laterally flexes it to the same side."]
+    ],
+    "clinical": "It borders the suboccipital triangle, whose floor is formed by the posterior atlanto-occipital membrane and the vertebral artery; the muscle is dissected in far-lateral approaches to the foramen magnum."
+  },
+  "rectus-posterior-major-capitis-muscle": {
+    "summary": "Rectus capitis posterior major is a suboccipital muscle from the spinous process of C2 to the occiput that extends the head and rotates it to the same side.",
+    "location": "It lies deep in the upper posterior neck, superomedial to obliquus capitis inferior and lateral to rectus capitis posterior minor, forming the superomedial border of the suboccipital triangle.",
+    "structure": "It arises by a pointed tendon from the spinous process of the axis and broadens as it ascends to insert into the lateral part of the inferior nuchal line of the occipital bone and the bone below it.",
+    "function": "It extends the head at the atlanto-occipital joint and rotates it to the same side; it is also thought to monitor dural tension.",
+    "details": [
+      ["Origin", "Spinous process of the axis (C2)."],
+      ["Insertion", "Lateral part of the inferior nuchal line of the occipital bone and adjacent bone."],
+      ["Nerve supply", "Suboccipital nerve (dorsal ramus of C1)."],
+      ["Action", "Extends and rotates the head to the same side."]
+    ],
+    "clinical": "Fibrous bands connect it to the cervical dura, a relation proposed to contribute to cervicogenic headache; it is exposed in suboccipital craniectomy."
+  },
+  "rectus-posterior-minor-capitis-muscle": {
+    "summary": "Rectus capitis posterior minor is the smallest suboccipital muscle, passing from the posterior arch of the atlas to the occiput to extend the head.",
+    "location": "It lies deep in the midline of the upper posterior neck, medial to rectus capitis posterior major and just below the foramen magnum.",
+    "structure": "It arises by a narrow tendon from the posterior tubercle of the atlas and widens as it ascends to insert into the medial part of the inferior nuchal line and the bone between it and the foramen magnum.",
+    "function": "It extends the head at the atlanto-occipital joint and helps stabilise the joint.",
+    "details": [
+      ["Origin", "Posterior tubercle of the posterior arch of the atlas."],
+      ["Insertion", "Medial part of the inferior nuchal line of the occipital bone and bone above the foramen magnum."],
+      ["Nerve supply", "Suboccipital nerve (dorsal ramus of C1)."],
+      ["Action", "Extends the head at the atlanto-occipital joint."]
+    ],
+    "clinical": "It has a connective tissue bridge to the spinal dura, and its tenderness is linked to cervicogenic headache; it is not part of the suboccipital triangle itself."
+  },
+  "multifidus-colli-muscle": {
+    "summary": "The cervical part of multifidus consists of short fascicles from the cervical articular processes to the spinous processes above, stabilising and extending the neck.",
+    "location": "It lies along the back of the cervical spine deep to semispinalis cervicis and erector spinae, in the groove beside the spinous processes.",
+    "structure": "It arises from the articular processes of the lower four cervical vertebrae and its fascicles pass obliquely upward and medially to insert into the spinous processes of the vertebrae above.",
+    "function": "It produces extension and side-bending of the neck and provides segmental stability to the cervical joints.",
+    "details": [
+      ["Origin", "Articular processes of the lower four cervical vertebrae."],
+      ["Insertion", "Spinous processes of the cervical vertebrae above."],
+      ["Nerve supply", "Dorsal rami of cervical spinal nerves."],
+      ["Action", "Extends, rotates and stabilises the cervical spine."]
+    ],
+    "clinical": "It is assessed on cervical MRI for atrophy and fatty replacement after whiplash and in chronic neck pain."
+  },
+  "multifidus-lumborum-muscle": {
+    "summary": "Multifidus lumborum is the thick lumbar part of multifidus, with fascicles from the mamillary processes to spinous processes above that stabilise the lumbar motion segments.",
+    "location": "It lies on the back of the lumbar spine between the spinous processes and transverse processes, deep to the thoracolumbar fascia and erector spinae.",
+    "structure": "It arises from the mamillary processes of the lumbar vertebrae and from the sacrum and iliac region, and its fascicles pass upward and medially to insert into the spinous processes of vertebrae two to four levels above.",
+    "function": "It extends the lumbar spine and provides local stability at each lumbar segment during movement.",
+    "details": [
+      ["Origin", "Mamillary processes of the lumbar vertebrae and adjacent sacral and iliac attachments."],
+      ["Insertion", "Spinous processes of lumbar vertebrae above."],
+      ["Nerve supply", "Dorsal rami of lumbar spinal nerves."],
+      ["Action", "Extends and stabilises the lumbar spine."]
+    ],
+    "clinical": "Fatty atrophy of lumbar multifidus on MRI is associated with chronic low back pain and recurrence, and specific stabilising exercises target it."
+  },
+  "multifidus-thoracis-muscle": {
+    "summary": "The thoracic part of multifidus consists of short oblique fascicles from the thoracic transverse processes to spinous processes above, stabilising and extending the thoracic spine.",
+    "location": "It lies beside the spinous processes of the thoracic vertebrae, deep to semispinalis thoracis and erector spinae.",
+    "structure": "It arises from the transverse processes of all thoracic vertebrae and its fascicles ascend obliquely to insert into the spinous processes of vertebrae two to four levels above.",
+    "function": "It extends and rotates the thoracic spine and stabilises individual thoracic segments.",
+    "details": [
+      ["Origin", "Transverse processes of the thoracic vertebrae."],
+      ["Insertion", "Spinous processes of thoracic vertebrae above."],
+      ["Nerve supply", "Dorsal rami of thoracic spinal nerves."],
+      ["Action", "Extends, rotates and stabilises the thoracic spine."]
+    ],
+    "clinical": "It is thin in the mid-thoracic region and is not a common surgical landmark; like other parts of multifidus it is supplied segmentally and shows fatty change with chronic back pain."
+  },
+  "semispinalis-colli-muscle": {
+    "summary": "Semispinalis colli, or semispinalis cervicis, is a thick transversospinal muscle from the upper thoracic transverse processes to the cervical spinous processes that extends the neck.",
+    "location": "It lies in the back of the neck medial to longissimus cervicis and deep to splenius and semispinalis capitis.",
+    "structure": "It arises from the transverse processes of the upper five or six thoracic vertebrae and inserts into the cervical spinous processes from the axis to C5, with the fasciculus attached to the axis being the largest.",
+    "function": "It extends the cervical spine and rotates it to the opposite side when acting unilaterally.",
+    "details": [
+      ["Origin", "Transverse processes of the upper five or six thoracic vertebrae."],
+      ["Insertion", "Spinous processes of C2 to C5."],
+      ["Nerve supply", "Dorsal rami of cervical and upper thoracic spinal nerves."],
+      ["Action", "Extends the cervical spine and rotates it to the opposite side."]
+    ],
+    "clinical": "Its thick fasciculus to the axis is a key landmark at the suboccipital dissection; spasm of the semispinalis group contributes to neck pain and cervicogenic headache."
+  },
+  "semispinalis-thoracis-muscle": {
+    "summary": "Semispinalis thoracis is the thin lower part of semispinalis, with fascicles from the mid-thoracic transverse processes to the upper thoracic and lower cervical spinous processes.",
+    "location": "It lies on the back of the thoracic spine deep to erector spinae and multifidus, medial to longissimus thoracis.",
+    "structure": "It arises by small tendons from the transverse processes of T6 to T10 and inserts by tendons into the spinous processes of the upper four thoracic and lower two cervical vertebrae.",
+    "function": "It extends the thoracic spine and rotates it to the opposite side.",
+    "details": [
+      ["Origin", "Transverse processes of T6 to T10."],
+      ["Insertion", "Spinous processes of the upper four thoracic and lower two cervical vertebrae."],
+      ["Nerve supply", "Dorsal rami of thoracic spinal nerves."],
+      ["Action", "Extends and rotates the thoracic spine to the opposite side."]
+    ],
+    "clinical": "It is blended with multifidus and semispinalis cervicis and is not individually distinguishable on imaging; it is not a target of specific surgery."
+  },
+  "rotatores": {
+    "summary": "The rotatores are the deepest transversospinal muscles, short quadrilateral fascicles concentrated in the thoracic spine that rotate and stabilise adjacent vertebrae.",
+    "location": "They lie beneath multifidus on the back of the spine, most prominent in the thoracic region between adjacent transverse processes and laminae.",
+    "structure": "They arise from the transverse process of one vertebra and pass upward and medially to insert into the lower border and lateral surface of the lamina and root of the spinous process of the vertebra above; they are eleven on each side in the thoracic region.",
+    "function": "They rotate the vertebra above to the opposite side and provide proprioceptive feedback for postural control.",
+    "details": [
+      ["Origin", "Transverse process of the vertebra below."],
+      ["Insertion", "Lamina and root of spinous process of the vertebra above."],
+      ["Nerve supply", "Dorsal rami of spinal nerves."],
+      ["Action", "Rotates the spine to the opposite side and stabilises adjacent vertebrae."]
+    ],
+    "clinical": "They have a high density of muscle spindles and are thought to contribute to segmental proprioception; they are not individually visible on clinical imaging."
+  },
+  "dorsal-parts-of-lateral-intertransversarii-lumborum-muscles": {
+    "summary": "The dorsal part of the lateral intertransversarii lumborum is a small deep muscle slip running from the accessory process above to the transverse process below in the lumbar spine.",
+    "location": "It lies deep in the lower back between adjacent lumbar transverse processes, alongside the other lumbar intertransversarii and under the erector spinae.",
+    "structure": "It forms the posterior division of the lateral intertransversarius muscle at each lumbar level and runs from the accessory process of one vertebra to the transverse process of the next vertebra below.",
+    "function": "It assists in side-bending the lumbar spine and stabilises adjacent vertebrae during movement.",
+    "details": [
+      ["Origin", "Accessory process of the lumbar vertebra above."],
+      ["Insertion", "Transverse process of the lumbar vertebra below."],
+      ["Nerve supply", "Segmental branches from the lumbar spinal nerves."],
+      ["Action", "Laterally flexes the lumbar spine and stabilises the segment."]
+    ],
+    "clinical": "These small slips are treated as part of the segmental stabilising system and are not usually identified separately on imaging; they are encountered in deep paraspinal approaches to the lumbar spine."
+  },
+  "latissimus-dorsi-muscle": {
+    "summary": "Latissimus dorsi is the broad sheet muscle of the lower back that extends, adducts and medially rotates the arm and is the largest muscle of the upper body.",
+    "location": "It covers the lower back and side of the chest, sweeping up from the thoracolumbar fascia and iliac crest to the armpit, partly deep to trapezius.",
+    "structure": "It arises from the spinous processes of the lower six thoracic vertebrae, thoracolumbar fascia, iliac crest, lower ribs and sometimes the inferior angle of the scapula, and its fibres converge on a tendon that inserts into the floor of the intertubercular sulcus of the humerus.",
+    "function": "It extends, adducts and medially rotates the humerus, and with the arm fixed it pulls the trunk upward as in climbing.",
+    "details": [
+      ["Origin", "Spinous processes of T7 to T12, thoracolumbar fascia, iliac crest and lower three or four ribs."],
+      ["Insertion", "Floor of the intertubercular sulcus of the humerus."],
+      ["Nerve supply", "Thoracodorsal nerve (C6 to C8)."],
+      ["Blood supply", "Thoracodorsal artery."],
+      ["Action", "Extends, adducts and medially rotates the arm."]
+    ],
+    "clinical": "The latissimus dorsi flap, based on the thoracodorsal vessels, is used in breast and chest wall reconstruction; the axillary arch variant can compress the axillary vessels and confuse axillary surgery."
+  },
+  "levator-scapulae": {
+    "summary": "Levator scapulae is a strap-like muscle of the back of the neck that elevates the scapula and rotates it downward, and helps tilt the neck.",
+    "location": "It runs down the side of the neck from the upper cervical transverse processes to the upper medial border of the scapula, in the floor of the posterior triangle.",
+    "structure": "It arises from the posterior tubercles of the transverse processes of C1 to C4 and inserts into the medial border of the scapula from the superior angle to the root of the spine.",
+    "function": "It elevates the scapula and rotates it so the glenoid faces downward, and acting from the scapula it laterally flexes the neck.",
+    "details": [
+      ["Origin", "Posterior tubercles of transverse processes of C1 to C4."],
+      ["Insertion", "Medial border of the scapula between the superior angle and the root of the spine."],
+      ["Nerve supply", "Branches of C3 and C4 and the dorsal scapular nerve (C5)."],
+      ["Blood supply", "Dorsal scapular artery."],
+      ["Action", "Elevates and downwardly rotates the scapula."]
+    ],
+    "clinical": "It is a common source of neck and shoulder pain with trigger points at its insertion, and the spinal accessory nerve crosses its surface in the posterior triangle."
+  },
+  "rhomboid-major-muscle": {
+    "summary": "Rhomboid major is a flat quadrilateral muscle from the upper thoracic spines to the medial border of the scapula that retracts and steadies the scapula.",
+    "location": "It lies deep to trapezius on the upper back, between the spinous processes and the medial border of the scapula, below rhomboid minor.",
+    "structure": "It arises from the spinous processes of T2 to T5 and the supraspinous ligament and inserts into the medial border of the scapula from the level of the scapular spine to the inferior angle.",
+    "function": "It retracts the scapula toward the vertebral column, holds it against the thoracic wall and helps rotate it downward.",
+    "details": [
+      ["Origin", "Spinous processes of T2 to T5 and supraspinous ligament."],
+      ["Insertion", "Medial border of the scapula from the scapular spine to the inferior angle."],
+      ["Nerve supply", "Dorsal scapular nerve (C5)."],
+      ["Blood supply", "Dorsal scapular artery."],
+      ["Action", "Retracts and downwardly rotates the scapula."]
+    ],
+    "clinical": "Weakness from dorsal scapular nerve injury causes the medial border of the scapula to lift off the chest wall, a form of winging distinct from serratus anterior palsy."
+  },
+  "rhomboid-minor-muscle": {
+    "summary": "Rhomboid minor is a small muscle above rhomboid major that runs from the lower nuchal ligament and C7 to T1 spines to the medial border of the scapula.",
+    "location": "It lies deep to trapezius at the root of the neck and upper back, immediately above rhomboid major and below levator scapulae.",
+    "structure": "It arises from the lower part of the nuchal ligament and the spinous processes of C7 and T1 and inserts into the medial border of the scapula at the level of the root of the spine.",
+    "function": "It retracts and slightly elevates the medial border of the scapula and works with rhomboid major to hold the scapula on the chest wall.",
+    "details": [
+      ["Origin", "Lower nuchal ligament and spinous processes of C7 and T1."],
+      ["Insertion", "Medial border of the scapula at the level of the scapular spine."],
+      ["Nerve supply", "Dorsal scapular nerve (C5)."],
+      ["Blood supply", "Dorsal scapular artery."],
+      ["Action", "Retracts and downwardly rotates the scapula."]
+    ],
+    "clinical": "It may be fused with rhomboid major, and both rhomboids are at risk during posterior approaches to the scapula and in dorsal scapular nerve injury."
+  },
+  "serratus-posterior-inferior-muscle": {
+    "summary": "Serratus posterior inferior is a thin quadrilateral muscle at the thoracolumbar junction that draws the lower ribs downward and backward and assists trunk extension.",
+    "location": "It lies deep to latissimus dorsi at the lower back, above the lumbar region and below serratus posterior superior.",
+    "structure": "It arises by an aponeurosis from the spinous processes of T11 to L2 or L3 and divides into four digitations that insert into the inferior borders of the lower four ribs beyond their angles.",
+    "function": "It depresses the lower ribs and draws them backward, assisting forced expiration and trunk extension and rotation.",
+    "details": [
+      ["Origin", "Spinous processes of T11 to L2 or L3 via the thoracolumbar fascia."],
+      ["Insertion", "Inferior borders of the lower four ribs beyond their angles."],
+      ["Nerve supply", "Anterior rami of lower thoracic spinal nerves."],
+      ["Action", "Depresses and retracts the lower ribs."]
+    ],
+    "clinical": "It is a landmark for identifying the twelfth rib and the pleural reflection in posterior approaches to the kidney; it is not a major muscle of respiration."
+  }
+}

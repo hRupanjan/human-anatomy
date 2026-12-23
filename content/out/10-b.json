@@ -1,0 +1,309 @@
+{
+  "radial-foveola": {
+    "summary": "The small triangular depression on the radial side of the back of the wrist, also called the anatomical snuffbox, that overlies the scaphoid and trapezium and contains the radial artery.",
+    "location": "It lies at the radial border of the posterior wrist, just distal to the radial styloid and immediately above the base of the thumb.",
+    "structure": "The depression is bounded laterally by the tendons of abductor pollicis longus and extensor pollicis brevis and medially by the tendon of extensor pollicis longus. Its floor is the scaphoid and trapezium, and the radial artery, cephalic vein and a branch of the superficial radial nerve cross or lie in it.",
+    "function": "It is the surface window for feeling the radial artery as it passes from the forearm into the deep palm and for assessing the scaphoid bone.",
+    "details": [
+      ["Boundaries", "Abductor pollicis longus and extensor pollicis brevis laterally, extensor pollicis longus medially"],
+      ["Floor", "Scaphoid and trapezium"],
+      ["Contents", "Radial artery, cephalic vein, superficial branch of the radial nerve"]
+    ],
+    "clinical": "Tenderness in the foveola after a fall on the outstretched hand suggests a scaphoid fracture, and the radial artery pulse is often taken here."
+  },
+  "posterior-region-of-elbow": {
+    "summary": "The back of the elbow, centred on the olecranon of the ulna and covered by the olecranon bursa, with the triceps tendon attaching above it.",
+    "location": "It lies on the posterior aspect of the elbow between the lower arm and forearm, over the prominent olecranon process.",
+    "structure": "The olecranon is subcutaneous and receives the insertion of the triceps brachii tendon on its upper surface. A subcutaneous olecranon bursa lies between the bone and skin, and the ulnar nerve runs in a groove just behind the medial epicondyle on its medial side.",
+    "function": "It gives the extensor mechanism of the elbow its lever, and its subcutaneous position makes it a visible landmark for elbow alignment.",
+    "details": [
+      ["Boundaries", "Distal arm above, proximal forearm below, between the epicondyles"],
+      ["Key landmarks", "Olecranon process, triceps tendon, medial epicondyle"],
+      ["Contents", "Subcutaneous olecranon bursa, ulnar nerve medially"]
+    ],
+    "clinical": "Repeated pressure on the olecranon causes olecranon bursitis, and a fall onto the point of the elbow can fracture the olecranon and disrupt the triceps mechanism."
+  },
+  "anterior-region-of-elbow": {
+    "summary": "The front of the elbow, between the arm and the forearm, whose centre is the cubital fossa and whose superficial veins are the usual site for venepuncture.",
+    "location": "It lies on the anterior aspect of the elbow, extending from the distal arm to the proximal forearm between the medial and lateral epicondyles.",
+    "structure": "The region is bounded above by the elbow crease and contains the cubital fossa in its centre. Superficially lie the median cubital vein, the bicipital aponeurosis and cutaneous nerves, with the biceps tendon, brachial artery and median nerve deep to the aponeurosis.",
+    "function": "It allows the elbow to flex and provides a protected passage for vessels and nerves from arm to forearm, while its superficial veins are accessible for blood sampling.",
+    "details": [
+      ["Boundaries", "Distal arm above, proximal forearm below, medial and lateral epicondyles"],
+      ["Key landmarks", "Medial and lateral epicondyles, biceps tendon, bicipital aponeurosis"],
+      ["Contents", "Median cubital vein, biceps tendon, brachial artery, median nerve"]
+    ],
+    "clinical": "Supracondylar fractures of the humerus in children can injure the brachial artery and median nerve in this region, leading to Volkmann ischaemic contracture if not treated promptly."
+  },
+  "cubital-fossa": {
+    "summary": "The triangular depression on the front of the elbow, between the pronator teres and brachioradialis, containing the biceps tendon, brachial artery and median nerve in that lateral to medial order.",
+    "location": "It lies on the anterior elbow just below the elbow crease, with its apex directed downward where pronator teres meets brachioradialis.",
+    "structure": "Its superior border is an imaginary line between the humeral epicondyles, its medial border the lateral edge of pronator teres and its lateral border the medial edge of brachioradialis. The floor is brachialis and supinator, the roof is skin, fascia and bicipital aponeurosis, and from lateral to medial it contains the biceps tendon, brachial artery and median nerve.",
+    "function": "It conducts the main vessels and nerves of the arm into the forearm under cover of the bicipital aponeurosis, and the median cubital vein over it is used for venepuncture.",
+    "details": [
+      ["Boundaries", "Epicondylar line above, pronator teres medially, brachioradialis laterally"],
+      ["Floor", "Brachialis and supinator"],
+      ["Contents", "Biceps brachii tendon, brachial artery, median nerve (lateral to medial); radial nerve at lateral edge"],
+      ["Roof", "Skin, superficial fascia with median cubital vein, bicipital aponeurosis"]
+    ],
+    "clinical": "The brachial pulse is felt here medial to the biceps tendon before applying a blood pressure cuff, and the median cubital vein just superficial to the bicipital aponeurosis is a common venepuncture site."
+  },
+  "dorsum-of-hand": {
+    "summary": "The back of the hand, with thin loose skin over the extensor tendons, dorsal venous arch and dorsal metacarpal vessels and nerves.",
+    "location": "It lies on the posterior surface of the hand between the wrist and the proximal phalanges, opposite the palm.",
+    "structure": "The skin is thin and mobile, with little subcutaneous fat, over the extensor tendons and dorsal interossei. The dorsal venous arch drains the digits into the cephalic and basilic veins, and the superficial radial and ulnar nerves supply the skin while dorsal metacarpal arteries run toward the fingers.",
+    "function": "Its loose skin allows the fingers to flex and the hand to swell without tight constraint, and the dorsal venous arch is the main site for cannulating hand veins.",
+    "details": [
+      ["Boundaries", "Posterior wrist above, dorsal surfaces of digits below"],
+      ["Key landmarks", "Extensor tendons, knuckles of metacarpophalangeal joints"],
+      ["Contents", "Dorsal venous arch, dorsal metacarpal vessels, superficial radial and ulnar nerves, extensor tendons"]
+    ],
+    "clinical": "The dorsal venous arch is commonly used for intravenous cannulation, and dorsal hand swelling is an early sign of lymphoedema or infection after injury."
+  },
+  "palm": {
+    "summary": "The palmar surface of the hand, where thick hairless skin over the palmar aponeurosis protects the superficial and deep palmar arches, flexor tendons and digital nerves.",
+    "location": "It lies on the front of the hand between the wrist crease and the bases of the digits, within the thenar and hypothenar eminences.",
+    "structure": "The skin is thick, hairless and tightly bound to the palmar aponeurosis by fibrous septa. Beneath it lie the superficial palmar arch and its digital branches, the median and ulnar nerves and long flexor tendons, with the thenar muscles radially and hypothenar muscles ulnarly.",
+    "function": "Its tough, ridged skin grips objects, and its fibrous septa protect the neurovascular arches and tendons during gripping while limiting them from moving loosely.",
+    "details": [
+      ["Boundaries", "Wrist crease proximally, bases of digits distally, thenar and hypothenar borders"],
+      ["Roof", "Thick palmar skin and palmar aponeurosis"],
+      ["Contents", "Superficial and deep palmar arches, median and ulnar nerves, flexor tendons, lumbricals"],
+      ["Landmarks", "Thenar and hypothenar eminences, palmar creases"]
+    ],
+    "clinical": "Dupuytren contracture thickens the palmar aponeurosis into nodules and cords, while a midpalmar puncture wound carries risk of deep space infection."
+  },
+  "dorsal-surfaces-of-digits-of-hand": {
+    "summary": "The skin over the backs of the fingers, where the extensor expansion flattens over each phalanx and the nail apparatus lies distally.",
+    "location": "They lie on the posterior aspect of the fingers, from the knuckles to the fingertips, opposite the palmar surfaces.",
+    "structure": "The skin is thin and lax over the proximal and middle phalanges and closely applied to the nail bed distally. The extensor hood and central slip insert on the phalanges, while dorsal digital arteries and tributaries of the dorsal venous network run along the sides.",
+    "function": "They allow the fingers to flex without skin tension and house the nail apparatus, which supports the fingertip pulp for gripping.",
+    "details": [
+      ["Boundaries", "Metacarpophalangeal joints above, fingertips below"],
+      ["Key structures", "Extensor expansion, nail plate and nail bed, dorsal digital vessels"],
+      ["Innervation", "Terminal branches of radial and ulnar nerves dorsally"]
+    ],
+    "clinical": "Injury to the extensor tendon at the fingertip produces a mallet finger with a dropped distal phalanx, and nail bed lacerations need careful repair to avoid permanent deformity."
+  },
+  "palmar-surfaces-of-digits-of-hand": {
+    "summary": "The pressure-bearing surfaces of the fingers, covered by thick skin and fibrous flexor sheaths that hold the long flexor tendons against the phalanges.",
+    "location": "They lie on the anterior aspect of the fingers, from the metacarpophalangeal creases to the fingertip pads.",
+    "structure": "The skin is thick and ridged with fibrous septa anchoring it to the flexor sheath. The annular and cruciform pulleys form a tunnel for flexor digitorum superficialis and profundus tendons, with proper palmar digital arteries and nerves running along the sides.",
+    "function": "They provide a stable, friction-producing surface for gripping and prevent the flexor tendons from bowstringing across the finger joints.",
+    "details": [
+      ["Boundaries", "Palmar digital creases to finger pads"],
+      ["Key structures", "Fibrous flexor sheath and pulleys, flexor digitorum superficialis and profundus tendons"],
+      ["Neurovascular supply", "Proper palmar digital nerves and arteries along the sides"],
+      ["Landmarks", "Distal, middle and proximal palmar creases"]
+    ],
+    "clinical": "Thickening of the flexor sheath can trap the tendon and cause a trigger finger, and a felon is a closed pulp-space infection of the distal finger pad."
+  },
+  "anterior-interventricular-artery": {
+    "summary": "The major branch of the left coronary artery that runs down the front of the heart toward the apex, supplying the anterior ventricles and most of the interventricular septum.",
+    "location": "It runs in the anterior interventricular sulcus on the sternocostal surface of the heart, from just below the pulmonary trunk to the apex.",
+    "structure": "It arises from the left coronary artery behind the pulmonary trunk, descends in the anterior interventricular groove and usually curves around the apex into the posterior groove. Along the way it gives diagonal branches to the anterolateral left ventricle and septal branches into the septum.",
+    "function": "It supplies the anterior wall and apex of the left ventricle, the anterior part of the right ventricle and the anterior two thirds of the interventricular septum, including the conduction tissue.",
+    "details": [
+      ["Origin", "Left coronary artery"],
+      ["Course", "Anterior interventricular sulcus toward the apex, sometimes wrapping around it"],
+      ["Branches", "Diagonal branches, septal branches, right ventricular branches"],
+      ["Supplies", "Anterior walls of both ventricles, apex, anterior two thirds of the interventricular septum"]
+    ],
+    "clinical": "Occlusion of the anterior interventricular artery causes an anterior myocardial infarction and may rupture the septum or cause bundle branch block because of its septal supply."
+  },
+  "circumflex-artery-of-heart": {
+    "summary": "The branch of the left coronary artery that curves around the left side of the heart in the atrioventricular groove, supplying the left atrium and the lateral and posterior walls of the left ventricle.",
+    "location": "It passes to the left in the left atrioventricular groove between the left atrium and left ventricle, reaching the posterior surface near the crux.",
+    "structure": "It arises as one of the two terminal branches of the left coronary artery at the base of the heart and winds around the left cardiac margin. It gives one or more left marginal (obtuse marginal) branches and in left-dominant hearts continues as the posterior interventricular artery.",
+    "function": "It supplies the left atrium and the lateral and posterolateral left ventricle, including the anterolateral papillary muscle, and in some people the sinoatrial node.",
+    "details": [
+      ["Origin", "Left coronary artery"],
+      ["Course", "Left atrioventricular groove around the left cardiac margin"],
+      ["Branches", "Left marginal branches, posterior left ventricular branches, sometimes posterior interventricular artery"],
+      ["Supplies", "Left atrium, lateral and posterolateral left ventricle, anterolateral papillary muscle"]
+    ],
+    "clinical": "The circumflex artery is dominant and gives off the posterior interventricular artery in a minority of people; occlusion causes a lateral wall myocardial infarction."
+  },
+  "left-coronary-artery": {
+    "summary": "The short left main stem arising from the left aortic sinus that divides into the anterior interventricular and circumflex arteries to supply most of the left side of the heart.",
+    "location": "It arises from the left aortic sinus just above the aortic valve and passes between the pulmonary trunk and the left auricle before dividing.",
+    "structure": "The left main trunk is typically 10 to 25 mm long and runs behind the pulmonary trunk to the left atrioventricular groove. It usually bifurcates into the anterior interventricular (left anterior descending) and circumflex arteries, and sometimes gives an additional ramus intermedius.",
+    "function": "It supplies the left atrium and the greater part of the left ventricle, including the interventricular septum and the apex, and so most of the heart muscle's blood flow.",
+    "details": [
+      ["Origin", "Left aortic sinus of the ascending aorta"],
+      ["Course", "Between the pulmonary trunk and left auricle, then divides"],
+      ["Branches", "Anterior interventricular artery, circumflex artery, sometimes ramus intermedius"],
+      ["Supplies", "Left atrium, left ventricle, anterior two thirds of the interventricular septum, apex"]
+    ],
+    "clinical": "Significant narrowing of the left main stem is a high-risk pattern of coronary disease because a large part of the ventricular muscle depends on it, and it is a target for coronary artery bypass grafting."
+  },
+  "right-coronary-artery": {
+    "summary": "The artery arising from the right aortic sinus that runs in the right atrioventricular groove and supplies the right atrium and ventricle, the inferior wall of the left ventricle and the conduction system.",
+    "location": "It arises above the right aortic cusp and descends in the right atrioventricular groove toward the crux of the heart.",
+    "structure": "It passes between the right auricle and the right ventricle to the inferior surface, giving the sinoatrial nodal, right marginal, atrioventricular nodal and, in most people, posterior interventricular branches.",
+    "function": "It supplies the right atrium, right ventricle, the inferior wall of the left ventricle and the posterior part of the interventricular septum, and in most people the sinoatrial and atrioventricular nodes.",
+    "details": [
+      ["Origin", "Right aortic sinus of the ascending aorta"],
+      ["Course", "Right atrioventricular groove toward the crux of the heart"],
+      ["Branches", "Sinoatrial nodal, right marginal, atrioventricular nodal, posterior interventricular branches"],
+      ["Supplies", "Right atrium and ventricle, inferior left ventricle, posterior interventricular septum, conduction nodes"]
+    ],
+    "clinical": "In right-dominant hearts the right coronary artery gives the posterior interventricular artery; its occlusion causes an inferior myocardial infarction, often with bradycardia or atrioventricular block."
+  },
+  "right-inferolateral-branch-of-right-coronary-artery": {
+    "summary": "A terminal branch of the right coronary artery that runs across the inferolateral surface of the left ventricle and supplies its diaphragmatic and lateral wall.",
+    "location": "It arises near the crux of the heart on the inferior surface and passes over the inferolateral wall of the left ventricle.",
+    "structure": "It arises from the right coronary artery close to its continuation as the posterior interventricular artery in right-dominant hearts. It runs in the posterior left ventricular region and anastomoses with branches of the circumflex and posterior interventricular arteries.",
+    "function": "It supplies the inferolateral wall of the left ventricle, including part of the posterior papillary muscle in some hearts.",
+    "details": [
+      ["Origin", "Right coronary artery near the crux"],
+      ["Course", "Inferolateral surface of the left ventricle"],
+      ["Supplies", "Inferolateral wall of the left ventricle"]
+    ],
+    "clinical": "Occlusion of this branch in a right-dominant heart can add inferolateral extension to an inferior myocardial infarction, with changes in leads V5 and V6."
+  },
+  "septal-branches-of-anterior-interventricular-artery": {
+    "summary": "Several perforating branches of the anterior interventricular artery that pass into the interventricular septum to supply its anterior two thirds and the conduction tissue.",
+    "location": "They arise from the anterior interventricular artery along the anterior interventricular sulcus and pass perpendicularly into the septum.",
+    "structure": "The septal branches pierce the septum at intervals, with a particularly large first septal branch near the origin of the anterior interventricular artery. They run between the muscle bundles and anastomose with branches of the posterior interventricular artery.",
+    "function": "They supply the anterior two thirds of the interventricular septum, including the atrioventricular bundle and bundle branches, and the adjacent walls of both ventricles.",
+    "details": [
+      ["Origin", "Anterior interventricular artery"],
+      ["Course", "Perforate the interventricular septum from the anterior sulcus"],
+      ["Supplies", "Anterior two thirds of the interventricular septum, atrioventricular bundle and bundle branches"]
+    ],
+    "clinical": "The first septal branch is sometimes targeted for alcohol ablation of the septum in hypertrophic obstructive cardiomyopathy, and its occlusion can cause bundle branch block."
+  },
+  "coronary-sinus": {
+    "summary": "The wide venous channel on the back of the heart that collects blood from most of the myocardium and opens into the right atrium between the inferior vena cava and the tricuspid valve.",
+    "location": "It runs transversely in the posterior atrioventricular groove between the left atrium and left ventricle, ending at the back of the right atrium.",
+    "structure": "It begins at the junction of the great cardiac vein and the oblique vein of the left atrium and runs along the posterior atrioventricular groove. It is usually guarded at its right atrial opening by a semicircular valve, the valve of the coronary sinus.",
+    "function": "It returns deoxygenated blood from the left and posterior myocardium to the right atrium, mainly through the great, middle and small cardiac veins.",
+    "details": [
+      ["Drains", "Myocardium of the left atrium and both ventricles, interventricular septum"],
+      ["Drains into", "Right atrium, between the inferior vena cava and tricuspid orifice"],
+      ["Tributaries", "Great cardiac vein, middle cardiac vein, small cardiac vein, posterior vein of left ventricle, oblique vein of left atrium"]
+    ],
+    "clinical": "The coronary sinus is cannulated for retrograde cardioplegia in cardiac surgery and is used to place left ventricular leads in cardiac resynchronisation therapy."
+  },
+  "great-cardiac-vein": {
+    "summary": "The large vein that begins near the apex and ascends the front of the heart in the anterior interventricular groove before curving around to join the coronary sinus.",
+    "location": "It begins at the apex on the anterior surface and runs upward in the anterior interventricular sulcus, then turns into the left atrioventricular groove.",
+    "structure": "It accompanies the anterior interventricular artery up the anterior interventricular groove and then passes laterally in the left atrioventricular groove. It joins the oblique vein of the left atrium to become the coronary sinus, usually with a valve at the junction.",
+    "function": "It drains blood from the anterior walls of both ventricles, the apex and the left atrium, returning it to the coronary sinus.",
+    "details": [
+      ["Drains", "Anterior left and right ventricles, apex, left atrium"],
+      ["Drains into", "Coronary sinus"],
+      ["Tributaries", "Left marginal vein, anterior interventricular veins"]
+    ],
+    "clinical": "It can be used as a conduit in cardiac surgery for delivering retrograde cardioplegia, but its anterior position alongside the anterior interventricular artery makes it a landmark in coronary interventions."
+  },
+  "inferior-vein-of-left-ventricle": {
+    "summary": "A small cardiac vein that drains the inferior or diaphragmatic surface of the left ventricle and empties into the coronary sinus or one of its tributaries.",
+    "location": "It runs on the inferior surface of the left ventricle between the posterior interventricular groove and the obtuse margin.",
+    "structure": "The vein is small and variable, collecting blood from the diaphragmatic wall of the left ventricle and passing toward the posterior atrioventricular groove. It usually opens directly into the coronary sinus, close to the opening of the posterior vein of the left ventricle or the middle cardiac vein.",
+    "function": "It drains the inferior myocardium of the left ventricle into the coronary sinus system.",
+    "details": [
+      ["Drains", "Inferior wall of the left ventricle"],
+      ["Drains into", "Coronary sinus, directly or through a tributary"]
+    ],
+    "clinical": "Its variable course is relevant when cardiologists choose a tributary of the coronary sinus for left ventricular pacing leads, since a lead placed here paces the inferior wall."
+  },
+  "middle-cardiac-vein": {
+    "summary": "The cardiac vein that ascends the back of the heart in the posterior interventricular groove from the apex to end in the coronary sinus near its right end.",
+    "location": "It runs in the posterior interventricular sulcus on the diaphragmatic surface of the heart, from the apex toward the atrioventricular groove.",
+    "structure": "It begins near the apex with small tributaries and ascends alongside the posterior interventricular artery. It lies between the two ventricles on the posterior surface and joins the coronary sinus close to the right atrium.",
+    "function": "It drains blood from the posterior part of the interventricular septum and the adjacent walls of both ventricles into the coronary sinus.",
+    "details": [
+      ["Drains", "Posterior interventricular septum and adjacent walls of both ventricles"],
+      ["Drains into", "Coronary sinus near its right extremity"]
+    ],
+    "clinical": "Because of its constant position over the interventricular groove, the middle cardiac vein is used as a route for epicardial access to the inferior surface of the ventricles."
+  },
+  "posterior-vein-of-left-ventricle": {
+    "summary": "A variable cardiac vein that drains the posterior or diaphragmatic surface of the left ventricle and opens into the coronary sinus or the great cardiac vein.",
+    "location": "It runs on the posterior surface of the left ventricle between the posterior interventricular groove and the left cardiac margin.",
+    "structure": "The vein is often single and of moderate size, ascending on the diaphragmatic wall of the left ventricle. It joins the coronary sinus usually near its middle portion, though it may drain into the middle cardiac vein or the great cardiac vein.",
+    "function": "It returns deoxygenated blood from the diaphragmatic surface of the left ventricle to the coronary sinus.",
+    "details": [
+      ["Drains", "Posterior and inferior walls of the left ventricle"],
+      ["Drains into", "Coronary sinus, sometimes middle cardiac vein or great cardiac vein"]
+    ],
+    "clinical": "It is one of the target tributaries for left ventricular lead placement in cardiac resynchronisation therapy, though its size and angle vary between patients."
+  },
+  "anterior-papillary-muscle-of-right-ventricle": {
+    "summary": "The largest papillary muscle of the right ventricle, arising from its anterior wall, with a moderator band at its base and chordae attaching to the tricuspid valve.",
+    "location": "It projects into the cavity of the right ventricle from the anterior and lateral wall, extending toward the tricuspid valve.",
+    "structure": "It is a conical muscle with a broad base on the anterior wall and a single apex giving chordae tendineae to the cusps of the right atrioventricular valve, mainly the anterior cusp. The moderator band, carrying the right bundle branch, crosses from the septum to its base.",
+    "function": "It contracts during systole to tense the chordae and prevent the tricuspid cusps from prolapsing into the right atrium during ventricular ejection.",
+    "details": [
+      ["Origin", "Anterior and lateral wall of the right ventricle"],
+      ["Insertion", "Chordae tendineae to the tricuspid valve cusps, mainly the anterior cusp"],
+      ["Blood supply", "Right coronary artery, with contributions from the anterior interventricular artery"],
+      ["Action", "Tenses chordae to control the tricuspid valve during systole"]
+    ],
+    "clinical": "Dilatation of the right ventricle after pulmonary hypertension can displace the papillary muscles and stretch the tricuspid ring, producing functional tricuspid regurgitation."
+  },
+  "anterior-semilunar-leaflet-of-pulmonary-valve": {
+    "summary": "The anterior cusp of the pulmonary valve, one of three semilunar leaflets that allow blood to leave the right ventricle into the pulmonary trunk while preventing backflow.",
+    "location": "It sits at the summit of the right ventricular outflow tract at the opening of the pulmonary trunk, behind the sternum.",
+    "structure": "The anterior leaflet is a pocket-shaped semilunar cusp with a thickened free edge and a central nodule. Its concave sinus lies above it against the wall of the pulmonary trunk, and the three cusps meet along their coaptation lines during diastole.",
+    "function": "It opens passively in systole as the right ventricle ejects blood and closes in diastole to prevent blood returning from the pulmonary trunk into the right ventricle.",
+    "details": [
+      ["Attachments", "Pulmonary root at the junction of the right ventricular outflow tract and pulmonary trunk"],
+      ["Role", "Guards the right ventricular outflow tract; closes to prevent regurgitation"],
+      ["Relations", "Anteriorly directed cusp, adjacent to the other two semilunar leaflets"]
+    ],
+    "clinical": "Pulmonary valve stenosis, often congenital, impedes right ventricular outflow and may be treated by balloon valvoplasty; involvement by carcinoid disease or infection causes regurgitation."
+  },
+  "inferior-leaflet-of-right-atrioventricular-valve": {
+    "summary": "The inferior or posterior cusp of the tricuspid valve, which projects from the posterolateral wall of the right atrioventricular opening and helps seal it during right ventricular systole.",
+    "location": "It lies along the inferior aspect of the right atrioventricular orifice, on the diaphragmatic wall of the right ventricle.",
+    "structure": "The leaflet is the posteriorly and inferiorly placed of the three tricuspid cusps, lying against the inferior wall of the right ventricle. Its chordae tendineae attach mainly to the posterior papillary muscle and to the septal papillary muscle.",
+    "function": "It coapts with the anterior and septal leaflets during systole to prevent blood flowing back into the right atrium as the ventricle contracts.",
+    "details": [
+      ["Attachments", "Right atrioventricular annulus and chordae tendineae"],
+      ["Role", "Seals the inferior part of the tricuspid orifice in systole"],
+      ["Relations", "Inferior or posterior of the three tricuspid leaflets"]
+    ],
+    "clinical": "The inferior leaflet is commonly involved in functional tricuspid regurgitation when the right ventricle and annulus dilate, and is repaired or replaced along with other tricuspid cusps in severe disease."
+  },
+  "inferior-papillary-muscle-of-left-ventricle": {
+    "summary": "The posterior or posteromedial papillary muscle of the left ventricle, which anchors the mitral valve by chordae and is unusually vulnerable to ischaemic injury.",
+    "location": "It arises from the inferior and posterior wall of the left ventricle and projects upward to the mitral valve.",
+    "structure": "It is one of two papillary muscles in the left ventricle, lying posteromedially and opposite the anterior lateral papillary muscle. Its chordae insert on the cusps of the left atrioventricular valve, and its blood supply usually comes from the posterior interventricular artery and so from a single source.",
+    "function": "It contracts in systole to hold the mitral cusps in position and prevent them from prolapsing into the left atrium under systemic pressure.",
+    "details": [
+      ["Origin", "Inferior and posterior wall of the left ventricle"],
+      ["Insertion", "Chordae tendineae to the cusps of the left atrioventricular valve"],
+      ["Blood supply", "Usually a single supply from the posterior interventricular artery"],
+      ["Action", "Prevents mitral valve prolapse during systole"]
+    ],
+    "clinical": "Because it depends on one arterial supply, the posteromedial papillary muscle can rupture after an inferior myocardial infarction, causing acute severe mitral regurgitation and pulmonary oedema."
+  },
+  "inferior-papillary-muscle-of-right-ventricle": {
+    "summary": "The small inferior or posterior papillary muscle of the right ventricle, which arises from the inferior wall and anchors chordae to the tricuspid valve.",
+    "location": "It arises from the inferior and posterior wall of the right ventricle and passes upward toward the tricuspid orifice.",
+    "structure": "It is the smallest and most variable of the three right ventricular papillary muscles and is sometimes split into two. Its chordae tendineae attach to the posterior and septal cusps of the right atrioventricular valve, and its blood supply comes from the right coronary artery.",
+    "function": "It tenses the chordae during systole to prevent the corresponding tricuspid cusps from inverting into the right atrium.",
+    "details": [
+      ["Origin", "Inferior wall of the right ventricle"],
+      ["Insertion", "Chordae tendineae to the posterior and septal cusps of the right atrioventricular valve"],
+      ["Blood supply", "Right coronary artery"],
+      ["Action", "Controls the tricuspid cusps during systole"]
+    ],
+    "clinical": "Ischaemia or rupture of this muscle after a right coronary artery infarction can contribute to tricuspid regurgitation and right ventricular failure."
+  },
+  "left-atrium": {
+    "summary": "The chamber that receives oxygenated blood from the four pulmonary veins and passes it through the mitral valve into the left ventricle.",
+    "location": "It forms the base of the heart, lying posteriorly and to the left, directly in front of the oesophagus.",
+    "structure": "Its main cavity is smooth-walled from the incorporation of the pulmonary veins, while its ear-shaped left auricle is rough with pectinate muscles. The four pulmonary veins open posterolaterally, and the mitral valve guards its outlet to the left ventricle.",
+    "function": "It collects oxygenated blood from the lungs during ventricular systole and assists left ventricular filling by contracting at the end of ventricular diastole.",
+    "details": [
+      ["Connections", "Four pulmonary veins enter; mitral valve leads to the left ventricle"],
+      ["Role", "Receives and delivers oxygenated blood to the left ventricle"],
+      ["Relations", "Posterior to the oesophagus and descending aorta; below the tracheal bifurcation"]
+    ],
+    "clinical": "Enlargement of the left atrium in mitral stenosis or atrial fibrillation predisposes to thrombus formation, especially in the left auricle, and can compress the oesophagus."
+  }
+}

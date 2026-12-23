@@ -1,0 +1,34 @@
+{
+ "temporoparietalis-muscle": {
+  "summary": "A thin scalp muscle above the auricle that runs from the epicranial aponeurosis to the temporal fascia, tensing the scalp and moving the auricle.",
+  "location": "It lies on the side of the head above the superior auricular muscle, just inferior to the epicranial aponeurosis and superficial to the temporal fascia.",
+  "structure": "It arises from the epicranial aponeurosis above the ear and passes downward and forward to insert into the lateral epicranial aponeurosis and temporal fascia near the zygomatic arch, blending with the auricular muscles.",
+  "function": "It tenses the scalp and draws the auricle upward and backward, and is vestigial in humans.",
+  "details": [["Origin", "Epicranial aponeurosis above the auricle"], ["Insertion", "Lateral epicranial aponeurosis and temporal fascia"], ["Nerve supply", "Temporal branches of the facial nerve (CN VII)"], ["Blood supply", "Superficial temporal artery"], ["Action", "Tenses the scalp and moves the auricle"]],
+  "clinical": "It is variable and poorly developed; its close relation to the temporal fascia and superior auricular muscle makes it useful as a local flap in reconstructive ear surgery."
+ },
+ "trochlea-of-superior-oblique-muscle": {
+  "summary": "A small fibrocartilaginous pulley attached to the frontal bone at the superomedial orbit through which the superior oblique tendon passes.",
+  "location": "It lies at the superomedial angle of the orbit, attached to the trochlear fovea or spine of the frontal bone near the orbital rim.",
+  "structure": "It is a U-shaped loop of fibrocartilage and fibrous tissue lined by synovium, anchored to the frontal bone, with the tendon of superior oblique passing through it and turning sharply posterolaterally.",
+  "function": "It redirects the pull of the superior oblique muscle so that the tendon, although inserted behind the equator on the upper globe, produces depression, intorsion and abduction of the eye.",
+  "details": [["Type", "Fibrocartilaginous pulley"], ["Attaches", "Frontal bone at the superomedial orbital rim"], ["Function", "Redirects the superior oblique tendon to change its line of pull"]],
+  "clinical": "Trochleitis causes painful inflammation at the superomedial orbit, and trauma or congenital abnormality of the trochlea can restrict elevation in adduction (Brown syndrome)."
+ },
+ "buccinator": {
+  "summary": "A thin quadrilateral muscle forming the lateral wall of the mouth and cheek, compressing the cheek against the teeth and assisting chewing, whistling and suckling.",
+  "location": "It lies in the cheek between the maxilla and mandible, deep to buccopharyngeal fascia and superficial to the buccal mucosa, forming the lateral boundary of the oral cavity.",
+  "structure": "It arises from the alveolar processes of the maxilla and mandible opposite the molar teeth and from the pterygomandibular raphe, and its fibres converge on the angle of the mouth, blending with orbicularis oris and the lips.",
+  "function": "It keeps the cheek pressed against the teeth so that food is returned to the occlusal surfaces during chewing, and it draws the angle of the mouth back for whistling and smiling; in infants it aids suckling.",
+  "details": [["Origin", "Alveolar processes of the maxilla and mandible and the pterygomandibular raphe"], ["Insertion", "Angle of the mouth and orbicularis oris, with upper and lower fibres passing into the lips"], ["Nerve supply", "Buccal branch of the facial nerve (CN VII) motor; buccal branch of the mandibular nerve (V3) sensory"], ["Blood supply", "Buccal and facial arteries"], ["Action", "Compresses the cheek against the teeth and assists chewing, whistling and suckling"]],
+  "clinical": "The parotid duct pierces it opposite the upper second molar, and paralysis of its facial nerve supply causes food to collect in the cheek and the mouth to leak at the corner."
+ },
+ "corrugator-supercilii": {
+  "summary": "A small pyramidal brow muscle that draws the eyebrow medially and downward, producing vertical forehead wrinkles in frowning.",
+  "location": "It lies at the medial end of the eyebrow, deep to frontalis and above orbicularis oculi, close to the superciliary arch.",
+  "structure": "It arises from the medial end of the superciliary arch and passes upward and laterally between the palpebral and orbital parts of orbicularis oculi to insert into the deep surface of the skin of the eyebrow.",
+  "function": "It draws the eyebrow downward and medially, producing vertical wrinkles of the forehead and helping shield the eye from bright light.",
+  "details": [["Origin", "Medial end of the superciliary arch of the frontal bone"], ["Insertion", "Deep surface of the skin of the eyebrow above the middle of the orbital arch"], ["Nerve supply", "Temporal branches of the facial nerve (CN VII)"], ["Blood supply", "Supraorbital and supratrochlear branches of the ophthalmic artery"], ["Action", "Draws the eyebrow medially and downward, producing vertical forehead wrinkles"]],
+  "clinical": "The supratrochlear nerve passes between it and frontalis, and the muscle is a target for botulinum toxin in aesthetic brow treatment and in some chronic migraine protocols."
+ }
+}

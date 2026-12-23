@@ -1,0 +1,192 @@
+{
+ "uterosacral-ligament": {
+  "summary": "Paired ligament running from the cervix and upper vagina to the sacrum, supporting both. The pelvic splanchnic nerves run over its surface.",
+  "location": "From the posterolateral cervix backwards to the front of the sacrum, forming the rectouterine folds that bound the rectouterine pouch.",
+  "structure": "A band of fibrous tissue and smooth muscle within the rectouterine folds, carrying autonomic nerve fibres. Its tension keeps the cervix drawn back and the fundus forwards.",
+  "function": "Supports the cervix and upper vagina and resists downward and forward descent of the uterus.",
+  "details": [
+   ["Type", "Fibromuscular band within the rectouterine folds"],
+   ["Connects", "Cervix and upper vagina to the front of the sacrum"],
+   ["Resists", "Downward and forward descent of the uterus and cervix"]
+  ],
+  "clinical": "These ligaments are shortened and sutured to the cervix in surgery for uterine prolapse, and the ureter runs close to them as it passes forwards to the bladder."
+ },
+ "cardinal-ligament": {
+  "summary": "Main transverse support of the uterus, running from the cervix to the pelvic sidewall and carrying the uterine artery. It holds the cervix level and resists descent.",
+  "location": "From the side of the cervix across the base of the broad ligament to the pelvic wall, above the levator ani and continuous with the sheath of the pelvic vessels.",
+  "structure": "A dense band of connective tissue and smooth muscle continuous with the uterosacral ligament behind. The uterine artery runs through its upper part and the ureter through its base.",
+  "function": "Suspends the cervix and upper vagina from the pelvic wall and conveys the uterine vessels to the uterus.",
+  "details": [
+   ["Type", "Dense fibromuscular band at the base of the broad ligament"],
+   ["Connects", "Cervix and upper vagina to the pelvic sidewall and the obturator fascia"],
+   ["Resists", "Downward descent of the uterus and cervix"],
+   ["Contains", "Uterine artery and uterine veins, with the ureter passing through the base"]
+  ],
+  "clinical": "During hysterectomy the ureter runs only a short way beneath the uterine artery in this ligament, so it is at risk when the pedicle is clamped."
+ },
+ "suspensory-ligament-of-ovary": {
+  "summary": "Fold of peritoneum that carries the ovarian vessels and nerves from the pelvic wall to the ovary. It is a surgical landmark rather than a true supporting ligament.",
+  "location": "From the lateral pelvic wall over the external iliac vessels, downwards to the upper pole of the ovary and the infundibulum of the uterine tube.",
+  "structure": "A peritoneal fold, also called the infundibulopelvic ligament, continuous medially with the broad ligament. It encloses the ovarian vessels, the ovarian plexus and lymphatic vessels.",
+  "function": "Conveys the blood supply, lymph drainage and nerves of the ovary and links the organ to the pelvic wall.",
+  "details": [
+   ["Type", "Peritoneal fold, also known as the infundibulopelvic ligament"],
+   ["Connects", "Lateral pelvic wall to the upper pole of the ovary and the infundibulum of the uterine tube"],
+   ["Contains", "Ovarian artery and vein, ovarian nerve plexus and lymphatic vessels"]
+  ],
+  "clinical": "The ovarian vessels are ligated within this ligament at oophorectomy, and identifying it at the pelvic brim protects the ureter lying just below."
+ },
+ "ligament-of-ovary": {
+  "summary": "Fibrous cord anchoring the ovary to the side of the uterus. It runs from the lower pole of the ovary to the uterine horn, just below the attachment of the uterine tube.",
+  "location": "Between the ovary and the lateral angle of the uterus, within the folds of the broad ligament and continuous with the round ligament at the uterine horn.",
+  "structure": "A short cord of fibrous tissue and smooth muscle covered by peritoneum, through which small vessels pass between the ovary and the uterus.",
+  "function": "Holds the ovary close to the uterus and keeps its lower pole directed towards the uterine tube.",
+  "details": [
+   ["Type", "Fibromuscular cord, derived from the gubernaculum"],
+   ["Connects", "Lower pole of the ovary to the lateral angle of the uterus, below the uterine tube"],
+   ["Resists", "Downward and lateral displacement of the ovary"]
+  ],
+  "clinical": "In ovarian torsion the organ rotates on a pedicle that includes this ligament and the ovarian vessels, cutting off the blood supply and causing sudden severe pain."
+ },
+ "broad-ligament-of-uterus": {
+  "summary": "Double sheet of peritoneum spreading from the uterus to the pelvic sidewall and carrying the uterine tube and ovary. Its parts surround the tube, the ovary and the vessels.",
+  "location": "Between the uterus medially and the pelvic wall laterally, hanging like a curtain over the pelvic floor and the bladder.",
+  "structure": "A peritoneal fold enclosing the uterine tube above in the mesosalpinx, the ovary behind in the mesovarium, and the vessels and ducts in its base. The round ligament runs in its anterior border.",
+  "function": "Supports the uterus, uterine tube and ovary and forms a pathway for their vessels, nerves and lymphatics.",
+  "details": [
+   ["Type", "Double fold of peritoneum"],
+   ["Connects", "Side of the uterus to the lateral pelvic wall and pelvic floor"],
+   ["Resists", "Lateral displacement of the uterus, and carries the uterine and ovarian vessels"]
+  ],
+  "clinical": "The broad ligament is opened to find the ureter where it crosses beneath the uterine artery in the base, and injury at this site is a recognised complication of hysterectomy."
+ },
+ "mesosalpinx": {
+  "summary": "Part of the broad ligament that hangs below the uterine tube and supports it together with its vessels and nerves. It forms the uppermost part of the broad ligament.",
+  "location": "Between the uterine tube above and the ovary and its ligament below, within the free upper border of the broad ligament.",
+  "structure": "A thin double layer of peritoneum stretched between the tube and the ovary, carrying the tubal vessels, nerves and lymphatics and sometimes small vestigial tubules.",
+  "function": "Holds the uterine tube in place and conveys its blood supply and lymph drainage.",
+  "details": [
+   ["Type", "Peritoneal fold forming the upper part of the broad ligament"],
+   ["Connects", "Uterine tube to the ovary and the body of the uterus"],
+   ["Contains", "Tubal branches of the uterine and ovarian arteries and tubal lymphatic vessels"]
+  ],
+  "clinical": "At salpingectomy the mesosalpinx is opened and its vessels secured close to the tube, so that the blood supply of the ovary just below is preserved."
+ },
+ "mesovarium": {
+  "summary": "Short fold of the broad ligament that suspends the ovary and carries its vessels and nerves into the hilum. It is the female counterpart of the mesorchium.",
+  "location": "Between the posterior layer of the broad ligament and the hilum of the ovary, at the lateral wall of the pelvis.",
+  "structure": "A double peritoneal fold attached to the ovary at its hilum and carrying ovarian vessels, lymphatics and nerves. The ovary itself is covered by germinal epithelium rather than peritoneum.",
+  "function": "Anchors the ovary to the broad ligament and gives a route for its blood supply, nerves and lymph.",
+  "details": [
+   ["Type", "Double fold of peritoneum and part of the broad ligament"],
+   ["Connects", "Broad ligament to the hilum of the ovary"],
+   ["Contains", "Ovarian vessels, lymphatic vessels and nerves entering the hilum"]
+  ],
+  "clinical": "Because the surface of the ovary is not covered by peritoneum, ovarian tumours can spread directly into the broad ligament and the pelvic peritoneum."
+ },
+ "lobes-of-mammary-gland": {
+  "summary": "Glandular units of the breast, arranged like the segments of a pie and each draining towards the nipple. Their secretory tissue develops fully only in pregnancy.",
+  "location": "Within the subcutaneous tissue of the breast, radiating from the nipple to the edge of the pectoral fascia and overlapping the pectoralis major and serratus anterior.",
+  "structure": "Each lobe is a wedge of glandular tissue made up of smaller lobules and drained towards the nipple by a single duct. Fibrous septa separate the lobes and carry the suspensory ligaments.",
+  "function": "Produce milk under hormonal control during lactation and pass it along the lactiferous ducts to the nipple.",
+  "details": [
+   ["Blood supply", "Perforating branches of the internal thoracic artery, the lateral thoracic artery and the thoracodorsal artery"],
+   ["Nerve supply", "Anterior and lateral cutaneous branches of the intercostal nerves"],
+   ["Lymph drainage", "Mainly to the axillary lymph nodes, with some drainage to the internal thoracic nodes"]
+  ],
+  "clinical": "Most breast cancers arise from the ductal or lobular epithelium of these units and spread first to the axillary lymph nodes."
+ },
+ "lactiferous-ducts": {
+  "summary": "Channels that carry milk from each lobe of the breast to the nipple. They widen slightly near the areola before opening on the nipple surface.",
+  "location": "Running from the glandular lobes towards the nipple, converging in the subareolar tissue before reaching the nipple surface.",
+  "structure": "Each duct drains one lobe and is lined by two layers of epithelium with a thin muscular coat. Beneath the areola the ducts widen a little before their terminal openings.",
+  "function": "Convey milk to the nipple, where smooth muscle within the ducts and around the nipple helps eject it during suckling.",
+  "details": [
+   ["Type", "Excretory ducts of the mammary gland"],
+   ["Drains", "One lobe of the mammary gland each, opening at the nipple"],
+   ["Blood supply", "Perforating branches of the internal thoracic artery and the lateral thoracic artery"]
+  ],
+  "clinical": "A discharge from a single duct may come from an intraduct papilloma and is investigated when it is bloody or persistent."
+ },
+ "lactiferous-sinuses": {
+  "summary": "Small dilatations in the lactiferous ducts just behind the areola, said to hold milk briefly during feeding. Their form varies and they are not always distinct.",
+  "location": "Beneath the areola, at the junction of the ducts and their terminal openings at the nipple.",
+  "structure": "Short widenings of the lactiferous ducts surrounded by smooth muscle and connective tissue. They are more prominent during lactation and are not clearly defined in every breast.",
+  "function": "Hold a small amount of milk during feeding so that it can be released as the infant compresses the areola.",
+  "details": [
+   ["Type", "Dilatations of the lactiferous ducts"],
+   ["Drains", "Towards the terminal openings of the ducts at the nipple"]
+  ],
+  "clinical": "Gentle compression of the areola to express milk from these dilatations is part of the examination when a nipple discharge is being assessed."
+ },
+ "suspensory-ligaments-of-breast": {
+  "summary": "Fibrous bands that tether the skin of the breast to the pectoral fascia and hold the gland in shape. They loosen with age and allow the breast to droop.",
+  "location": "Running through the breast from the skin and nipple to the fascia over the pectoralis major and serratus anterior.",
+  "structure": "Strands of connective tissue passing between the lobes and fat to anchor the skin, also called the Cooper ligaments. They are continuous with the fibrous septa of the breast.",
+  "function": "Support the weight of the breast and keep the gland positioned on the chest wall.",
+  "details": [
+   ["Type", "Fibrous connective tissue bands, also called Cooper ligaments"],
+   ["Connects", "Skin of the breast to the fascia of the pectoralis major and serratus anterior"],
+   ["Resists", "Downward sagging of the breast tissue"]
+  ],
+  "clinical": "A breast cancer that pulls on these bands causes skin dimpling or retraction of the nipple, both of which are looked for during breast examination."
+ },
+ "adipose-tissue-of-breast": {
+  "summary": "Fat filling the spaces between the glandular lobes and ducts of the breast and giving much of its size and feel. It lies under the skin and in front of the pectoral fascia.",
+  "location": "Between the lobes of the mammary gland, beneath the skin and over the pectoral fascia, extending towards the axilla.",
+  "structure": "Fat arranged in lobules separated by the fibrous septa that carry the suspensory ligaments, with thickness varying between individuals and with body weight.",
+  "function": "Cushions and shapes the breast and gives the contrast between fat and glandular tissue that makes the breast visible on a mammogram.",
+  "details": [
+   ["Type", "Adipose tissue within the breast"],
+   ["Blood supply", "Perforating branches of the internal thoracic artery and the lateral thoracic artery"],
+   ["Lymph drainage", "Axillary lymph nodes"]
+  ],
+  "clinical": "The mix of fat and glandular tissue gives the breast its mammographic density, and dense breasts are harder to assess for small tumours."
+ },
+ "trigone-of-urinary-bladder": {
+  "summary": "Smooth triangular area inside the bladder between the two ureteric openings and the urethral opening. Its sensitivity to stretch signals when the bladder is filling.",
+  "location": "At the base of the bladder, with a ureteric opening at each upper corner and the internal urethral opening at the lower angle.",
+  "structure": "A smooth flat triangle of mucosa without rugae, firmly bound to the underlying muscle so that its surface stays smooth as the bladder fills and empties.",
+  "function": "Senses filling and contributes to the urge to empty, and its smooth surface directs urine towards the bladder outlet.",
+  "details": [
+   ["Blood supply", "Superior and inferior vesical branches of the internal iliac artery"],
+   ["Nerve supply", "Vesical plexus from the inferior hypogastric plexus, with pelvic splanchnic fibres"],
+   ["Lymph drainage", "External iliac and internal iliac lymph nodes"]
+  ],
+  "clinical": "Infection tends to persist in the trigone and cause recurrent trigonitis, and a tumour near a ureteric opening can block that ureter and dilate the kidney above."
+ },
+ "nipple": {
+  "summary": "Raised projection at the centre of the breast from which milk leaves the ducts during feeding. Its skin is rich in touch receptors and its smooth muscle ejects milk.",
+  "location": "At the centre of the breast, roughly over the fourth intercostal space, surrounded by the areola.",
+  "structure": "A small projection of skin pierced by the openings of the lactiferous ducts and containing smooth muscle that makes it erect when stimulated. Its skin carries many slowly and rapidly adapting mechanoreceptors.",
+  "function": "Delivers milk to the infant and, through its rich nerve supply, triggers the reflex that releases milk during suckling.",
+  "details": [
+   ["Blood supply", "Perforating branches of the internal thoracic artery, the lateral thoracic artery and the thoracodorsal artery"],
+   ["Nerve supply", "Lateral and anterior cutaneous branches of the fourth intercostal nerve"],
+   ["Lymph drainage", "Axillary lymph nodes, chiefly the pectoral group"]
+  ],
+  "clinical": "Retraction, crusting or ulceration of the nipple can be an early sign of an underlying breast cancer and is examined together with the rest of the breast."
+ },
+ "areola-of-breast": {
+  "summary": "Pigmented circular skin around the nipple that deepens in colour under hormonal influence. It holds smooth muscle and glands that lubricate the nipple.",
+  "location": "On the front of the breast, concentric with the nipple at the centre of the breast mound.",
+  "structure": "A circular area of pigmented skin containing smooth muscle fibres, sweat and sebaceous glands and the areolar tubercles on its surface. Its colour darkens in pregnancy and with age.",
+  "function": "Protects and lubricates the nipple, and its smooth muscle helps erect the nipple and express milk during feeding.",
+  "details": [
+   ["Blood supply", "Perforating branches of the internal thoracic artery and the lateral thoracic artery"],
+   ["Nerve supply", "Anterior and lateral cutaneous branches of the intercostal nerves"]
+  ],
+  "clinical": "Paget disease of the breast presents as a scaly or eczema-like change on the nipple and areola and is associated with an underlying breast cancer."
+ },
+ "areolar-tubercles": {
+  "summary": "Small raised glands on the areola that secrete oily fluid to protect and lubricate the nipple during feeding. They become more prominent in pregnancy.",
+  "location": "On the surface of the areola, arranged in a ring around the nipple.",
+  "structure": "Rounded elevations formed by large sebaceous glands in the areolar skin, each opening onto the surface near the nipple. They enlarge during pregnancy and regress after lactation.",
+  "function": "Produce a lipid secretion that keeps the nipple supple and protects the skin of the areola during suckling.",
+  "details": [
+   ["Type", "Sebaceous glands of the areolar skin"],
+   ["Nerve supply", "Anterior and lateral cutaneous branches of the intercostal nerves"]
+  ],
+  "clinical": "A blocked or inflamed tubercle can cause a tender lump in the areola, which is examined to exclude infection or an underlying mass."
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "subcutaneous-bursa-of-tuberosity-of-tibia": {
+  "summary": "A superficial synovial bursa between the skin and the tibial tuberosity, reducing friction over the front of the upper shin.",
+  "location": "It lies in the subcutaneous tissue directly over the tibial tuberosity, below the patella.",
+  "structure": "It is a small superficial bursa over the bony prominence of the tibial tuberosity, separate from the deep infrapatellar bursa.",
+  "function": "It reduces friction between the skin and the tibial tuberosity during kneeling and knee movement.",
+  "details": [["Type", "Subcutaneous synovial bursa"], ["Location", "Between the skin and the tibial tuberosity"], ["Function", "Reduces friction and pressure over the tibial tuberosity"]],
+  "clinical": "It may become inflamed after prolonged kneeling or direct trauma, causing a localised swelling over the tibial tuberosity."
+ },
+ "subcutaneous-calcaneal-bursa": {
+  "summary": "A superficial synovial bursa between the skin and the posterior calcaneum, protecting the heel where the Achilles tendon inserts.",
+  "location": "It lies in the subcutaneous tissue over the posterior surface of the calcaneal tuberosity near the insertion of the Achilles tendon.",
+  "structure": "It is a small superficial bursa at the back of the heel, superficial to the Achilles tendon insertion and distinct from the retrocalcaneal bursa.",
+  "function": "It reduces friction between the skin and the calcaneum, particularly from the counter of shoes during walking.",
+  "details": [["Type", "Subcutaneous synovial bursa"], ["Location", "Between the skin and the posterior calcaneum"], ["Function", "Reduces friction over the back of the heel"]],
+  "clinical": "Superficial calcaneal bursitis causes a tender red swelling at the back of the heel, often from tight footwear or a prominent calcaneal tuberosity."
+ },
+ "subcutaneous-infrapatellar-bursa": {
+  "summary": "A superficial synovial bursa between the skin and the distal patellar ligament region below the patella.",
+  "location": "It lies in the subcutaneous tissue below the patella, over the distal part of the patellar ligament just above the tibial tuberosity.",
+  "structure": "It is a small superficial bursa distinct from the subcutaneous prepatellar bursa above and the subcutaneous bursa over the tibial tuberosity below.",
+  "function": "It reduces friction between the skin and the patellar ligament during kneeling and knee flexion.",
+  "details": [["Type", "Subcutaneous synovial bursa"], ["Location", "Between the skin and the distal patellar ligament"], ["Function", "Reduces friction over the front of the knee below the patella"]],
+  "clinical": "Inflammation produces localised swelling and tenderness below the patella, sometimes called vicar's knee when related to kneeling."
+ },
+ "subcutaneous-prepatellar-bursa": {
+  "summary": "A superficial synovial bursa between the skin and the anterior surface of the patella, commonly inflamed by prolonged kneeling.",
+  "location": "It lies in the subcutaneous tissue directly over the anterior surface of the patella.",
+  "structure": "It is a superficial bursa between the skin and the prepatellar fascia covering the patella, separate from the subfascial and subtendinous prepatellar bursae.",
+  "function": "It reduces friction between the skin and the patella as the knee flexes and bears pressure during kneeling.",
+  "details": [["Type", "Subcutaneous synovial bursa"], ["Location", "Between the skin and the anterior surface of the patella"], ["Function", "Reduces friction and pressure over the patella"]],
+  "clinical": "Chronic inflammation, or housemaid's knee, produces a fluctuant swelling over the patella; septic bursitis is a risk with skin breaks and requires drainage and antibiotics."
+ },
+ "subcutaneous-trochanteric-bursa": {
+  "summary": "A superficial synovial bursa between the skin and the lateral surface of the greater trochanter.",
+  "location": "It lies in the subcutaneous tissue over the lateral aspect of the greater trochanter of the femur, deep to the iliotibial tract region.",
+  "structure": "It is a small superficial bursa over the lateral facet of the greater trochanter, distinct from the deeper trochanteric bursae under the gluteal tendons.",
+  "function": "It reduces friction between the skin and the greater trochanter during hip movement and lying on the side.",
+  "details": [["Type", "Subcutaneous synovial bursa"], ["Location", "Between the skin and the greater trochanter"], ["Function", "Reduces friction and pressure over the lateral hip"]],
+  "clinical": "It may become inflamed from pressure or lying on the side, contributing to lateral hip pain that is tender directly over the trochanter."
+ },
+ "subdeltoid-bursa": {
+  "summary": "A synovial bursa between the deltoid muscle and the rotator cuff and greater tubercle, usually continuous with the subacromial bursa.",
+  "location": "It lies deep to the deltoid muscle over the greater tubercle of the humerus and the rotator cuff tendons, lateral to the acromion.",
+  "structure": "It commonly communicates with the subacromial bursa to form the subacromial-subdeltoid bursa, which extends over the humeral attachment of the rotator cuff.",
+  "function": "It reduces friction between the deltoid muscle and the underlying rotator cuff as the arm is abducted and rotated.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the deltoid and the rotator cuff and greater tubercle"], ["Function", "Facilitates gliding of the deltoid over the rotator cuff"]],
+  "clinical": "Subdeltoid bursitis is part of rotator cuff impingement and produces lateral shoulder pain and tenderness below the acromion."
+ },
+ "subfacial-prepatellar-bursa": {
+  "summary": "A synovial bursa deep to the fascia over the patella and superficial to the prepatellar aponeurosis.",
+  "location": "It lies over the anterior surface of the patella between the superficial fascia and the deeper fibrous plane covering the patella.",
+  "structure": "It is an intermediate bursa between the subcutaneous prepatellar bursa above and the subtendinous plane below.",
+  "function": "It reduces friction between the layers of fascia and tendon over the patella during knee movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the fascia and the deeper prepatellar fibrous layer"], ["Function", "Reduces friction over the anterior knee"]],
+  "clinical": "It may be involved alongside the subcutaneous prepatellar bursa in repetitive kneeling injuries."
+ },
+ "subtendinous-bursa-of-iliacus-muscle": {
+  "summary": "A synovial bursa between the iliacus tendon and the anterior hip capsule near its insertion, often communicating with the hip joint.",
+  "location": "It lies deep to the iliacus tendon near the lesser trochanter and the anterior aspect of the hip joint capsule.",
+  "structure": "It is the iliacus part of the iliopsoas bursal complex and frequently communicates with the hip joint cavity.",
+  "function": "It reduces friction between the iliacus tendon and the hip capsule and lesser trochanter during hip flexion.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the iliacus tendon and the anterior hip region"], ["Function", "Reduces friction during hip flexion and may communicate with the hip joint"]],
+  "clinical": "Fluid distension may accompany hip joint effusion and contribute to groin pain in iliopsoas bursitis."
+ },
+ "subtendinous-bursa-of-infraspinatus-muscle": {
+  "summary": "A synovial bursa between the infraspinatus tendon and the posterior shoulder capsule and greater tubercle.",
+  "location": "It lies deep to the infraspinatus tendon near its insertion on the greater tubercle of the humerus, posterior to the shoulder joint.",
+  "structure": "It is a small subtendinous bursa that often communicates with the shoulder joint cavity.",
+  "function": "It reduces friction between the infraspinatus tendon and the proximal humerus and capsule during shoulder movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the infraspinatus tendon and the posterior greater tubercle"], ["Function", "Reduces friction during shoulder rotation"]],
+  "clinical": "It may distend with glenohumeral joint fluid and is a rare contributor to posterior shoulder pain."
+ },
+ "subtendinous-bursa-of-obturator-internus": {
+  "summary": "A synovial bursa between the obturator internus tendon and the ischium at the lesser sciatic notch.",
+  "location": "It lies at the lesser sciatic notch between the obturator internus tendon and the bone as the tendon turns toward the greater trochanter.",
+  "structure": "It is a small subtendinous bursa related to the obturator internus tendon as it leaves the pelvis through the lesser sciatic foramen.",
+  "function": "It reduces friction between the obturator internus tendon and the ischial bone during lateral rotation of the hip.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the obturator internus tendon and the ischium"], ["Related muscle", "Obturator internus"]],
+  "clinical": "It is an uncommon source of deep gluteal pain and is difficult to distinguish clinically from other deep hip rotating injuries."
+ },
+ "subtendinous-bursa-of-sartorius-muscle": {
+  "summary": "A synovial bursa between the sartorius tendon and the underlying tibia and adjacent tendons near the pes anserinus.",
+  "location": "It lies on the anteromedial proximal tibia near the insertion of sartorius, in the pes anserinus region.",
+  "structure": "It is a small subtendinous bursa between sartorius and the deeper gracilis and semitendinosus tendons or the tibia.",
+  "function": "It reduces friction between the sartorius tendon and the underlying structures during knee flexion and rotation.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Near the insertion of sartorius on the anteromedial tibia"], ["Related muscle", "Sartorius"]],
+  "clinical": "It may contribute to medial proximal tibial pain in the pes anserinus region, alongside the anserine bursa."
+ },
+ "subtendinous-bursa-of-teres-major-muscle": {
+  "summary": "A synovial bursa between the teres major tendon and the humerus near its insertion on the medial side of the proximal arm.",
+  "location": "It lies between the tendon of teres major and the humerus near the medial lip of the intertubercular sulcus.",
+  "structure": "It is a small subtendinous bursa at the insertion of teres major, deep to the posterior axillary fold.",
+  "function": "It reduces friction between the teres major tendon and the humerus during medial rotation and adduction of the arm.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the teres major tendon and the humerus"], ["Related muscle", "Teres major"]],
+  "clinical": "It is rarely symptomatic and is an occasional cause of posterior shoulder or upper arm pain."
+ },
+ "subtendinous-bursa-of-tibialis-anterior": {
+  "summary": "A synovial bursa between the tibialis anterior tendon and the medial cuneiform and first metatarsal near its insertion.",
+  "location": "It lies on the dorsomedial aspect of the foot between the tibialis anterior tendon and the medial cuneiform and base of the first metatarsal.",
+  "structure": "It is a small subtendinous bursa near the distal attachment of tibialis anterior, deep to the extensor retinaculum.",
+  "function": "It reduces friction between the tibialis anterior tendon and the bones of the medial midfoot during dorsiflexion and inversion.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the tibialis anterior tendon and the medial midfoot bones"], ["Related muscle", "Tibialis anterior"]],
+  "clinical": "It may become inflamed with repetitive dorsiflexion or tight footwear, producing pain on the dorsomedial foot."
+ },
+ "subtendinous-bursa-of-trapezius-muscle": {
+  "summary": "A synovial bursa between the lower fibres of trapezius and the medial end of the spine of the scapula.",
+  "location": "It lies near the medial end of the spine of the scapula, between the inserting trapezius tendon and the bone.",
+  "structure": "It is a small subtendinous bursa at the vertebral border of the scapula where the lower trapezius inserts.",
+  "function": "It reduces friction between the trapezius tendon and the scapular spine during scapular movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the trapezius tendon and the medial end of the scapular spine"], ["Related muscle", "Trapezius"]],
+  "clinical": "It is a rare cause of upper back pain and may be irritated by repetitive scapular movement."
+ },
+ "subtendinous-bursa-of-triceps-brachii-muscle": {
+  "summary": "A synovial bursa between the distal triceps brachii tendon and the olecranon near its insertion.",
+  "location": "It lies deep to the triceps tendon just above its insertion on the olecranon of the ulna, at the posterior elbow.",
+  "structure": "It is a small subtendinous bursa separating the triceps tendon from the olecranon and the posterior elbow joint capsule.",
+  "function": "It reduces friction between the triceps tendon and the olecranon during elbow extension.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the triceps tendon and the olecranon"], ["Related muscle", "Triceps brachii"]],
+  "clinical": "It is distinct from the subcutaneous olecranon bursa; deep triceps bursitis may accompany posterior elbow impingement or triceps tendinopathy."
+ },
+ "subtendinous-calcaneal-bursa": {
+  "summary": "A deep synovial bursa between the Achilles tendon and the upper posterior calcaneum, also called the retrocalcaneal bursa.",
+  "location": "It lies between the anterior surface of the Achilles tendon and the upper posterior surface of the calcaneal tuberosity, just above the tendon insertion.",
+  "structure": "It is a constant bursa with a wedge of fat above it, deep to the Achilles tendon and separate from the subcutaneous calcaneal bursa.",
+  "function": "It reduces friction between the Achilles tendon and the calcaneum during ankle dorsiflexion and plantarflexion.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the Achilles tendon and the upper posterior calcaneum"], ["Function", "Reduces friction during ankle movement"]],
+  "clinical": "Retrocalcaneal bursitis causes deep heel pain and swelling just anterior to the Achilles tendon, often associated with Achilles tendinopathy or inflammatory arthritis."
+ },
+ "subtendinous-prepatellar-bursa": {
+  "summary": "A synovial bursa deep to the quadriceps tendon insertion just above the patella, usually communicating with the knee joint.",
+  "location": "It lies above the patella between the quadriceps tendon and the anterior surface of the distal femur.",
+  "structure": "It is the deep prepatellar bursa, continuous with or adjacent to the suprapatellar bursa and often opening into the knee joint cavity.",
+  "function": "It reduces friction between the quadriceps tendon and the distal femur during knee extension.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the quadriceps tendon and the distal femur above the patella"], ["Function", "Reduces friction during knee movement and may communicate with the knee joint"]],
+  "clinical": "Fluid within it reflects knee joint effusion, and it is not affected by the superficial kneeling injuries that inflame the subcutaneous prepatellar bursa."
+ },
+ "superior-bursa-of-biceps-femoris-muscle": {
+  "summary": "A synovial bursa between the proximal tendon of the long head of biceps femoris and the ischial tuberosity.",
+  "location": "It lies near the ischial tuberosity at the origin of the long head of biceps femoris, deep to the gluteus maximus.",
+  "structure": "It is a small subtendinous bursa at the upper attachment of biceps femoris, distinct from the inferior bursa near the fibular head.",
+  "function": "It reduces friction between the biceps femoris tendon and the ischial tuberosity during hip flexion and knee movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the proximal biceps femoris tendon and the ischial tuberosity"], ["Related muscle", "Biceps femoris"]],
+  "clinical": "It may be irritated in proximal hamstring tendinopathy and contributes to deep buttock pain on sitting."
+ },
+ "suprapatellar-bursa": {
+  "summary": "A large synovial bursa between the quadriceps tendon and the distal femur above the patella, which communicates with the knee joint.",
+  "location": "It lies above the patella deep to the quadriceps tendon and superficial to the distal femur, extending under the quadriceps muscle.",
+  "structure": "It develops from the knee joint cavity and usually remains continuous with it through an opening behind the quadriceps tendon.",
+  "function": "It reduces friction between the quadriceps tendon and the femur and accommodates fluid during knee movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the quadriceps tendon and the distal femur above the patella"], ["Function", "Reduces friction and communicates with the knee joint"]],
+  "clinical": "Knee effusions collect in the suprapatellar bursa, making it a reliable site for assessing fluid and for suprapatellar arthrocentesis or injection."
+ },
+ "trochanteric-bursa-of-gluteus-maximus-muscle": {
+  "summary": "A synovial bursa between the gluteus maximus tendon and the lateral aspect of the greater trochanter.",
+  "location": "It lies deep to the gluteus maximus tendon over the lateral facet of the greater trochanter of the femur.",
+  "structure": "It is one of the trochanteric bursae, separating the gluteus maximus and iliotibial tract from the greater trochanter.",
+  "function": "It reduces friction between the gluteus maximus tendon and the greater trochanter during hip flexion, extension and rotation.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the gluteus maximus tendon and the greater trochanter"], ["Related muscle", "Gluteus maximus"]],
+  "clinical": "Inflammation is a component of greater trochanteric pain syndrome, causing lateral hip pain and tenderness aggravated by lying on the affected side."
+ },
+ "trochanteric-bursa-of-gluteus-medius-muscle": {
+  "summary": "A synovial bursa between the gluteus medius tendon and the lateral and posterior facets of the greater trochanter.",
+  "location": "It lies deep to the gluteus medius tendon on the lateral and posterosuperior aspect of the greater trochanter.",
+  "structure": "It is one of the trochanteric bursae and lies beneath the gluteus medius tendon near its insertion.",
+  "function": "It reduces friction between the gluteus medius tendon and the greater trochanter during hip abduction and rotation.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the gluteus medius tendon and the greater trochanter"], ["Related muscle", "Gluteus medius"]],
+  "clinical": "It is commonly involved in greater trochanteric pain syndrome and gluteal tendinopathy, with pain on resisted abduction."
+ },
+ "trochanteric-bursa-of-gluteus-minimus-muscle": {
+  "summary": "A synovial bursa between the gluteus minimus tendon and the anterior facet of the greater trochanter.",
+  "location": "It lies deep to the gluteus minimus tendon on the anterior aspect of the greater trochanter of the femur.",
+  "structure": "It is one of the trochanteric bursae, separating the gluteus minimus tendon from the anterior greater trochanter.",
+  "function": "It reduces friction between the gluteus minimus tendon and the greater trochanter during hip abduction and medial rotation.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the gluteus minimus tendon and the anterior greater trochanter"], ["Related muscle", "Gluteus minimus"]],
+  "clinical": "Inflammation accompanies gluteus minimus tendinopathy and can cause anterior or lateral hip pain."
+ },
+ "anterior-belly-of-digastric-muscle": {
+  "summary": "The anterior belly of the digastric muscle, a suprahyoid muscle that depresses the mandible and elevates the hyoid bone.",
+  "location": "It lies below the mandible between the chin and the hyoid bone, forming the anteromedial boundary of the submandibular triangle.",
+  "structure": "It arises from the digastric fossa on the inner surface of the mandible near the symphysis and runs posterolaterally to the intermediate tendon at the hyoid.",
+  "function": "It depresses the mandible when the hyoid is fixed and elevates the hyoid bone during swallowing when the mandible is fixed.",
+  "details": [["Origin", "Digastric fossa of the mandible near the symphysis"], ["Insertion", "Intermediate tendon attached to the hyoid bone"], ["Nerve supply", "Mylohyoid branch of the inferior alveolar nerve (mandibular division of the trigeminal nerve)"], ["Blood supply", "Submental branch of the facial artery"], ["Action", "Depresses the mandible and elevates the hyoid bone"]],
+  "clinical": "It is derived from the first pharyngeal arch, and its nerve supply differs from that of the posterior belly; it is a landmark in neck dissections and submental surgery."
+ },
+ "geniohyoid-muscle": {
+  "summary": "A narrow suprahyoid muscle above the mylohyoid that draws the hyoid bone forward and upward and assists in depression of the mandible.",
+  "location": "It lies superior to the medial part of mylohyoid, deep to the mouth floor, between the chin and the body of the hyoid bone.",
+  "structure": "It arises from the inferior mental spine on the back of the mandibular symphysis and inserts on the anterior surface of the body of the hyoid bone, lying beside its fellow.",
+  "function": "It pulls the hyoid bone and tongue upward and forward during swallowing and dilates the upper airway; with the hyoid fixed it assists in depressing the mandible.",
+  "details": [["Origin", "Inferior mental spine of the mandible"], ["Insertion", "Anterior surface of the body of the hyoid bone"], ["Nerve supply", "C1 fibres carried with the hypoglossal nerve"], ["Blood supply", "Branches of the lingual and sublingual arteries"], ["Action", "Elevates and advances the hyoid bone and assists mandibular depression"]],
+  "clinical": "Together with genioglossus it helps keep the pharyngeal airway open, and its position is relevant in airway obstruction during sleep or anaesthesia."
+ },
+ "intermediate-tendon-of-digastric-muscle": {
+  "summary": "The tendon joining the two bellies of the digastric muscle, which perforates stylohyoid and is tethered to the hyoid bone by a fibrous loop.",
+  "location": "It lies at the side of the greater cornu of the hyoid bone, between the anterior and posterior bellies of the digastric.",
+  "structure": "It is formed by the union of the anterior and posterior bellies, perforates stylohyoid near its insertion and is held by a fibrous loop attached to the hyoid body and greater cornu, sometimes lined by a synovial sheath.",
+  "function": "It transmits the pull of both digastric bellies to the hyoid bone and acts as a pulley that changes the direction of muscle force.",
+  "details": [["Connects", "Anterior and posterior bellies of the digastric muscle"], ["Relations", "Perforates stylohyoid and passes through a fibrous loop on the hyoid bone"], ["Function", "Transmits force between the digastric bellies and the hyoid"]],
+  "clinical": "It is a surgical landmark for the submandibular triangle and is closely related to the facial artery and the hypoglossal nerve."
+ }
+}

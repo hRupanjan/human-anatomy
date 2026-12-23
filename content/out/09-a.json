@@ -1,0 +1,178 @@
+{
+"suprarenal-gland": {
+"summary": "Paired endocrine glands that sit like caps on the kidneys, releasing steroid hormones from an outer cortex and catecholamines from an inner medulla.",
+"location": "Each lies in the retroperitoneum on the upper pole of its kidney, wrapped in perirenal fat inside the renal fascia. The right gland is pyramidal and nestles behind the inferior vena cava, while the left is crescentic along the medial side of its kidney.",
+"structure": "An outer cortex of three zones, glomerulosa, fasciculata and reticularis, surrounds a paler central medulla. A fibrous capsule and a dense arterial plexus enclose both layers.",
+"function": "The cortex secretes mineralocorticoids, glucocorticoids and androgens, while the medulla releases noradrenaline and adrenaline into the bloodstream.",
+"details": [["Blood supply", "Superior, middle and inferior suprarenal arteries, from the inferior phrenic artery, the aorta and the renal artery"], ["Nerve supply", "Preganglionic sympathetic fibres from the greater splanchnic nerve reach the medulla through the coeliac plexus"]],
+"clinical": "Tumours are often found incidentally on scans made for other reasons, while overproduction of cortisol causes Cushing's syndrome and deficiency of cortisol causes Addison's disease."
+},
+"thyroid-gland": {
+"summary": "An endocrine gland of the neck whose follicles release hormones that set the body's metabolic rate, along with calcitonin from parafollicular cells.",
+"location": "It lies in front of the upper trachea just below the thyroid cartilage of the larynx, deep to the strap muscles and covered by pretracheal fascia.",
+"structure": "Two lobes hug the sides of the trachea and larynx and are joined by an isthmus across the front of the trachea. Microscopically the gland is a mass of colloid-filled follicles lined by follicular cells, with scattered parafollicular cells between them.",
+"function": "Thyroid hormones raise metabolic rate and support normal growth and development, while calcitonin helps regulate the level of calcium in the blood.",
+"details": [["Blood supply", "Superior and inferior thyroid arteries, with an occasional thyroid ima artery"], ["Nerve supply", "Sympathetic fibres from the superior cervical ganglion and parasympathetic fibres from the vagus"], ["Lymph drainage", "Pretracheal and paratracheal nodes, then the deep cervical nodes"]],
+"clinical": "The gland enlarges to form a goitre when iodine intake is low, and surgery on it risks the nearby recurrent laryngeal nerve and parathyroid glands."
+},
+"corpus-cavernosum-of-penis": {
+"summary": "Paired erectile columns that run the length of the penis and fill with blood to make the shaft rigid during erection.",
+"location": "They lie within the penile shaft, one on each side of the midline, extending from the crus attached to the pubic arch forward to just behind the glans.",
+"structure": "Each column is a cylinder of trabecular smooth muscle and endothelium-lined lacunar spaces, surrounded by the tough tunica albuginea. In front, the two columns end bluntly and their rounded tips support the glans.",
+"function": "During erection, blood filling the lacunar spaces compresses the draining veins against the tunica albuginea, so blood is trapped and the shaft stiffens.",
+"details": [["Blood supply", "Deep artery of the penis, a branch of the internal pudendal artery"], ["Nerve supply", "Cavernous nerves carrying parasympathetic fibres from the pelvic plexus"], ["Lymph drainage", "Superficial and deep inguinal nodes"]],
+"clinical": "Blunt trauma to the erect penis can rupture a corpus cavernosum, a penile fracture that usually needs surgery, and fibrous plaques in its tunica albuginea cause Peyronie's disease."
+},
+"corpus-spongiosum-of-penis": {
+"summary": "The single midline erectile column that surrounds the urethra and stays soft during erection so that semen can pass.",
+"location": "It runs along the underside of the two corpora cavernosa from the urethral bulb behind to the tip of the penis in front.",
+"structure": "Behind, it expands as the urethral bulb; in front, it forms the glans penis over the rounded ends of the corpora cavernosa. Its tunica albuginea is thin and it holds less blood than the paired columns.",
+"function": "By remaining pliable it keeps the urethra open during erection and ejaculation, and it conducts the urethra to the external urethral orifice.",
+"details": [["Blood supply", "Urethral and bulbourethral arteries from the internal pudendal artery"], ["Nerve supply", "Parasympathetic fibres from the pelvic plexus and sensory fibres from the dorsal nerve of the penis"]],
+"clinical": "The spongy urethra within it is the usual site of gonococcal urethritis and of strictures after infection or trauma."
+},
+"ductus-deferens": {
+"summary": "A muscular tube that carries stored sperm from the tail of the epididymis toward the urethra at ejaculation.",
+"location": "It begins in the scrotum, ascends in the spermatic cord, passes through the inguinal canal and runs along the pelvic sidewall to the back of the prostate.",
+"structure": "A thick smooth muscle wall gives the duct a firm cord-like feel, and its narrow lumen is lined by pseudostratified columnar epithelium with stereocilia. At the base of the prostate its ampulla joins the duct of the seminal gland to form the ejaculatory duct.",
+"function": "Peristaltic waves in its muscle wall propel sperm rapidly toward the urethra during emission and mix them with secretions of the accessory glands.",
+"details": [["Blood supply", "Artery of the ductus deferens, usually from the superior vesical artery"], ["Nerve supply", "Sympathetic fibres from the pelvic and deferential plexuses"], ["Lymph drainage", "External and internal iliac nodes"]],
+"clinical": "Vasectomy, in which both ducts are divided and sealed, is a common and usually permanent form of contraception, though microsurgical reversal is sometimes possible."
+},
+"ejaculatory-duct": {
+"summary": "Short paired ducts that carry sperm and seminal fluid through the prostate to open onto the seminal colliculus of the prostatic urethra.",
+"location": "Each duct runs within the substance of the prostate from its base toward the prostatic urethra, opening beside its fellow on the seminal colliculus.",
+"structure": "It forms where the ampulla of the ductus deferens joins the duct of the seminal gland, and its short course ends in a narrow slit-like opening.",
+"function": "During emission it discharges sperm mixed with seminal and prostatic fluid into the prostatic urethra.",
+"details": [["Origin", "Union of the ampulla of the ductus deferens with the duct of the seminal gland"], ["Drains into", "Prostatic urethra at the seminal colliculus"]],
+"clinical": "Obstruction of the ejaculatory ducts is a recognised cause of low-volume absence of sperm and can be relieved by resection of the seminal colliculus."
+},
+"epididymis": {
+"summary": "A tightly coiled tube along the back of the testis where sperm complete their maturation and are stored until ejaculation.",
+"location": "It lies on the posterolateral surface of the testis within the scrotum, its head above receiving the efferent ductules and its tail below continuing as the ductus deferens.",
+"structure": "A single coiled duct several metres long is packed into a comma-shaped organ with head, body and tail. It is covered by the tunica vaginalis and gains increasing smooth muscle toward its tail.",
+"function": "Sperm pass slowly through it while acquiring motility and the ability to fertilise, and strong peristalsis of the tail releases them at ejaculation.",
+"details": [["Blood supply", "Testicular artery and the artery of the ductus deferens"], ["Nerve supply", "Sympathetic fibres from the testicular and deferential plexuses"], ["Lymph drainage", "Lumbar (para-aortic) nodes"]],
+"clinical": "Epididymitis, from urinary infection or a sexually transmitted infection, causes a tender swollen scrotum, and blocked tubules at its tail are a treatable cause of infertility."
+},
+"glans-penis": {
+"summary": "The sensitive expanded tip of the penis, formed by the end of the corpus spongiosum and carrying the external urethral orifice at its summit.",
+"location": "It caps the distal end of the penile shaft beyond the neck of the penis, overhanging the rounded ends of the corpora cavernosa.",
+"structure": "Its cone shape is moulded on the tips of the corpora cavernosa, and its base forms the projecting corona that overhangs the coronal sulcus. The covering skin is thin and is often partly hidden by the prepuce.",
+"function": "It is richly supplied with sensory endings for sexual sensation and directs urine and semen out through the external urethral orifice.",
+"details": [["Blood supply", "Dorsal arteries of the penis and the urethral artery"], ["Nerve supply", "Dorsal nerve of the penis, a branch of the pudendal nerve"], ["Lymph drainage", "Superficial inguinal nodes"]],
+"clinical": "Phimosis, in which the prepuce cannot be retracted over the glans, and inflammation of its mucosa, balanitis, are common reasons for circumcision."
+},
+"prostate": {
+"summary": "A chestnut-sized gland below the bladder whose muscular and glandular tissue surrounds the prostatic urethra and contributes milky alkaline fluid to semen.",
+"location": "It sits in the pelvic floor behind the pubic symphysis and in front of the rectum, with the bladder neck above and the urogenital diaphragm below.",
+"structure": "A fibromuscular capsule encloses glandular tissue arranged in zones, the peripheral zone around the urethra and the central zone around the ejaculatory ducts. The prostatic urethra and the ejaculatory ducts pass through its substance.",
+"function": "Its glandular cells secrete a slightly alkaline fluid that makes up much of the seminal volume, while its smooth muscle expels this fluid into the urethra at ejaculation.",
+"details": [["Blood supply", "Prostatic branches of the internal pudendal, vesical and middle rectal arteries"], ["Nerve supply", "Inferior hypogastric (pelvic) plexus"], ["Lymph drainage", "Internal iliac and sacral nodes"]],
+"clinical": "Benign enlargement compresses the prostatic urethra and obstructs urination with age, and adenocarcinoma usually arises in the peripheral zone where it can be felt on digital rectal examination."
+},
+"seminal-gland": {
+"summary": "Paired lobulated glands behind the bladder that secrete a fructose-rich fluid making up most of the volume of semen.",
+"location": "Each lies between the bladder and the rectum, lateral to the ampulla of the ductus deferens, with its tip pointing toward the upper end of the prostate.",
+"structure": "A coiled tube with many outpouchings is packed into a lobulated gland, and its straight excretory duct joins the ductus deferens to form the ejaculatory duct.",
+"function": "Its alkaline secretion nourishes sperm and forms the greater part of seminal fluid.",
+"details": [["Blood supply", "Artery of the ductus deferens and the vesical arteries"], ["Nerve supply", "Inferior hypogastric (pelvic) plexus"], ["Lymph drainage", "Internal iliac nodes"]],
+"clinical": "Infection of the glands, seminal vesiculitis, causes painful ejaculation and blood in the semen, and congenital absence of a gland is found in some men investigated for infertility."
+},
+"testis": {
+"summary": "The paired male gonads, which produce sperm and testosterone within the scrotum and are suspended in the spermatic cord.",
+"location": "They hang in the scrotum outside the abdominal cavity, the left usually slightly lower than the right, each covered by the tunica vaginalis.",
+"structure": "A tough tunica albuginea sends septa inward to divide the gland into lobules packed with seminiferous tubules, which drain into the rete testis in the mediastinum testis.",
+"function": "Sertoli cells nurture developing sperm in the seminiferous tubules, while the Leydig cells between them secrete testosterone under pituitary control.",
+"details": [["Blood supply", "Testicular artery, arising directly from the aorta"], ["Nerve supply", "Testicular (aortic) plexus, mainly sympathetic"], ["Lymph drainage", "Lumbar (para-aortic) nodes"]],
+"clinical": "A testis may fail to descend into the scrotum, and any painless scrotal lump needs prompt assessment because testicular tumours are the commonest cancer in young men."
+},
+"pleura": {
+"summary": "The two serous membranes that line each side of the thorax and cover each lung, separated by a fluid-filled potential space.",
+"location": "The visceral pleura coats the lung surface and dips into its fissures, while the parietal pleura lines the ribs, mediastinum, diaphragm and root of the neck.",
+"structure": "The two layers are continuous at the lung root, where their reflection forms the pulmonary ligament hanging below the hilum. Between them the pleural cavity holds only a thin film of serous fluid.",
+"function": "The fluid film lets the layers slide over each other during breathing, and surface tension keeps the lung expanded against the chest wall.",
+"details": [["Blood supply", "Intercostal arteries to the parietal pleura and bronchial arteries to the visceral pleura"], ["Nerve supply", "Intercostal and phrenic nerves supply the parietal pleura, while the visceral pleura feels no pain"]],
+"clinical": "Air or fluid entering the pleural cavity collapses the lung, and inflammation of the parietal pleura causes sharp pain felt over the chest wall."
+},
+"inferior-lobe-of-left-lung": {
+"summary": "The lower part of the left lung, behind the oblique fissure, containing the superior and basal segments that exchange gas.",
+"location": "It rests on the left hemidiaphragm behind the oblique fissure and fills the left costophrenic angle behind and below the root of the lung.",
+"structure": "Its superior segment caps the lobe, and the basal segments, anterior, lateral, posterior and medial, lie beneath it around the lung base; on many people the medial and anterior basal segments share a common bronchus.",
+"function": "It handles a large share of gas exchange, and when a patient lies flat its segments are the lowest points of the airway tree.",
+"details": [["Blood supply", "Branches of the left pulmonary artery and vein"], ["Supplied by", "Left inferior lobar bronchus"], ["Lymph drainage", "Inferior tracheobronchial and para-aortic nodes"]],
+"clinical": "Fluid collects in the costophrenic angle beside it when an effusion forms, and its superior segment is a classic site where aspirated material lodges."
+},
+"inferior-lobe-of-right-lung": {
+"summary": "The largest lobe of the right lung, below the horizontal and oblique fissures, forming the base over the right hemidiaphragm.",
+"location": "It lies behind and below the middle lobe, separated from it by the oblique fissure, and reaches from the hilum down to the right costophrenic angle.",
+"structure": "It has five bronchopulmonary segments, a superior segment and four basal segments named medial, anterior, lateral and posterior.",
+"function": "It provides a large surface for gas exchange and its basal segments occupy the lowest part of the right thorax in an upright patient.",
+"details": [["Blood supply", "Branches of the right pulmonary artery and vein"], ["Supplied by", "Right inferior lobar bronchus"], ["Lymph drainage", "Inferior tracheobronchial nodes"]],
+"clinical": "Pleural effusion blunts the right costophrenic angle beside it, and its superior segment is a frequent site of aspiration pneumonia."
+},
+"middle-lobe-of-right-lung": {
+"summary": "A wedge-shaped lobe of the right lung between the horizontal and oblique fissures, serving the front of the right lung base.",
+"location": "It sits anteriorly on the right hemidiaphragm, in front of the inferior lobe and below the superior lobe.",
+"structure": "It is the smallest of the three right lobes and is divided into medial and lateral bronchopulmonary segments by the middle lobe bronchus.",
+"function": "It adds gas-exchange surface over the anterior part of the right hemidiaphragm and along the right border of the heart.",
+"details": [["Blood supply", "Branches of the right pulmonary artery and vein"], ["Supplied by", "Right middle lobar bronchus"], ["Lymph drainage", "Tracheobronchial and bronchopulmonary nodes"]],
+"clinical": "Its narrow bronchus is easily obstructed by lymph nodes or tumour, producing middle lobe collapse and recurrent infection in that segment."
+},
+"superior-lobe-of-left-lung": {
+"summary": "The upper lobe of the left lung, above the oblique fissure, containing the apical, anterior and lingular segments.",
+"location": "It arches above the root of the left lung into the root of the neck, and its lower front part, the lingula, lies over the heart.",
+"structure": "It is divided into an apicoposterior segment, an anterior segment and the two lingular segments, superior and inferior, which correspond to the right middle lobe.",
+"function": "It carries out gas exchange over the upper left chest, and its cardiac notch leaves room for the heart on the left.",
+"details": [["Blood supply", "Branches of the left pulmonary artery and vein"], ["Supplied by", "Left superior lobar bronchus"], ["Lymph drainage", "Superior tracheobronchial nodes"]],
+"clinical": "The apicoposterior segment is a classic site of reactivation tuberculosis, and the lingula collapses when its bronchus is obstructed."
+},
+"superior-lobe-of-right-lung": {
+"summary": "The upper lobe of the right lung, above the horizontal fissure, supplying the apex and upper front of the right chest.",
+"location": "It fills the top of the right hemithorax and reaches above the level of the first rib into the root of the neck.",
+"structure": "It is drained by the eparterial bronchus and is divided into apical, posterior and anterior bronchopulmonary segments.",
+"function": "It provides gas exchange over the upper right chest, and its apex is the highest point of lung tissue in the thorax.",
+"details": [["Blood supply", "Branches of the right pulmonary artery and vein"], ["Supplied by", "Right superior lobar bronchus"], ["Lymph drainage", "Right tracheobronchial nodes"]],
+"clinical": "Tuberculosis characteristically affects its apical and posterior segments, and a tumour at the apex may press on the brachial plexus and the sympathetic chain."
+},
+"anterior-basal-segmental-bronchus-of-left-lung-bviii": {
+"summary": "The bronchus of the anterior basal segment of the left lower lobe, carrying air to the front of the left lung base.",
+"location": "It arises from the front of the basal stem of the left inferior lobar bronchus and passes forward and downward into the anterior part of the left lung base.",
+"structure": "It is a third-order bronchus with cartilage in its walls, and it divides into subsegmental bronchi within its segment, which lies behind the lower part of the oblique fissure.",
+"function": "It ventilates the anterior basal segment, the part of the left lung base that touches the lower end of the anterior border of the lung.",
+"details": [["Type", "Segmental (tertiary) bronchus, B VIII"], ["Supplies", "Anterior basal segment of the left inferior lobe"]],
+"clinical": "Obstruction by mucus or tumour collapses the anterior basal segment, a frequent site of chest infection after abdominal surgery."
+},
+"anterior-basal-segmental-bronchus-of-right-lung-bviii": {
+"summary": "A third-order bronchus of the right lower lobe that ventilates the anterior basal segment at the front of the right lung base.",
+"location": "It springs from the front of the basal stem of the right inferior lobar bronchus and passes forward and downward toward the front of the right lung base.",
+"structure": "It is one of four basal segmental bronchi of the right inferior lobe and divides into subsegmental branches within the anterior basal segment.",
+"function": "It ventilates the anterior basal segment, which reaches the lower part of the anterior surface of the right lung.",
+"details": [["Type", "Segmental (tertiary) bronchus, B VIII"], ["Supplies", "Anterior basal segment of the right inferior lobe"]],
+"clinical": "Collapse of its segment follows obstruction by secretions after surgery, and inhaled material often settles in this segment of an upright patient."
+},
+"anterior-segmental-bronchus-of-left-lung-biii": {
+"summary": "A branch of the left superior lobar bronchus that ventilates the anterior segment at the front of the left upper lobe.",
+"location": "It arises from the left superior lobar bronchus in front of the apicoposterior division and passes forward into the anterior segment of the left upper lobe.",
+"structure": "Its walls carry cartilage plates and it divides into subsegmental branches within a segment that reaches back to about the midaxillary line.",
+"function": "It ventilates the anterior segment of the left upper lobe, which lies over the front of the left hemithorax.",
+"details": [["Type", "Segmental (tertiary) bronchus, B III"], ["Supplies", "Anterior segment of the left superior lobe"]],
+"clinical": "A tumour in this bronchus obstructs the anterior segment and causes recurrent infection of the front of the left upper lobe."
+},
+"anterior-segmental-bronchus-of-right-lung-biii": {
+"summary": "The bronchus of the anterior segment of the right upper lobe, the most anterior of the three upper lobe segmental bronchi.",
+"location": "It comes off the lower division of the right superior lobar bronchus and runs forward into the anterior segment of the right upper lobe.",
+"structure": "It is a third-order bronchus with cartilage in its wall and divides into subsegmental bronchi within a segment that extends back toward the midaxillary line.",
+"function": "It ventilates the anterior segment of the right upper lobe, which lies over the front of the upper right chest.",
+"details": [["Type", "Segmental (tertiary) bronchus, B III"], ["Supplies", "Anterior segment of the right superior lobe"]],
+"clinical": "Obstruction of this bronchus by mucus or tumour collapses the anterior segment, one of the common sites of pneumonia in the right upper lobe."
+},
+"anteromedial-basal-segmental-bronchus-of-left-lung": {
+"summary": "A common trunk of the left lower lobe that supplies the fused anteromedial basal segment when the anterior and medial basal bronchi share one stem.",
+"location": "It arises from the front of the basal stem of the left inferior lobar bronchus and passes into the medial and anterior parts of the left lung base.",
+"structure": "On many left lungs the medial basal bronchus is small or fused with the anterior basal bronchus, so one stem supplies both territories, and this combined stem is the anteromedial basal bronchus.",
+"function": "It ventilates the anteromedial basal segment, which covers the front and inner part of the left lung base above the diaphragm.",
+"details": [["Type", "Segmental (tertiary) bronchus, B VII and B VIII when fused"], ["Supplies", "Anteromedial basal segment of the left inferior lobe"]],
+"clinical": "Because the medial basal bronchus varies so much between individuals, the anatomy must be checked on imaging before segmental resection of the left lower lobe."
+}
+}

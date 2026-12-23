@@ -1,0 +1,202 @@
+{
+ "external-abdominal-oblique-muscle": {
+  "summary": "The largest and most superficial of the flat abdominal muscles, whose fibres run inferomedially and whose aponeurosis forms the inguinal ligament.",
+  "location": "It covers the lateral and anterior abdomen, lying superficial to the internal oblique and deep to the superficial fascia and, lower down, the external spermatic fascia.",
+  "structure": "It arises by eight digitations from the lower eight ribs, interdigitating with serratus anterior and latissimus dorsi, and inserts into the anterior half of the outer lip of the iliac crest and, through its aponeurosis, the linea alba and pubic tubercle.",
+  "function": "Acting with the opposite internal oblique it rotates the trunk to the opposite side, and with both sides contracting it flexes the trunk and compresses the abdominal viscera.",
+  "details": [["Origin", "External surfaces and inferior borders of the lower eight ribs"], ["Insertion", "Anterior half of the outer lip of the iliac crest, linea alba and pubic tubercle via the aponeurosis"], ["Nerve supply", "Lower six thoracoabdominal nerves (T7 to T11) and subcostal nerve (T12)"], ["Blood supply", "Lower posterior intercostal and subcostal arteries, deep circumflex iliac artery"], ["Action", "Compresses abdominal contents, flexes trunk, rotates trunk to the opposite side"]],
+  "clinical": "Its aponeurosis forms the anterior wall of the inguinal canal, so weakness here contributes to direct inguinal hernias; the external oblique is also split during muscle-splitting appendicectomy incisions."
+ },
+ "inguinal-ligament": {
+  "summary": "A fibrous band rolled from the lower border of the external oblique aponeurosis between the anterior superior iliac spine and the pubic tubercle, marking the boundary between abdomen and thigh.",
+  "location": "It runs obliquely across the groin from the anterior superior iliac spine to the pubic tubercle, forming the superior border of the femoral triangle and the floor of the inguinal canal.",
+  "structure": "It is formed by the external oblique aponeurosis and is continuous inferolaterally with the fascia lata of the thigh, with a reflected part attaching to the pectineal line.",
+  "function": "It tethers the aponeurosis and contains the soft tissues passing from the trunk to the lower limb, with the femoral vessels and nerve passing deep to it.",
+  "details": [["Type", "Fibrous aponeurotic band (retinaculum)"], ["Connects", "Anterior superior iliac spine to the pubic tubercle"], ["Resists", "Lateral and downward displacement of structures crossing into the thigh"]],
+  "clinical": "The midpoint between its ends is a landmark for the femoral nerve, while the mid-inguinal point between the anterior superior iliac spine and pubic symphysis marks the femoral artery; it is also the lower limit for assessing inguinal and femoral hernias."
+ },
+ "internal-abdominal-oblique-muscle": {
+  "summary": "The middle flat muscle of the abdominal wall, whose fibres run superomedially from the iliac crest and groin to the lower ribs and linea alba.",
+  "location": "It lies deep to the external oblique and superficial to the transversus abdominis, forming the intermediate layer of the anterolateral abdominal wall.",
+  "structure": "It arises from the thoracolumbar fascia, the anterior two thirds of the iliac crest and the lateral half of the inguinal ligament, and inserts into the inferior borders of ribs 10 to 12 and the linea alba; in males the cremaster passes from its lower fibres.",
+  "function": "It flexes and rotates the trunk to the same side, acting with the opposite external oblique, and compresses the abdominal contents as an accessory muscle of expiration.",
+  "details": [["Origin", "Thoracolumbar fascia, anterior two thirds of iliac crest and lateral half of inguinal ligament"], ["Insertion", "Inferior borders of ribs 10 to 12, linea alba and pubic crest via the conjoint tendon"], ["Nerve supply", "Lower intercostal nerves, iliohypogastric and ilioinguinal nerves"], ["Blood supply", "Lower posterior intercostal, subcostal, deep circumflex iliac and inferior epigastric arteries"], ["Action", "Compresses abdomen, flexes trunk, rotates trunk to the same side"]],
+  "clinical": "Its lower fibres form the cremaster muscle which mediates the cremasteric reflex, and its aponeurosis contributes to the conjoint tendon that strengthens the medial posterior wall of the inguinal canal."
+ },
+ "linea-alba": {
+  "summary": "A midline fibrous raphe of the anterior abdominal wall formed by the fused aponeuroses of the abdominal muscles, running from xiphoid to pubic symphysis.",
+  "location": "It runs vertically in the midline of the abdomen between the two rectus abdominis muscles, from the xiphoid process to the pubic symphysis.",
+  "structure": "It consists of interwoven collagenous aponeurotic fibres from the external oblique, internal oblique and transversus abdominis, forming a relatively avascular plane with the umbilicus as a natural opening.",
+  "function": "It stabilises the anterior abdominal wall by balancing the pull of the paired muscles attached to it and serves as a midline anchor for the aponeuroses.",
+  "details": [["Type", "Midline fibrous raphe of dense connective tissue"], ["Extent", "Xiphoid process to pubic symphysis"], ["Function", "Stabilises the anterior abdominal wall and separates the rectus muscles"]],
+  "clinical": "A midline laparotomy is made through the linea alba because it is relatively avascular, while pregnancy or obesity can stretch it to produce diastasis recti and epigastric or umbilical hernias."
+ },
+ "pyramidalis-muscle": {
+  "summary": "A small triangular muscle in the lower rectus sheath that tenses the linea alba and is absent in about one fifth of people.",
+  "location": "It lies anterior to the inferior part of the rectus abdominis, contained within the rectus sheath just above the pubis.",
+  "structure": "It arises by tendinous fibres from the anterior pubic body, pubic crest and anterior pubic ligament, and its fibres taper upward to insert into the linea alba midway between the umbilicus and pubis.",
+  "function": "It tenses the linea alba, and its contraction is thought to support the midline during straining and abdominal compression.",
+  "details": [["Origin", "Anterior pubic body, pubic crest and anterior pubic ligament"], ["Insertion", "Linea alba midway between umbilicus and pubis"], ["Nerve supply", "Subcostal nerve (ventral ramus of T12)"], ["Blood supply", "Superior and inferior epigastric arteries"], ["Action", "Tenses the linea alba"]],
+  "clinical": "It may be absent on one or both sides and varies in size; its lower border is used by surgeons to identify the midline and linea alba when making a lower abdominal or classical caesarean incision."
+ },
+ "quadratus-lumborum-muscle": {
+  "summary": "A paired quadrilateral muscle of the posterior abdominal wall that laterally flexes the lumbar spine and fixes the twelfth rib during respiration.",
+  "location": "It lies on the posterior abdominal wall between the twelfth rib and the iliac crest, deep to the erector spinae and posterior to the kidney and psoas major.",
+  "structure": "It arises from the iliolumbar ligament and internal lip of the iliac crest and inserts into the lower border of the twelfth rib and the transverse processes of the upper four lumbar vertebrae.",
+  "function": "Unilateral contraction laterally flexes the lumbar spine and elevates the pelvis, while bilateral contraction extends the lumbar spine; it also steadies the twelfth rib for diaphragmatic contraction.",
+  "details": [["Origin", "Iliolumbar ligament and internal lip of the iliac crest"], ["Insertion", "Lower border of the twelfth rib and transverse processes of the upper four lumbar vertebrae"], ["Nerve supply", "Anterior branches of the ventral rami of T12 to L4"], ["Blood supply", "Lumbar arteries and deep circumflex iliac artery"], ["Action", "Lateral flexion and extension of the lumbar spine, fixation of the twelfth rib"]],
+  "clinical": "It is a common site of myofascial back pain from prolonged sitting or postural strain, and the lateral arcuate ligament of the diaphragm passes over its upper part."
+ },
+ "rectus-abdominis-muscle": {
+  "summary": "A long paired vertical muscle of the anterior abdominal wall that flexes the trunk and compresses the abdominal contents.",
+  "location": "It runs vertically on each side of the linea alba within the rectus sheath, from the pubis to the costal margin and xiphoid process.",
+  "structure": "It arises from the pubic crest and pubic symphysis and inserts into the xiphoid process and costal cartilages of ribs five to seven; tendinous intersections divide it into bellies.",
+  "function": "It flexes the thorax on the pelvis and compresses the abdominal viscera, stabilising the pelvis during movement and helping forced expiration.",
+  "details": [["Origin", "Pubic crest and pubic symphysis"], ["Insertion", "Xiphoid process and costal cartilages of ribs five to seven"], ["Nerve supply", "Lower six thoracoabdominal nerves (T7 to T12)"], ["Blood supply", "Superior and inferior epigastric arteries"], ["Action", "Flexes the trunk and compresses the abdominal contents"]],
+  "clinical": "The rectus sheath gives the muscle a dual blood supply useful for rectus abdominis flaps, while separation of the two muscles at the linea alba produces diastasis recti."
+ },
+ "transversus-abdominis-muscle": {
+  "summary": "The innermost flat muscle of the abdominal wall, whose horizontal fibres compress the abdominal contents and stabilise the trunk.",
+  "location": "It lies deep to the internal oblique and superficial to the transversalis fascia, forming the deepest muscular layer of the anterolateral abdominal wall.",
+  "structure": "It arises from the lateral third of the inguinal ligament, the anterior three quarters of the inner lip of the iliac crest and the inner surfaces of the lower six costal cartilages, and inserts into the linea alba and, with the internal oblique, into the pubic crest and pectineal line.",
+  "function": "It compresses the abdominal viscera and ribs, raises intra-abdominal pressure for forced expiration, coughing and defecation, and provides segmental stability to the spine.",
+  "details": [["Origin", "Lateral third of inguinal ligament, anterior three quarters of inner lip of iliac crest, inner surfaces of lower six costal cartilages and thoracolumbar fascia"], ["Insertion", "Linea alba and conjoint tendon to the pubic crest and pectineal line"], ["Nerve supply", "Lower intercostal nerves (T7 to T11), iliohypogastric and ilioinguinal nerves"], ["Blood supply", "Lower intercostal, subcostal, deep circumflex iliac and inferior epigastric arteries"], ["Action", "Compresses the abdominal contents, stabilises the spine and assists forced expiration"]],
+  "clinical": "Its lower aponeurosis forms the conjoint tendon medial to the inferior epigastric vessels, and the plane deep to it is used for transversus abdominis plane (TAP) regional blocks."
+ },
+ "anserine-bursa": {
+  "summary": "A synovial bursa deep to the pes anserinus tendons on the anteromedial proximal tibia, reducing friction between the tendons and bone.",
+  "location": "It lies on the anteromedial surface of the proximal tibia, deep to the conjoined tendons of sartorius, gracilis and semitendinosus and superficial to the tibial collateral ligament.",
+  "structure": "Also called the tibial intertendinous bursa, it is a flat synovial sac separating the pes anserinus from the underlying tibia and medial collateral ligament.",
+  "function": "It allows the pes anserinus tendons to glide smoothly over the medial tibial condyle and collateral ligament during knee flexion and rotation.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Deep to the pes anserinus on the anteromedial proximal tibia"], ["Function", "Reduces friction between the pes anserinus tendons and the tibia and medial collateral ligament"]],
+  "clinical": "Anserine bursitis causes pain and tenderness over the anteromedial proximal tibia, often in runners or people with knee osteoarthritis, and is distinguished from medial meniscal pathology by its below-joint-line tenderness."
+ },
+ "bicipitoradial-bursa": {
+  "summary": "A synovial bursa between the distal biceps brachii tendon and the radial tuberosity, easing the tendon as it rotates during pronation and supination.",
+  "location": "It lies in the cubital fossa between the distal tendon of biceps brachii and the anterior part of the radial tuberosity, wrapping partly around the tendon.",
+  "structure": "It is one of the two cubital fossa bursae, the other being the interosseous bursa, and lies deep to the bicipital aponeurosis.",
+  "function": "It provides frictionless movement of the biceps tendon over the proximal radius, and the rotating tuberosity compresses it during pronation.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the distal biceps tendon and the radial tuberosity"], ["Function", "Reduces friction during pronation and supination of the forearm"]],
+  "clinical": "Bicipitoradial bursitis is rare and may cause antecubital pain or compress the posterior interosseous nerve when distended by synovial debris."
+ },
+ "bursa-of-piriformis-muscle": {
+  "summary": "A small synovial bursa associated with the piriformis muscle at the posterior hip, reducing friction where the muscle passes toward the greater trochanter.",
+  "location": "It lies at the lateral part of the greater sciatic notch near the posterior hip capsule, along the path of the piriformis muscle toward the greater trochanter.",
+  "structure": "It is a small deep synovial sac between the piriformis tendon and the adjacent bone or hip capsule, with variable size and presence.",
+  "function": "It reduces friction between the piriformis muscle and the underlying bone or capsule during hip movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Near the posterior aspect of the hip joint along the piriformis muscle"], ["Related muscle", "Piriformis"]],
+  "clinical": "Inflammation is uncommon and may contribute to deep gluteal pain near the greater sciatic foramen."
+ },
+ "coracobrachial-bursa": {
+  "summary": "A small synovial bursa between the coracobrachialis muscle and the humerus, easing movement of the muscle near its insertion.",
+  "location": "It lies in the upper medial arm between the coracobrachialis muscle and the adjacent humerus, near the medial side of the shoulder.",
+  "structure": "It is a small deep bursa related to the insertion of coracobrachialis on the middle of the medial surface of the humeral shaft.",
+  "function": "It reduces friction between the coracobrachialis tendon and the humerus during arm movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between coracobrachialis and the humerus"], ["Related muscle", "Coracobrachialis"]],
+  "clinical": "It is a rare cause of medial arm or shoulder pain and is not usually visible on routine imaging."
+ },
+ "deep-infrapatellar-bursa": {
+  "summary": "A synovial bursa between the distal patellar ligament and the anterior tibia, just above the tibial tuberosity.",
+  "location": "It lies deep to the patellar ligament on the anterior surface of the proximal tibia, separated from the knee joint by the infrapatellar fat pad.",
+  "structure": "It is a small synovial sac between the deep surface of the patellar ligament and the upper tibia, distinct from the superficial infrapatellar bursa under the skin.",
+  "function": "It reduces friction between the patellar ligament and the tibia during knee flexion and extension.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Deep to the patellar ligament, anterior to the proximal tibia"], ["Function", "Reduces friction between the patellar ligament and the tibia"]],
+  "clinical": "Deep infrapatellar bursitis is a cause of anterior knee pain and may be confused with patellar tendinopathy or Osgood-Schlatter disease."
+ },
+ "iliopectineal-bursa": {
+  "summary": "The largest synovial bursa of the hip region, lying between the iliopsoas tendon and the hip joint capsule and often communicating with the joint.",
+  "location": "It lies in front of the hip joint capsule, extending from the iliopubic eminence downward toward the lesser trochanter, deep to the iliopsoas tendon.",
+  "structure": "Also called the iliopsoas bursa, it is a large sac that separates the iliopsoas from the capsule and communicates with the hip joint through a circular aperture in some people; it may be partly septated.",
+  "function": "It allows the iliopsoas tendon to glide smoothly over the anterior hip capsule and iliopubic eminence during hip flexion and extension.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the iliopsoas tendon and the hip joint capsule"], ["Function", "Reduces friction during hip movement and may communicate with the hip joint"]],
+  "clinical": "Iliopsoas bursitis causes groin pain and may present as a pelvic mass; because it often communicates with the joint, hip effusion or arthritis can distend it."
+ },
+ "inferior-subtendinous-bursa-of-biceps-femoris-muscle": {
+  "summary": "A synovial bursa between the distal tendon of biceps femoris and the head of the fibula near its insertion.",
+  "location": "It lies at the posterolateral aspect of the knee, between the biceps femoris tendon and the fibular head or lateral collateral ligament.",
+  "structure": "It is a small deep subtendinous bursa near the insertion of biceps femoris on the fibular head, distinct from the superior bursa near the ischial tuberosity.",
+  "function": "It reduces friction between the biceps femoris tendon and the fibular head during knee flexion.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the distal biceps femoris tendon and the fibular head"], ["Related muscle", "Biceps femoris"]],
+  "clinical": "It may become inflamed in runners or after lateral knee injury and contribute to posterolateral knee pain."
+ },
+ "intermuscular-gluteal-bursae": {
+  "summary": "Synovial bursae between the gluteus maximus and the deeper gluteal muscles and trochanter, reducing friction in the buttock.",
+  "location": "They lie deep to the gluteus maximus over the greater trochanter and the underlying gluteus medius, gluteus minimus and short external rotators.",
+  "structure": "They form several small variable bursae in the intermuscular planes of the gluteal region, including the trochanteric bursal group.",
+  "function": "They allow the gluteus maximus and deeper gluteal muscles to glide over one another and over the greater trochanter during hip movement.",
+  "details": [["Type", "Synovial bursae"], ["Location", "Between gluteus maximus and the deeper gluteal muscles and trochanter"], ["Function", "Reduce friction during hip movement"]],
+  "clinical": "Inflammation of the intermuscular and trochanteric bursae contributes to greater trochanteric pain syndrome, with tenderness over the lateral hip."
+ },
+ "lateral-subtendinous-bursa-of-gastrocnemius-muscle": {
+  "summary": "A synovial bursa between the tendon of the lateral head of gastrocnemius and the lateral femoral condyle region.",
+  "location": "It lies at the posterolateral knee between the lateral head of gastrocnemius and the lateral femoral condyle or fibular collateral ligament.",
+  "structure": "It is a small subtendinous bursa that may communicate with the knee joint cavity.",
+  "function": "It reduces friction of the lateral head of gastrocnemius against the posterior knee capsule and lateral condyle during knee movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the lateral head of gastrocnemius and the posterolateral knee"], ["Related muscle", "Gastrocnemius (lateral head)"]],
+  "clinical": "It is rarely symptomatic on its own and may fill with joint fluid when it communicates with the knee."
+ },
+ "medial-subtendinous-bursa-of-gastrocnemius-muscle": {
+  "summary": "A synovial bursa between the tendon of the medial head of gastrocnemius and the semimembranosus tendon at the posteromedial knee.",
+  "location": "It lies at the posteromedial knee between the medial head of gastrocnemius and the semimembranosus tendon, deep to the medial collateral ligament.",
+  "structure": "It is the gastrocnemius-semimembranosus bursa and often communicates with the knee joint cavity.",
+  "function": "It reduces friction between the medial head of gastrocnemius and the semimembranosus tendon during knee movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between the medial head of gastrocnemius and the semimembranosus tendon"], ["Function", "Reduces friction at the posteromedial knee and often communicates with the joint"]],
+  "clinical": "Fluid distension of this bursa produces a Baker (popliteal) cyst, a swelling in the posteromedial popliteal fossa associated with knee effusion."
+ },
+ "sciatic-bursa-of-gluteus-maximus-muscle": {
+  "summary": "A synovial bursa between the lower border of gluteus maximus and the ischial tuberosity, cushioning the buttock during sitting.",
+  "location": "It lies deep to the gluteus maximus over the ischial tuberosity, near the origin of hamstring muscles and the sciatic nerve.",
+  "structure": "It is a variable synovial sac interposed between the gluteus maximus and the ischium, sometimes communicating with the hip region.",
+  "function": "It reduces friction and pressure between gluteus maximus and the ischial tuberosity during sitting and hip movement.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between gluteus maximus and the ischial tuberosity"], ["Related muscle", "Gluteus maximus"]],
+  "clinical": "Inflammation causes ischial bursitis with pain on sitting, sometimes called weaver's bottom, and must be distinguished from hamstring tendinopathy."
+ },
+ "sciatic-bursa-of-obturator-internus": {
+  "summary": "A synovial bursa between the obturator internus muscle and the lesser sciatic notch, reducing friction at the exit from the pelvis.",
+  "location": "It lies at the lesser sciatic notch between the obturator internus muscle or tendon and the bone of the ischium.",
+  "structure": "It is a small deep bursa associated with the obturator internus as it turns around the lesser sciatic notch toward the greater trochanter.",
+  "function": "It reduces friction between the obturator internus tendon and the ischium during lateral rotation of the hip.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between obturator internus and the lesser sciatic notch"], ["Related muscle", "Obturator internus"]],
+  "clinical": "It is an uncommon source of deep buttock pain and may be irritated in piriformis-like syndromes."
+ },
+ "semimembranosus-bursa": {
+  "summary": "A synovial bursa between the semimembranosus tendon and the medial head of gastrocnemius, commonly communicating with the knee joint.",
+  "location": "It lies at the posteromedial knee between the semimembranosus tendon and the medial head of gastrocnemius, deep to the medial collateral ligament.",
+  "structure": "Also called the gastrocnemius-semimembranosus bursa, it is often continuous with the knee joint cavity through a slit in the capsule.",
+  "function": "It reduces friction between the semimembranosus and the medial head of gastrocnemius during knee flexion and extension.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Between semimembranosus and the medial head of gastrocnemius"], ["Function", "Reduces friction at the posteromedial knee and commonly communicates with the joint"]],
+  "clinical": "Distension of the bursa produces a Baker cyst, which may rupture and mimic deep vein thrombosis with calf pain and swelling."
+ },
+ "subacromial-bursa": {
+  "summary": "The synovial bursa between the acromion and the supraspinatus tendon, allowing the rotator cuff to glide beneath the coracoacromial arch.",
+  "location": "It lies just below the acromion and coracoacromial arch, superficial to the supraspinatus tendon and deep to the deltoid, and usually communicates with the subdeltoid bursa.",
+  "structure": "It forms the subacromial-subdeltoid bursa with the subdeltoid bursa, extending laterally beyond the rotator cuff and medially to the acromioclavicular joint.",
+  "function": "It reduces friction and allows free movement of the rotator cuff and humerus relative to the acromion, coracoacromial arch and deltoid.",
+  "details": [["Type", "Synovial bursa"], ["Location", "Beneath the acromion and coracoacromial arch, above the supraspinatus tendon"], ["Function", "Facilitates gliding of the rotator cuff under the coracoacromial arch"]],
+  "clinical": "Subacromial bursitis and impingement cause painful abduction of the shoulder, and the bursa is a target for steroid injection and subacromial decompression."
+ },
+ "subcutaneous-acromial-bursa": {
+  "summary": "A superficial synovial bursa between the skin and the acromion, reducing friction over the point of the shoulder.",
+  "location": "It lies in the subcutaneous tissue over the acromion, superficial to the acromial periosteum.",
+  "structure": "It is a small superficial bursa over the lateral or superior surface of the acromion.",
+  "function": "It reduces friction between the skin and the acromion during shoulder movement and direct pressure.",
+  "details": [["Type", "Subcutaneous synovial bursa"], ["Location", "Between the skin and the acromion"], ["Function", "Reduces friction over the point of the shoulder"]],
+  "clinical": "It may become inflamed from direct pressure or trauma, producing superficial swelling and tenderness over the acromion."
+ },
+ "subcutaneous-bursa-of-lateral-malleolus": {
+  "summary": "A superficial synovial bursa between the skin and the lateral malleolus, cushioning the ankle against pressure and footwear.",
+  "location": "It lies in the subcutaneous tissue over the lateral malleolus of the fibula.",
+  "structure": "It is a small superficial bursa over the bony prominence of the lateral malleolus, distinct from the peroneal tendon sheaths.",
+  "function": "It reduces friction between the skin and the lateral malleolus during ankle movement and pressure from shoes.",
+  "details": [["Type", "Subcutaneous synovial bursa"], ["Location", "Between the skin and the lateral malleolus"], ["Function", "Reduces friction and pressure over the lateral malleolus"]],
+  "clinical": "It may become inflamed from tight footwear or recurrent ankle sprains, causing localised lateral ankle swelling."
+ },
+ "subcutaneous-bursa-of-medial-malleolus": {
+  "summary": "A superficial synovial bursa between the skin and the medial malleolus, reducing friction over the medial ankle.",
+  "location": "It lies in the subcutaneous tissue over the medial malleolus of the tibia.",
+  "structure": "It is a small superficial bursa over the medial malleolus, separate from the adjacent flexor tendon sheaths.",
+  "function": "It reduces friction between the skin and the medial malleolus during ankle movement and pressure.",
+  "details": [["Type", "Subcutaneous synovial bursa"], ["Location", "Between the skin and the medial malleolus"], ["Function", "Reduces friction and pressure over the medial malleolus"]],
+  "clinical": "Bursitis here is uncommon and may follow direct pressure, footwear irritation or chronic ankle instability."
+ }
+}

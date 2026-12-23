@@ -1,0 +1,186 @@
+{
+ "sigmoid-nodes": {
+  "summary": "Small lymph nodes lying along the sigmoid colon and its vessels within the sigmoid mesocolon, filtering lymph from the distal large bowel.",
+  "location": "They lie in the sigmoid mesocolon alongside the sigmoidal branches of the inferior mesenteric vessels, between the sigmoid colon and the posterior abdominal wall.",
+  "structure": "They form a group of small nodes arranged along the sigmoidal arteries and the marginal vessels of the sigmoid colon, with channels that follow the bowel wall and its mesentery.",
+  "function": "They receive lymph from the sigmoid colon and pass it centrally toward the inferior mesenteric nodes.",
+  "details": [["Drains", "Sigmoid colon and adjacent peritoneum"], ["Drains into", "Inferior mesenteric nodes"]],
+  "clinical": "They are removed with the sigmoid mesocolon during sigmoid colectomy for cancer, and their involvement guides the extent of lymphadenectomy."
+ },
+ "splenic-nodes": {
+  "summary": "Lymph nodes clustered at the hilum of the spleen and along the tail of the pancreas, collecting lymph from the spleen, stomach and pancreas.",
+  "location": "They sit at the splenic hilum and along the pancreaticolienal ligament beside the tail of the pancreas, deep in the left upper quadrant.",
+  "structure": "Also called pancreaticolienal nodes, they lie in close relation to the splenic vessels and the tail of the pancreas.",
+  "function": "They receive afferent lymph from the stomach, spleen and pancreas, and send efferent vessels to the suprapancreatic, infrapancreatic and omental nodes.",
+  "details": [["Drains", "Spleen, stomach and pancreas"], ["Drains into", "Suprapancreatic, infrapancreatic and omental nodes, then coeliac nodes and cisterna chyli"]],
+  "clinical": "Splenic hilar nodes are dissected during splenectomy and distal pancreatectomy, where their close relation to the pancreatic tail and splenic vessels requires care."
+ },
+ "subaortic-nodes": {
+  "summary": "Lymph nodes of the lumbar group situated below the bifurcation of the abdominal aorta, where they receive lymph returning from the pelvis and lower limbs.",
+  "location": "They lie in the angle between the common iliac arteries just below the aortic bifurcation, in front of the lower lumbar vertebrae.",
+  "structure": "They belong to the lumbar lymph nodes and are connected with the common iliac nodes below and the para-aortic nodes above.",
+  "function": "They receive lymph from the common iliac nodes and pass it upward to the lumbar trunks that form the cisterna chyli.",
+  "details": [["Drains", "Common iliac nodes"], ["Drains into", "Lumbar (latero-aortic) nodes and lumbar trunks"]],
+  "clinical": "Lower para-aortic and subaortic nodes are sampled in staging of testicular, ovarian and endometrial cancers, where they lie near the aortic bifurcation."
+ },
+ "subpyloric-nodes": {
+  "summary": "Lymph nodes grouped below the pylorus beside the gastroduodenal vessels, draining the pyloric region of the stomach.",
+  "location": "They lie immediately inferior to the pylorus and first part of the duodenum, along the right gastric and gastroduodenal vessels.",
+  "structure": "They form one of the perigastric nodal groups and connect with the suprapyloric nodes above the pylorus and the pancreaticoduodenal nodes below.",
+  "function": "They receive lymph from the pyloric antrum and canal and from the proximal duodenum, and send it toward the coeliac nodes.",
+  "details": [["Drains", "Pyloric part of the stomach and proximal duodenum"], ["Drains into", "Coeliac nodes via hepatic nodes"]],
+  "clinical": "Subpyloric nodes are routinely removed during gastrectomy for gastric cancer and form part of the regional nodal assessment."
+ },
+ "superficial-lateral-cervical-nodes": {
+  "summary": "Superficial cervical lymph nodes arranged along the external jugular vein, filtering lymph from the lateral neck and lower auricle.",
+  "location": "They lie on the superficial surface of the sternocleidomastoid muscle along the course of the external jugular vein.",
+  "structure": "They form part of the superficial lateral cervical chain, which follows the external jugular vein across the sternocleidomastoid.",
+  "function": "They receive lymph from the skin and superficial tissues of the lateral neck, the lower part of the auricle and the parotid region, and drain into the deep cervical nodes.",
+  "details": [["Drains", "Lateral neck skin, lower auricle and parotid region"], ["Drains into", "Deep cervical nodes"]],
+  "clinical": "They may become palpable in superficial skin infections of the neck or in malignancy of the lateral neck skin."
+ },
+ "superficial-parotid-nodes": {
+  "summary": "Small lymph nodes lying in the fascia over the parotid gland, draining the temple, front of the ear and lateral face.",
+  "location": "They lie on the superficial surface of the parotid gland and its capsule just in front of the auricle and over the parotid fascia.",
+  "structure": "They are grouped into preauricular and infra-auricular nodes over the parotid, separate from the deeper intraglandular parotid nodes.",
+  "function": "They receive lymph from the skin of the temple, the front of the auricle and the lateral face, and pass it to the deep parotid and superior deep cervical nodes.",
+  "details": [["Drains", "Temple, front of auricle and lateral facial skin"], ["Drains into", "Deep parotid nodes and superior deep cervical nodes"]],
+  "clinical": "They may enlarge with infections of the skin of the temple or ear, or with cutaneous malignancies of the lateral face."
+ },
+ "superior-diaphragmatic-nodes": {
+  "summary": "Lymph nodes on the thoracic surface of the diaphragm, arranged as anterior, middle and posterior sets that drain the diaphragm and convex surface of the liver.",
+  "location": "They lie on the superior aspect of the diaphragm, behind the xiphoid process anteriorly, near the phrenic nerves centrally and on the crura posteriorly.",
+  "structure": "The anterior set lies behind the xiphoid and near the seventh costal cartilages, the middle set lies where the phrenic nerves enter the diaphragm, and the posterior set lies on the crura.",
+  "function": "They receive lymph from the diaphragm and the convex surface of the liver; the anterior set passes to parasternal nodes, the middle set to posterior mediastinal nodes, and the posterior set connects with lumbar and posterior mediastinal nodes.",
+  "details": [["Drains", "Diaphragm and convex surface of the liver"], ["Drains into", "Parasternal nodes, posterior mediastinal nodes and lumbar nodes"]],
+  "clinical": "They provide a route by which hepatic and diaphragmatic disease can spread to mediastinal and parasternal nodes."
+ },
+ "superior-gluteal-nodes": {
+  "summary": "Lymph nodes lying along the superior gluteal vessels as they leave the pelvis through the greater sciatic foramen, draining the buttock and deep gluteal region.",
+  "location": "They sit above the piriformis muscle beside the superior gluteal vessels at the greater sciatic foramen.",
+  "structure": "They belong to the parietal pelvic nodes and follow the superior gluteal artery and vein from the internal iliac system into the gluteal region.",
+  "function": "They receive lymph from the deep gluteal region and posterior hip, and drain into the common iliac nodes.",
+  "details": [["Drains", "Deep gluteal region and posterior hip"], ["Drains into", "Common iliac nodes"]],
+  "clinical": "Their relation to the superior gluteal vessels places them at risk during posterior approaches to the hip and during pelvic lymph node dissection."
+ },
+ "superior-pancreaticoduodenal-nodes": {
+  "summary": "Lymph nodes along the superior pancreaticoduodenal vessels in the groove between the pancreatic head and the duodenum.",
+  "location": "They lie in the pancreaticoduodenal groove along the anterior and posterior superior pancreaticoduodenal vessels, close to the duodenal curve.",
+  "structure": "They form the upper part of the pancreaticoduodenal nodal chain, which follows the arterial arcades between the coeliac and superior mesenteric territories.",
+  "function": "They receive lymph from the head of the pancreas, the duodenum and the lower common bile duct, and drain toward the hepatic and coeliac nodes.",
+  "details": [["Drains", "Head of pancreas, duodenum and lower common bile duct"], ["Drains into", "Hepatic and coeliac nodes"]],
+  "clinical": "They are relevant in pancreaticoduodenectomy for tumours of the pancreatic head and periampullary region."
+ },
+ "superior-tracheobronchial-nodes": {
+  "summary": "Lymph nodes at the bifurcation of the trachea, positioned above the main bronchi where they drain the lower airways and lungs.",
+  "location": "They lie at the tracheal bifurcation in the angle between the trachea and the main bronchi, just above the carina.",
+  "structure": "They are part of the tracheobronchial nodes and connect with the inferior tracheobronchial and paratracheal nodes.",
+  "function": "They receive lymph from the bronchi, lower trachea and lung, and pass it to the paratracheal nodes and bronchomediastinal trunk.",
+  "details": [["Drains", "Trachea, bronchi and lungs"], ["Drains into", "Paratracheal nodes and bronchomediastinal trunk"]],
+  "clinical": "Enlargement of these nodes, for example in sarcoidosis or bronchial carcinoma, can widen the subcarinal angle and compress adjacent airways."
+ },
+ "superolateral-superficial-inguinal-nodes": {
+  "summary": "Superficial inguinal lymph nodes of the lateral part of the horizontal group, draining the lateral buttock, flank and upper thigh skin.",
+  "location": "They lie just below the lateral part of the inguinal ligament, near the anterior superior iliac spine.",
+  "structure": "They form the lateral portion of the horizontal superficial inguinal group, lying in the superficial fascia over the thigh.",
+  "function": "They receive lymph from the skin of the lateral buttock, the flank and the upper lateral thigh, and drain into the deep inguinal and external iliac nodes.",
+  "details": [["Drains", "Skin of lateral buttock, flank and upper lateral thigh"], ["Drains into", "Deep inguinal and external iliac nodes"]],
+  "clinical": "They are palpated in the upper lateral groin and may enlarge with cutaneous infection or melanoma of the buttock or flank."
+ },
+ "superomedial-superficial-inguinal-nodes": {
+  "summary": "Superficial inguinal lymph nodes of the medial horizontal group, draining the lower abdominal wall, external genitalia and perineum.",
+  "location": "They lie below the medial part of the inguinal ligament near the pubic tubercle and the superficial inguinal ring.",
+  "structure": "They form the medial portion of the horizontal superficial inguinal group, superficial to the spermatic cord or round ligament.",
+  "function": "They receive lymph from the lower abdominal wall, the external genitalia and perineum, and from the anal canal below the pectinate line; they drain into the deep inguinal and external iliac nodes.",
+  "details": [["Drains", "Lower abdominal wall, external genitalia, perineum and anal canal below the pectinate line"], ["Drains into", "Deep inguinal and external iliac nodes"]],
+  "clinical": "These nodes are the first involved in spread of squamous carcinoma of the vulva, penis or anal canal, and are assessed during groin dissection."
+ },
+ "suprapyloric-node": {
+  "summary": "A small lymph node lying above the pylorus along the right gastric vessels, draining the pyloric region of the stomach.",
+  "location": "It lies superior to the pylorus in the lesser omentum, beside the right gastric artery and vein.",
+  "structure": "It is one of the lesser curvature perigastric nodes and is closely related to the hepatic branch of the vagal trunk and the first part of the duodenum.",
+  "function": "It receives lymph from the pyloric part of the stomach and lesser curvature and drains toward the coeliac nodes.",
+  "details": [["Drains", "Pyloric region and lesser curvature of the stomach"], ["Drains into", "Coeliac nodes"]],
+  "clinical": "It is removed as part of the perigastric nodal dissection during gastrectomy for distal gastric cancer."
+ },
+ "thyroid-nodes": {
+  "summary": "Deep anterior cervical lymph nodes lying on and beside the thyroid gland, draining the thyroid and larynx.",
+  "location": "They lie on the anterior and lateral surfaces of the thyroid gland, deep to the infrahyoid strap muscles.",
+  "structure": "They belong to the deep anterior cervical nodes and connect with the pretracheal and paratracheal nodes as well as the internal jugular chain.",
+  "function": "They receive lymph from the thyroid gland and the upper trachea, and pass it to the deep cervical and paratracheal nodes.",
+  "details": [["Drains", "Thyroid gland and upper trachea"], ["Drains into", "Deep cervical and paratracheal nodes"]],
+  "clinical": "They are frequently involved in papillary thyroid carcinoma and are cleared with the central compartment nodes during thyroidectomy."
+ },
+ "anterior-axillary-nodes": {
+  "summary": "Lymph nodes of the pectoral group along the lower border of pectoralis minor, draining the anterior chest wall and much of the breast.",
+  "location": "They lie along the lower border of pectoralis minor in the axillary fat, in relation to the lateral thoracic vessels.",
+  "structure": "The group consists of several nodes accompanying the lateral thoracic artery on the medial wall of the axilla.",
+  "function": "They receive lymph from the skin and muscles of the anterior and lateral thoracic wall and from the central and lateral parts of the breast, and drain partly to the central and partly to the subclavicular axillary groups.",
+  "details": [["Drains", "Anterior and lateral thoracic wall and central and lateral breast"], ["Drains into", "Central and apical (subclavicular) axillary nodes"]],
+  "clinical": "They are a principal first station for breast cancer spread and are sampled in sentinel node biopsy and axillary dissection."
+ },
+ "anterior-tibial-node": {
+  "summary": "Lymph node or nodes lying along the anterior tibial vessels in the anterior compartment of the leg.",
+  "location": "They lie on the interosseous membrane beside the anterior tibial vessels in the upper anterior compartment of the leg.",
+  "structure": "They form a small deep group along the anterior tibial neurovascular bundle, with channels following the vessels.",
+  "function": "They receive lymph from the front of the leg and ankle, and drain upward toward the popliteal and deep inguinal nodes.",
+  "details": [["Drains", "Anterior compartment of the leg and front of ankle"], ["Drains into", "Popliteal and deep inguinal nodes"]],
+  "clinical": "They are an uncommon site of enlargement and are rarely reached in routine dissection."
+ },
+ "brachial-nodes": {
+  "summary": "Deep lymph nodes along the brachial vessels in the arm, draining the arm and forearm toward the axilla.",
+  "location": "They lie beside the brachial artery and veins in the medial part of the arm, deep to the deep fascia.",
+  "structure": "They form part of the deep lymphatic vessels of the upper limb that accompany the brachial vessels and interrupt the deep collecting trunks.",
+  "function": "They receive lymph from the arm and some deep forearm drainage, and pass it to the axillary (humeral) nodes.",
+  "details": [["Drains", "Arm and deep forearm"], ["Drains into", "Lateral (humeral) axillary nodes"]],
+  "clinical": "They are rarely involved clinically, but may enlarge with deep infections of the arm or with lymphoma."
+ },
+ "bucinator-node": {
+  "summary": "Small facial lymph node lying on the buccinator muscle opposite the angle of the mouth, draining the cheek and adjacent lip.",
+  "location": "It lies on the buccinator opposite the angle of the mouth, along the course of the facial artery and vein.",
+  "structure": "It is one of the facial nodes and is sometimes more than one node; the name is a variant spelling of buccinator node.",
+  "function": "It receives lymph from the skin and mucous membrane of the cheek and the adjacent lip, and drains into the submandibular nodes.",
+  "details": [["Drains", "Cheek and adjacent lip"], ["Drains into", "Submandibular nodes"]],
+  "clinical": "It may enlarge with infections or skin cancers of the cheek and is a rare site of facial metastasis."
+ },
+ "cystic-node": {
+  "summary": "Lymph node lying in the cystohepatic triangle near the neck of the gallbladder, draining the gallbladder and adjacent liver.",
+  "location": "It lies in the cystohepatic triangle between the cystic duct, common hepatic duct and the inferior surface of the liver.",
+  "structure": "It is closely related to the cystic artery and the neck of the gallbladder and is one of the hepatic nodes.",
+  "function": "It receives lymph from the gallbladder and the adjacent liver, and passes it toward the hepatic and coeliac nodes.",
+  "details": [["Drains", "Gallbladder and adjacent liver"], ["Drains into", "Hepatic and coeliac nodes"]],
+  "clinical": "It is the sentinel node of the gallbladder and is often identified during cholecystectomy; it may be involved in gallbladder carcinoma."
+ },
+ "deep-popliteal-nodes": {
+  "summary": "Deep lymph nodes in the popliteal fossa beside the popliteal vessels, draining the knee joint and deep structures of the leg.",
+  "location": "They lie deep to the popliteal fascia in the popliteal fossa, alongside the popliteal artery and vein.",
+  "structure": "They are a small deep group associated with the popliteal vessels and receive the superficial popliteal nodes.",
+  "function": "They receive lymph from the knee joint, capsule and deep tissues of the leg and foot, and drain into the deep inguinal nodes.",
+  "details": [["Drains", "Knee joint and deep tissues of leg and foot"], ["Drains into", "Deep inguinal nodes"]],
+  "clinical": "They are seldom palpable unless enlarged by deep infection or malignancy of the distal leg."
+ },
+ "inferior-epigastric-nodes": {
+  "summary": "Lymph nodes accompanying the inferior epigastric vessels in the lower anterior abdominal wall.",
+  "location": "They lie along the inferior epigastric artery and vein on the posterior aspect of the lower anterior abdominal wall.",
+  "structure": "They are a small parietal group connected with the external iliac nodes below and the lymphatic network of the anterior abdominal wall above.",
+  "function": "They receive lymph from the anterior abdominal wall below the umbilicus and drain into the external iliac nodes.",
+  "details": [["Drains", "Lower anterior abdominal wall"], ["Drains into", "External iliac nodes"]],
+  "clinical": "They are important in the spread of abdominal wall tumours and lie near the plane of dissection in lower abdominal and pelvic operations."
+ },
+ "infra-auricular-nodes": {
+  "summary": "Small lymph nodes below the auricle near the tail of the parotid gland, draining the lower ear and adjacent skin.",
+  "location": "They lie just below the lobule of the ear and behind the angle of the mandible, on the lower surface of the parotid region.",
+  "structure": "They belong to the superficial parotid and upper deep cervical region and are closely related to the parotid fascia and the great auricular nerve.",
+  "function": "They receive lymph from the lower auricle, the external acoustic meatus and the skin of the lower parotid region, and drain into the superior deep cervical nodes.",
+  "details": [["Drains", "Lower auricle, external acoustic meatus and lower parotid skin"], ["Drains into", "Superior deep cervical nodes"]],
+  "clinical": "They may enlarge with otitis externa, skin infection of the ear or parotid tumours."
+ },
+ "infraclavicular-nodes": {
+  "summary": "One or two deltopectoral lymph nodes beside the cephalic vein just below the clavicle, draining the superficial lateral upper limb.",
+  "location": "They lie in the deltopectoral groove between pectoralis major and deltoid, alongside the cephalic vein, immediately below the clavicle.",
+  "structure": "They sit in the course of the external collecting trunks of the arm and are also called deltopectoral nodes.",
+  "function": "They receive lymph from the radial side of the upper limb and the lateral part of the breast and drain into the apical axillary nodes.",
+  "details": [["Drains", "Radial side of the upper limb and lateral breast"], ["Drains into", "Apical (subclavicular) axillary nodes"]],
+  "clinical": "They are a route by which infection or tumour from the lateral arm or upper limb skin can reach the axilla."
+ }
+}

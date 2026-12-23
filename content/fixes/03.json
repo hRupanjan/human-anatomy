@@ -1,0 +1,576 @@
+{
+  "dorsal-radiocarpal-ligament": {
+    "summary": "A thin ligament on the back of the wrist running from the distal radius towards the triquetrum, steadying the radiocarpal joint.",
+    "structure": "It arises from the posterior border of the distal radius and passes distally and medially to the triquetrum, with attachments to the lunate and the lunotriquetral ligament. It blends with the dorsal intercarpal ligament.",
+    "details": [
+      [
+        "Type",
+        "Dorsal capsular ligament of the radiocarpal joint"
+      ],
+      [
+        "Connects",
+        "Distal radius to the triquetrum, with attachments to the lunate and lunotriquetral ligament"
+      ],
+      [
+        "Resists",
+        "Excessive palmar flexion of the wrist"
+      ]
+    ]
+  },
+  "superior-transverse-scapular-ligament": {
+    "structure": "It attaches at one end to the base of the coracoid process and at the other to the medial end of the scapular notch. The suprascapular nerve usually passes beneath it and the suprascapular artery usually runs above it. The vein can pass on either side.",
+    "details": [
+      [
+        "Type",
+        "Fibrous band across the suprascapular notch"
+      ],
+      [
+        "Connects",
+        "Base of the coracoid process to the medial end of the suprascapular notch"
+      ],
+      [
+        "Transmits",
+        "Suprascapular nerve usually beneath it, with the suprascapular artery usually above it"
+      ]
+    ]
+  },
+  "conoid-ligament": {
+    "summary": "The posteromedial part of the coracoclavicular ligament, a conical band that suspends the scapula from the clavicle and limits vertical separation."
+  },
+  "trapezoid-ligament": {
+    "function": "It stabilises the acromioclavicular joint, particularly against compression along the length of the clavicle.",
+    "details": [
+      [
+        "Type",
+        "Fibrous band, trapezoid part of the coracoclavicular ligament"
+      ],
+      [
+        "Connects",
+        "Upper surface of the coracoid process to the oblique ridge on the under surface of the clavicle"
+      ],
+      [
+        "Resists",
+        "Compression along the length of the clavicle"
+      ]
+    ]
+  },
+  "interclavicular-ligament": {
+    "summary": "A curved band joining the sternal ends of the clavicles across the top of the sternum. It limits upward movement of their medial ends.",
+    "function": "It limits upward movement of the medial ends of the clavicles, as can occur when the shoulders are depressed, and reinforces the tops of the sternoclavicular joints."
+  },
+  "intervertebral-disc-c2-c3": {
+    "summary": "The first disc below the axis, cushioning the joint between the second and third cervical vertebrae as the neck bends and turns."
+  },
+  "intervertebral-disc-c4-c5": {
+    "location": "It lies between the bodies of C4 and C5, behind the pharynx and in front of the spinal cord."
+  },
+  "intervertebral-disc-c5-c6": {
+    "summary": "The disc between the fifth and sixth cervical vertebrae, a highly mobile segment and a common site of cervical disc herniation.",
+    "location": "It sits between the bodies of C5 and C6 in the lower half of the neck, in front of the spinal cord. The pharynx becomes the oesophagus just in front of this region.",
+    "clinical": "A posterolateral herniation at C5-C6 can compress the C6 nerve root, causing thumb numbness, weak wrist extension and a reduced biceps reflex."
+  },
+  "intervertebral-disc-c6-c7": {
+    "summary": "The disc between the sixth and seventh cervical vertebrae cushions movement in the lower neck and is a common site of cervical disc herniation."
+  },
+  "intervertebral-disc-c7-t1": {
+    "structure": "The anulus fibrosus surrounds the nucleus pulposus at the transition from cervical to thoracic vertebral bodies. The C8 nerve root passes through the intervertebral foramen beside the disc."
+  },
+  "intervertebral-disc-l3-l4": {
+    "structure": "It is one of the thicker lumbar discs, with a broad anulus fibrosus around a gel-like nucleus. The L4 nerve root descends behind the disc in the lateral recess and exits through the foramen one level below."
+  },
+  "intervertebral-disc-l4-l5": {
+    "summary": "The disc between the fourth and fifth lumbar vertebrae, a common site of lumbar disc herniation and a frequent source of back and leg pain.",
+    "structure": "It is thick and wedge shaped, helping to maintain the lumbar lordosis, with a broad anulus fibrosus around a large nucleus. The L5 nerve root descends behind the disc in the lateral recess and exits through the foramen one level below.",
+    "clinical": "A posterolateral herniation here usually compresses the L5 nerve root, causing numbness over the top of the foot and weakness of dorsiflexion of the big toe and ankle."
+  },
+  "intervertebral-disc-t10-t11": {
+    "summary": "The disc between the tenth and eleventh thoracic vertebrae, in the lower thoracic spine where thoracic disc herniations are more common."
+  },
+  "intervertebral-disc-t11-t12": {
+    "function": "It absorbs load and permits flexion and extension at the lower end of the thoracic spine, with some rotation."
+  },
+  "intervertebral-disc-t4-t5": {
+    "location": "It lies in front of the thoracic spinal cord, at approximately the same level as the sternal angle and the second costal cartilages anteriorly."
+  },
+  "intervertebral-disc-t6-t7": {
+    "structure": "Its anulus fibrosus surrounds the nucleus pulposus between the vertebral endplates. The disc is relatively thin for the size of the adjacent vertebral bodies."
+  },
+  "intervertebral-disc-t9-t10": {
+    "location": "It lies between the bodies of T9 and T10 in the lower thoracic spine, in front of the thoracic spinal cord."
+  },
+  "nucleus-pulposus-c2-c3": {
+    "location": "It sits at the centre of the intervertebral disc between the bodies of C2 and C3, in front of the spinal cord."
+  },
+  "nucleus-pulposus-c3-c4": {
+    "location": "It lies deep in the disc between the bodies of C3 and C4, in front of the spinal cord."
+  },
+  "nucleus-pulposus-c4-c5": {
+    "location": "It lies in the middle of the disc between the bodies of C4 and C5, in front of the spinal cord."
+  },
+  "nucleus-pulposus-c5-c6": {
+    "summary": "The gel core of the disc between the fifth and sixth cervical vertebrae, which distributes load as the neck moves.",
+    "location": "It sits in the centre of the disc between the bodies of C5 and C6, in front of the spinal cord.",
+    "structure": "The nucleus is a soft proteoglycan gel contained by the anulus fibrosus and the cartilaginous endplates. It deforms as the disc is loaded during neck movement.",
+    "clinical": "A posterolateral herniation at this common level can press on the C6 nerve root and cause thumb numbness and weak wrist extension."
+  },
+  "nucleus-pulposus-c7-t1": {
+    "structure": "It is a water-rich gel held within the anulus fibrosus and between the cartilaginous endplates of the disc at the cervicothoracic junction."
+  },
+  "nucleus-pulposus-l1-l2": {
+    "summary": "The gel centre of the disc at the top of the lumbar spine, between the first and second lumbar vertebrae, near the usual level of the end of the spinal cord."
+  },
+  "nucleus-pulposus-l4-l5": {
+    "summary": "The gel core of the disc between the fourth and fifth lumbar vertebrae, at a common level for lumbar disc herniation.",
+    "structure": "It is a large water-rich gel contained by a broad anulus fibrosus and the cartilaginous endplates.",
+    "clinical": "A posterolateral herniation here usually presses on the L5 nerve root, weakening dorsiflexion of the big toe and ankle."
+  },
+  "nucleus-pulposus-t10-t11": {
+    "summary": "The gel centre of the disc between the tenth and eleventh thoracic vertebrae, which distributes compressive load in the lower thoracic spine.",
+    "clinical": "If this nucleus herniates backwards it can compress the thoracic spinal cord and cause leg weakness or sensory changes."
+  },
+  "nucleus-pulposus-t11-t12": {
+    "function": "It distributes compressive load across the disc during movement at the bottom of the thoracic spine."
+  },
+  "nucleus-pulposus-t12-l1": {
+    "summary": "The gel centre of the disc between the twelfth thoracic and first lumbar vertebrae. It spreads load where the thoracic spine meets the lumbar spine."
+  },
+  "nucleus-pulposus-t2-t3": {
+    "structure": "It is a small gel mass within a thin disc, contained by the anulus fibrosus and endplates. The ribs limit movement at this level."
+  },
+  "nucleus-pulposus-t4-t5": {
+    "location": "It lies within the disc between T4 and T5, in front of the thoracic spinal cord and approximately level with the sternal angle anteriorly."
+  },
+  "nucleus-pulposus-t6-t7": {
+    "structure": "It is a water-rich gel enclosed by the laminated anulus fibrosus and the cartilaginous endplates of a thin thoracic disc."
+  },
+  "nucleus-pulposus-t7-t8": {
+    "structure": "The nucleus is small and sits within the anulus fibrosus between the endplates. The rib cage limits movement at this level."
+  },
+  "nucleus-pulposus-t8-t9": {
+    "summary": "The gel core of the disc between the eighth and ninth thoracic vertebrae, which spreads load across the disc.",
+    "location": "It lies within the disc between T8 and T9, in front of the thoracic spinal cord."
+  },
+  "sacrococcygeal-symphysis": {
+    "location": "It lies between the apex of the sacrum and the first segment of the coccyx at the base of the spine, below the sacral hiatus."
+  },
+  "anterior-longitudinal-ligament": {
+    "details": [
+      [
+        "Type",
+        "Fibrous ligament reinforcing the vertebral column"
+      ],
+      [
+        "Connects",
+        "Anterior surfaces of the vertebral bodies and intervertebral discs along the spine"
+      ],
+      [
+        "Resists",
+        "Hyperextension of the vertebral column"
+      ]
+    ]
+  },
+  "interspinous-ligaments": {
+    "details": [
+      [
+        "Type",
+        "Fibrous ligaments between spinous processes"
+      ],
+      [
+        "Connects",
+        "Adjoining spinous processes from root to apex"
+      ],
+      [
+        "Resists",
+        "Flexion of the vertebral column"
+      ]
+    ]
+  },
+  "intertransverse-ligaments": {
+    "details": [
+      [
+        "Type",
+        "Fibrous ligaments between transverse processes"
+      ],
+      [
+        "Connects",
+        "Transverse processes of adjacent vertebrae"
+      ],
+      [
+        "Resists",
+        "Lateral flexion of the vertebral column"
+      ]
+    ]
+  },
+  "ligamenta-flava": {
+    "details": [
+      [
+        "Type",
+        "Paired elastic ligaments between laminae"
+      ],
+      [
+        "Connects",
+        "Laminae of adjacent vertebrae from C2-C3 to L5-S1"
+      ],
+      [
+        "Resists",
+        "Hyperflexion of the vertebral column"
+      ]
+    ]
+  },
+  "posterior-longitudinal-ligament": {
+    "location": "It lines the posterior surfaces of the vertebral bodies within the vertebral canal, from the body of the axis down to the sacrum.",
+    "details": [
+      [
+        "Type",
+        "Fibrous ligament within the vertebral canal"
+      ],
+      [
+        "Connects",
+        "Posterior surfaces of the vertebral bodies from the axis to the sacrum"
+      ],
+      [
+        "Resists",
+        "Hyperflexion and posterior disc protrusion"
+      ]
+    ]
+  },
+  "supraspinous-ligament": {
+    "summary": "A strong cord linking the tips of the spinous processes from C7 to the lower lumbar spine, resisting forward bending.",
+    "location": "It runs along the backs of the spinous processes from C7 to the lower lumbar spine, commonly ending at L4 or L5. Above C7 it continues as the nuchal ligament.",
+    "details": [
+      [
+        "Type",
+        "Fibrous ligament between spinous processes"
+      ],
+      [
+        "Connects",
+        "Tips of the spinous processes from C7 to the lower lumbar spine"
+      ],
+      [
+        "Resists",
+        "Hyperflexion of the vertebral column"
+      ]
+    ],
+    "clinical": "In a midline lumbar epidural approach, the needle passes through the supraspinous ligament before reaching the interspinous ligament and ligamentum flavum."
+  },
+  "external-intercostal-membrane": {
+    "clinical": ""
+  },
+  "internal-intercostal-membrane": {
+    "structure": "It is a thin fibrous sheet continuous with the internal intercostal muscle from the angle of the rib towards the vertebral column. The endothoracic fascia separates the chest wall from the parietal pleura.",
+    "clinical": ""
+  },
+  "costotransverse-ligament": {
+    "summary": "The short band joining the neck of a rib to the transverse process of the corresponding thoracic vertebra, helping to steady the costotransverse joint.",
+    "location": "It lies at the back of the chest between the neck of a rib and the transverse process of its own vertebra, medial to the costotransverse joint.",
+    "structure": "Short fibres fill the gap between the back of the rib neck and the front of the transverse process. The costotransverse joints and their ligaments are absent at ribs eleven and twelve.",
+    "function": "It steadies the rib neck and limits movement at the costotransverse joint as the chest wall moves during breathing.",
+    "details": [
+      [
+        "Type",
+        "Short fibrous ligament adjacent to a synovial joint"
+      ],
+      [
+        "Connects",
+        "Posterior surface of the rib neck to the anterior surface of the corresponding transverse process"
+      ],
+      [
+        "Resists",
+        "Excessive movement at the costotransverse joint"
+      ]
+    ],
+    "clinical": ""
+  },
+  "intra-articular-ligament-of-head-of-rib": {
+    "structure": "It is a flat band attaching the crest of the rib head to the intervertebral disc and dividing the joint into two synovial cavities. It is absent when the head has a single articular facet, as at ribs one, eleven and twelve and usually rib ten.",
+    "clinical": "CT can show displacement of a fractured or dislocated rib head at the costovertebral joint."
+  },
+  "radiate-ligament-of-head-of-rib": {
+    "summary": "A fan-shaped ligament spreading from the head of a rib to the adjacent vertebral bodies and the disc at a typical costovertebral joint.",
+    "location": "It covers the front of the joint of the head of the rib.",
+    "structure": "At a typical joint an upper band runs to the vertebra above, a lower band to the corresponding vertebra and a middle band to the intervening disc. The attachments vary at ribs whose heads articulate with a single vertebral body.",
+    "details": [
+      [
+        "Type",
+        "Fibrous ligament on the front of a synovial joint"
+      ],
+      [
+        "Connects",
+        "Head of a typical rib to the corresponding vertebral body, the body above and the intervening disc"
+      ],
+      [
+        "Resists",
+        "Displacement of the rib head from the vertebral column"
+      ]
+    ]
+  },
+  "apical-axillary-nodes": {
+    "summary": "The highest axillary lymph nodes, receiving lymph from other axillary groups as well as some lymph directly from the breast and upper limb.",
+    "structure": "These nodes receive efferents from other axillary groups. Direct afferents include lymphatics accompanying the cephalic vein and lymphatics from the upper part of the breast."
+  },
+  "central-superior-mesenteric-nodes": {
+    "function": "They filter lymph from much of the small intestine and from the colon within the territory of the superior mesenteric artery before it enters the intestinal lymphatic trunk.",
+    "details": [
+      [
+        "Drains",
+        "Intermediate mesenteric nodes and nodes along ileocolic and colic branches of the superior mesenteric artery"
+      ],
+      [
+        "Drains into",
+        "Intestinal lymphatic trunk, which conveys lymph towards the cisterna chyli"
+      ]
+    ]
+  },
+  "coeliac-nodes": {
+    "summary": "Nodes clustered around the coeliac trunk that filter lymph from upper abdominal organs including the stomach, proximal duodenum, liver, gallbladder, pancreas and spleen.",
+    "function": "They receive lymph that has passed through regional nodes of the foregut organs and convey it towards the thoracic duct.",
+    "details": [
+      [
+        "Drains",
+        "Stomach, proximal duodenum, liver, gallbladder, pancreas and spleen through regional lymph nodes"
+      ],
+      [
+        "Drains into",
+        "Intestinal lymphatic trunk and the cisterna chyli"
+      ]
+    ]
+  },
+  "cubital-nodes": {
+    "summary": "One or two lymph nodes just above the medial elbow that drain superficial lymphatics accompanying the basilic vein.",
+    "details": [
+      [
+        "Drains",
+        "Superficial tissues of the medial forearm and ulnar side of the hand"
+      ],
+      [
+        "Drains into",
+        "Lateral axillary nodes"
+      ]
+    ]
+  },
+  "ileocolic-nodes": {
+    "details": [
+      [
+        "Drains",
+        "Caecum, vermiform appendix, terminal ileum and lower ascending colon"
+      ],
+      [
+        "Drains into",
+        "Central superior mesenteric nodes"
+      ]
+    ]
+  },
+  "inferior-deep-lateral-cervical-nodes": {
+    "details": [
+      [
+        "Drains",
+        "Upper deep cervical nodes and lymphatics from the posterior neck"
+      ],
+      [
+        "Drains into",
+        "Jugular lymphatic trunk, which may join a lymphatic duct or empty directly into the veins at the root of the neck"
+      ]
+    ]
+  },
+  "inferior-superficial-inguinal-nodes": {
+    "summary": "The lower group of superficial inguinal nodes, lying along the great saphenous vein and receiving most superficial lymphatics of the lower limb.",
+    "function": "They filter superficial lymph from the lower limb and pass it to deep inguinal or external iliac nodes.",
+    "details": [
+      [
+        "Drains",
+        "Most superficial lymphatics of the lower limb. Some lymph from the lateral foot and posterolateral leg first passes to popliteal nodes."
+      ],
+      [
+        "Drains into",
+        "Deep inguinal and external iliac nodes"
+      ]
+    ],
+    "clinical": "They may enlarge after an infection of the foot or leg and can be involved in melanoma of the lower limb."
+  },
+  "intercostal-nodes": {
+    "clinical": "These posterior chest wall nodes may enlarge when a tumour spreads to the chest wall."
+  },
+  "intermediate-external-iliac-nodes": {
+    "summary": "Nodes along the external iliac vein between the medial and lateral chains of the external iliac group.",
+    "location": "They lie along the external iliac vein at the pelvic brim, between the medial and lateral groups.",
+    "structure": "They form a chain in the fat next to the external iliac vein and are part of the drainage pathway from the groin and pelvis.",
+    "details": [
+      [
+        "Drains",
+        "Lymph from the lower limb and pelvis through the external iliac chain"
+      ],
+      [
+        "Drains into",
+        "Common iliac nodes"
+      ]
+    ]
+  },
+  "intermediate-lumbar-nodes": {
+    "summary": "Lymph nodes between the abdominal aorta and inferior vena cava, receiving lymph from pelvic and abdominal drainage pathways.",
+    "location": "They lie between the abdominal aorta and the inferior vena cava, in front of the lumbar vertebrae.",
+    "structure": "They occupy the space between the two great vessels and receive afferents from the common iliac chains and nearby abdominal organs.",
+    "details": [
+      [
+        "Drains",
+        "Common iliac chains and lymphatics from abdominal organs such as the kidneys and gonads"
+      ],
+      [
+        "Drains into",
+        "Lumbar lymphatic trunks, which convey lymph towards the cisterna chyli"
+      ]
+    ],
+    "clinical": "Testicular cancer can spread to these nodes, particularly from a right-sided tumour. The first nodes involved vary with the side of the primary tumour."
+  },
+  "interpectoral-nodes": {
+    "clinical": "These nodes can receive breast cancer metastases and are included in axillary nodal staging."
+  },
+  "jugulodigastric-node": {
+    "summary": "A prominent upper deep cervical lymph node and an important drainage site for the palatine tonsil and nearby pharynx.",
+    "structure": "A large node near the upper end of the jugular chain. It receives lymph from the palatine tonsil and nearby parts of the pharynx and posterior tongue.",
+    "details": [
+      [
+        "Drains",
+        "Palatine tonsil, adjacent pharynx and posterior tongue"
+      ],
+      [
+        "Drains into",
+        "Lower deep cervical nodes"
+      ]
+    ]
+  },
+  "juxta-intestinal-mesenteric-nodes": {
+    "details": [
+      [
+        "Drains",
+        "Wall of the small intestine"
+      ],
+      [
+        "Drains into",
+        "Intermediate mesenteric nodes, then central superior mesenteric nodes"
+      ]
+    ]
+  },
+  "lateral-aortic-nodes": {
+    "summary": "Lymph nodes along the sides of the abdominal aorta that receive lymph from the pelvis and from retroperitoneal organs.",
+    "function": "They filter lymph from organs including the kidneys and gonads and receive lymph returning from the pelvis and lower limbs via the common iliac nodes."
+  },
+  "lateral-caval-nodes": {
+    "structure": "Small nodes in the fat beside the inferior vena cava, receiving lymph from the right kidney and suprarenal gland and from lower nodal chains.",
+    "function": "They filter lymph from the right retroperitoneum and convey it towards the lumbar lymphatic trunks.",
+    "details": [
+      [
+        "Drains",
+        "Right kidney, right suprarenal gland and other right retroperitoneal structures"
+      ],
+      [
+        "Drains into",
+        "Lumbar lymphatic trunks"
+      ]
+    ]
+  },
+  "left-colic-nodes": {
+    "function": "They filter lymph from the left side of the colon and pass it to the inferior mesenteric nodes near the aorta.",
+    "details": [
+      [
+        "Drains",
+        "Descending colon and splenic flexure"
+      ],
+      [
+        "Drains into",
+        "Inferior mesenteric nodes"
+      ]
+    ]
+  },
+  "middle-colic-nodes": {
+    "summary": "Lymph nodes along the middle colic artery that mainly drain the proximal transverse colon.",
+    "details": [
+      [
+        "Drains",
+        "Mainly the proximal transverse colon"
+      ],
+      [
+        "Drains into",
+        "Central superior mesenteric nodes"
+      ]
+    ]
+  },
+  "paracolic-superior-mesenteric-nodes": {
+    "location": "They lie close to the bowel wall beside the caecum, ascending colon and proximal transverse colon.",
+    "details": [
+      [
+        "Drains",
+        "Wall of the caecum, ascending colon and proximal transverse colon"
+      ],
+      [
+        "Drains into",
+        "Ileocolic, right colic and middle colic nodes"
+      ]
+    ]
+  },
+  "pararectal-nodes": {
+    "location": "They lie in the mesorectal fat surrounding the rectum, both above and below the peritoneal reflection.",
+    "details": [
+      [
+        "Drains",
+        "Wall of the rectum"
+      ],
+      [
+        "Drains into",
+        "Nodes along the superior rectal vessels and then the inferior mesenteric nodes"
+      ]
+    ]
+  },
+  "precaval-nodes": {
+    "structure": "Small nodes in the fat on the front of the inferior vena cava. They belong to the lumbar lymph node chains and can receive lymph from right-sided retroperitoneal organs.",
+    "function": "They filter lymph from the right retroperitoneum and convey it towards the lumbar lymphatic trunks.",
+    "details": [
+      [
+        "Drains",
+        "Right retroperitoneal structures, including the right kidney"
+      ],
+      [
+        "Drains into",
+        "Lumbar lymphatic trunks"
+      ]
+    ]
+  },
+  "pretracheal-nodes": {
+    "location": "They lie in front of the cervical trachea in the central compartment of the lower neck.",
+    "function": "They filter lymph from these central neck structures and pass it to paratracheal and lower deep cervical nodes.",
+    "details": [
+      [
+        "Drains",
+        "Thyroid gland, larynx and trachea"
+      ],
+      [
+        "Drains into",
+        "Paratracheal and lower deep cervical nodes"
+      ]
+    ]
+  },
+  "right-colic-nodes": {
+    "details": [
+      [
+        "Drains",
+        "Ascending colon"
+      ],
+      [
+        "Drains into",
+        "Central superior mesenteric nodes"
+      ]
+    ]
+  },
+  "right-gastro-omental-nodes": {
+    "function": "They filter lymph from the stomach and omentum and pass it through the infrapyloric nodes towards the coeliac nodes.",
+    "details": [
+      [
+        "Drains",
+        "Right part of the greater curvature of the stomach and adjacent greater omentum"
+      ],
+      [
+        "Drains into",
+        "Infrapyloric nodes and then towards the coeliac nodes"
+      ]
+    ]
+  }
+}

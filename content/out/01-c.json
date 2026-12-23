@@ -1,0 +1,304 @@
+{
+  "palatine-bone": {
+    "summary": "A paired L-shaped facial bone between the maxilla and sphenoid that forms part of the hard palate, nasal cavity and floor of the orbit.",
+    "location": "It lies at the back of the nasal cavity and hard palate, behind the maxilla and in front of the pterygoid plates of the sphenoid.",
+    "structure": "It has a horizontal plate forming the posterior part of the hard palate and a vertical plate forming the lateral nasal wall. Processes project to the maxilla, sphenoid and inferior concha, and it contains the greater and lesser palatine canals.",
+    "function": "It separates the nasal and oral cavities and carries the greater and lesser palatine nerves and vessels to the palate.",
+    "details": [
+      ["Type", "Irregular bone, paired"],
+      ["Articulates with", "Maxilla, sphenoid, ethmoid, inferior nasal concha, vomer, opposite palatine bone"],
+      ["Key landmarks", "Horizontal plate, vertical plate, pyramidal process, greater palatine foramen"]
+    ],
+    "clinical": "Oronasal fistulae or posterior palatal fractures may involve the horizontal plate, and the greater palatine canal is used for local anaesthetic block of the palate."
+  },
+  "parietal-bone": {
+    "summary": "One of the paired curved flat bones forming most of the roof and sides of the cranial vault.",
+    "location": "It lies at the superolateral side of the skull, between the frontal bone anteriorly, occipital bone posteriorly and temporal bone inferiorly, meeting its fellow at the sagittal suture.",
+    "structure": "It is quadrilateral and curved, with a smooth outer surface marked by the superior and inferior temporal lines and an inner surface grooved by meningeal vessels. Its corners meet the frontal, sphenoid, temporal and occipital bones at the pterion and lambdoid region.",
+    "function": "It protects the parietal lobe of the brain and gives attachment to the temporalis muscle and epicranial aponeurosis.",
+    "details": [
+      ["Type", "Flat cranial bone, paired"],
+      ["Articulates with", "Frontal, occipital, temporal, sphenoid, opposite parietal bone"],
+      ["Key landmarks", "Parietal eminence, temporal lines, pterion, sagittal and coronal sutures"]
+    ],
+    "clinical": "The pterion overlies the anterior branch of the middle meningeal artery, so a fracture there can cause an extradural haematoma."
+  },
+  "sacrum": {
+    "summary": "A large triangular bone formed by five fused sacral vertebrae, wedged between the hip bones at the base of the spine.",
+    "location": "It lies below the lumbar spine and between the two hip bones, forming the posterior wall of the pelvis.",
+    "structure": "The five fused vertebrae form a curved wedge with a base at S1, an apex at S5 and the sacral canal. The anterior surface is concave with four pairs of anterior sacral foramina, and the upper lateral parts bear auricular surfaces for the ilia.",
+    "function": "It transmits the weight of the trunk to the pelvic girdle and protects the sacral and coccygeal nerve roots.",
+    "details": [
+      ["Type", "Irregular bone, fused vertebrae"],
+      ["Articulates with", "Fifth lumbar vertebra, ilia at sacroiliac joints, coccyx"],
+      ["Key landmarks", "Sacral promontory, sacral canal, auricular surface, sacral hiatus"]
+    ],
+    "clinical": "Sacral fractures may cause cauda equina injury, and sacroiliac joint pain or sacroiliitis is assessed with provocation tests and imaging."
+  },
+  "sinus-of-frontal-bone": {
+    "summary": "One of the paired air-filled frontal sinuses within the frontal bone above the orbits, draining into the middle nasal meatus.",
+    "location": "Each lies between the inner and outer tables of the frontal bone above the medial part of the orbit, behind the superciliary arches.",
+    "structure": "The sinuses are usually asymmetrical and separated by a thin bony septum; they vary in size and may extend into the orbital roof. They drain through the frontonasal duct or ethmoidal infundibulum.",
+    "function": "They lighten the frontal bone, add resonance to the voice and produce mucus that drains into the middle meatus.",
+    "details": [
+      ["Type", "Paranasal air sinus"],
+      ["Drains into", "Middle nasal meatus via the frontonasal duct"],
+      ["Relations", "Above the orbit and anterior cranial fossa"]
+    ],
+    "clinical": "Frontal sinusitis can spread through the thin posterior table to cause intracranial infection or through the floor into the orbit."
+  },
+  "sinus-of-sphenoid-bone": {
+    "summary": "One of the paired air-filled sinuses within the sphenoid body, lying beneath the sella turcica and draining into the sphenoethmoidal recess.",
+    "location": "Each lies in the body of the sphenoid bone below the sella turcica and above the nasopharynx, behind the ethmoidal air cells.",
+    "structure": "They are often asymmetrical and separated by a thin septum that may deviate. The lateral wall is thin and related to the cavernous sinus, internal carotid artery and optic nerve.",
+    "function": "They reduce the weight of the skull and produce mucus that drains through the sphenoidal ostium into the sphenoethmoidal recess.",
+    "details": [
+      ["Type", "Paranasal air sinus"],
+      ["Drains into", "Sphenoethmoidal recess"],
+      ["Relations", "Inferior to the sella turcica, medial to the cavernous sinus and internal carotid artery"]
+    ],
+    "clinical": "Transsphenoidal surgery uses the sinus as a route to the pituitary gland, and infection can spread to the cavernous sinus or optic nerve."
+  },
+  "sphenoid-bone": {
+    "summary": "The butterfly-shaped unpaired bone at the centre of the cranial base that links the facial skeleton and cranial vault and houses the sphenoid sinuses.",
+    "location": "It lies at the middle of the skull base, behind the ethmoid and in front of the basilar part of the occipital bone, with wings extending to the sides.",
+    "structure": "It has a central body with the sella turcica on top, paired greater wings forming part of the middle cranial fossa, paired lesser wings, and pterygoid processes projecting inferiorly. Openings include the optic canal, superior orbital fissure and foramen rotundum.",
+    "function": "It supports the brain and pituitary gland and serves as an anchor for masticatory and pharyngeal muscles.",
+    "details": [
+      ["Type", "Irregular cranial bone, unpaired"],
+      ["Articulates with", "Frontal, parietal, temporal, ethmoid, occipital, vomer, zygomatic, palatine"],
+      ["Key landmarks", "Sella turcica, greater and lesser wings, pterygoid plates, optic canal, superior orbital fissure"]
+    ],
+    "clinical": "A middle cranial fossa fracture may involve the sphenoid and cause cerebrospinal fluid leak; the pterygoid plates are a key landmark in Le Fort fractures."
+  },
+  "stapes": {
+    "summary": "The stirrup-shaped smallest bone in the body, in the middle ear, whose footplate transmits vibrations to the inner ear.",
+    "location": "It lies in the medial wall of the middle ear, between the incus laterally and the oval window of the vestibule medially.",
+    "structure": "It has a head articulating with the lenticular process of the incus, anterior and posterior crura forming an arch, and a flat oval footplate held in the oval window by the annular ligament.",
+    "function": "It transmits mechanical vibrations from the incus to the perilymph of the inner ear, while the stapedius muscle dampens its movement.",
+    "details": [
+      ["Type", "Auditory ossicle"],
+      ["Articulates with", "Incus, oval window of the vestibule"],
+      ["Key landmarks", "Head, crura, footplate"],
+      ["Attachments", "Stapedius muscle at the neck"]
+    ],
+    "clinical": "Otosclerosis can fix the footplate and cause conductive hearing loss, treated by stapedectomy or stapedotomy; trauma can dislocate the stapes."
+  },
+  "temporal-bone": {
+    "summary": "The paired bone at the side and base of the skull that houses the middle and inner ear and forms part of the cranial vault and facial skeleton.",
+    "location": "It lies on the lateral side of the cranium and skull base, between the parietal, occipital, sphenoid and zygomatic bones.",
+    "structure": "It has squamous, petrous, mastoid, tympanic and styloid parts. The petrous part contains the bony labyrinth, the tympanic part surrounds the external acoustic meatus, and the mastoid part is pneumatised by mastoid air cells.",
+    "function": "It protects the inner ear and contains the middle ear cavity and ossicles; its zygomatic and mastoid processes serve as muscle attachments.",
+    "details": [
+      ["Type", "Irregular cranial bone, paired"],
+      ["Articulates with", "Parietal, occipital, sphenoid, zygomatic, mandible"],
+      ["Key landmarks", "Petrous part, mastoid process, styloid process, external acoustic meatus, zygomatic process"]
+    ],
+    "clinical": "Temporal bone fractures can damage the facial nerve, ossicles or inner ear; mastoiditis may spread to the middle cranial fossa or neck."
+  },
+  "thyroid-cartilage": {
+    "summary": "The largest laryngeal cartilage, forming the anterior and lateral walls of the larynx and the laryngeal prominence.",
+    "location": "It lies in the anterior neck below the hyoid bone and above the cricoid cartilage, at the level of C4 and C5.",
+    "structure": "It consists of two quadrilateral laminae fused in the midline to form the laryngeal prominence. Its posterior borders project as superior and inferior horns, and the inferior horns articulate with the cricoid. It is hyaline cartilage.",
+    "function": "It protects the vocal folds and gives attachment to the thyrohyoid membrane, strap muscles and vocal ligaments at the anterior commissure.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Articulates with", "Cricoid cartilage via inferior horns, hyoid bone via thyrohyoid membrane"],
+      ["Key landmarks", "Laminae, laryngeal prominence, superior and inferior horns, anterior commissure"]
+    ],
+    "clinical": "Laryngeal fractures may involve the thyroid cartilage and threaten the airway; the superior thyroid notch is a landmark for cricothyrotomy."
+  },
+  "vomer": {
+    "summary": "A thin plough-shaped unpaired bone forming the posteroinferior part of the nasal septum.",
+    "location": "It lies in the midline of the nasal cavity, below the perpendicular plate of the ethmoid and above the hard palate, between the two choanae.",
+    "structure": "It has a flat quadrilateral shape with two alae at its upper border that articulate with the sphenoid and the perpendicular plate of the ethmoid. Its inferior border articulates with the nasal crest of the maxilla and palatine bones, and its groove receives the septal cartilage.",
+    "function": "It separates the posterior nasal cavities and supports the mucoperiosteum of the nasal septum.",
+    "details": [
+      ["Type", "Flat facial bone, unpaired"],
+      ["Articulates with", "Sphenoid, ethmoid, maxilla, palatine bones, nasal septal cartilage"],
+      ["Key landmarks", "Vomerine alae, inferior border, posterior free border"]
+    ],
+    "clinical": "Vomerine deviation or spur can obstruct nasal airflow, and the vomer is a key landmark in transsphenoidal surgery and posterior septal resection."
+  },
+  "zygomatic-bone": {
+    "summary": "The paired cheek bone that forms the prominence of the cheek, the lateral wall and floor of the orbit, and part of the zygomatic arch.",
+    "location": "It lies on the lateral side of the face below the eye, between the maxilla, frontal bone, temporal bone and sphenoid.",
+    "structure": "It has a diamond-like shape with frontal, temporal, maxillary and sphenoidal processes and an orbital surface containing the zygomaticofacial and zygomaticotemporal foramina. It forms the inferolateral orbital rim.",
+    "function": "It protects the eye and lateral orbit and gives attachment to masseter and zygomaticus muscles.",
+    "details": [
+      ["Type", "Irregular facial bone, paired"],
+      ["Articulates with", "Maxilla, frontal, temporal, sphenoid"],
+      ["Key landmarks", "Frontal process, temporal process, orbital surface, zygomatic arch"]
+    ],
+    "clinical": "Zygomatic fractures are common in facial trauma and may cause diplopia, trismus or malar flattening; displaced fractures are repaired by open reduction."
+  },
+  "calcaneus": {
+    "summary": "The largest tarsal bone, forming the heel and transmitting body weight from the talus to the ground.",
+    "location": "It lies at the back of the foot, below the talus and behind the cuboid and navicular.",
+    "structure": "It is an irregular oblong bone with a posterior calcaneal tuberosity, a sustentaculum tali projecting medially, and facets for the talus above and the cuboid anteriorly. The calcaneal tendon attaches to its posterior surface.",
+    "function": "It provides the lever for plantarflexion through the calcaneal tuberosity and supports the longitudinal arches of the foot.",
+    "details": [
+      ["Type", "Tarsal bone, short bone"],
+      ["Articulates with", "Talus, cuboid"],
+      ["Key landmarks", "Calcaneal tuberosity, sustentaculum tali, lateral tubercle, sinus tarsi"]
+    ],
+    "clinical": "Calcaneus fractures often follow falls from height and are usually intra-articular; the thin skin over the heel makes wound complications and compartment syndrome a concern."
+  },
+  "cuboid-bone": {
+    "summary": "The cube-shaped tarsal bone on the lateral side of the foot, between the calcaneus and the bases of the fourth and fifth metatarsals.",
+    "location": "It lies in the lateral midfoot, anterior to the calcaneus and lateral to the navicular and lateral cuneiform.",
+    "structure": "It is roughly cube-shaped with a posterior facet for the calcaneus, anterior facets for the fourth and fifth metatarsals, and a medial facet for the lateral cuneiform and navicular. A groove for the fibularis longus tendon runs across its plantar surface.",
+    "function": "It stabilises the lateral column of the foot and acts as a pulley for the fibularis longus tendon, supporting the transverse arch.",
+    "details": [
+      ["Type", "Tarsal bone, short bone"],
+      ["Articulates with", "Calcaneus, fourth and fifth metatarsals, lateral cuneiform, navicular"],
+      ["Key landmarks", "Groove for fibularis longus tendon, plantar tuberosity, calcaneal process"]
+    ],
+    "clinical": "Cuboid fractures are uncommon and often associated with crush injury or lateral column disruption; the bone may need fixation to restore foot length."
+  },
+  "distal-phalanx-of-fifth-finger-of-foot": {
+    "summary": "The terminal bone of the fifth toe, with a small tuft supporting the nail and toe tip.",
+    "location": "It lies at the tip of the fifth toe, distal to the middle phalanx of the fifth toe.",
+    "structure": "It is the smallest distal phalanx of the foot, with a narrow base for the middle phalanx, a short body and a small distal tuberosity. The fifth toe often has only two phalanges because its middle and distal phalanges may be fused.",
+    "function": "It supports the nail and toe pulp and gives attachment to flexor digitorum longus and the dorsal extensor expansion.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Middle phalanx of fifth toe, or fused with it"],
+      ["Key landmarks", "Distal tuberosity, base, shaft"]
+    ],
+    "clinical": "Crush injuries and stubbed fifth-toe fractures are usually treated conservatively; fusion or absence of the distal interphalangeal joint is a normal variant."
+  },
+  "distal-phalanx-of-first-finger-of-foot": {
+    "summary": "The terminal bone of the big toe, stout and broad, supporting the nail and the weight-bearing pulp of the hallux.",
+    "location": "It lies at the tip of the first toe, distal to the proximal phalanx of the hallux.",
+    "structure": "It is the largest distal phalanx of the foot, with a broad base, short stout shaft and wide distal tuberosity. Like the thumb, the hallux has no middle phalanx.",
+    "function": "It transmits push-off forces during gait and supports the nail and pulp; flexor hallucis longus and extensor hallucis longus attach at its base.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal phalanx of hallux"],
+      ["Key landmarks", "Distal tuberosity, broad base, shaft"],
+      ["Attachments", "Flexor hallucis longus and extensor hallucis longus tendons"]
+    ],
+    "clinical": "Crush injury to the hallux tip can fracture the tuft, while repetitive shoe pressure may cause subungual haematoma or nail deformity."
+  },
+  "distal-phalanx-of-fourth-finger-of-foot": {
+    "summary": "The terminal bone of the fourth toe, with a small tuft supporting its nail and pulp.",
+    "location": "It lies at the tip of the fourth toe, distal to the middle phalanx of the fourth toe.",
+    "structure": "It has a small base, short body and narrow distal tuberosity. It is larger than the distal phalanx of the fifth toe but smaller than those of the middle toes.",
+    "function": "It supports the nail bed and toe pulp and receives the insertion of flexor digitorum longus through the fibrous flexor sheath.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Middle phalanx of fourth toe"],
+      ["Key landmarks", "Distal tuberosity, base, shaft"]
+    ],
+    "clinical": "Fractures usually result from stubbing or crush and are treated by neighbour strapping unless the joint or nail bed is badly disrupted."
+  },
+  "distal-phalanx-of-second-finger-of-foot": {
+    "summary": "The terminal bone of the second toe, with a tuft that supports the nail and toe tip.",
+    "location": "It lies at the tip of the second toe, distal to the middle phalanx of the second toe.",
+    "structure": "It has a narrow base and expanded tuft; it is longer than the distal phalanges of the fourth and fifth toes but shorter than that of the hallux. The second toe often has a long proximal phalanx and is prone to pressure from footwear.",
+    "function": "It supports the nail, toe pulp and distal interphalangeal joint and transmits flexor digitorum longus pull.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Middle phalanx of second toe"],
+      ["Key landmarks", "Distal tuberosity, base, shaft"]
+    ],
+    "clinical": "Subungual exostosis or crush injury may affect its tuft; fixed clawing of the second toe can follow imbalance of the intrinsic and long flexor tendons."
+  },
+  "distal-phalanx-of-third-finger-of-foot": {
+    "summary": "The terminal bone of the middle toe, with a supporting tuft for the nail and toe pulp.",
+    "location": "It lies at the tip of the third toe, distal to the middle phalanx of the third toe.",
+    "structure": "It has a base for the middle phalanx, a slender shaft and a small distal tuberosity. It is intermediate in size between the distal phalanges of the second and fourth toes.",
+    "function": "It supports the nail and toe pulp and is moved by flexor digitorum longus and the extensor apparatus.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Middle phalanx of third toe"],
+      ["Key landmarks", "Distal tuberosity, base, shaft"]
+    ],
+    "clinical": "Stubbed-toe fractures of the tuft are common and usually treated conservatively; nail bed laceration requires careful repair."
+  },
+  "femur": {
+    "summary": "The thigh bone, the longest and strongest bone in the body, transmitting weight from the hip to the knee.",
+    "location": "It runs through the thigh from the hip joint proximally to the knee joint distally.",
+    "structure": "Proximally, a rounded head articulates with the acetabulum, joined by a neck to the trochanters. The long shaft has a linea aspera posteriorly, and the distal end expands into medial and lateral condyles and epicondyles.",
+    "function": "It supports body weight, provides extensive attachment for hip and thigh muscles and acts as the main lever of the lower limb.",
+    "details": [
+      ["Type", "Long bone"],
+      ["Articulates with", "Hip bone at the acetabulum, tibia, patella"],
+      ["Key landmarks", "Head, neck, greater and lesser trochanters, linea aspera, condyles"]
+    ],
+    "clinical": "Neck of femur fractures are common in older adults and disturb the blood supply to the head, risking avascular necrosis; shaft fractures can cause significant blood loss."
+  },
+  "fibula": {
+    "summary": "The slender lateral bone of the leg, giving attachment to muscles and forming the lateral malleolus of the ankle.",
+    "location": "It lies on the lateral side of the leg, parallel and lateral to the tibia, from below the knee to the ankle.",
+    "structure": "Its proximal head articulates with the lateral tibial condyle, its shaft is slender and twisted, and its distal end expands into the lateral malleolus with a facet for the talus.",
+    "function": "It transmits some weight and stabilises the ankle; it gives origin to fibular and extensor muscles and does not participate in the knee joint.",
+    "details": [
+      ["Type", "Long bone"],
+      ["Articulates with", "Tibia at the proximal and distal tibiofibular joints, talus"],
+      ["Key landmarks", "Head, neck, lateral malleolus, shaft"]
+    ],
+    "clinical": "The common fibular nerve winds around the fibular neck and is vulnerable to injury there; ankle fractures often involve the lateral malleolus and syndesmosis."
+  },
+  "fifth-metatarsal-bone": {
+    "summary": "The most lateral metatarsal, with a prominent base tuberosity that receives the fibularis brevis tendon and is commonly fractured.",
+    "location": "It lies on the lateral side of the foot, between the cuboid and the proximal phalanx of the fifth toe.",
+    "structure": "Its base has a large tuberosity projecting laterally and a facet for the cuboid; its shaft is slender and its head articulates with the fifth proximal phalanx. The tuberosity is an apophysis in children.",
+    "function": "It supports the lateral longitudinal arch and gives attachment to fibularis brevis and fibularis tertius.",
+    "details": [
+      ["Type", "Long bone, metatarsal"],
+      ["Articulates with", "Cuboid, fourth metatarsal, proximal phalanx of fifth toe"],
+      ["Key landmarks", "Styloid process of the base, shaft, head"]
+    ],
+    "clinical": "Avulsion of the base tuberosity after ankle inversion is common; fractures at the metaphyseal-diaphyseal junction, known as Jones fractures, have a higher risk of non-union."
+  },
+  "first-metatarsal-bone": {
+    "summary": "The short stout metatarsal of the hallux, bearing two sesamoid bones under its head and playing a key role in push-off.",
+    "location": "It lies on the medial side of the foot, between the medial cuneiform and the proximal phalanx of the hallux.",
+    "structure": "It is the shortest and thickest metatarsal. Its base articulates with the medial cuneiform and occasionally the second metatarsal, its shaft is strong, and its head bears medial and lateral sesamoid bones in the flexor hallucis brevis tendons.",
+    "function": "It supports the medial longitudinal arch and bears weight during the toe-off phase of gait.",
+    "details": [
+      ["Type", "Long bone, metatarsal"],
+      ["Articulates with", "Medial cuneiform, proximal phalanx of hallux, sesamoid bones"],
+      ["Key landmarks", "Head with sesamoid facets, stout shaft, base"]
+    ],
+    "clinical": "Hallux valgus alters first metatarsal alignment; fractures may follow direct trauma and require restoration of length and alignment for normal gait."
+  },
+  "fourth-metatarsal-bone": {
+    "summary": "The lateral metatarsal of the midfoot, articulating with the cuboid and cuneiforms and supporting the transverse arch.",
+    "location": "It lies in the lateral midfoot, between the cuboid and lateral cuneiform proximally and the proximal phalanx of the fourth toe distally.",
+    "structure": "Its base articulates mainly with the cuboid, with small facets for the third metatarsal and lateral cuneiform. Its slender shaft has dorsal and plantar surfaces, and its head is rounded.",
+    "function": "It contributes to the transverse and lateral longitudinal arches and gives attachment to dorsal and plantar interossei.",
+    "details": [
+      ["Type", "Long bone, metatarsal"],
+      ["Articulates with", "Cuboid, lateral cuneiform, third and fifth metatarsals, proximal phalanx of fourth toe"],
+      ["Key landmarks", "Base, shaft, head"]
+    ],
+    "clinical": "Fractures may result from crush or stress injury; displacement can widen the forefoot and lead to metatarsalgia."
+  },
+  "intermediate-cuneiform-bone": {
+    "summary": "The middle of the three wedge-shaped cuneiform bones, the shortest, wedged between the medial and lateral cuneiforms and the second metatarsal.",
+    "location": "It lies in the medial midfoot, between the medial and lateral cuneiforms and proximal to the second metatarsal.",
+    "structure": "It is a wedge-shaped bone with the narrow edge plantar and the broad surface dorsal. It articulates with the navicular proximally, the second metatarsal distally and the adjacent cuneiforms.",
+    "function": "It locks the second metatarsal into the tarsometatarsal joint and helps maintain the transverse arch of the foot.",
+    "details": [
+      ["Type", "Tarsal bone, short bone"],
+      ["Articulates with", "Navicular, second metatarsal, medial and lateral cuneiforms"],
+      ["Key landmarks", "Wedge-shaped body, broad dorsal surface, narrow plantar edge"]
+    ],
+    "clinical": "Lisfranc injuries at the tarsometatarsal joint often involve disruption around the second metatarsal base and the intermediate cuneiform, requiring accurate reduction."
+  },
+  "lateral-cuneiform-bone": {
+    "summary": "The lateral wedge-shaped cuneiform bone, articulating with the third metatarsal and cuboid and contributing to the transverse arch.",
+    "location": "It lies in the lateral part of the midfoot, between the intermediate cuneiform and the cuboid, proximal to the third metatarsal.",
+    "structure": "It is wedge-shaped with a broad dorsal surface and narrow plantar edge. It articulates with the navicular proximally, the intermediate cuneiform and cuboid medially and laterally, and the second and third metatarsals distally.",
+    "function": "It stabilises the midfoot and participates in the transverse arch and tarsometatarsal joint.",
+    "details": [
+      ["Type", "Tarsal bone, short bone"],
+      ["Articulates with", "Navicular, cuboid, intermediate cuneiform, second and third metatarsals"],
+      ["Key landmarks", "Wedge-shaped body, dorsal surface, plantar edge"]
+    ],
+    "clinical": "Midfoot sprains and Lisfranc injuries may involve the lateral cuneiform and adjacent metatarsal bases; nondisplaced injuries may need protected weight bearing."
+  }
+}

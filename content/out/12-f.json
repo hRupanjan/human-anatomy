@@ -1,0 +1,178 @@
+{
+  "superficial-temporal-veins": {
+    "summary": "Paired veins on the side of the scalp that drain the temple and the top of the head into the retromandibular vein.",
+    "location": "They begin as a network over the side and vertex of the skull and descend in front of the ear, crossing the posterior root of the zygomatic arch into the parotid gland.",
+    "structure": "Frontal and parietal branches join above the zygomatic arch to form the trunk, which is joined by the middle temporal vein from the temporalis muscle. Inside the parotid gland it unites with the maxillary vein to form the retromandibular vein.",
+    "function": "They drain the scalp over the temple and vertex, the front of the ear and the side of the face.",
+    "details": [
+      ["Drains", "Scalp over the temple and vertex, the auricle, the temporomandibular joint and the side of the face through the transverse facial vein"],
+      ["Drains into", "Retromandibular vein, joining the maxillary vein in the parotid gland"]
+    ],
+    "clinical": "A cut over the temple bleeds briskly from these veins and needs firm pressure or clips to stop it."
+  },
+  "superficial-venous-palmar-arch": {
+    "summary": "The superficial venous arch of the palm, a pair of veins that travel with the superficial arterial arch of the hand.",
+    "location": "It lies in the superficial fascia of the palm just beneath the skin, crossing the palm in front of the flexor tendons.",
+    "structure": "It is formed by the venae comitantes that accompany the superficial palmar arch and receives the common palmar digital veins corresponding to the arterial branches.",
+    "function": "It drains the palm and the fingers and passes blood toward the superficial veins of the forearm.",
+    "details": [
+      ["Drains", "Palm and fingers, received from the common palmar digital veins"],
+      ["Drains into", "Median antebrachial and other superficial veins of the forearm"]
+    ],
+    "clinical": "Cuts across the palm bleed from this superficial arch, and pressure over the palm controls the bleeding while the wound is repaired."
+  },
+  "superior-epigastric-veins": {
+    "summary": "Veins of the upper abdominal wall that drain the rectus region into the internal thoracic veins.",
+    "location": "They run up behind the rectus abdominis within its sheath, from the level of the navel toward the lower ribs.",
+    "structure": "They accompany the superior epigastric arteries, the terminal branches of the internal thoracic artery, and open into the internal thoracic veins. Below the navel they link with the inferior epigastric veins.",
+    "function": "They drain the upper part of the front of the abdominal wall and part of the diaphragm.",
+    "details": [
+      ["Drains", "Upper anterior abdominal wall and the rectus abdominis region, with part of the diaphragm"],
+      ["Drains into", "Internal thoracic veins"]
+    ],
+    "clinical": "Because they link with the inferior epigastric veins below, they help carry blood around a blocked inferior vena cava, and they can bleed when a surgical port is placed through the upper abdominal wall."
+  },
+  "superior-gluteal-veins": {
+    "summary": "Companion veins of the superior gluteal artery that drain the buttock into the internal iliac vein.",
+    "location": "They leave the pelvis through the greater sciatic foramen above the piriformis muscle, with the superior gluteal artery and nerve.",
+    "structure": "They receive tributaries matching the branches of the superior gluteal artery from the gluteal muscles and often join into a single trunk before entering the internal iliac vein.",
+    "function": "They drain the gluteal muscles and the skin over the buttock.",
+    "details": [
+      ["Drains", "Gluteal muscles and the buttock region, with tributaries matching the branches of the superior gluteal artery"],
+      ["Drains into", "Internal iliac vein"]
+    ],
+    "clinical": "They can bleed during operations on the back of the pelvis and after deep injections into the upper buttock."
+  },
+  "superior-labial-vein": {
+    "summary": "A small vein draining the upper lip into the facial vein.",
+    "location": "It runs along the upper lip above the mouth and passes toward the side of the nose.",
+    "structure": "It forms a plexus in the upper lip with the matching artery, links across the midline with its fellow and joins the facial vein near the angle of the mouth.",
+    "function": "It drains the upper lip, the front of the upper gum and the adjacent skin.",
+    "details": [
+      ["Drains", "Upper lip, the front of the upper gum and the side of the nose region"],
+      ["Drains into", "Facial vein"]
+    ],
+    "clinical": "Infection of the upper lip can spread along its connections back toward the cavernous sinus, so boils in that area are treated with care."
+  },
+  "superior-mesenteric-vein": {
+    "summary": "The large vein that drains the small intestine and the right side of the large intestine and joins the splenic vein to form the portal vein.",
+    "location": "It runs up behind the neck of the pancreas and in front of the third part of the duodenum, on the left of the superior mesenteric artery.",
+    "structure": "It begins in the right iliac fossa region from tributaries of the ileum and caecum and ascends behind the neck of the pancreas to meet the splenic vein. It receives the ileocolic, right colic, middle colic, pancreaticoduodenal and right gastro-omental veins.",
+    "function": "It returns blood from the midgut to the liver through the portal vein.",
+    "details": [
+      ["Drains", "Small intestine, caecum, ascending colon and transverse colon, with the pancreaticoduodenal and right gastro-omental veins"],
+      ["Drains into", "Hepatic portal vein, joining the splenic vein behind the neck of the pancreas"]
+    ],
+    "clinical": "Clot in it causes severe abdominal pain and may follow inflammation of the pancreas or infection within the abdomen, and its tributaries must be identified during operations on the colon and pancreas."
+  },
+  "superior-ophthalmic-vein": {
+    "summary": "The main vein of the orbit, draining the eye and its muscles back to the cavernous sinus.",
+    "location": "It begins at the upper corner of the eye where the angular and supraorbital veins meet and runs back through the orbit to the superior orbital fissure.",
+    "structure": "It passes below the superior rectus and between the two heads of the lateral rectus, crossing the optic nerve from lateral to medial before entering the skull. It receives the ethmoidal, lacrimal and central retinal veins and veins from the superior and medial rectus muscles.",
+    "function": "It drains the orbit, the retina and the upper part of the face.",
+    "details": [
+      ["Drains", "Orbit, retina and upper face, with the ethmoidal, lacrimal and central retinal veins and the superior and medial rectus muscles"],
+      ["Drains into", "Cavernous sinus, through the superior orbital fissure"]
+    ],
+    "clinical": "Infection at the side of the nose or on the upper lip can travel back along it to the cavernous sinus and cause clotting there."
+  },
+  "superior-petrosal-sinus": {
+    "summary": "A small dural sinus along the top of the petrous temporal bone that carries blood from the cavernous sinus to the transverse sinus.",
+    "location": "It runs backward and laterally in the groove on the upper edge of the petrous part of the temporal bone, in the attached margin of the tentorium cerebelli.",
+    "structure": "It begins at the cavernous sinus and ends where the transverse sinus becomes the sigmoid sinus. Along its course it receives the superior petrosal veins, cerebellar veins and veins from the middle ear.",
+    "function": "It drains the cavernous sinus and the adjacent cerebellar and cerebral veins toward the back of the skull.",
+    "details": [
+      ["Drains", "Cavernous sinus, superior petrosal veins, cerebellar veins and veins of the tympanic cavity"],
+      ["Drains into", "Transverse sinus, at the junction with the sigmoid sinus"]
+    ],
+    "clinical": "Abnormal connections between arteries and veins in this region can involve it, and it can be affected by infection spreading from the middle ear."
+  },
+  "superior-sagittal-sinus": {
+    "summary": "The large midline dural sinus along the top of the head that drains the outer surfaces of the brain and takes back cerebrospinal fluid.",
+    "location": "It runs along the attached upper margin of the falx cerebri, from the foramen cecum in front to the confluence of sinuses at the back of the head.",
+    "structure": "Triangular in section, it grows larger as it runs backward and carries the openings of the superior cerebral veins and venous lacunae in its inner wall. Arachnoid granulations project into it and return cerebrospinal fluid to the blood.",
+    "function": "It drains the outer surfaces of the cerebral hemispheres and reabsorbs cerebrospinal fluid from around the brain.",
+    "details": [
+      ["Drains", "Superior cerebral veins, veins of the diploe and dura and, through the foramen cecum, veins from the nasal cavity"],
+      ["Drains into", "Confluence of sinuses, usually continuing as the right transverse sinus"]
+    ],
+    "clinical": "It can clot after dehydration, childbirth or head injury, causing headache, seizures and weakness, and it may be torn in head injuries with bleeding over the brain."
+  },
+  "superior-thyroid-vein": {
+    "summary": "A vein from the upper part of the thyroid gland that drains into the internal jugular vein.",
+    "location": "It runs down from the upper pole of the thyroid gland beside the superior thyroid artery, in the upper part of the neck.",
+    "structure": "It begins in veins over the upper thyroid gland and descends with the artery to open into the internal jugular vein near the upper border of the thyroid cartilage.",
+    "function": "It drains the upper part of the thyroid gland and the upper laryngeal region.",
+    "details": [
+      ["Drains", "Upper part of the thyroid gland and the upper laryngeal region"],
+      ["Drains into", "Internal jugular vein, near the upper border of the thyroid cartilage"]
+    ],
+    "clinical": "It is tied during thyroid surgery, and bleeding from it can obscure the operation."
+  },
+  "superior-vena-cava": {
+    "summary": "The great vein that returns blood from the upper half of the body to the right atrium of the heart.",
+    "location": "It lies in the upper right chest behind the manubrium, formed where the two brachiocephalic veins meet and ending in the right atrium.",
+    "structure": "It passes downward behind the first intercostal space, receives the azygos vein just before it pierces the fibrous pericardium and ends in the upper back part of the right atrium. No valve separates it from the heart and its wall has a thick outer layer of collagen.",
+    "function": "It collects blood from the head, neck, arms and chest wall and delivers it to the right atrium.",
+    "details": [
+      ["Drains", "Upper half of the body, received from the two brachiocephalic veins and the azygos vein"],
+      ["Drains into", "Right atrium of the heart"]
+    ],
+    "clinical": "A tumour or clot pressing on it causes swelling of the face and arms with distended neck veins, and central venous lines are often passed along it into the heart."
+  },
+  "suprascapular-vein": {
+    "summary": "A vein above the shoulder blade that drains the muscles of the upper back into the external jugular vein.",
+    "location": "It runs across the suprascapular notch at the top of the scapula, above the transverse ligament and beside the suprascapular artery.",
+    "structure": "It drains the regions above and below the spine of the scapula and crosses above the shoulder blade to join the external jugular vein, linking with the subscapular and vertebral veins.",
+    "function": "It drains the supraspinatus and infraspinatus regions and the back of the shoulder.",
+    "details": [
+      ["Drains", "Supraspinatus and infraspinatus regions and the shoulder girdle"],
+      ["Drains into", "External jugular vein"]
+    ],
+    "clinical": "It is at risk when the shoulder is approached from above or the clavicle is operated on, where bleeding near the notch can be hard to control."
+  },
+  "thoracodorsal-vein": {
+    "summary": "A vein at the back of the armpit that drains the latissimus dorsi region into the subscapular vein.",
+    "location": "It runs down the back wall of the armpit over the serratus anterior and the latissimus dorsi, with the thoracodorsal artery.",
+    "structure": "It is the companion vein of the thoracodorsal artery, a branch of the subscapular artery, and joins the subscapular vein before the axillary vein. It links with the lateral thoracic and intercostal veins.",
+    "function": "It drains the latissimus dorsi, the serratus anterior and the side of the chest wall.",
+    "details": [
+      ["Drains", "Latissimus dorsi, serratus anterior and the back of the chest wall"],
+      ["Drains into", "Subscapular vein, and so into the axillary vein"]
+    ],
+    "clinical": "It keeps the latissimus dorsi flap alive when that muscle is moved for reconstructive surgery, so its vessels are mapped before the operation."
+  },
+  "transverse-sinus": {
+    "summary": "One of the paired dural sinuses at the back of the skull that carry blood from the confluence of sinuses to the sigmoid sinus.",
+    "location": "They run laterally in a groove on the inner surface of the occipital bone, from the internal occipital protuberance toward the petrous temporal bone.",
+    "structure": "Usually the right sinus continues the superior sagittal sinus and the left the straight sinus, so the two are often of unequal size. Each passes forward and laterally in the attached margin of the tentorium before curving down to become the sigmoid sinus.",
+    "function": "They drain the back of the skull, the cerebellum and the posterior dural sinuses toward the internal jugular vein.",
+    "details": [
+      ["Drains", "Confluence of sinuses, superior petrosal sinuses and inferior cerebral and cerebellar veins"],
+      ["Drains into", "Sigmoid sinus, which continues as the internal jugular vein"]
+    ],
+    "clinical": "Infection of the mastoid or of the scalp behind the ear can spread to it and cause clotting, and it can be injured during surgery at the back of the skull."
+  },
+  "ulnar-veins": {
+    "summary": "The paired companion veins of the ulnar artery that drain the little-finger side of the forearm and hand.",
+    "location": "They run with the ulnar artery along the medial side of the forearm, from the palm up to the bend of the elbow.",
+    "structure": "They are venae comitantes that begin in the hand from the deep palmar arch and travel beside the ulnar artery, behind the medial epicondyle region at the elbow. They join the radial veins to form the brachial veins.",
+    "function": "They drain the medial side of the forearm and the deep structures of the hand.",
+    "details": [
+      ["Drains", "Medial side of the forearm and the deep structures of the hand, with the ulnar side of the wrist"],
+      ["Drains into", "Brachial veins, joining the radial veins at the bend of the elbow"]
+    ],
+    "clinical": "They can be injured in cuts and operations at the wrist, and swelling of the forearm after such an injury suggests damage to these deep veins."
+  },
+  "vertebral-vein": {
+    "summary": "A vein of the neck that drains the back of the skull and the upper neck into the brachiocephalic vein.",
+    "location": "It begins in the suboccipital triangle behind the atlas and descends through the transverse foramina of the upper cervical vertebrae beside the vertebral artery.",
+    "structure": "It is formed by tributaries from the internal vertebral venous plexuses and the deep muscles of the upper neck and forms a dense plexus around the vertebral artery. It emerges from the transverse foramen of the sixth cervical vertebra and opens into the back of the brachiocephalic vein near its origin.",
+    "function": "It drains the back of the head, the deep neck muscles and the vertebral canal.",
+    "details": [
+      ["Drains", "Suboccipital region, deep neck muscles and the internal vertebral venous plexuses"],
+      ["Drains into", "Brachiocephalic vein, at the root of the neck near its origin"]
+    ],
+    "clinical": "Its connections with the spinal veins allow clot or infection to pass between the head and the vertebral canal, and the vein is at risk during surgery in the upper neck."
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "straight-gyrus-gyrus-rectus": {
+    "summary": "The most medial gyrus on the inferior surface of the frontal lobe, lying beside the longitudinal fissure and medial to the olfactory sulcus. It is part of the ventromedial prefrontal cortex.",
+    "location": "On the orbital surface of the frontal lobe, between the longitudinal fissure medially and the olfactory sulcus laterally. It runs anteroposteriorly from the frontal pole towards the subcallosal region and is continuous above with the superior frontal gyrus.",
+    "structure": "It is a narrow, straight strip of cortex whose name reflects its unbranched course. Medially it passes round the margin of the hemisphere to become continuous with the medial part of the superior frontal gyrus, and posteriorly it approaches the subcallosal area.",
+    "function": "It forms part of the ventromedial prefrontal cortex, which is connected with the amygdala and limbic structures and contributes to emotion regulation, value-based decision making and social behaviour.",
+    "details": [
+      ["Location", "Inferior frontal lobe, medial to the olfactory sulcus"],
+      ["Relations", "Longitudinal fissure medially; olfactory sulcus and medial orbital gyrus laterally"],
+      ["Connections", "Limbic and orbitofrontal networks, including the amygdala and mediodorsal thalamus"],
+      ["Role", "Ventromedial prefrontal function in emotion and decision making"]
+    ],
+    "clinical": "The gyrus rectus is often damaged in anterior communicating artery aneurysm rupture and can be resected in the subfrontal approach to reach the anterior circle of Willis. Damage may contribute to personality and cognitive changes."
+  },
+  "superior-frontal-gyrus": {
+    "summary": "A large gyrus on the upper and medial frontal lobe above the superior frontal sulcus. Its posterior part holds the supplementary motor area; it contributes to self-awareness, working memory and movement initiation.",
+    "location": "On the superior margin and medial surface of the frontal lobe, above the superior frontal sulcus, extending from the frontal pole back to the precentral sulcus and paracentral lobule. It forms the medial frontal gyrus on the medial surface.",
+    "structure": "It is a broad gyrus making up about one third of the frontal lobe, bounded laterally by the superior frontal sulcus. Its posterior part contains the supplementary motor area, and its medial surface lies above the cingulate sulcus.",
+    "function": "Its posterior part contributes to planning and initiation of movement and speech through the supplementary motor area, while its anterior and medial parts are involved in working memory, self-awareness and executive control.",
+    "details": [
+      ["Location", "Superior and medial frontal lobe, above the superior frontal sulcus"],
+      ["Parts", "Lateral part and medial frontal gyrus; supplementary motor area posteriorly"],
+      ["Connections", "Prefrontal association areas, premotor cortex, thalamus and parietal lobe"],
+      ["Role", "Executive function, self-awareness and movement initiation"]
+    ],
+    "clinical": "Damage to the posterior superior frontal gyrus can cause supplementary motor area syndrome with profound akinesia and speech disturbance that often improves over time. The region is also involved in some frontal lobe epilepsies."
+  },
+  "superior-frontal-sulcus": {
+    "summary": "A longitudinal sulcus on the lateral frontal lobe that separates the superior frontal gyrus above from the middle frontal gyrus below. Its posterior end meets the precentral sulcus near the frontal eye field.",
+    "location": "On the lateral surface of the frontal lobe, running forwards from the precentral sulcus towards the frontal pole, above and roughly parallel to the inferior frontal sulcus. It lies below the superior frontal gyrus and above the middle frontal gyrus.",
+    "structure": "It is a fairly continuous sagittal groove that often extends further forward than the inferior frontal sulcus. Posteriorly it usually joins the superior part of the precentral sulcus at a right angle or T-junction.",
+    "function": "It marks the boundary between the superior and middle frontal gyri and helps locate the dorsolateral prefrontal cortex and the frontal eye field near its posterior end.",
+    "details": [
+      ["Type", "Sulcus of the frontal lobe"],
+      ["Separates", "Superior frontal gyrus from the middle frontal gyrus"],
+      ["Relations", "Posterior end meets the superior precentral sulcus"],
+      ["Role", "Landmark of the lateral frontal lobe and frontal eye field region"]
+    ],
+    "clinical": "The junction of the superior frontal sulcus with the precentral sulcus is a reliable landmark for the frontal eye field on imaging and during frontal lobe surgery."
+  },
+  "transverse-frontopolar-gyrus-and-sulcus": {
+    "summary": "A small transverse gyrus and its sulcus on the anterior frontal pole, forming part of the frontopolar cortex. These features are superficial and vary between individuals.",
+    "location": "At the frontal pole, on the anterior end of the superior and middle frontal gyri, where the lateral and orbital surfaces meet. The transverse sulcus runs across the pole rather than in the usual anteroposterior direction.",
+    "structure": "It is a short transverse ridge of cortex separated by a small transverse sulcus from the neighbouring polar gyri. It may be incomplete, multiple or indistinct, and is not a constant landmark.",
+    "function": "It belongs to the frontopolar association cortex, which is connected with other prefrontal regions and contributes to planning, multitasking and social cognition.",
+    "details": [
+      ["Region", "Frontal pole (Brodmann area 10)"],
+      ["Relations", "Anterior ends of the superior and middle frontal gyri"],
+      ["Variation", "Commonly variable or indistinct"],
+      ["Role", "Part of the frontopolar association cortex"]
+    ],
+    "clinical": ""
+  },
+  "opercular-part-of-inferior-frontal-gyrus": {
+    "summary": "The pars opercularis of the inferior frontal gyrus, lying behind the ascending ramus of the lateral sulcus. In the dominant hemisphere it forms part of Broca area and is important for speech production.",
+    "location": "In the inferior frontal gyrus, between the ascending ramus of the lateral sulcus in front and the inferior part of the precentral sulcus behind. It lies above the stem of the lateral sulcus and overlies the insula.",
+    "structure": "It is a convoluted region of frontal opercular cortex corresponding to Brodmann area 44. It is bounded in front by the pars triangularis, behind by the lower precentral gyrus and below by the lateral sulcus.",
+    "function": "In the language-dominant hemisphere it contributes to motor speech programming and to the production of fluent speech, and it is also involved in recognising tone of voice and processing complex hierarchical sequences.",
+    "details": [
+      ["Part of", "Inferior frontal gyrus"],
+      ["Cytoarchitecture", "Brodmann area 44"],
+      ["Boundaries", "Ascending ramus in front; precentral sulcus behind; lateral sulcus below"],
+      ["Connections", "Premotor, temporal and insular language areas"],
+      ["Role", "Speech production and motor aspects of language"]
+    ],
+    "clinical": "Damage to the pars opercularis together with the pars triangularis in the dominant hemisphere causes Broca aphasia, with non-fluent effortful speech and relatively preserved comprehension. It is close to the motor cortex for the face and tongue."
+  },
+  "orbital-part-of-inferior-frontal-gyrus": {
+    "summary": "The pars orbitalis of the inferior frontal gyrus, lying below the horizontal ramus of the lateral sulcus. It is part of the orbitofrontal and ventrolateral prefrontal cortex.",
+    "location": "In the inferior frontal gyrus, below and in front of the horizontal ramus of the lateral sulcus, extending onto the orbital surface of the frontal lobe. It lies in front of the pars triangularis and lateral to the orbital gyri.",
+    "structure": "It is an irregular region of cortex corresponding to Brodmann area 47, continuous with the anterior orbital gyri below and the pars triangularis behind.",
+    "function": "It contributes to semantic and language processing, especially in the dominant hemisphere, and to orbitofrontal functions such as reward evaluation and emotional regulation.",
+    "details": [
+      ["Part of", "Inferior frontal gyrus"],
+      ["Cytoarchitecture", "Brodmann area 47"],
+      ["Boundaries", "Horizontal ramus of the lateral sulcus above; orbital surface below"],
+      ["Connections", "Orbitofrontal cortex, temporal lobe and insula"],
+      ["Role", "Semantic processing and orbitofrontal control"]
+    ],
+    "clinical": "Lesions of the pars orbitalis are associated with impaired semantic retrieval and, when bilateral or extensive, with changes in social and emotional behaviour."
+  },
+  "triangular-part-of-inferior-frontal-gyrus": {
+    "summary": "The pars triangularis of the inferior frontal gyrus, lying between the ascending and horizontal rami of the lateral sulcus. In the dominant hemisphere it forms part of Broca area.",
+    "location": "In the inferior frontal gyrus, between the ascending ramus behind and the horizontal ramus in front and below. It lies above the pars orbitalis and in front of the pars opercularis.",
+    "structure": "It is a wedge-shaped region of cortex corresponding to Brodmann area 45, bounded by the two anterior rami of the lateral sulcus. Its surface is convoluted and varies in size between hemispheres.",
+    "function": "In the dominant hemisphere it contributes to speech production, semantic retrieval and verbal fluency, and it is also active during language switching and complex language tasks.",
+    "details": [
+      ["Part of", "Inferior frontal gyrus"],
+      ["Cytoarchitecture", "Brodmann area 45"],
+      ["Boundaries", "Ascending and horizontal rami of the lateral sulcus"],
+      ["Connections", "Temporal, parietal and premotor language regions"],
+      ["Role", "Language production and semantic processing"]
+    ],
+    "clinical": "Damage to the pars triangularis and opercularis in the dominant hemisphere causes Broca aphasia. It is an important landmark in surgery for frontal lobe tumours and epilepsy."
+  },
+  "insula-subcentral-gyrus-and-ant-and-post-sulci": {
+    "summary": "A hidden lobe of cerebral cortex buried in the floor of the lateral sulcus and covered by the opercula. It processes sensation from the body, taste, pain and emotion and helps regulate the autonomic nervous system.",
+    "location": "Deep within the lateral sulcus on each side, covered by the opercula and separated from them by the circular sulcus. Its apex points towards the lateral surface at the limen insulae, and its central sulcus divides it into anterior and posterior parts.",
+    "structure": "The anterior insula bears three or four short gyri and the posterior insula a long gyrus, separated by the central sulcus of the insula. The subcentral gyrus is a small convolution bridging the lower ends of the precentral and postcentral gyri just above the lateral sulcus, on the lateral surface rather than inside the insula.",
+    "function": "The insula integrates visceral and bodily sensation, pain, temperature, taste and vestibular input, and its anterior part contributes to emotional awareness, empathy and salience processing, while its posterior part is more purely sensory.",
+    "details": [
+      ["Parts", "Anterior short gyri, posterior long gyrus, central sulcus of insula, limen insulae"],
+      ["Boundaries", "Circular sulcus of insula; overlying opercula"],
+      ["Connections", "Thalamus, amygdala, anterior cingulate, orbitofrontal and sensory cortices"],
+      ["Arterial supply", "M2 branches of the middle cerebral artery"],
+      ["Role", "Interoception, taste, pain, emotion awareness and autonomic regulation"]
+    ],
+    "clinical": "Insular stroke can cause autonomic instability, disturbances of taste and body awareness and cardiovascular changes. The insula is frequently involved in seizures with visceral or gustatory auras."
+  },
+  "anterior-occipital-sulcus": {
+    "summary": "A variable vertical or oblique groove on the lateral surface near the junction of the temporal and occipital lobes. When present, it helps define the lateral boundary of the occipital lobe.",
+    "location": "On the lateral surface of the hemisphere, near the anterior part of the occipital lobe, descending from the region of the lateral occipital sulcus. It lies behind the posterior temporal gyri and in front of the lateral occipital gyri.",
+    "structure": "It is an inconsistent sulcus, often continuous with the inferior temporal sulcus and sometimes joined to the lateral occipital sulcus. Its length and depth vary, and it may be absent on one or both sides.",
+    "function": "It is a surface landmark rather than a functional area, marking the transition between the lateral temporal and occipital association cortices.",
+    "details": [
+      ["Type", "Sulcus of the lateral occipital region"],
+      ["Location", "Near the lateral temporo-occipital junction"],
+      ["Relations", "Lateral occipital and inferior temporal sulci"],
+      ["Variation", "Inconsistent between hemispheres"],
+      ["Role", "Surface landmark only"]
+    ],
+    "clinical": ""
+  },
+  "central-sulcus": {
+    "summary": "The prominent groove on the lateral surface that separates the frontal and parietal lobes, with the precentral motor gyrus in front and the postcentral sensory gyrus behind.",
+    "location": "Runs obliquely downwards and forwards from the superior margin of the hemisphere, slightly behind the midpoint, to end just above the lateral sulcus. It lies between the precentral and postcentral gyri and is continued on the medial surface by the paracentral lobule.",
+    "structure": "It is a deep, usually continuous sulcus with two genua and is often asymmetrical between hemispheres. In its mid-portion the hand motor area forms a posteriorly directed knob, the hand knob, which resembles an inverted omega on axial imaging.",
+    "function": "It is the anatomical boundary between the primary motor and primary somatosensory cortices and a key landmark for locating the sensorimotor strip in relation to the body's representation.",
+    "details": [
+      ["Type", "Interlobar sulcus"],
+      ["Separates", "Frontal lobe from parietal lobe; precentral gyrus from postcentral gyrus"],
+      ["Key landmarks", "Hand knob (inverted omega sign) in the middle part"],
+      ["Arterial supply of banks", "Middle cerebral artery laterally and anterior cerebral artery medially"],
+      ["Role", "Landmark dividing motor and sensory cortex"]
+    ],
+    "clinical": "It is the main landmark for identifying the sensorimotor cortex on cross-sectional imaging and during surgery near eloquent brain. Lesions around it produce contralateral weakness and sensory loss corresponding to the affected part of the homunculus."
+  },
+  "cingulate-sulcus-marginal-part": {
+    "summary": "The marginal part, or marginal sulcus, is the upward continuation of the cingulate sulcus on the medial surface. It separates the paracentral lobule in front from the precuneus behind.",
+    "location": "On the medial surface of the hemisphere, curving upwards from the cingulate sulcus just behind the paracentral lobule to reach the superior margin near the back of the central sulcus. It lies in front of the precuneus.",
+    "structure": "It is the terminal ascending ramus of the cingulate sulcus, turning sharply towards the superior margin of the hemisphere. It often indents the margin slightly, producing the marginal notch.",
+    "function": "It marks the posterior boundary of the paracentral lobule and the anterior boundary of the precuneus, helping locate the medial sensorimotor cortex and the posterior cingulate region.",
+    "details": [
+      ["Type", "Ramus of the cingulate sulcus"],
+      ["Separates", "Paracentral lobule in front from the precuneus behind"],
+      ["Location", "Medial surface, near the superior margin"],
+      ["Role", "Medial surface landmark"]
+    ],
+    "clinical": "It is used on sagittal imaging to identify the paracentral lobule and the medial extension of the central sulcus."
+  },
+  "circular-sulcus-of-insula": {
+    "summary": "The sulcus that surrounds the insula and separates it from the overlying frontal, parietal and temporal opercula. It forms the boundary of the insular lobe within the depth of the lateral sulcus.",
+    "location": "Deep within the lateral sulcus, encircling the insula on its superior, anterior and inferior sides. It lies between the insular cortex externally and the opercular cortex of the frontal, parietal and temporal lobes.",
+    "structure": "It is divided into anterior, superior and inferior parts, with the anterior part related to the fronto-orbital operculum and the inferior part to the temporal operculum. It is incomplete at the limen insulae, where the insula becomes continuous with the anterior perforated substance.",
+    "function": "It marks the border between the insular cortex and the surrounding opercular cortex, and its hiding within the lateral sulcus protects the insula and its branches from the lateral surface.",
+    "details": [
+      ["Type", "Sulcus of the insula"],
+      ["Separates", "Insula from the frontal, parietal and temporal opercula"],
+      ["Parts", "Anterior, superior and inferior parts"],
+      ["Relations", "Limits of the circular sulcus open at the limen insulae"],
+      ["Role", "Boundary of the insular lobe"]
+    ],
+    "clinical": "During insular glioma surgery the circular sulcus is a key landmark, and the branches of the middle cerebral artery lying on the insular surface must be preserved."
+  },
+  "collateral-sulcus": {
+    "summary": "A long sulcus on the inferior surface of the hemisphere that separates the parahippocampal and lingual gyri medially from the medial occipitotemporal gyrus laterally. It is an important landmark of the tentorial surface.",
+    "location": "On the tentorial or inferior surface of the hemisphere, running from near the occipital pole forwards towards the temporal pole. It lies below and lateral to the calcarine sulcus posteriorly and between the parahippocampal gyrus and the fusiform gyrus anteriorly.",
+    "structure": "It is a deep, often continuous groove whose posterior part separates the lingual gyrus from the fusiform gyrus and whose anterior part may continue as the rhinal sulcus. Its depth produces the collateral eminence in the floor of the inferior horn of the lateral ventricle.",
+    "function": "It marks the boundary between medial and lateral occipitotemporal visual and memory-related cortices and provides a reliable surface landmark on the inferior brain surface.",
+    "details": [
+      ["Type", "Sulcus of the inferior cerebral surface"],
+      ["Separates", "Parahippocampal and lingual gyri medially from the medial occipitotemporal gyrus laterally"],
+      ["Relations", "Calcarine sulcus, lingual gyrus, parahippocampal gyrus"],
+      ["Role", "Landmark of the tentorial surface and inferior horn"]
+    ],
+    "clinical": "It is used as a surgical landmark during temporal lobectomy and approach to the inferior horn, and its depth relates to the collateral eminence seen on imaging."
+  },
+  "intermediate-sulcus-of-jensen": {
+    "summary": "A short vertical sulcus in the inferior parietal lobule that, when present, separates the supramarginal gyrus in front from the angular gyrus behind. Its presence varies between hemispheres.",
+    "location": "On the lateral surface of the parietal lobe, in the inferior parietal lobule, lying between the upturned posterior ends of the lateral sulcus and the superior temporal sulcus. It runs downwards from the intraparietal sulcus region towards the temporal lobe.",
+    "structure": "It is a variable accessory sulcus also known as the sulcus intermedius of Jensen. It is most often a single groove but may be absent, incomplete or multiple, and is not always distinct from the neighbouring parietal sulci.",
+    "function": "It is a surface landmark that helps distinguish the supramarginal and angular gyri, which have different roles in phonological and semantic language processing and spatial cognition.",
+    "details": [
+      ["Type", "Sulcus of the inferior parietal lobule"],
+      ["Separates", "Supramarginal gyrus in front from the angular gyrus behind"],
+      ["Location", "Lateral parietal surface, above the posterior lateral sulcus"],
+      ["Variation", "Inconsistent between individuals and hemispheres"],
+      ["Role", "Landmark for the inferior parietal lobule"]
+    ],
+    "clinical": ""
+  },
+  "parieto-occipital-sulcus": {
+    "summary": "A deep sulcus mainly on the medial surface that separates the precuneus of the parietal lobe from the cuneus of the occipital lobe. It joins the calcarine sulcus behind the corpus callosum.",
+    "location": "On the medial surface of the hemisphere, running downwards and forwards from near the superior margin to join the calcarine sulcus at an acute angle behind the splenium of the corpus callosum. Only a small part is visible on the lateral surface in front of the occipital pole.",
+    "structure": "It is a deep cleft that divides the parietal and occipital lobes on the medial surface and often contains a buried gyrus. Its lateral part is short and variable, while its medial part is constant and prominent.",
+    "function": "It marks the boundary between the precuneus and the cuneus and between the parietal and occipital lobes; the cortex around it belongs to visual association and parieto-occipital integration areas.",
+    "details": [
+      ["Type", "Interlobar sulcus"],
+      ["Separates", "Precuneus from cuneus; parietal lobe from occipital lobe"],
+      ["Relations", "Joins the calcarine sulcus at an acute angle"],
+      ["Role", "Medial and lateral landmark of the parieto-occipital junction"]
+    ],
+    "clinical": "It is a key landmark on sagittal imaging for locating the occipital lobe and the calcarine cortex, and lesions in its territory can involve visual association areas supplied by the posterior cerebral artery."
+  },
+  "posterior-ramus-of-lateral-sulcus": {
+    "summary": "The long posterior part of the lateral sulcus that runs backwards between the temporal lobe below and the frontal and parietal opercula above. It houses the insula in its depth.",
+    "location": "On the lateral surface of the hemisphere, beginning at the stem of the lateral sulcus and running backwards and slightly upwards across the middle of the hemisphere. It lies above the superior temporal gyrus and below the frontal and parietal opercula, ending in the supramarginal gyrus.",
+    "structure": "It is the longest ramus of the lateral sulcus and has a variable upward bend at its posterior end. Its deep surface is formed by the insula and the circular sulcus, covered by the opercula.",
+    "function": "It is the main cleft of the lateral surface separating the temporal lobe from the frontal and parietal lobes, and it provides access to the insular cortex and middle cerebral artery branches in its depth.",
+    "details": [
+      ["Type", "Ramus of the lateral sulcus"],
+      ["Separates", "Temporal lobe below from frontal and parietal opercula above"],
+      ["Relations", "Ends in the supramarginal gyrus; insula lies in its depth"],
+      ["Role", "Major lateral landmark and surgical corridor to the insula"]
+    ],
+    "clinical": "The posterior ramus is retracted or opened in transsylvian approaches to middle cerebral artery aneurysms and insular lesions, and its posterior end helps identify the supramarginal gyrus and language areas."
+  },
+  "subparietal-sulcus": {
+    "summary": "A sulcus on the medial surface of the hemisphere above the splenium of the corpus callosum that separates the precuneus from the posterior cingulate gyrus. It is also called the suprasplenial sulcus.",
+    "location": "On the medial surface of the parietal lobe, running backwards above the splenium and below the precuneus. It lies behind the marginal part of the cingulate sulcus and extends towards the calcarine sulcus.",
+    "structure": "It is often described as the posterior continuation of the cingulate sulcus, though the cingulate sulcus itself turns upwards as the marginal sulcus. Its length, continuity and connections vary between hemispheres.",
+    "function": "It separates the precuneus from the posterior cingulate cortex and marks the inferior boundary of the precuneus, helping localise the posterior default mode network region.",
+    "details": [
+      ["Type", "Sulcus of the medial parietal lobe"],
+      ["Separates", "Precuneus above from the posterior cingulate gyrus below"],
+      ["Relations", "Above the splenium; behind the marginal sulcus"],
+      ["Variation", "Continuity and length vary"],
+      ["Role", "Medial surface landmark"]
+    ],
+    "clinical": ""
+  },
+  "lateral-ventricle": {
+    "summary": "One of the two large C-shaped cavities in the cerebral hemispheres filled with cerebrospinal fluid. Each communicates with the third ventricle through an interventricular foramen.",
+    "location": "Deep within each cerebral hemisphere, one on each side of the midline, with an anterior horn in the frontal lobe, a body in the parietal lobe, a posterior horn in the occipital lobe and an inferior horn in the temporal lobe.",
+    "structure": "Each ventricle has a body and anterior, posterior and inferior horns meeting at the trigone. It is lined by ependyma and contains choroid plexus in its body, trigone and inferior horn, which produces cerebrospinal fluid.",
+    "function": "It conducts cerebrospinal fluid from the choroid plexus to the third ventricle and provides a fluid cushion for the hemispheres. Its shape is moulded by surrounding structures including the caudate nucleus, thalamus and fornix.",
+    "details": [
+      ["Parts", "Anterior, posterior and inferior horns, body and trigone"],
+      ["Connections", "Interventricular foramen to the third ventricle"],
+      ["Choroid plexus", "Present in the body, trigone and inferior horn"],
+      ["Role", "Production and circulation of cerebrospinal fluid"]
+    ],
+    "clinical": "Obstruction of cerebrospinal fluid flow causes ventricular enlargement, and the ventricles are the route for external ventricular drainage and shunt placement. Their size and symmetry are assessed on imaging in hydrocephalus and cerebral atrophy."
+  },
+  "hippocampus": {
+    "summary": "A curved ridge of archicortex in the medial temporal lobe essential for new memories and spatial navigation. It is part of the limbic system and lies in the floor of the inferior horn of the lateral ventricle.",
+    "location": "In the medial temporal lobe, along the floor of the inferior horn of the lateral ventricle, deep to the parahippocampal gyrus and behind the amygdala. It curves from the uncus region backwards and upwards towards the splenium of the corpus callosum.",
+    "structure": "It consists of the hippocampus proper (cornu ammonis), the dentate gyrus and the subiculum, interlocking in a C-shaped arrangement. Its efferent fibres form the fimbria and fornix, and its main input comes from the entorhinal cortex through the perforant path.",
+    "function": "It converts short-term information into long-term declarative memory and builds spatial maps used in navigation. Its circuitry also shows long-term potentiation, an important model of synaptic plasticity.",
+    "details": [
+      ["Parts", "Hippocampus proper (cornu ammonis), dentate gyrus, subiculum"],
+      ["Connections", "Entorhinal cortex via the perforant path; outputs through the fimbria and fornix to the mammillary bodies and septal nuclei"],
+      ["Arterial supply", "Branches of the posterior cerebral artery and the anterior choroidal artery"],
+      ["Role", "Memory consolidation and spatial navigation"]
+    ],
+    "clinical": "The hippocampus is among the first regions damaged in Alzheimer disease and is often the site of mesial temporal sclerosis in temporal lobe epilepsy. Bilateral damage causes anterograde amnesia, and hypoxia or encephalitis can also injure it."
+  },
+  "cingulate-gyrus-posteroventral-part": {
+    "summary": "The posteroventral portion of the cingulate gyrus, lying behind and below the splenium of the corpus callosum. It narrows into the isthmus that links the cingulate gyrus with the parahippocampal gyrus.",
+    "location": "On the medial surface of the hemisphere behind and below the splenium of the corpus callosum, above the pineal region and behind the posterior cingulate cortex. It continues into the parahippocampal gyrus below the splenium.",
+    "structure": "It is a narrow strip of cortex curving round the splenium, continuous anteriorly with the posterior cingulate gyrus and posteriorly with the isthmus of the cingulate gyrus. It lies close to the retrosplenial cortex and the posterior part of the callosal sulcus.",
+    "function": "It forms part of the posterior cingulate and retrosplenial region, which is connected with the hippocampal formation and thalamus and contributes to memory, spatial orientation and the default mode network.",
+    "details": [
+      ["Part of", "Cingulate gyrus (limbic lobe)"],
+      ["Connections", "Cingulum bundle, hippocampal formation, anterior thalamus"],
+      ["Relations", "Splenium of the corpus callosum, isthmus of the cingulate gyrus"],
+      ["Role", "Memory and spatial processing within the posterior limbic network"]
+    ],
+    "clinical": "The posterior cingulate and retrosplenial region is affected early in Alzheimer disease and can be damaged in posterior cerebral artery infarction, contributing to memory and spatial disorientation."
+  },
+  "cingulate-gyrus-and-sulcus-middle-anterior-part": {
+    "summary": "The middle anterior segment of the cingulate gyrus and its bounding sulcus, lying above the anterior body of the corpus callosum. It belongs to the anterior and midcingulate cortex.",
+    "location": "On the medial surface of the frontal and anterior parietal lobes, curving above the genu and anterior body of the corpus callosum. It lies between the callosal sulcus below and the cingulate sulcus above.",
+    "structure": "It is part of the continuous cingulate gyrus, with a gyral surface facing the callosal sulcus and a sulcal part formed by the cingulate sulcus above. The cortex is agranular or dysgranular and includes Brodmann areas 24, 32 and 33.",
+    "function": "The anterior and midcingulate cortex is involved in emotional processing, motivation, pain affect, conflict monitoring, cognitive control and autonomic and respiratory regulation.",
+    "details": [
+      ["Part of", "Cingulate gyrus (limbic lobe)"],
+      ["Cytoarchitecture", "Brodmann areas 24, 32 and 33"],
+      ["Connections", "Thalamus, amygdala, prefrontal cortex, brainstem autonomic nuclei"],
+      ["Role", "Emotion, cognitive control, pain processing and autonomic regulation"]
+    ],
+    "clinical": "The anterior cingulate cortex is a target for deep brain stimulation in refractory depression and chronic pain, and its blood supply from the pericallosal artery can be affected in anterior cerebral artery infarction."
+  },
+  "cingulate-gyrus-and-sulcus-middle-posterior-part": {
+    "summary": "The middle posterior segment of the cingulate gyrus and its sulcus, lying above the posterior body of the corpus callosum. It belongs to the posterior cingulate cortex.",
+    "location": "On the medial surface of the parietal lobe, above the posterior body of the corpus callosum and below the precuneus. It extends backwards from the midcingulate region towards the splenium.",
+    "structure": "It is part of the cingulate gyrus bounded below by the callosal sulcus and above by the cingulate sulcus. Its cortex corresponds mainly to Brodmann areas 23 and 31 and connects with the posterior cingulate and retrosplenial regions.",
+    "function": "The posterior cingulate cortex is a central node of the default mode network and contributes to autobiographical memory, spatial navigation, self-referential thought and attention.",
+    "details": [
+      ["Part of", "Cingulate gyrus (limbic lobe)"],
+      ["Cytoarchitecture", "Brodmann areas 23 and 31"],
+      ["Connections", "Cingulum bundle, precuneus, hippocampal formation and thalamus"],
+      ["Role", "Memory, spatial processing and default mode network activity"]
+    ],
+    "clinical": "The posterior cingulate cortex shows reduced metabolism early in Alzheimer disease and is vulnerable to posterior cerebral artery territory ischaemia."
+  },
+  "cingulate-gyrus-and-sulcus-posterior-dorsal-part": {
+    "summary": "The posterior dorsal segment of the cingulate gyrus and its sulcus, near the upper part of the splenium. It forms the dorsal part of the posterior cingulate region.",
+    "location": "On the medial surface of the hemisphere, above the posterior end of the corpus callosum near the splenium, behind the middle posterior cingulate segment. It lies below the precuneus and in front of the posteroventral cingulate region.",
+    "structure": "It is the dorsal part of the posterior cingulate gyrus, bounded by the callosal sulcus below and the cingulate and subparietal sulci above. It merges posteriorly with the retrosplenial cortex and the posteroventral segment.",
+    "function": "It participates in the posterior cingulate and retrosplenial networks, which support spatial orientation, memory retrieval and integration of self and environment.",
+    "details": [
+      ["Part of", "Cingulate gyrus (limbic lobe)"],
+      ["Connections", "Precuneus, hippocampal formation, anterior thalamus and cingulum bundle"],
+      ["Relations", "Splenium of the corpus callosum, precuneus and subparietal sulcus"],
+      ["Role", "Spatial memory and posterior default mode network function"]
+    ],
+    "clinical": ""
+  },
+  "calcarine-sulcus": {
+    "summary": "A deep sulcus on the medial surface of the occipital lobe whose banks contain the primary visual cortex. It runs from near the occipital pole forwards to join the parieto-occipital sulcus.",
+    "location": "On the medial surface of the occipital lobe, beginning near the occipital pole as two converging rami and running forwards to meet the parieto-occipital sulcus behind the splenium of the corpus callosum. It lies between the cuneus above and the lingual gyrus below.",
+    "structure": "It is a complete sulcus, meaning it produces a ridge in the wall of the lateral ventricle called the calcar avis. Its upper bank forms part of the cuneus and its lower bank part of the lingual gyrus, and the two banks contain the striate cortex (primary visual area V1).",
+    "function": "It houses the primary visual cortex, with the central visual field represented near the occipital pole and the peripheral visual field more anteriorly. The upper bank represents the lower visual field and the lower bank the upper visual field.",
+    "details": [
+      ["Type", "Sulcus of the medial occipital lobe"],
+      ["Separates", "Cuneus above from lingual gyrus below"],
+      ["Relations", "Joins the parieto-occipital sulcus anteriorly; calcar avis in the lateral ventricle"],
+      ["Role", "Contains the primary visual cortex (Brodmann area 17)"]
+    ],
+    "clinical": "Infarction in the posterior cerebral artery territory involving the calcarine cortex causes contralateral homonymous hemianopia, often with macular sparing. The calcarine sulcus is a key landmark for localising the visual cortex on imaging."
+  },
+  "cuneus": {
+    "summary": "A wedge-shaped gyrus on the medial surface of the occipital lobe between the parieto-occipital and calcarine sulci. It contains part of the primary visual cortex representing the lower visual field.",
+    "location": "On the medial surface of the occipital lobe, bounded above and in front by the parieto-occipital sulcus and below by the calcarine sulcus. It lies behind the precuneus and above the lingual gyrus.",
+    "structure": "It is a triangular or wedge-shaped lobule whose name reflects its shape. Its lower border forms the upper bank of the calcarine sulcus, which contains the part of the primary visual cortex representing the superior retina and contralateral inferior visual field.",
+    "function": "It receives visual information from the ipsilateral superior quadrant of the retina, corresponding to the contralateral inferior visual field, and projects to extrastriate visual areas involved in basic visual processing.",
+    "details": [
+      ["Part of", "Occipital lobe"],
+      ["Boundaries", "Parieto-occipital sulcus anteriorly; calcarine sulcus inferiorly"],
+      ["Connections", "Receives visual input through the optic radiation; projects to extrastriate cortex"],
+      ["Role", "Basic visual processing, especially of the lower visual field"]
+    ],
+    "clinical": "Damage to the cuneus, usually from posterior cerebral artery infarction, causes a contralateral inferior homonymous quadrantanopia or homonymous hemianopia depending on how much of the bank is involved."
+  }
+}

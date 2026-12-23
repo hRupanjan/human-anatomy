@@ -1,0 +1,538 @@
+{
+  "medial-malleolus": {
+    "location": "It projects downwards from the medial end of the tibia and is palpable beneath the skin on the inner side of the ankle."
+  },
+  "medial-retromalleolar-region": {
+    "structure": "The flexor retinaculum spans the medial malleolus and calcaneus to roof the tarsal tunnel. From anterior to posterior the tunnel contains the tendons of tibialis posterior and flexor digitorum longus, the posterior tibial vessels, the tibial nerve and the flexor hallucis longus tendon."
+  },
+  "submental-triangle": {
+    "details": [
+      [
+        "Boundaries",
+        "Anterior bellies of digastric on the sides, body of the hyoid at the base and mandibular symphysis at the apex"
+      ],
+      [
+        "Floor",
+        "Mylohyoid"
+      ],
+      [
+        "Contents",
+        "Submental lymph nodes and veins that contribute to the anterior jugular veins"
+      ]
+    ]
+  },
+  "greater-supraclavicular-fossa": {
+    "structure": "It is the depression at the base of the posterior triangle above the clavicle. The lower belly of omohyoid helps define the omoclavicular triangle here, with the larger occipital triangle lying above.",
+    "details": [
+      [
+        "Boundaries",
+        "Clavicle below and posterior border of sternocleidomastoid medially"
+      ],
+      [
+        "Contents",
+        "Brachial plexus trunks, subclavian artery and supraclavicular lymph nodes"
+      ],
+      [
+        "Relation",
+        "Overlies the omoclavicular part of the posterior triangle"
+      ]
+    ]
+  },
+  "urogenital-region": {
+    "summary": "The anterior triangle of the perineum contains the urethral opening and external genital structures.",
+    "structure": "The ischiopubic rami bound the triangle laterally. The perineal membrane separates the superficial and deep perineal pouches and is traversed by the urethra. In females the vaginal opening also lies in this triangle.",
+    "details": [
+      [
+        "Boundaries",
+        "Pubic symphysis, ischiopubic rami and the line joining the ischial tuberosities"
+      ],
+      [
+        "Deep partition",
+        "Perineal membrane"
+      ],
+      [
+        "Contents",
+        "Urethra, external genital structures and superficial and deep perineal pouches"
+      ]
+    ]
+  },
+  "anal-region": {
+    "details": [
+      [
+        "Boundaries",
+        "Ischial tuberosities and sacrotuberous ligaments laterally, interischial line in front and coccyx behind"
+      ],
+      [
+        "Contents",
+        "Anal canal, internal and external anal sphincters and ischioanal fossae"
+      ],
+      [
+        "Nerve supply",
+        "Inferior rectal branches of the pudendal nerve to the external sphincter and perianal skin; autonomic fibres to the internal sphincter"
+      ]
+    ]
+  },
+  "anterior-region-of-forearm": {
+    "function": "Its flexors bend the wrist and digits, and its pronator muscles rotate the forearm so the palm faces posteriorly or downwards. The radial and ulnar arteries are accessible near the wrist."
+  },
+  "posterior-region-of-forearm": {
+    "function": "Its extensors extend the wrist, fingers and thumb, while supinator rotates the forearm so the palm faces anteriorly or upwards."
+  },
+  "posterior-region-of-arm": {
+    "clinical": "A midshaft humeral fracture can injure the radial nerve in the radial groove, causing wrist drop and weakness of finger extension. Elbow extension is usually largely preserved."
+  },
+  "anterior-region-of-wrist": {
+    "structure": "The flexor retinaculum roofs the carpal tunnel, which contains the median nerve and nine digital flexor tendons. Flexor carpi radialis passes through a separate compartment of the retinaculum, and palmaris longus passes superficial to it. The ulnar nerve and artery cross superficial to the retinaculum on the ulnar side."
+  },
+  "posterior-region-of-wrist": {
+    "structure": "The extensor retinaculum secures the extensor tendons in six compartments. The radial side has a small depression, the anatomical snuffbox, bordered by the tendons of abductor pollicis longus and extensor pollicis brevis on one side and extensor pollicis longus on the other."
+  },
+  "anterior-region-of-elbow": {
+    "structure": "The cubital fossa lies centrally between the medial and lateral epicondyles. The median cubital vein and cutaneous nerves lie in its superficial fascia. The bicipital aponeurosis lies deeper and covers the brachial artery and median nerve."
+  },
+  "dorsal-surfaces-of-digits-of-hand": {
+    "structure": "The skin is mobile over the proximal phalanges and closely applied to the nail bed distally. In the fingers, the central slip inserts into the middle phalanx and the terminal extensor tendon into the distal phalanx.",
+    "details": [
+      [
+        "Boundaries",
+        "Metacarpophalangeal joints to fingertips"
+      ],
+      [
+        "Key structures",
+        "Extensor expansions, nail plates, nail beds and dorsal digital vessels"
+      ],
+      [
+        "Innervation",
+        "Dorsal radial and ulnar branches proximally; palmar digital branches of the median and ulnar nerves also supply the distal dorsal skin"
+      ]
+    ]
+  },
+  "palmar-surfaces-of-digits-of-hand": {
+    "structure": "Thick, ridged skin is anchored by fibrous septa. The fingers have sheaths for flexor digitorum superficialis and profundus, while the thumb has a sheath for flexor pollicis longus. Proper palmar digital vessels and nerves run along the sides of the digits.",
+    "details": [
+      [
+        "Boundaries",
+        "Palmar digital creases to fingertip pads"
+      ],
+      [
+        "Key structures",
+        "Fibrous flexor sheaths and long digital flexor tendons"
+      ],
+      [
+        "Neurovascular supply",
+        "Proper palmar digital nerves and arteries along the sides of the digits"
+      ],
+      [
+        "Landmarks",
+        "Flexion creases and fingertip pads"
+      ]
+    ]
+  },
+  "anterior-interventricular-artery": {
+    "structure": "It arises from the left coronary artery and descends in the anterior interventricular groove, sometimes wrapping around the apex. It gives diagonal branches to the left ventricle and perforating branches to the interventricular septum."
+  },
+  "great-cardiac-vein": {
+    "clinical": "Its course alongside the anterior interventricular artery helps identify the anterior interventricular groove during cardiac imaging and intervention."
+  },
+  "posterior-vein-of-left-ventricle": {
+    "location": "It runs on the inferior, or diaphragmatic, surface of the left ventricle between the posterior interventricular groove and the left cardiac margin."
+  },
+  "anterior-papillary-muscle-of-right-ventricle": {
+    "structure": "Its base is attached to the anterior wall and receives the moderator band from the interventricular septum. Its chordae tendineae usually attach to the anterior and inferior tricuspid leaflets.",
+    "details": [
+      [
+        "Origin",
+        "Anterior wall of the right ventricle"
+      ],
+      [
+        "Insertion",
+        "Chordae tendineae to the anterior and inferior tricuspid leaflets"
+      ],
+      [
+        "Blood supply",
+        "Branches of the right coronary and anterior interventricular arteries"
+      ],
+      [
+        "Action",
+        "Tenses the chordae during systole"
+      ]
+    ]
+  },
+  "inferior-papillary-muscle-of-right-ventricle": {
+    "structure": "It is smaller than the anterior papillary muscle and may consist of several slips. Its chordae typically attach to the inferior and septal tricuspid leaflets."
+  },
+  "left-atrium": {
+    "details": [
+      [
+        "Connections",
+        "Pulmonary veins enter; mitral valve leads to the left ventricle"
+      ],
+      [
+        "Role",
+        "Receives and delivers oxygenated blood to the left ventricle"
+      ],
+      [
+        "Relations",
+        "Anterior to the oesophagus and descending thoracic aorta; inferior to the tracheal bifurcation"
+      ]
+    ]
+  },
+  "right-atrium": {
+    "clinical": "The right atrium can be cannulated for cardiopulmonary bypass. It may enlarge in tricuspid valve disease and pulmonary hypertension."
+  },
+  "right-coronary-leaflet": {
+    "function": "It opens during left ventricular ejection and joins the other cusps in diastole to prevent blood returning to the left ventricle.",
+    "details": [
+      [
+        "Attachments",
+        "Aortic root at its right anterior aspect"
+      ],
+      [
+        "Role",
+        "Part of the aortic valve seal in diastole"
+      ],
+      [
+        "Relations",
+        "Right coronary sinus above the leaflet; right ventricular outflow tract and membranous septum nearby"
+      ]
+    ],
+    "clinical": "The conduction bundle lies near the junction between the right coronary and non-coronary cusps. Aortic valve procedures in this region can cause conduction block."
+  },
+  "left-coronary-leaflet": {
+    "function": "It opens during left ventricular ejection and joins the other cusps in diastole to prevent aortic regurgitation. The left coronary artery opens in the sinus above it.",
+    "details": [
+      [
+        "Attachments",
+        "Aortic root on its left side"
+      ],
+      [
+        "Role",
+        "Part of the aortic valve seal in diastole"
+      ],
+      [
+        "Relations",
+        "Left coronary sinus and left coronary artery ostium above the leaflet"
+      ]
+    ]
+  },
+  "septal-papillary-muscle-of-right-ventricle": {
+    "summary": "One or more small papillary muscles on the right side of the interventricular septum that support the tricuspid valve.",
+    "structure": "The septal papillary muscles often form several separate slips. The medial papillary muscle, also called the papillary muscle of Lancisi, arises from the septal region. Chordae from these muscles can attach to the anterior and septal leaflets."
+  },
+  "pulmonary-trunk": {
+    "structure": "It begins at the pulmonary valve at the summit of the conus arteriosus and shares a pericardial sleeve with the ascending aorta. The ligamentum arteriosum connects the proximal left pulmonary artery near the bifurcation to the arch of the aorta.",
+    "clinical": "A large embolus can obstruct the pulmonary trunk or straddle its bifurcation. Pulmonary hypertension can dilate the trunk and its branches. In complete transposition of the great arteries, the pulmonary trunk arises from the left ventricle."
+  },
+  "bifurcation-of-pulmonary-trunk": {
+    "structure": "The trunk divides into the left pulmonary artery and the longer right pulmonary artery, which passes behind the ascending aorta. The ligamentum arteriosum runs from the proximal left pulmonary artery near the bifurcation to the underside of the aortic arch.",
+    "function": "It divides right ventricular output between the right and left lungs.",
+    "details": [
+      [
+        "Origin",
+        "Pulmonary trunk"
+      ],
+      [
+        "Branches",
+        "Left and right pulmonary arteries"
+      ],
+      [
+        "Relations",
+        "Below the aortic arch and to the left of the ascending aorta"
+      ],
+      [
+        "Landmark",
+        "Ligamentum arteriosum attaches to the proximal left pulmonary artery nearby"
+      ]
+    ]
+  },
+  "left-pulmonary-artery": {
+    "summary": "The branch of the pulmonary trunk that crosses towards the left hilum and arches above the left main bronchus.",
+    "location": "It runs towards the left lung in front of the descending thoracic aorta, passing superior to the left main bronchus at the hilum.",
+    "details": [
+      [
+        "Origin",
+        "Bifurcation of the pulmonary trunk"
+      ],
+      [
+        "Course",
+        "Leftwards towards the hilum and above the left main bronchus"
+      ],
+      [
+        "Branches",
+        "Arterial branches to the upper and lower lobes, including the lingula"
+      ],
+      [
+        "Supplies",
+        "Left lung with deoxygenated blood for gas exchange"
+      ]
+    ]
+  },
+  "inferior-lobar-artery-of-right-lung": {
+    "location": "It descends in the lower hilum and oblique fissure alongside the bronchus intermedius and lower lobar bronchus.",
+    "structure": "It is the lower-lobe continuation of the interlobar pulmonary artery. It gives a superior segmental branch and basal branches. The superior segmental and middle lobar branches may leave the interlobar artery at similar levels, in variable order."
+  },
+  "posterior-segmental-artery-of-right-lung": {
+    "summary": "A pulmonary arterial branch to the posterior segment of the right upper lobe. It commonly arises as an ascending branch of the interlobar artery.",
+    "structure": "It often arises from the interlobar right pulmonary artery and ascends alongside the posterior segmental bronchus. It can also receive a branch from the truncus anterior.",
+    "details": [
+      [
+        "Origin",
+        "Usually an ascending branch of the interlobar right pulmonary artery, sometimes with a contribution from the truncus anterior"
+      ],
+      [
+        "Course",
+        "Posteriorly and upwards into the right upper lobe"
+      ],
+      [
+        "Supplies",
+        "Posterior segment of the right upper lobe"
+      ]
+    ]
+  },
+  "superior-lobar-artery-of-right-lung": {
+    "summary": "The truncus anterior is the first major branch of the right pulmonary artery and usually supplies the apical and anterior segments of the upper lobe.",
+    "structure": "It usually divides into apical and anterior segmental branches. The posterior segment commonly receives a separate ascending branch from the interlobar artery, sometimes with a contribution from the truncus anterior.",
+    "function": "It delivers deoxygenated blood to the portions of the upper lobe supplied by its segmental branches.",
+    "details": [
+      [
+        "Origin",
+        "Right pulmonary artery"
+      ],
+      [
+        "Course",
+        "Towards the anterior hilum of the right upper lobe"
+      ],
+      [
+        "Branches",
+        "Usually apical and anterior segmental arteries, with a variable posterior contribution"
+      ],
+      [
+        "Supplies",
+        "Apical and anterior segments of the right upper lobe, with variable posterior supply"
+      ]
+    ]
+  },
+  "right-pulmonary-artery": {
+    "summary": "The longer branch of the pulmonary trunk, which passes behind the ascending aorta and superior vena cava to supply the right lung.",
+    "structure": "It lies behind the ascending aorta and superior vena cava and in front of the right main bronchus. It usually gives off the truncus anterior for the upper lobe and continues as the interlobar artery, which also commonly gives an ascending branch to the upper lobe.",
+    "details": [
+      [
+        "Origin",
+        "Bifurcation of the pulmonary trunk"
+      ],
+      [
+        "Course",
+        "Below the aortic arch, behind the ascending aorta and superior vena cava and in front of the right main bronchus"
+      ],
+      [
+        "Branches",
+        "Truncus anterior and interlobar branches to the upper, middle and lower lobes"
+      ],
+      [
+        "Supplies",
+        "Right lung with deoxygenated blood for gas exchange"
+      ]
+    ]
+  },
+  "lateral-basal-segmental-artery-of-left-lung": {
+    "structure": "It arises from the basal part of the left inferior lobar artery and accompanies the lateral basal segmental bronchus to the gas-exchange capillaries of the segment."
+  },
+  "anterior-vein-of-left-lung": {
+    "clinical": "Its drainage pattern is assessed before an anatomical segmentectomy to preserve venous drainage from adjacent lung tissue."
+  },
+  "anterior-vein-of-right-lung": {
+    "structure": "Its tributaries collect blood from the anterior segment and converge towards the upper-lobe venous drainage. Its junction with adjacent segmental veins varies.",
+    "clinical": "Its tributaries are identified on preoperative imaging to plan right upper-lobe segmentectomy."
+  },
+  "posterior-vein-of-right-lung": {
+    "structure": "It collects tributaries from the posterior segment and from nearby intersegmental planes. Its route to the superior pulmonary vein can vary relative to the upper lobar bronchus.",
+    "clinical": "A variant posterior vein can pass behind the bronchus and is important to identify before right upper-lobe resection."
+  },
+  "common-interosseous-artery": {
+    "structure": "It is a short trunk that divides into the anterior and posterior interosseous arteries near the upper end of the interosseous membrane. The interosseous recurrent artery usually arises from the posterior interosseous artery.",
+    "details": [
+      [
+        "Origin",
+        "Ulnar artery"
+      ],
+      [
+        "Course",
+        "Short trunk in the upper forearm towards the interosseous membrane"
+      ],
+      [
+        "Branches",
+        "Anterior and posterior interosseous arteries"
+      ],
+      [
+        "Supplies",
+        "Deep forearm muscles and the radius and ulna through its branches"
+      ]
+    ]
+  },
+  "costocervical-trunk": {
+    "location": "It arises at the root of the neck, typically medial to scalenus anterior on the left and behind it on the right.",
+    "structure": "It typically arises from the first part of the left subclavian artery and the second part of the right subclavian artery. It runs posteriorly near the pleural cupula and divides into the deep cervical and supreme intercostal arteries.",
+    "details": [
+      [
+        "Origin",
+        "Usually first part of the left subclavian artery and second part of the right"
+      ],
+      [
+        "Course",
+        "Backwards over the pleural cupula near the neck of the first rib"
+      ],
+      [
+        "Branches",
+        "Deep cervical and supreme intercostal arteries"
+      ],
+      [
+        "Supplies",
+        "Deep neck muscles, upper intercostal spaces and adjacent spinal structures"
+      ]
+    ]
+  },
+  "deep-brachial-artery": {
+    "structure": "It winds around the humerus with the radial nerve and gives branches to the triceps and humerus. Its radial collateral and middle collateral branches contribute to the arterial network around the elbow."
+  },
+  "deep-branch-of-transverse-cervical-artery": {
+    "structure": "When the dorsal scapular supply arises as a deep branch of the transverse cervical artery, it passes towards the superior angle of the scapula and descends along its medial border. It anastomoses with the suprascapular and circumflex scapular arteries.",
+    "details": [
+      [
+        "Origin",
+        "Transverse cervical artery; in a common variant the dorsal scapular artery arises independently from the subclavian artery"
+      ],
+      [
+        "Course",
+        "Towards the superior angle of the scapula, then down its medial border deep to the rhomboids"
+      ],
+      [
+        "Branches",
+        "Muscular and scapular branches"
+      ],
+      [
+        "Supplies",
+        "Rhomboids, levator scapulae and adjacent scapular tissues"
+      ]
+    ]
+  },
+  "deep-palmar-arch": {
+    "function": "It supplies the deep palm and contributes to the arterial supply of the digits through its palmar metacarpal branches, linking the radial and ulnar systems.",
+    "details": [
+      [
+        "Origin",
+        "Termination of the radial artery joined by the deep branch of the ulnar artery"
+      ],
+      [
+        "Course",
+        "Across the metacarpal bases and interosseous muscles"
+      ],
+      [
+        "Branches",
+        "Palmar metacarpal, perforating and recurrent branches"
+      ],
+      [
+        "Supplies",
+        "Deep palm and interossei, with connections to the digital arteries"
+      ]
+    ]
+  },
+  "dorsal-digital-arteries-of-foot": {
+    "structure": "The dorsal metatarsal arteries give branches to adjacent sides of the toes. Separate or variable branches supply the outer margins of the great and little toes. The dorsal digital vessels communicate with the plantar digital vessels."
+  },
+  "dorsal-digital-arteries-of-hand": {
+    "summary": "Small arteries supplying the backs and sides of the digits, formed by branches of the dorsal metacarpal and palmar digital arteries.",
+    "location": "They pass along the dorsal and lateral aspects of the digits.",
+    "structure": "They arise from dorsal metacarpal and palmar digital branches, with additional branches from the radial artery for the radial digits. The palmar digital arteries supply much of the distal digit and nail bed.",
+    "details": [
+      [
+        "Origin",
+        "Dorsal metacarpal arteries, palmar digital arteries and radial branches"
+      ],
+      [
+        "Course",
+        "Along the dorsolateral aspects of the digits"
+      ],
+      [
+        "Supplies",
+        "Dorsal digital skin and adjacent soft tissues"
+      ]
+    ],
+    "clinical": "Dorsal digital branches may be used when planning local finger flaps."
+  },
+  "inferior-lateral-genicular-artery": {
+    "details": [
+      [
+        "Origin",
+        "Popliteal artery"
+      ],
+      [
+        "Course",
+        "Around the lateral knee deep to the fibular collateral ligament"
+      ],
+      [
+        "Branches",
+        "Articular, muscular and cutaneous branches"
+      ],
+      [
+        "Supplies",
+        "Lateral knee joint, lateral meniscal periphery and nearby muscles and skin"
+      ]
+    ]
+  },
+  "lateral-plantar-artery": {
+    "details": [
+      [
+        "Origin",
+        "Posterior tibial artery near the medial ankle beneath the flexor retinaculum"
+      ],
+      [
+        "Course",
+        "Across the sole towards the fifth metatarsal base, then medially to form the deep plantar arch"
+      ],
+      [
+        "Branches",
+        "Muscular and cutaneous branches, lateral digital branches and plantar metatarsal branches through the arch"
+      ],
+      [
+        "Supplies",
+        "Lateral and deep sole and, through the plantar arch, the toes"
+      ]
+    ]
+  },
+  "left-subclavian-artery": {
+    "summary": "The large artery from the aortic arch that supplies the left upper limb and gives branches to the posterior cerebral circulation, neck and chest wall."
+  },
+  "inferior-basal-vein-of-left-lung": {
+    "structure": "It collects tributaries from the basal part of the left lower lobe. Its course and tributaries vary, and it commonly joins the superior basal vein to form the common basal vein.",
+    "clinical": "The basal venous branches are mapped before left lower-lobe segmentectomy to preserve drainage of the remaining segments."
+  },
+  "inferior-basal-vein-of-right-lung": {
+    "structure": "It collects tributaries from the basal part of the right lower lobe. Its course and tributaries vary, and it commonly joins the superior basal vein to form the common basal vein.",
+    "clinical": "The basal venous branches are mapped before right lower-lobe segmentectomy to preserve drainage of the remaining segments."
+  },
+  "inferior-lingular-vein-of-left-lung": {
+    "structure": "It receives tributaries from the inferior lingular segment, including veins near the intersegmental planes. It joins the superior lingular vein or opens separately into the left superior pulmonary vein."
+  },
+  "superior-lingular-vein-of-left-lung": {
+    "structure": "It receives tributaries from the upper part of the lingula, including veins near intersegmental planes. It unites with the inferior lingular vein or drains separately into the left superior pulmonary vein."
+  },
+  "mammary-region": {
+    "summary": "The part of the anterior chest over the breast, including the nipple, areola, underlying glandular tissue and supporting fat.",
+    "location": "It lies on the front of the chest over pectoralis major, with the extent of the breast footprint varying with gland size and body habitus.",
+    "structure": "The region contains the nipple and areola, ducts, glandular tissue and supporting fat. In the typical male breast, the glandular tissue is sparse and concentrated behind the nipple and areola. A developed breast can extend laterally towards the axilla.",
+    "details": [
+      [
+        "Surface landmarks",
+        "Nipple and areola over the anterior chest wall"
+      ],
+      [
+        "Contents",
+        "Mammary ducts, variable glandular tissue and supporting fat and connective tissue"
+      ],
+      [
+        "Lymph drainage",
+        "Mainly to axillary nodes, with some drainage to parasternal nodes"
+      ]
+    ]
+  }
+}

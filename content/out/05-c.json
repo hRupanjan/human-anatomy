@@ -1,0 +1,331 @@
+{
+  "serratus-posterior-superior-muscle": {
+    "summary": "Serratus posterior superior is a thin muscle of the upper back deep to the rhomboids that elevates the upper ribs during inspiration.",
+    "location": "It lies deep to rhomboid major and minor at the upper back, from the lower neck spines to the upper ribs.",
+    "structure": "It arises by an aponeurosis from the lower nuchal ligament and spinous processes of C7 to T2 or T3 and inserts by four digitations into the upper borders of the second to fifth ribs beyond their angles.",
+    "function": "It elevates the second to fifth ribs and so assists inspiration.",
+    "details": [
+      ["Origin", "Lower nuchal ligament and spinous processes of C7 to T2 or T3."],
+      ["Insertion", "Upper borders of ribs 2 to 5."],
+      ["Nerve supply", "Anterior rami of upper thoracic spinal nerves."],
+      ["Action", "Elevates the upper ribs during inspiration."]
+    ],
+    "clinical": "It is pierced by the dorsal scapular nerve and lies over the rhomboids; it is a rare site of myofascial pain in the upper back."
+  },
+  "ventral-parts-of-lateral-intertransversarii-lumborum-muscles": {
+    "summary": "The ventral part of the lateral intertransversarii lumborum is a small deep muscle slip between adjacent lumbar transverse processes that side-bends and stabilises the lumbar spine.",
+    "location": "It lies deep in the lower back between the transverse processes of adjacent lumbar vertebrae, anterior to the dorsal part of the same muscle and deep to the erector spinae.",
+    "structure": "It forms the anterior division of the lateral intertransversarius at each lumbar level and runs from the transverse process of one lumbar vertebra to the transverse process of the vertebra below.",
+    "function": "It laterally flexes the lumbar spine to the same side and stabilises the intervertebral segment.",
+    "details": [
+      ["Origin", "Transverse process of the lumbar vertebra above."],
+      ["Insertion", "Transverse process of the lumbar vertebra below."],
+      ["Nerve supply", "Ventral rami of lumbar spinal nerves."],
+      ["Action", "Laterally flexes the lumbar spine and stabilises the segment."]
+    ],
+    "clinical": "Together with the dorsal part it is regarded as part of the segmental stabilising musculature; these slips are not individually identified on routine imaging."
+  },
+  "ascending-part-of-trapezius-muscle": {
+    "summary": "The ascending part of trapezius is its lower fibres, running up from the mid and lower thoracic spines to the medial end of the scapular spine to depress and rotate the scapula.",
+    "location": "It forms the lower part of trapezius in the upper and mid back, deep to the skin over the thorax and above the latissimus dorsi.",
+    "structure": "Its fibres arise from the spinous processes of T4 to T12 and converge upward and laterally to a tendon that glides over the medial end of the spine of the scapula and inserts into its tubercle.",
+    "function": "It depresses the scapula and draws its medial border downward, and with the upper fibres it rotates the scapula upward to raise the arm.",
+    "details": [
+      ["Origin", "Spinous processes of T4 to T12."],
+      ["Insertion", "Tubercle at the medial end of the spine of the scapula."],
+      ["Nerve supply", "Spinal accessory nerve (CN XI) for motor fibres and ventral rami of C3 and C4 for proprioception."],
+      ["Blood supply", "Transverse cervical and dorsal scapular arteries."],
+      ["Action", "Depresses the scapula and assists upward rotation."]
+    ],
+    "clinical": "Weakness of the lower trapezius after spinal accessory nerve injury impairs elevation of the arm above the horizontal and alters scapular rotation."
+  },
+  "descending-part-of-trapezius-muscle": {
+    "summary": "The descending part of trapezius is its upper fibres, which run from the occiput and neck to the lateral clavicle and support the shoulder girdle.",
+    "location": "It forms the sloping upper border of the shoulder and back of the neck, from the occipital bone and ligamentum nuchae to the lateral third of the clavicle.",
+    "structure": "It arises from the external occipital protuberance, the medial third of the superior nuchal line, the ligamentum nuchae and the spinous process of C7, and inserts into the posterior border of the lateral third of the clavicle.",
+    "function": "It elevates the scapula and supports the weight of the arm, and works with the ascending part to rotate the scapula upward during arm elevation.",
+    "details": [
+      ["Origin", "Medial third of superior nuchal line, external occipital protuberance, ligamentum nuchae and spinous process of C7."],
+      ["Insertion", "Posterior border of the lateral third of the clavicle."],
+      ["Nerve supply", "Spinal accessory nerve (CN XI) with C3 and C4 proprioceptive fibres."],
+      ["Action", "Elevates the scapula and supports the arm."]
+    ],
+    "clinical": "It is tested by shrugging the shoulders against resistance; injury to the spinal accessory nerve in the posterior triangle paralyses it and causes shoulder droop."
+  },
+  "transverse-part-of-trapezius-muscle": {
+    "summary": "The transverse part of trapezius is its middle fibres, running horizontally from the lower cervical and upper thoracic spines to the acromion and scapular spine to retract the scapula.",
+    "location": "It forms the middle portion of trapezius across the upper back, between the neck and the spine of the scapula.",
+    "structure": "It arises from the spinous process of C7 and the spinous processes of T1 to T3 and inserts into the medial margin of the acromion and the upper lip of the crest of the scapular spine.",
+    "function": "It retracts the scapula toward the vertebral column and holds it steady against the thoracic wall during arm movements.",
+    "details": [
+      ["Origin", "Spinous processes of C7 to T3."],
+      ["Insertion", "Medial margin of the acromion and upper lip of the spine of the scapula."],
+      ["Nerve supply", "Spinal accessory nerve (CN XI) with C3 and C4 proprioceptive fibres."],
+      ["Action", "Retracts the scapula."]
+    ],
+    "clinical": "It is commonly affected by postural strain in desk workers, and weakness after spinal accessory nerve injury reduces scapular retraction."
+  },
+  "anterior-intermuscular-septum-of-leg": {
+    "summary": "The anterior intermuscular septum of the leg is a strong fascial sheet separating the anterior compartment of the leg from the lateral compartment.",
+    "location": "It lies on the lateral side of the leg deep to the deep fascia, extending from the anterior border of the fibula to the deep fascia between tibialis anterior and fibularis longus.",
+    "structure": "It is one of the two strong septa given off from the deep fascia of the leg on the lateral side, the other being the posterior intermuscular septum, and together they enclose the fibular muscles.",
+    "function": "It defines the boundary between the anterior and lateral crural compartments and gives attachment to the adjacent muscles.",
+    "details": [
+      ["Type", "Intermuscular septum of deep fascia."],
+      ["Attachments", "Deep fascia of the leg and anterior border of the fibula."],
+      ["Separates", "Anterior compartment from the lateral compartment."],
+      ["Role", "Provides attachment for tibialis anterior and fibularis longus."]
+    ],
+    "clinical": "It is released during fasciotomy for compartment syndrome of the leg and helps limit the spread of infection or haematoma between the anterior and lateral compartments."
+  },
+  "anterior-layer-of-thoracolumbar-fascia": {
+    "summary": "The anterior layer of the thoracolumbar fascia is the thin deepest sheet of the lumbar fascia, covering the anterior surface of quadratus lumborum and lying behind psoas major.",
+    "location": "It lies in the posterior abdominal wall in front of the lumbar paraspinal muscles and behind the psoas major and retroperitoneal fat.",
+    "structure": "It is the thinnest of the three layers of thoracolumbar fascia and attaches medially to the transverse processes of the lumbar vertebrae, blending with the fascia of psoas major, while laterally it continues with the fascia over quadratus lumborum.",
+    "function": "It separates psoas major from quadratus lumborum and contributes to the fascial envelope that transmits loads and compartments in the posterior abdominal wall.",
+    "details": [
+      ["Type", "Aponeurotic fascial layer."],
+      ["Attachments", "Transverse processes of the lumbar vertebrae and adjacent fascia."],
+      ["Relations", "Anterior to quadratus lumborum and posterior to psoas major."],
+      ["Role", "Forms the anterior boundary of the space containing quadratus lumborum."]
+    ],
+    "clinical": "It is an anatomical landmark in retroperitoneal and lateral lumbar approaches, where it is incised to reach the psoas and quadratus lumborum."
+  },
+  "clavipectoral-fascia": {
+    "summary": "The clavipectoral fascia is a strong sheet under the clavicle that encloses subclavius and pectoralis minor and forms part of the anterior wall of the axilla.",
+    "location": "It lies in the upper chest deep to pectoralis major, spanning from the clavicle above to the axillary fascia below, between the subclavius and pectoralis minor.",
+    "structure": "It splits to enclose subclavius, attaches to the clavicle and medially to the first rib, thickens laterally to attach to the coracoid process as the costocoracoid membrane, splits to invest pectoralis minor and continues below into the axillary fascia; it is pierced by the cephalic vein, thoracoacromial vessels, lymphatics and lateral pectoral nerve.",
+    "function": "It forms the anterior wall of the axilla and a protective layer over the axillary vessels and nerves.",
+    "details": [
+      ["Type", "Deep fascia of the pectoral region."],
+      ["Attachments", "Clavicle, first rib and coracoid process."],
+      ["Encloses", "Subclavius and pectoralis minor."],
+      ["Structures piercing", "Cephalic vein, thoracoacromial artery and vein, lymphatics and lateral pectoral nerve."]
+    ],
+    "clinical": "The cephalic vein passes through it in the deltopectoral groove and is a landmark for pacemaker lead insertion; the fascia is divided in axillary dissection to expose the axillary vessels."
+  },
+  "diaphragmatic-fascia": {
+    "summary": "The diaphragmatic fascia is the connective tissue covering of the diaphragm, continuous above with the endothoracic fascia and below with the transversalis fascia.",
+    "location": "It clothes the superior and inferior surfaces of the diaphragm at the boundary between the thoracic and abdominal cavities.",
+    "structure": "It is a thin connective tissue layer adherent to the muscle fibres and central tendon; the superior part is part of the endothoracic fascia and the inferior part blends with the transversalis fascia and subdiaphragmatic fascia.",
+    "function": "It provides a smooth interface for the pleura and peritoneum and anchors the diaphragm to adjacent thoracic and abdominal walls.",
+    "details": [
+      ["Type", "Deep investing fascia."],
+      ["Attachments", "Diaphragm and its central tendon."],
+      ["Relations", "Deep to the pleura above and peritoneum below."],
+      ["Continues as", "Endothoracic fascia superiorly and transversalis fascia inferiorly."]
+    ],
+    "clinical": "It forms part of the plane incised in subcostal and thoracoabdominal approaches to the upper abdomen, and inflammation beneath the diaphragm can refer pain to the shoulder through the phrenic nerve."
+  },
+  "dorsal-fascia-of-hand": {
+    "summary": "The dorsal fascia of the hand is a thin sheet of deep fascia on the back of the hand that covers the extensor tendons and gives attachment to them.",
+    "location": "It lies on the dorsum of the hand, deep to the skin and superficial to the metacarpals, extensor tendons and dorsal interossei.",
+    "structure": "It is continuous proximally with the extensor retinaculum and fascia of the forearm, and laterally and medially with the palmar fascia; it roofs the spaces containing the extensor tendons while the dorsal venous network lies in the superficial fascia above it.",
+    "function": "It keeps the extensor tendons in place and prevents bowstringing during finger extension, and limits swelling on the dorsum of the hand.",
+    "details": [
+      ["Type", "Deep fascia of the hand."],
+      ["Attachments", "Extensor retinaculum, palmar fascia and metacarpals."],
+      ["Covers", "Extensor tendons and dorsal interossei."],
+      ["Role", "Restrains the extensor tendons during finger movement."]
+    ],
+    "clinical": "Because the dorsum of the hand has loose areolar tissue under thin skin, oedema from infection or injury collects here; the fascia is incised in dorsal drainage procedures."
+  },
+  "iliopectineal-arch": {
+    "summary": "The iliopectineal arch is a thickened band of iliopsoas fascia beneath the inguinal ligament that separates the muscular lacuna from the vascular lacuna.",
+    "location": "It lies deep to the midpoint of the inguinal ligament, extending from the inguinal ligament to the iliopubic eminence, medial to the femoral nerve and lateral to the femoral vessels.",
+    "structure": "It is a thickening of the iliopectineal fascia that runs from the deep surface of the inguinal ligament to the iliopubic eminence and blends with the iliac fascia and the pectineal fascia.",
+    "function": "It divides the space beneath the inguinal ligament into a lateral muscular lacuna for iliopsoas and the femoral nerve and a medial vascular lacuna for the femoral vessels.",
+    "details": [
+      ["Type", "Fascial thickening."],
+      ["Attachments", "Inguinal ligament and iliopubic eminence."],
+      ["Separates", "Muscular lacuna from vascular lacuna."],
+      ["Contents laterally", "Iliopsoas muscle and femoral nerve."],
+      ["Contents medially", "Femoral artery, femoral vein and femoral canal."]
+    ],
+    "clinical": "It is a landmark in femoral hernia repair and in anterior approaches to the hip, where the vascular and muscular compartments must be separated."
+  },
+  "iliopsoas-fascia": {
+    "summary": "The iliopsoas fascia is the fibrous covering of psoas major and iliacus that lines the iliac fossa and accompanies the muscles under the inguinal ligament.",
+    "location": "It lines the iliac fossa of the pelvis below the iliac crest and continues medially along the psoas major to the pelvic brim and thigh.",
+    "structure": "It attaches laterally to the inner lip of the iliac crest, medially to the linea terminalis where it is continuous with periosteum, and laterally at the inguinal ligament it blends with the transversalis fascia; at the iliopubic eminence it forms the iliopectineal arch.",
+    "function": "It forms a fascial sheath for iliopsoas, separates it from the intraperitoneal and extraperitoneal contents, and provides attachment for muscle fibres.",
+    "details": [
+      ["Type", "Deep fascia of the iliac fossa."],
+      ["Attachments", "Iliac crest, linea terminalis and inguinal ligament."],
+      ["Encloses", "Iliacus and psoas major."],
+      ["Relations", "Covers the anterior surface of iliopsoas."]
+    ],
+    "clinical": "The fascia conducts psoas abscess from the vertebral column into the groin or thigh beneath the inguinal ligament, a classic route of spread from spinal infection."
+  },
+  "lateral-femoral-intermuscular-septum": {
+    "summary": "The lateral femoral intermuscular septum is a strong fibrous sheet on the outer side of the thigh that separates the anterior and posterior thigh muscles from the femur.",
+    "location": "It lies deep to the iliotibial tract on the lateral side of the thigh, from the greater trochanter to the lateral epicondyle.",
+    "structure": "It is a thick extension of the deep fascia of the thigh (fascia lata) that passes inward from the iliotibial tract to the lateral lip of the linea aspera.",
+    "function": "It separates the anterior and posterior compartments of the thigh and gives attachment to vastus lateralis anteriorly and the short head of biceps femoris posteriorly.",
+    "details": [
+      ["Type", "Intermuscular septum of fascia lata."],
+      ["Attachments", "Fascia lata and lateral lip of the linea aspera."],
+      ["Separates", "Anterior compartment from posterior compartment."],
+      ["Muscles attached", "Vastus lateralis and short head of biceps femoris."]
+    ],
+    "clinical": "It is divided during lateral approaches to the femur and is a landmark for identifying the lateral intermuscular plane in fracture fixation."
+  },
+  "lateral-intermuscular-septum-of-arm": {
+    "summary": "The lateral intermuscular septum of the arm is a fibrous sheet that separates the anterior flexor muscles from the posterior triceps group and attaches to the humerus.",
+    "location": "It lies on the lateral side of the arm deep to the deep fascia, running from the insertion of deltoid down to the lateral epicondyle.",
+    "structure": "It arises from the lower part of the crest of the greater tubercle and the lateral supracondylar ridge and is attached to the lateral epicondyle; it is thinner than the medial septum and gives attachment to deltoid, brachioradialis and triceps.",
+    "function": "It divides the arm into anterior and posterior compartments and provides attachment for muscles.",
+    "details": [
+      ["Type", "Intermuscular septum of brachial fascia."],
+      ["Attachments", "Humerus and lateral epicondyle."],
+      ["Separates", "Anterior and posterior compartments of the arm."],
+      ["Muscles attached", "Deltoid, brachioradialis, extensor carpi radialis longus and triceps."]
+    ],
+    "clinical": "The radial nerve crosses the septum in the distal arm and can be compressed against the humerus in humeral shaft fractures; the septum is exposed in lateral approaches to the humerus."
+  },
+  "medial-femoral-intermuscular-septum": {
+    "summary": "The medial femoral intermuscular septum is a fibrous sheet on the inner thigh that separates the medial adductor compartment from the posterior compartment.",
+    "location": "It lies deep to the fascia lata on the medial side of the thigh, from the inferior pubic ramus down to the medial condyle.",
+    "structure": "It is a thin extension of the fascia lata that passes inward to attach to the medial lip of the linea aspera and the medial supracondylar line.",
+    "function": "It separates the medial and posterior compartments of the thigh and gives attachment to adductor magnus and the vastus muscles.",
+    "details": [
+      ["Type", "Intermuscular septum of fascia lata."],
+      ["Attachments", "Linea aspera and medial condyle."],
+      ["Separates", "Medial compartment from posterior compartment."],
+      ["Muscles attached", "Adductor magnus and vastus medialis."]
+    ],
+    "clinical": "It is less distinct than the lateral septum and is encountered in medial approaches to the femur and in adductor compartment surgery."
+  },
+  "medial-intermuscular-septum-of-arm": {
+    "summary": "The medial intermuscular septum of the arm is the thicker septum on the inner arm that separates the flexor and extensor compartments and attaches to the humerus.",
+    "location": "It lies on the medial side of the arm, extending from below the teres major insertion to the medial epicondyle, deep to the brachial fascia.",
+    "structure": "It arises from the lower part of the crest of the lesser tubercle below teres major and follows the medial supracondylar ridge to the medial epicondyle; it blends with the tendon of coracobrachialis and gives attachment to triceps behind and brachialis in front.",
+    "function": "It separates the anterior and posterior compartments of the arm and is perforated by the ulnar nerve and superior ulnar collateral vessels.",
+    "details": [
+      ["Type", "Intermuscular septum of brachial fascia."],
+      ["Attachments", "Humerus and medial epicondyle."],
+      ["Separates", "Anterior and posterior compartments of the arm."],
+      ["Structures piercing", "Ulnar nerve, superior ulnar collateral artery and posterior branch of the inferior ulnar collateral artery."]
+    ],
+    "clinical": "The ulnar nerve passes from the posterior to the anterior compartment through it and can be compressed here at the arcade of Struthers; it is divided in ulnar nerve transposition surgery."
+  },
+  "middle-layer-of-thoracolumbar-fascia": {
+    "summary": "The middle layer of the thoracolumbar fascia is the sheet between quadratus lumborum in front and the erector spinae behind, attaching to the lumbar transverse processes.",
+    "location": "It lies in the posterior abdominal wall of the lumbar region, between quadratus lumborum anteriorly and erector spinae posteriorly.",
+    "structure": "It is the intermediate of the three layers and attaches medially to the tips of the lumbar transverse processes, where it blends with the anterior layer, and laterally to the aponeurosis of transversus abdominis and the iliac crest.",
+    "function": "It separates quadratus lumborum from erector spinae and contributes to the posterior layer system that transmits loads between the trunk and spine.",
+    "details": [
+      ["Type", "Aponeurotic fascial layer."],
+      ["Attachments", "Lumbar transverse processes and iliac crest."],
+      ["Relations", "Behind quadratus lumborum and in front of erector spinae."],
+      ["Continues with", "Anterior layer at the transverse processes."]
+    ],
+    "clinical": "It is a key plane in posterior lumbar surgery and in ultrasound-guided quadratus lumborum blocks, where local anaesthetic is placed around its layers."
+  },
+  "palmar-aponeurosis": {
+    "summary": "The palmar aponeurosis is the thick triangular sheet of deep fascia in the centre of the palm that protects the underlying tendons, nerves and vessels and tightens the grip.",
+    "location": "It lies in the middle of the palm just deep to the skin, over the flexor tendons, superficial palmar arch and digital nerves.",
+    "structure": "Its apex is continuous with the flexor retinaculum and palmaris longus tendon, and its base divides into four slips for the fingers, each splitting around the flexor tendons and giving fibres to the skin and fibrous sheaths; it has thin lateral and medial parts covering the thenar and hypothenar muscles.",
+    "function": "It protects the vital structures of the palm and anchors the skin of the palm, improving grip and preventing the skin from sliding during grasping.",
+    "details": [
+      ["Type", "Deep aponeurosis of the palm."],
+      ["Apex", "Continuous with the flexor retinaculum and palmaris longus tendon."],
+      ["Base", "Four slips to the fingers attached to the fibrous flexor sheaths."],
+      ["Deep relations", "Flexor tendons, superficial palmar arch, median and ulnar nerves."]
+    ],
+    "clinical": "Fibromatosis of the palmar aponeurosis causes Dupuytren contracture, with nodular thickening and cords that flex the fingers, most often the fourth and fifth."
+  },
+  "piriformis-fascia": {
+    "summary": "The piriformis fascia is a thin fascial sheet on the anterior surface of the piriformis that lines the greater sciatic foramen and invests the muscle.",
+    "location": "It lies on the posterior wall of the pelvis in front of the piriformis, attached to the front of the sacrum and the margins of the greater sciatic foramen.",
+    "structure": "It is very thin, attaches around the anterior sacral foramina and continues over the muscle into the gluteal region; the sacral nerve roots lie behind it while the internal iliac vessels lie anterior to it in the subperitoneal tissue.",
+    "function": "It provides a smooth covering for the anterior aspect of piriformis and guides the branches of the internal iliac vessels through the greater sciatic foramen.",
+    "details": [
+      ["Type", "Deep fascia of the posterior pelvis."],
+      ["Attachments", "Anterior sacrum and margins of the greater sciatic foramen."],
+      ["Covers", "Anterior surface of piriformis."],
+      ["Relations", "Sacral nerve roots behind and internal iliac vessels in front."]
+    ],
+    "clinical": "It is a landmark when dissecting the sciatic nerve roots and internal iliac branches during posterior pelvic and presacral surgery."
+  },
+  "posterior-intermuscular-septum-of-leg": {
+    "summary": "The posterior intermuscular septum of the leg is a fibrous sheet that separates the lateral fibular compartment from the posterior compartment of the leg.",
+    "location": "It lies on the lateral side of the leg deep to the deep fascia, behind the fibular muscles, extending from the posterior border of the fibula to the deep fascia.",
+    "structure": "It is one of the two strong septa from the deep fascia on the lateral side of the leg, the other being the anterior intermuscular septum, and together they enclose fibularis longus and brevis.",
+    "function": "It defines the boundary between the lateral and posterior crural compartments and gives attachment to the fibular muscles and soleus.",
+    "details": [
+      ["Type", "Intermuscular septum of deep fascia."],
+      ["Attachments", "Posterior border of the fibula and deep fascia of the leg."],
+      ["Separates", "Lateral compartment from posterior compartment."],
+      ["Muscles attached", "Fibularis longus, fibularis brevis and soleus."]
+    ],
+    "clinical": "It must be released along with the anterior septum at fasciotomy for lateral compartment syndrome, and it is a landmark in the lateral approach to the fibula."
+  },
+  "posterior-layer-of-thoracolumbar-fascia": {
+    "summary": "The posterior layer of the thoracolumbar fascia is the thickest sheet of the lumbar fascia, covering the back of the erector spinae and giving origin to latissimus dorsi and serratus posterior inferior.",
+    "location": "It lies over the paravertebral muscles of the lower back, deep to trapezius and latissimus dorsi, attaching to the spinous processes and sacrum.",
+    "structure": "It is the strongest of the three layers and attaches medially to the tips of the lumbar and sacral spinous processes and the ligamentum nuchae, and laterally to the iliac crest and the aponeuroses of the abdominal muscles, indirectly continuous with the interspinous ligaments.",
+    "function": "It encloses erector spinae and transversospinales with the middle layer, provides origin for superficial back muscles and transmits forces between the spine and pelvis.",
+    "details": [
+      ["Type", "Strong aponeurotic fascial layer."],
+      ["Attachments", "Spinous processes of lumbar and sacral vertebrae and iliac crest."],
+      ["Relations", "Superficial to erector spinae and transversospinales."],
+      ["Gives origin to", "Latissimus dorsi and serratus posterior inferior."]
+    ],
+    "clinical": "Thickening and fibrosis of this layer are seen in chronic low back pain, and its repair is important after lumbar surgery to prevent paraspinal muscle herniation."
+  },
+  "transversalis-fascia": {
+    "summary": "The transversalis fascia is the thin aponeurotic lining between transversus abdominis and the parietal peritoneum that forms part of the abdominal wall and the deep inguinal ring.",
+    "location": "It lines the inner surface of the anterior and lateral abdominal wall, deep to transversus abdominis and superficial to extraperitoneal fat and peritoneum.",
+    "structure": "It is continuous with the iliac fascia below, the diaphragmatic fascia above and the pelvic fascia inferiorly; in the inguinal region it thickens and is pierced by the spermatic cord or round ligament at the deep inguinal ring, where in males it continues as the internal spermatic fascia.",
+    "function": "It forms a continuous fascial layer of the abdominal wall that helps contain abdominal contents and gives attachment to transversus abdominis aponeurosis.",
+    "details": [
+      ["Type", "Aponeurotic membrane."],
+      ["Attachments", "Iliac crest, inguinal ligament, pubis and pectineal line."],
+      ["Relations", "Deep to transversus abdominis and superficial to extraperitoneal fat."],
+      ["Opening", "Deep inguinal ring for the spermatic cord or round ligament."]
+    ],
+    "clinical": "The transversalis fascia forms the posterior wall of the inguinal canal, and a defect here contributes to direct inguinal hernia; it is opened in the preperitoneal approach to hernia repair."
+  },
+  "transverse-intermuscular-septum-of-leg": {
+    "summary": "The transverse intermuscular septum of the leg is the deep transverse fascia between the superficial and deep muscles of the posterior compartment.",
+    "location": "It lies in the back of the leg between gastrocnemius, soleus and plantaris superficially and popliteus, flexor digitorum longus, flexor hallucis longus and tibialis posterior deeply.",
+    "structure": "It is a transversely placed septum attached at its sides to the tibia and fibula, dense above over popliteus where it receives an expansion from semimembranosus, thinner in the middle and thickened below where it is continuous with the flexor retinaculum.",
+    "function": "It separates the superficial and deep posterior compartments of the leg and provides attachment for muscle fibres.",
+    "details": [
+      ["Type", "Transverse fascial septum."],
+      ["Attachments", "Tibia and fibula."],
+      ["Separates", "Superficial and deep posterior compartments."],
+      ["Relations", "Deep to soleus and plantaris and superficial to popliteus and the deep flexors."]
+    ],
+    "clinical": "It is divided in decompression of the deep posterior compartment of the leg, and its dense upper part is a landmark in the popliteal fossa."
+  },
+  "coccygeus-muscle": {
+    "summary": "The coccygeus (ischiococcygeus) is a triangular muscle of the pelvic floor that runs from the ischial spine to the sacrum and coccyx and supports the pelvic organs.",
+    "location": "It lies at the back of the pelvic floor, posterior to levator ani and anterior to the sacrospinous ligament, with the pudendal nerve running between it and piriformis.",
+    "structure": "It arises by its apex from the spine of the ischium and the sacrospinous ligament and inserts by its base into the margin of the coccyx and the side of the lower sacrum; together with levator ani it forms the pelvic diaphragm.",
+    "function": "It supports the pelvic viscera, pulls the coccyx forward after defecation and assists in closing the posterior part of the pelvic outlet.",
+    "details": [
+      ["Origin", "Ischial spine and sacrospinous ligament."],
+      ["Insertion", "Lateral margin of the coccyx and lower sacrum."],
+      ["Nerve supply", "Branches of the pudendal nerve."],
+      ["Blood supply", "Inferior gluteal and internal pudendal arteries."],
+      ["Action", "Supports the pelvic floor and flexes the coccyx."]
+    ],
+    "clinical": "It is often used to anchor sacrospinous ligament fixation sutures in pelvic organ prolapse surgery, and it can be torn during difficult vaginal delivery."
+  },
+  "diaphragm": {
+    "summary": "The thoracic diaphragm is the dome-shaped muscle separating the thoracic and abdominal cavities and is the principal muscle of inspiration.",
+    "location": "It closes the inferior thoracic aperture, with the heart and lungs above and the liver, stomach and spleen below; its right dome is higher than the left.",
+    "structure": "Its peripheral muscular fibres arise from the xiphoid process, the lower six ribs and costal cartilages, and the upper lumbar vertebrae via the right and left crura, and converge on a central tendon; it has openings for the inferior vena cava at T8, the oesophagus at T10 and the aorta at T12.",
+    "function": "When it contracts it flattens and lowers, increasing thoracic volume and drawing air into the lungs; it also helps raise intra-abdominal pressure and aids venous return.",
+    "details": [
+      ["Origin", "Xiphoid process, lower six ribs and costal cartilages, and lumbar crura."],
+      ["Insertion", "Central tendon."],
+      ["Nerve supply", "Phrenic nerves (C3 to C5)."],
+      ["Blood supply", "Inferior and superior phrenic, musculophrenic and pericardiophrenic arteries."],
+      ["Action", "Inspiration and increases intra-abdominal pressure."]
+    ],
+    "clinical": "Phrenic nerve injury paralyses the hemidiaphragm, which shows paradoxical upward movement on sniffing or fluoroscopy; diaphragmatic rupture allows abdominal viscera into the chest after severe trauma."
+  }
+}

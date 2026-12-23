@@ -1,0 +1,44 @@
+{
+ "calcaneonavicular-ligament": {
+  "location": "It lies on the dorsum of the midfoot at the front of the sinus tarsi, medial to the calcaneocuboid part of the bifurcate ligament, running from the calcaneus to the lateral side of the navicular."
+ },
+ "plantar-cuneonavicular-ligaments": {
+  "location": "They lie on the plantar aspect of the midfoot, close to the bones and deep to the tendons of the sole, including the slips of the tibialis posterior tendon."
+ },
+ "dorsal-cuneocuboid-ligament": {
+  "summary": "Fibrous bands connecting the dorsal surface of the cuboid to the dorsal surface of the lateral cuneiform.",
+  "structure": "It consists of flat fibrous bands that pass from the dorsal surface of the cuboid to the dorsal surface of the lateral cuneiform. Its fibres blend with the dorsal capsule of the cuneocuboid joint."
+ },
+ "articular-capsules-of-metatarsophalangeal-joints": {
+  "clinical": "Capsulitis and plantar plate injury are common causes of forefoot pain and most often affect the second metatarsophalangeal joint. In hallux valgus the capsule of the first joint is stretched medially and tight laterally."
+ },
+ "meniscopatellar-ligament": {
+  "function": "They tie the menisci to the extensor mechanism and help draw the anterior horns of the menisci forwards during knee extension.",
+  "details": [
+   [
+    "Type",
+    "Meniscal ligament"
+   ],
+   [
+    "Connects",
+    "Anterior menisci and patella or patellar retinaculum"
+   ],
+   [
+    "Resists",
+    "Backward displacement of the anterior meniscal horns during extension"
+   ]
+  ]
+ },
+ "oblique-popliteal-ligament": {
+  "structure": "It is an expansion of the semimembranosus tendon near its insertion on the medial tibial condyle and runs upwards and laterally to the lateral femoral condyle and intercondylar area. It is pierced by the middle genicular vessels and by articular branches of the tibial and obturator nerves."
+ },
+ "quadrate-ligament": {
+  "location": "It lies at the proximal radioulnar joint, just distal to the annular ligament, between the ulna and the radial neck."
+ },
+ "capitohamate-interosseous-ligament": {
+  "summary": "A short strong ligament between the capitate and hamate in the distal carpal row."
+ },
+ "superior-pubic-ligament": {
+  "structure": "It is a strong, thick band connecting the two pubic bones superiorly and extending laterally as far as the pubic tubercles. It blends below with the interpubic disc."
+ }
+}

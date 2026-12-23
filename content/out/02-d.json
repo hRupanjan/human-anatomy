@@ -1,0 +1,303 @@
+{
+  "posterior-cruciate-ligament": {
+    "summary": "A strong intracapsular knee ligament that resists posterior translation of the tibia on the femur.",
+    "location": "It runs within the knee joint from the posterior intercondylar area of the tibia to the medial femoral condyle.",
+    "structure": "It arises from the posterior intercondylar area of the tibia and passes upwards, forwards and medially to the lateral surface of the medial femoral condyle and the roof of the intercondylar notch. It has anterolateral and posteromedial bundles.",
+    "function": "It prevents the tibia from moving posteriorly relative to the femur and stabilises the knee in flexion.",
+    "details": [
+      ["Type", "Intracapsular, extrasynovial ligament of knee"],
+      ["Connects", "Posterior intercondylar area of tibia and medial femoral condyle"],
+      ["Resists", "Posterior tibial translation"]
+    ],
+    "clinical": "It is injured by a direct blow to the flexed knee, such as the dashboard injury in a car crash or a fall on the knee, and is assessed by the posterior drawer test."
+  },
+  "transverse-ligament-of-knee": {
+    "summary": "A small ligament connecting the anterior ends of the medial and lateral menisci across the front of the knee.",
+    "location": "It lies in the anterior part of the knee joint, between the anterior horns of the two menisci.",
+    "structure": "It is a thin band connecting the anterior convex margin of the lateral meniscus to the anterior end of the medial meniscus. It varies in thickness and may be divided into several strips.",
+    "function": "It prevents the anterior horns of the menisci from moving forwards during knee extension and helps coordinate meniscal movement.",
+    "details": [
+      ["Type", "Meniscal ligament of knee"],
+      ["Connects", "Anterior horns of medial and lateral menisci"],
+      ["Resists", "Anterior displacement of the meniscal horns in extension"]
+    ],
+    "clinical": "It is the most prevalent meniscomeniscal ligament and is usually an incidental finding, though it can be injured in rotational knee injuries."
+  },
+  "anterior-meniscotibial-ligament-lateral-meniscus": {
+    "summary": "A short ligament connecting the anterior horn of the lateral meniscus to the tibia.",
+    "location": "It lies at the anterior margin of the lateral meniscus, between the meniscus and the lateral tibial plateau.",
+    "structure": "It is a short fibrous band passing from the anterior part of the lateral meniscus to the adjacent tibial margin. It is part of the coronary ligament attachment of the lateral meniscus to the tibia.",
+    "function": "It anchors the anterior horn of the lateral meniscus to the tibia and helps control meniscal movement during knee flexion and extension.",
+    "details": [
+      ["Type", "Meniscotibial (coronary) ligament"],
+      ["Connects", "Anterior horn of lateral meniscus and lateral tibia"],
+      ["Resists", "Upward or anterior displacement of the lateral meniscus"]
+    ],
+    "clinical": "It can be injured together with lateral meniscal tears; meniscotibial ligament injury may cause meniscal instability and pain."
+  },
+  "medial-meniscus": {
+    "summary": "A semicircular fibrocartilaginous disc on the medial side of the knee that deepens the tibial plateau and absorbs load.",
+    "location": "It lies between the medial femoral condyle and medial tibial plateau, attached around its margin to the joint capsule.",
+    "structure": "It is more crescent-shaped than the circular lateral meniscus and is wider posteriorly than anteriorly. Its anterior and posterior ends attach to the intercondylar areas of the tibia and its peripheral margin is fused with the tibial collateral ligament.",
+    "function": "It distributes load across the medial compartment, absorbs shock and reduces friction, but is less mobile than the lateral meniscus.",
+    "details": [
+      ["Type", "Fibrocartilaginous meniscus of knee"],
+      ["Connects", "Medial tibial plateau and medial femoral condyle via the capsule"],
+      ["Resists", "Axial loading and shock in the medial compartment"]
+    ],
+    "clinical": "It is commonly torn when the knee is twisted on a flexed leg and is often injured with the anterior cruciate or tibial collateral ligament."
+  },
+  "posterior-meniscotibial-ligament-lateral-meniscus": {
+    "summary": "A short ligament attaching the posterior horn of the lateral meniscus to the tibia.",
+    "location": "It lies at the back of the lateral meniscus, between the meniscus and the posterior lateral tibial plateau.",
+    "structure": "It is a short fibrous band connecting the posterior part of the lateral meniscus to the tibia and forms part of its coronary ligament attachment. It lies close to the posterior attachment of the meniscus and the meniscofemoral ligament.",
+    "function": "It anchors the posterior horn of the lateral meniscus and helps control its movement during flexion and extension.",
+    "details": [
+      ["Type", "Meniscotibial (coronary) ligament"],
+      ["Connects", "Posterior horn of lateral meniscus and lateral tibia"],
+      ["Resists", "Displacement of the posterior horn of the lateral meniscus"]
+    ],
+    "clinical": "It may be injured with posterior horn lateral meniscal tears, which can cause pain and locking."
+  },
+  "anterior-meniscotibial-ligament-medial-meniscus": {
+    "summary": "A short ligament connecting the anterior horn of the medial meniscus to the medial tibial plateau.",
+    "location": "It lies at the anterior margin of the medial meniscus, between the meniscus and the medial tibia.",
+    "structure": "It is a short fibrous band running from the anterior part of the medial meniscus to the adjacent tibial margin and forms part of the coronary ligament attachment of the medial meniscus.",
+    "function": "It anchors the anterior horn of the medial meniscus and helps control its movement during knee motion.",
+    "details": [
+      ["Type", "Meniscotibial (coronary) ligament"],
+      ["Connects", "Anterior horn of medial meniscus and medial tibia"],
+      ["Resists", "Anterior and upward displacement of the medial meniscus"]
+    ],
+    "clinical": "It can be injured with medial meniscal tears and contributes to meniscal instability at the anterior horn."
+  },
+  "posterior-meniscotibial-ligament-medial-meniscus": {
+    "summary": "A short ligament attaching the posterior horn of the medial meniscus to the medial tibia.",
+    "location": "It lies at the back of the medial meniscus, between the meniscus and the posterior medial tibial plateau.",
+    "structure": "It is a short fibrous band connecting the posterior part of the medial meniscus to the tibia and forms part of its coronary ligament attachment. It is closely related to the deep fibres of the tibial collateral ligament.",
+    "function": "It anchors the posterior horn of the medial meniscus and helps control meniscal movement during flexion and rotation.",
+    "details": [
+      ["Type", "Meniscotibial (coronary) ligament"],
+      ["Connects", "Posterior horn of medial meniscus and medial tibia"],
+      ["Resists", "Displacement of the posterior horn of the medial meniscus"]
+    ],
+    "clinical": "Injury of the posterior coronary attachment is associated with meniscal tears and can contribute to posterior knee pain and instability."
+  },
+  "deep-part-of-tibial-collateral-ligament": {
+    "summary": "The deep layer of the medial collateral ligament, attaching the medial meniscus and joint capsule to the femur and tibia.",
+    "location": "It lies deep to the superficial medial collateral ligament, between the medial femoral condyle, medial meniscus and medial tibia.",
+    "structure": "It consists of short fibres passing from the medial femoral condyle to the medial meniscus and from the meniscus to the tibia, forming the meniscofemoral and meniscotibial parts. It is firmly attached to the medial meniscus and joint capsule.",
+    "function": "It reinforces the medial capsule and anchors the medial meniscus, resisting valgus stress and meniscal displacement.",
+    "details": [
+      ["Type", "Deep layer of medial collateral ligament"],
+      ["Connects", "Medial femoral condyle, medial meniscus and medial tibia"],
+      ["Resists", "Valgus stress and displacement of the medial meniscus"]
+    ],
+    "clinical": "Because it is attached to the medial meniscus, deep medial collateral ligament injuries often accompany medial meniscal tears."
+  },
+  "superficial-part-of-tibial-collateral-ligament": {
+    "summary": "The broad superficial band of the medial collateral ligament, running from the medial femoral epicondyle to the medial tibia.",
+    "location": "It lies on the medial side of the knee, deep to the pes anserinus tendons, extending from the femur to the upper medial shaft of the tibia.",
+    "structure": "It is a broad, flat band attached above to the medial epicondyle of the femur and below to the medial tibia deep to the pes anserinus. Its deep surface is related to the deep part of the ligament and the medial meniscus.",
+    "function": "It resists valgus stress and external rotation of the tibia and stabilises the medial side of the knee.",
+    "details": [
+      ["Type", "Superficial medial collateral ligament of knee"],
+      ["Connects", "Medial femoral epicondyle and medial proximal tibia"],
+      ["Resists", "Valgus stress and external rotation of the tibia"]
+    ],
+    "clinical": "It is the most commonly injured knee ligament and is typically torn by a valgus blow to the outside of the knee."
+  },
+  "anterior-ligament-of-fibular-head": {
+    "summary": "Flat fibrous bands on the front of the proximal tibiofibular joint, connecting the fibular head to the lateral tibial condyle.",
+    "location": "It lies at the front of the superior tibiofibular joint, between the head of the fibula and the lateral condyle of the tibia.",
+    "structure": "It consists of two or three broad flat bands passing obliquely upwards from the front of the head of the fibula to the front of the lateral condyle of the tibia. It merges with the fibrous capsule of the proximal tibiofibular joint.",
+    "function": "It reinforces the capsule of the superior tibiofibular joint and restrains movement between the fibula and tibia.",
+    "details": [
+      ["Type", "Ligament of superior tibiofibular joint"],
+      ["Connects", "Head of fibula and lateral tibial condyle"],
+      ["Resists", "Anterior displacement of the fibular head and excessive movement at the proximal tibiofibular joint"]
+    ],
+    "clinical": "It can be injured in proximal tibiofibular joint dislocations or sprains, which may follow twisting trauma to the knee."
+  },
+  "articular-capsule-of-superior-tibiofibular-joint": {
+    "summary": "The fibrous envelope of the proximal tibiofibular joint, attaching to the fibular head and lateral tibial condyle.",
+    "location": "It surrounds the synovial joint between the head of the fibula and the lateral condyle of the tibia, just below the knee.",
+    "structure": "It is a fibrous capsule attached to the margins of the articular surfaces of the fibular head and lateral tibial condyle. It is reinforced by the anterior and posterior ligaments of the fibular head and is lined by synovial membrane.",
+    "function": "It encloses synovial fluid and stabilises the superior tibiofibular joint, which permits slight gliding and rotation of the fibula during ankle movement.",
+    "details": [
+      ["Type", "Synovial joint capsule"],
+      ["Connects", "Fibular head and lateral tibial condyle"],
+      ["Resists", "Excessive movement and separation at the superior tibiofibular joint"]
+    ],
+    "clinical": "It may communicate with the knee joint capsule and can be involved in proximal tibiofibular joint sprains or ganglion cysts."
+  },
+  "posterior-ligament-of-fibular-head": {
+    "summary": "A thick band at the back of the proximal tibiofibular joint, connecting the fibular head to the lateral tibial condyle.",
+    "location": "It lies at the back of the superior tibiofibular joint, covered by the popliteus tendon.",
+    "structure": "It is a single thick, broad band passing obliquely upwards from the back of the head of the fibula to the back of the lateral condyle of the tibia. It is covered by the tendon of popliteus.",
+    "function": "It stabilises the superior tibiofibular joint and resists posterior movement of the fibular head.",
+    "details": [
+      ["Type", "Ligament of superior tibiofibular joint"],
+      ["Connects", "Back of fibular head and posterior lateral tibial condyle"],
+      ["Resists", "Posterior displacement of the fibular head"]
+    ],
+    "clinical": "It is stronger than the anterior ligament and is injured in proximal tibiofibular dislocation or severe posterolateral knee trauma."
+  },
+  "inferior-pubic-ligament": {
+    "summary": "A thick triangular arch below the pubic symphysis connecting the two pubic bones and forming the upper border of the pubic arch.",
+    "location": "It lies below the pubic symphysis, spanning the pubic arch between the inferior pubic rami.",
+    "structure": "It is a thick, triangular arch of fibres connecting the two pubic bones below the symphysis, blended above with the interpubic disc and attached laterally to the inferior pubic rami. Its lower border is free and separated from the urogenital fascia by an opening for the deep dorsal vein of the penis or clitoris.",
+    "function": "It stabilises the lower part of the pubic symphysis and resists separation of the pubic bones.",
+    "details": [
+      ["Type", "Ligament of pubic symphysis"],
+      ["Connects", "The two pubic bones below the symphysis"],
+      ["Resists", "Inferior separation of the pubic bones"]
+    ],
+    "clinical": "It can be injured in pelvic ring fractures or during childbirth, and it forms the upper boundary of the pubic arch."
+  },
+  "interpubic-disc": {
+    "summary": "The fibrocartilaginous disc uniting the two pubic bones at the pubic symphysis.",
+    "location": "It lies in the midline between the bodies of the two pubic bones, at the front of the pelvis.",
+    "structure": "It is a wedge-shaped disc of fibrocartilage between thin layers of hyaline cartilage covering the pubic surfaces. Its fibres intermix with the pubic ligaments and it may contain a small fluid-filled cavity, especially with age.",
+    "function": "It binds the pubic bones, absorbs compressive forces transmitted across the pelvis and permits slight movement at the symphysis.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis) disc"],
+      ["Connects", "The two pubic bodies"],
+      ["Resists", "Compression and shearing across the pubic symphysis"]
+    ],
+    "clinical": "It softens during pregnancy under relaxin and can widen at term; it is also a source of pain in osteitis pubis in athletes."
+  },
+  "pubic-symphysis": {
+    "summary": "The midline cartilaginous joint between the left and right pubic bones of the pelvis.",
+    "location": "It lies in front of the urinary bladder and below the lower abdominal wall, between the two pubic bodies.",
+    "structure": "It is a secondary cartilaginous joint with an interpubic fibrocartilaginous disc between hyaline-covered pubic surfaces. It is reinforced by superior and inferior pubic ligaments and weaker anterior and posterior ligaments.",
+    "function": "It closes the pelvic ring, transmits forces between the hip bones and allows slight movement, which increases during childbirth.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Left and right pubic bones"],
+      ["Resists", "Compression and shearing across the pelvis"],
+      ["Relations", "Anterior to the bladder and urogenital structures"]
+    ],
+    "clinical": "It widens in pregnancy and can be damaged in pelvic trauma; tenderness here is a feature of osteitis pubis and symphysis dysfunction."
+  },
+  "superior-pubic-ligament": {
+    "summary": "A strong ligament crossing the top of the pubic symphysis and connecting the two pubic bones superiorly.",
+    "location": "It lies above the pubic symphysis, extending between the pubic crests and tubercles.",
+    "structure": "It is a strong, thick band connecting the two pubic bones superiorly and extending laterally as far as the pubic tubercles. It is reinforced by tendons of rectus abdominis, external oblique and gracilis and blends with the interpubic disc.",
+    "function": "It stabilises the upper part of the pubic symphysis and resists separation of the pubic bones.",
+    "details": [
+      ["Type", "Ligament of pubic symphysis"],
+      ["Connects", "Superior margins of the two pubic bones"],
+      ["Resists", "Superior and anterior separation of the pubic bones"]
+    ],
+    "clinical": "It is stronger than the anterior and posterior pubic ligaments and contributes to stability of the anterior pelvic ring in trauma."
+  },
+  "iliolumbar-ligament": {
+    "summary": "A strong ligament from the transverse process of the fifth lumbar vertebra to the iliac crest, stabilising the lumbosacral junction.",
+    "location": "It lies at the back of the upper pelvis, between the fifth lumbar transverse process and the iliac crest.",
+    "structure": "It passes from the tip of the transverse process of L5 to the posterior inner lip of the iliac crest and radiates into two main bands, one to the sacral base and one to the iliac crest. Occasional fibres pass from L4.",
+    "function": "It stabilises the lumbosacral joint, reduces its range of movement and forms a thickened lower border of the thoracolumbar fascia.",
+    "details": [
+      ["Type", "Lumbopelvic ligament"],
+      ["Connects", "Transverse process of L5 and iliac crest or sacrum"],
+      ["Resists", "Anterior displacement and excessive rotation at the lumbosacral junction"]
+    ],
+    "clinical": "It is a key restraint against L5 on S1 instability and may be strained in lumbopelvic pain; it can be thickened or ossified on imaging."
+  },
+  "sacrospinous-ligament": {
+    "summary": "A thin triangular ligament from the sacrum and coccyx to the ischial spine, dividing the sciatic notches.",
+    "location": "It lies at the back of the pelvis, deep to the sacrotuberous ligament, between the sacrum and the ischial spine.",
+    "structure": "Its broad base attaches to the lateral margins of the lower sacrum and coccyx and its apex attaches to the ischial spine. It is triangular, covered on its pelvic surface by coccygeus and its fibres blend with the sacrotuberous ligament.",
+    "function": "It converts the greater and lesser sciatic notches into the greater and lesser sciatic foramina and resists rotation of the ilium on the sacrum.",
+    "details": [
+      ["Type", "Pelvic ligament"],
+      ["Connects", "Lateral sacrum and coccyx to ischial spine"],
+      ["Resists", "Rotation of the ilium past the sacrum and sacroiliac instability"]
+    ],
+    "clinical": "The pudendal vessels and nerve pass behind it near the ischial spine; it is used for sacrospinous fixation in vaginal vault prolapse."
+  },
+  "obturator-membrane": {
+    "summary": "A thin fibrous sheet that nearly closes the obturator foramen of the pelvis and gives attachment to the obturator muscles.",
+    "location": "It lies on the obturator foramen, between the pubis and ischium, covered on each side by the obturator internus and externus muscles.",
+    "structure": "It is a thin fibrous sheet with interlacing mostly transverse bundles attached to the margins of the obturator foramen. Its upper border leaves a gap, the obturator canal, below the obturator tubercles for the obturator vessels and nerve.",
+    "function": "It closes most of the obturator foramen, provides attachment for the obturator muscles and allows the obturator nerve and vessels to pass through the obturator canal.",
+    "details": [
+      ["Type", "Fibrous membrane (syndesmosis)"],
+      ["Connects", "Margins of the obturator foramen"],
+      ["Attachments", "Obturator internus and obturator externus muscles"]
+    ],
+    "clinical": "An obturator hernia passes through the obturator canal alongside the obturator nerve and vessels, and the membrane is a landmark in obturator surgery."
+  },
+  "sacrotuberous-ligament": {
+    "summary": "A flat triangular ligament from the sacrum and coccyx to the ischial tuberosity, stabilising the pelvis.",
+    "location": "It lies at the lower and back part of the pelvis, posterior to the sacrospinous ligament.",
+    "structure": "It has a broad base on the posterior superior iliac spine, sacrum and upper coccyx and narrows to attach to the medial margin of the ischial tuberosity. It extends along the ischial ramus as the falciform process and its fibres blend with gluteus maximus and biceps femoris.",
+    "function": "It resists rotation of the sacrum and stabilises the sacroiliac joint, converts the sciatic notches into foramina with the sacrospinous ligament and provides attachment for gluteus maximus and biceps femoris.",
+    "details": [
+      ["Type", "Pelvic ligament"],
+      ["Connects", "Sacrum, coccyx and posterior ilium to ischial tuberosity"],
+      ["Resists", "Nutation of the sacrum and sacroiliac instability"]
+    ],
+    "clinical": "It can trap the pudendal nerve against the sacrospinous ligament and is divided in surgical decompression for pudendal neuralgia; it is also a landmark in perineal and pelvic surgery."
+  },
+  "anterior-sacro-iliac-ligament": {
+    "summary": "A sheet of thin fibrous bands on the front of the sacroiliac joint connecting the sacrum to the ilium.",
+    "location": "It lies on the pelvic surface of the sacroiliac joint, between the lateral sacrum and the ilium.",
+    "structure": "It consists of numerous thin bands connecting the anterior surface of the lateral sacrum to the margin of the auricular surface of the ilium and the preauricular sulcus. It is not as strong as the interosseous and posterior sacroiliac ligaments.",
+    "function": "It reinforces the anterior capsule of the sacroiliac joint and resists anterior separation of the sacrum and ilium.",
+    "details": [
+      ["Type", "Capsular ligament of sacroiliac joint"],
+      ["Connects", "Anterior lateral sacrum and auricular margin of ilium"],
+      ["Resists", "Anterior separation of the sacroiliac joint"]
+    ],
+    "clinical": "It is weaker than the posterior and interosseous ligaments, so sacroiliac injuries more often disrupt the posterior complex; it may be involved in sacroiliac joint inflammation."
+  },
+  "interosseous-sacro-iliac-ligament": {
+    "summary": "A very strong ligament between the tuberosities of the sacrum and ilium, the main bond of the sacroiliac joint.",
+    "location": "It lies deep to the posterior sacroiliac ligament, between the tuberosities of the sacrum and ilium.",
+    "structure": "It consists of short, strong fibres connecting the sacral and iliac tuberosities. It is one of the strongest ligaments in the body and lies behind the synovial part of the sacroiliac joint.",
+    "function": "It holds the sacrum and ilium together, prevents distraction of the sacroiliac joint and transmits weight from the axial skeleton to the pelvis.",
+    "details": [
+      ["Type", "Interosseous ligament of sacroiliac joint"],
+      ["Connects", "Tuberosity of sacrum and tuberosity of ilium"],
+      ["Resists", "Distraction and shearing of the sacroiliac joint"]
+    ],
+    "clinical": "It is a major stabiliser of the pelvic ring and is injured in high-energy pelvic fractures and sacroiliac dislocations."
+  },
+  "posterior-sacro-iliac-ligament": {
+    "summary": "A strong ligament at the back of the sacroiliac joint forming the chief posterior bond between sacrum and ilium.",
+    "location": "It lies in the deep depression between the sacrum and ilium behind, superficial to the interosseous sacroiliac ligament.",
+    "structure": "It consists of numerous fasciculi; the upper short part runs nearly horizontally from the first and second sacral transverse tubercles to the iliac tuberosity, and the lower long part runs obliquely from the third sacral tubercle to the posterior superior iliac spine.",
+    "function": "It strengthens the sacroiliac joint posteriorly and resists rotation and separation of the sacrum and ilium.",
+    "details": [
+      ["Type", "Posterior sacroiliac ligament"],
+      ["Connects", "Sacral tubercles and ilium including posterior superior iliac spine"],
+      ["Resists", "Nutation and posterior separation of the sacroiliac joint"]
+    ],
+    "clinical": "Sacroiliac pain is often related to strain or inflammation of this ligament and the adjacent joint, and it can be injured in pelvic ring fractures."
+  },
+  "pterygospinous-ligament": {
+    "summary": "A ligament passing from the lateral pterygoid plate to the spine of the sphenoid, sometimes ossified.",
+    "location": "It lies deep in the infratemporal region, between the lateral pterygoid plate and the spine of the sphenoid.",
+    "structure": "It stretches from the upper part of the posterior border of the lateral pterygoid plate to the spinous process of the sphenoid. It occasionally ossifies, forming the pterygospinous foramen between its upper border and the skull base.",
+    "function": "It separates the region of the foramen ovale from the area of the mandibular nerve branches to the masticatory muscles and may limit their movement.",
+    "details": [
+      ["Type", "Cranial syndesmosis (ligament)"],
+      ["Connects", "Lateral pterygoid plate and spine of sphenoid"],
+      ["Relations", "Medial to the foramen ovale and mandibular nerve"]
+    ],
+    "clinical": "When ossified it can entrap branches of the mandibular nerve or compress vessels, causing symptoms during jaw movement or complicating mandibular nerve block."
+  },
+  "sphenomandibular-ligament": {
+    "summary": "A flat band from the spine of the sphenoid to the lingula of the mandible, an accessory ligament of the temporomandibular joint.",
+    "location": "It lies on the medial side of the mandibular ramus, deep to the lateral pterygoid muscle.",
+    "structure": "It attaches above to the spine of the sphenoid and becomes broader as it descends to the lingula of the mandibular foramen. It is derived from Meckel's cartilage and is separated from the mandibular ramus by the inferior alveolar vessels and nerve and a parotid lobule.",
+    "function": "It limits inferior distension of the mandible and is slack with the mouth closed, becoming taut as the condyle moves in front of the temporomandibular ligament.",
+    "details": [
+      ["Type", "Accessory ligament of temporomandibular joint"],
+      ["Connects", "Spine of sphenoid and lingula of mandible"],
+      ["Resists", "Excessive inferior movement of the mandible"]
+    ],
+    "clinical": "It is an important landmark for the inferior alveolar nerve block, and its relation to the mandibular foramen guides local anaesthesia."
+  }
+}

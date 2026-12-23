@@ -1,0 +1,311 @@
+{
+  "upper-second-molar-tooth": {
+    "summary": "The upper permanent molar distal to the first molar, smaller with four cusps and less divergent three roots.",
+    "location": "It lies at the back of the upper dental arch, distal to the upper first molar and mesial to the upper third molar.",
+    "structure": "Its crown is smaller and more rhomboidal than the first molar, usually with four cusps and a weaker oblique ridge. It has three roots, though the distobuccal root is smaller and the roots are less divergent.",
+    "function": "It grinds food and supplements the first molar during mastication.",
+    "details": [
+      ["Type", "Permanent molar, multirooted"],
+      ["Roots", "Three roots, often less divergent with a smaller distobuccal root"],
+      ["Key landmarks", "Rhomboidal occlusal outline, oblique ridge, four cusps"],
+      ["Occludes with", "Lower second and third molars"]
+    ],
+    "clinical": "It is often extracted when the first molar is lost and the arch is crowded, or when it is impacted; its roots lie close to the maxillary sinus."
+  },
+  "upper-second-premolar": {
+    "summary": "The upper permanent premolar between the first premolar and first molar, usually single-rooted with a smaller palatal cusp.",
+    "location": "It lies in the upper dental arch, distal to the upper first premolar and mesial to the upper first molar.",
+    "structure": "It has a rounded crown with a larger buccal cusp and a smaller palatal cusp, and usually a single root. Its occlusal surface has more rounded cusps and fewer sharp ridges than the first premolar.",
+    "function": "It assists grinding and maintains the dental arch space between the first premolar and molar.",
+    "details": [
+      ["Type", "Permanent premolar, bicuspid"],
+      ["Roots", "Usually a single root"],
+      ["Key landmarks", "Buccal cusp, smaller palatal cusp, rounded occlusal surface"],
+      ["Occludes with", "Lower second premolar and first molar"]
+    ],
+    "clinical": "It is one of the teeth most often congenitally absent in the upper arch after the third molar; extraction may be planned for orthodontic space."
+  },
+  "lower-canine": {
+    "summary": "The pointed lower permanent tooth at the corner of the lower arch, with a long single root and a narrow crown.",
+    "location": "It lies at the corner of the lower dental arch, distal to the lower lateral incisor and mesial to the lower first premolar.",
+    "structure": "Its crown has a single pointed cusp, a convex labial surface and a narrower lingual cingulum than the upper canine. Its single root is long and flattened mesiodistally.",
+    "function": "It tears food and guides the lower jaw during sideways chewing, and it supports the lower lip at the corner of the mouth.",
+    "details": [
+      ["Type", "Permanent canine, single cusped"],
+      ["Roots", "Single long root, flattened mesiodistally"],
+      ["Key landmarks", "Incisal cusp, labial ridge, lingual cingulum"],
+      ["Occludes with", "Upper lateral incisor and upper canine"]
+    ],
+    "clinical": "It is frequently crowded in the lower arch and may require orthodontic alignment; its long root makes extraction and forceps application more demanding."
+  },
+  "lower-first-molar-tooth": {
+    "summary": "The largest lower permanent molar, with five cusps and two roots, and commonly the first permanent tooth to erupt.",
+    "location": "It lies at the back of the lower dental arch, distal to the lower second premolar and mesial to the lower second molar.",
+    "structure": "It has a five-cusped crown, with three buccal and two lingual cusps, and a broad occlusal surface with a central fossa and mesiobuccal and distobuccal grooves. It has two roots, mesial and distal, with the mesial root usually containing two canals.",
+    "function": "It bears the greatest occlusal load in the lower arch and grinds food during chewing.",
+    "details": [
+      ["Type", "Permanent molar, multirooted"],
+      ["Roots", "Two roots, mesial and distal"],
+      ["Key landmarks", "Five cusps, central fossa, mesiobuccal and distobuccal grooves"],
+      ["Occludes with", "Upper second premolar and first molar"]
+    ],
+    "clinical": "It is commonly the first permanent tooth to erupt and is highly vulnerable to caries; it is frequently treated with root canal therapy or extracted."
+  },
+  "lower-first-premolar": {
+    "summary": "The lower permanent premolar between the canine and second premolar, with a dominant buccal cusp and a small lingual cusp.",
+    "location": "It lies in the lower dental arch, distal to the lower canine and mesial to the lower second premolar.",
+    "structure": "Its crown has a large buccal cusp and a small, poorly developed lingual cusp, so the occlusal surface slopes towards the tongue. It has a single root.",
+    "function": "It assists tearing and grinding and connects the canine to the molar grinding surface.",
+    "details": [
+      ["Type", "Permanent premolar, bicuspid"],
+      ["Roots", "Usually a single root"],
+      ["Key landmarks", "Buccal cusp, small lingual cusp, lingually sloping occlusal surface"],
+      ["Occludes with", "Upper canine and first premolar"]
+    ],
+    "clinical": "Its crown is often rotated or lingually tilted, and it is sometimes removed for orthodontic crowding; its single root usually makes extraction straightforward."
+  },
+  "lower-lateral-incisor": {
+    "summary": "The smaller lower permanent incisor beside the central incisor, with a narrow chisel-shaped crown.",
+    "location": "It lies at the front of the lower dental arch, between the lower medial incisor and the lower canine.",
+    "structure": "It has a narrow chisel-shaped crown, often slightly twisted or tilted, with a single slender root that is flat mesiodistally. Its incisal edge may show a small distal twist.",
+    "function": "It cuts food and supports the lower lip and tongue posture at the front of the mouth.",
+    "details": [
+      ["Type", "Permanent incisor, single cusped"],
+      ["Roots", "Single slender root"],
+      ["Key landmarks", "Narrow incisal edge, lingual cingulum, distal twist"],
+      ["Occludes with", "Upper medial and lateral incisors"]
+    ],
+    "clinical": "It is one of the teeth most often missing congenitally in the lower arch and is frequently crowded; its small size can complicate bonding during orthodontic treatment."
+  },
+  "lower-medial-incisor": {
+    "summary": "The smallest permanent tooth, a narrow lower front incisor that cuts food and sits on either side of the lower midline.",
+    "location": "It lies at the very front of the lower dental arch, medial to the lower lateral incisor and adjacent to the other medial incisor at the midline.",
+    "structure": "It has a small chisel-shaped crown with a narrow incisal edge and a single slender root, compressed mesiodistally. Its mesial and distal contact areas lie near the incisal third.",
+    "function": "It cuts food during biting and helps guide the lower lip and tongue; it is often the first permanent tooth to erupt.",
+    "details": [
+      ["Type", "Permanent incisor, single cusped"],
+      ["Roots", "Single slender root"],
+      ["Key landmarks", "Narrow incisal edge, lingual cingulum, midline contact"],
+      ["Occludes with", "Upper medial incisor"]
+    ],
+    "clinical": "It is often the first permanent tooth to erupt and the first to show mandibular crowding; it is also frequently lost in periodontal disease and dental trauma."
+  },
+  "lower-second-molar-tooth": {
+    "summary": "The lower permanent molar distal to the first molar, with four cusps and two roots that are closer together.",
+    "location": "It lies at the back of the lower dental arch, distal to the lower first molar and mesial to the lower third molar.",
+    "structure": "It has a rectangular crown with four cusps arranged in pairs and a cross-shaped occlusal groove pattern. Its two roots are less divergent than those of the first molar and are often curved distally.",
+    "function": "It grinds food and shares occlusal load with the first molar.",
+    "details": [
+      ["Type", "Permanent molar, multirooted"],
+      ["Roots", "Two roots, mesial and distal, less divergent"],
+      ["Key landmarks", "Four cusps, cross-shaped groove, rectangular crown"],
+      ["Occludes with", "Upper first and second molars"]
+    ],
+    "clinical": "It may be extracted along with third molars for orthodontic space or when caries destroys the crown; its roots may lie close to the inferior alveolar canal."
+  },
+  "lower-second-premolar": {
+    "summary": "The lower permanent premolar between the first premolar and first molar, usually with two or three cusps and a single root.",
+    "location": "It lies in the lower dental arch, distal to the lower first premolar and mesial to the lower first molar.",
+    "structure": "It has a rounded crown with a well-developed buccal cusp and one or two lingual cusps, giving a three-cusp pattern in some people. It usually has a single root.",
+    "function": "It assists grinding and supports the lower dental arch before the molar region.",
+    "details": [
+      ["Type", "Permanent premolar, bicuspid or tricuspid"],
+      ["Roots", "Usually a single root"],
+      ["Key landmarks", "Buccal cusp, lingual cusps, rounded occlusal surface"],
+      ["Occludes with", "Upper first and second premolars"]
+    ],
+    "clinical": "It is sometimes congenitally absent in the lower arch and may be extracted for orthodontic crowding; its larger lingual cusp helps distinguish it from the first premolar."
+  },
+  "mandible": {
+    "summary": "The lower jaw bone, the largest and strongest bone of the face, carrying the lower teeth and forming the only movable joint of the skull.",
+    "location": "It lies in the lower face, below the maxilla and in front of the upper neck, articulating with the temporal bones at the temporomandibular joints.",
+    "structure": "It has a horizontal body with an alveolar part carrying the lower teeth, a mental protuberance and mental foramina. Two rami ascend to the condylar and coronoid processes, separated by the mandibular notch.",
+    "function": "It supports the lower teeth, gives attachment to masticatory and tongue muscles and moves during chewing, speech and swallowing.",
+    "details": [
+      ["Type", "Irregular facial bone, unpaired"],
+      ["Articulates with", "Temporal bones at the temporomandibular joints, upper teeth in occlusion"],
+      ["Key landmarks", "Mental protuberance, mental foramen, angle, ramus, condylar and coronoid processes"]
+    ],
+    "clinical": "Mandibular fractures are common after assaults and road injuries and may threaten the airway; the inferior alveolar nerve can be injured in fractures of the body or angle."
+  },
+  "fifth-rib": {
+    "summary": "A typical true rib whose shaft has a costal groove along its inferior border and whose cartilage joins the sternum directly.",
+    "location": "It lies in the mid-thorax, below the fourth rib and above the sixth, curving from the T5 vertebra round to the sternum.",
+    "structure": "It has a head with two facets for the bodies of T4 and T5, a neck, a tubercle for the T5 transverse process and a curved shaft with an angle. A costal groove runs along its inferior internal border.",
+    "function": "It protects the lungs and heart, moves the thoracic wall during breathing and gives attachment to intercostal and serratus anterior muscles.",
+    "details": [
+      ["Type", "Typical rib, true rib"],
+      ["Articulates with", "T4 and T5 vertebrae, fifth costal cartilage"],
+      ["Key landmarks", "Head, neck, tubercle, angle, costal groove"]
+    ],
+    "clinical": "Fractures of the fifth rib may be associated with underlying lung contusion or pneumothorax; the subcostal groove carries the intercostal vessels and nerve at risk during chest drain insertion."
+  },
+  "first-rib": {
+    "summary": "The shortest, most curved and most flattened rib, lying at the top of the thorax and grooved by the subclavian vessels.",
+    "location": "It lies at the apex of the thorax below the clavicle, passing from the T1 vertebra to the manubrium of the sternum.",
+    "structure": "It is short and broad with a single facet on its head for T1, a prominent scalene tubercle on its upper surface, and grooves for the subclavian vein anteriorly and the subclavian artery and lower trunk of the brachial plexus posteriorly. It has no costal groove.",
+    "function": "It protects the apex of the lung and the structures entering the upper limb and gives attachment to scalene and subclavius muscles.",
+    "details": [
+      ["Type", "Atypical rib, true rib"],
+      ["Articulates with", "T1 vertebra, manubrium of sternum via the first costal cartilage"],
+      ["Key landmarks", "Scalene tubercle, grooves for subclavian vein and artery, broad flat shaft"]
+    ],
+    "clinical": "A cervical rib or fibrous band from the seventh cervical vertebra can articulate with or compress structures at the first rib, causing thoracic outlet syndrome."
+  },
+  "fourth-rib": {
+    "summary": "A typical true rib at the level of the upper chest, with a double-faceted head and a well-marked costal groove.",
+    "location": "It lies in the upper thorax, below the third rib and above the fifth, extending from the T4 vertebra to the sternum.",
+    "structure": "Its head bears two facets for the bodies of T3 and T4, its tubercle articulates with the T4 transverse process, and its shaft has an angle and a costal groove along its inferior border.",
+    "function": "It protects the contents of the upper thorax, contributes to chest wall movement and gives attachment to chest and shoulder girdle muscles.",
+    "details": [
+      ["Type", "Typical rib, true rib"],
+      ["Articulates with", "T3 and T4 vertebrae, fourth costal cartilage"],
+      ["Key landmarks", "Head, neck, tubercle, angle, costal groove"]
+    ],
+    "clinical": "The fourth intercostal space is often used for chest drain insertion near the midaxillary line, so the fourth rib and its groove are key landmarks to avoid neurovascular injury."
+  },
+  "second-rib": {
+    "summary": "The second rib, thinner and longer than the first, with a prominent tuberosity for serratus anterior and two facets on its head.",
+    "location": "It lies at the upper part of the thorax below the first rib, curving from the T1 and T2 vertebrae to the manubriosternal junction.",
+    "structure": "Its head has two facets for the bodies of T1 and T2, and its tubercle articulates with the T2 transverse process. Its shaft has an angle and a prominent tuberosity on the upper surface for serratus anterior.",
+    "function": "It protects the upper thorax and gives attachment to serratus anterior and scalene muscles; it moves during inspiration.",
+    "details": [
+      ["Type", "Atypical rib, true rib"],
+      ["Articulates with", "T1 and T2 vertebrae, second costal cartilage at the manubriosternal junction"],
+      ["Key landmarks", "Head with two facets, tubercle, tuberosity for serratus anterior, angle"]
+    ],
+    "clinical": "The second costal cartilage meets the sternum at the sternal angle, a surface landmark used to count ribs and locate the second intercostal space for procedures."
+  },
+  "seventh-rib": {
+    "summary": "The lowest true rib, directly joined to the sternum by its costal cartilage and having a typical double-faceted head.",
+    "location": "It lies in the lower thorax, below the sixth rib and above the eighth, curving from the T6 and T7 vertebrae to the sternum.",
+    "structure": "Its head has two facets for T6 and T7, its tubercle articulates with the T7 transverse process, and its shaft has an angle and costal groove. Its cartilage is the last to attach directly to the sternum.",
+    "function": "It protects the upper abdominal and lower thoracic organs and gives attachment to respiratory muscles.",
+    "details": [
+      ["Type", "Typical rib, true rib"],
+      ["Articulates with", "T6 and T7 vertebrae, seventh costal cartilage at the sternum"],
+      ["Key landmarks", "Head, neck, tubercle, angle, costal groove"]
+    ],
+    "clinical": "Because the diaphragm rises to around the seventh rib in expiration, penetrating injuries below this level may enter the pleural cavity; seventh rib fractures can injure the liver or spleen."
+  },
+  "sixth-rib": {
+    "summary": "A typical true rib in the mid-thorax, with a double-faceted head and a costal groove on its inferior border.",
+    "location": "It lies in the mid-thorax, below the fifth rib and above the seventh, curving from the T5 and T6 vertebrae to the sternum.",
+    "structure": "Its head has facets for T5 and T6, its tubercle articulates with the T6 transverse process, and its shaft shows an angle and costal groove.",
+    "function": "It protects the lungs, moves with respiration and provides attachment for intercostal and serratus anterior muscles.",
+    "details": [
+      ["Type", "Typical rib, true rib"],
+      ["Articulates with", "T5 and T6 vertebrae, sixth costal cartilage"],
+      ["Key landmarks", "Head, neck, tubercle, angle, costal groove"]
+    ],
+    "clinical": "Sixth rib fractures may be associated with lung injury and are a common site of pain after blunt chest trauma."
+  },
+  "third-rib": {
+    "summary": "A typical true rib in the upper thorax, with a double-faceted head and a costal groove for the intercostal vessels and nerve.",
+    "location": "It lies in the upper chest, below the second rib and above the fourth, between the T2 and T3 vertebrae and the sternum.",
+    "structure": "Its head has two facets for T2 and T3, its tubercle articulates with the T3 transverse process, and its shaft has an angle and a costal groove along its inferior border.",
+    "function": "It protects the upper lobes and is involved in the pump-handle movement of the upper ribs during inspiration.",
+    "details": [
+      ["Type", "Typical rib, true rib"],
+      ["Articulates with", "T2 and T3 vertebrae, third costal cartilage"],
+      ["Key landmarks", "Head, neck, tubercle, angle, costal groove"]
+    ],
+    "clinical": "It is a common site of rib fracture after blunt chest trauma, and fractures here may accompany underlying lung contusion or pneumothorax."
+  },
+  "eighth-rib": {
+    "summary": "The uppermost false rib, whose costal cartilage joins the seventh cartilage rather than the sternum directly.",
+    "location": "It lies in the lower thorax, below the seventh rib and above the ninth, curving from the T7 and T8 vertebrae to the costal margin.",
+    "structure": "Its head has facets for T7 and T8, its tubercle articulates with the T8 transverse process, and its shaft has a costal groove. Its cartilage attaches to the cartilage of the rib above.",
+    "function": "It forms part of the costal margin and protects the upper abdominal viscera, including the liver and spleen.",
+    "details": [
+      ["Type", "Typical rib, false rib"],
+      ["Articulates with", "T7 and T8 vertebrae, seventh costal cartilage"],
+      ["Key landmarks", "Head, neck, tubercle, angle, costal groove"]
+    ],
+    "clinical": "The costal margin formed by the eighth to tenth cartilages is a surface landmark for abdominal examination; fractures of the eighth rib may injure the liver or spleen."
+  },
+  "ninth-rib": {
+    "summary": "A false rib whose shaft has a costal groove and whose cartilage joins the cartilage of the eighth rib.",
+    "location": "It lies in the lower thorax, below the eighth rib and above the tenth, curving from the T8 and T9 vertebrae to the costal margin.",
+    "structure": "It has a head with facets for T8 and T9, a tubercle for the T9 transverse process, and a shaft with an angle and costal groove. Its cartilage joins the cartilage above rather than the sternum.",
+    "function": "It protects the upper abdominal viscera and contributes to the lower rib cage movement during respiration.",
+    "details": [
+      ["Type", "Typical rib, false rib"],
+      ["Articulates with", "T8 and T9 vertebrae, eighth costal cartilage"],
+      ["Key landmarks", "Head, neck, tubercle, angle, costal groove"]
+    ],
+    "clinical": "The ninth rib overlies the spleen on the left and the liver on the right, so fractures here can cause significant splenic or hepatic injury after blunt trauma."
+  },
+  "tenth-rib": {
+    "summary": "The lowest false rib with a typical costal groove, usually having a single facet on its head and attaching to the ninth cartilage.",
+    "location": "It lies in the lower thorax, below the ninth rib and above the eleventh, curving from the T10 vertebra to the costal margin.",
+    "structure": "Its head usually has a single facet for the T10 vertebral body, though a second facet may occur. It has a tubercle for the T10 transverse process, a shaft with an angle and costal groove, and its cartilage joins the ninth.",
+    "function": "It protects the upper abdominal organs and moves with the lower rib cage during breathing.",
+    "details": [
+      ["Type", "Atypical rib, false rib"],
+      ["Articulates with", "T10 vertebra, ninth costal cartilage"],
+      ["Key landmarks", "Head with single facet, tubercle, angle, costal groove"]
+    ],
+    "clinical": "Tenth rib fractures may accompany splenic or hepatic injury, and the tenth intercostal space is used for posterior chest drain or pleural procedures, avoiding the subcostal groove."
+  },
+  "eleventh-rib": {
+    "summary": "A floating rib with a single facet on its head, a short shaft and no neck or tubercle, ending freely in the abdominal wall.",
+    "location": "It lies at the lower back of the thorax, below the tenth rib and above the twelfth, extending from the T11 vertebra into the abdominal wall.",
+    "structure": "It has a single facet on its head for T11, a short shaft, a slight angle and no definite neck or tubercle. It has a rudimentary costal groove and ends in a pointed tip with a small cartilage.",
+    "function": "It gives attachment to the diaphragm, intercostal and abdominal wall muscles and protects the upper retroperitoneum.",
+    "details": [
+      ["Type", "Atypical rib, floating rib"],
+      ["Articulates with", "T11 vertebra only"],
+      ["Key landmarks", "Single-faceted head, short shaft, pointed anterior end"]
+    ],
+    "clinical": "Because it is mobile and free-ended, it is less often fractured but can be mistaken for a renal or abdominal structure on radiographs; it can be injured in flank trauma."
+  },
+  "twelfth-rib": {
+    "summary": "The shortest floating rib, with a single facet on its head and no neck or tubercle, lying behind the kidney.",
+    "location": "It lies at the lowest part of the rib cage, below the eleventh rib, extending from the T12 vertebra into the posterior abdominal wall.",
+    "structure": "It is short and slender with a single facet on its head for T12, no neck or tubercle, and a pointed anterior end. It may be absent or rudimentary, and its length varies between sides.",
+    "function": "It gives attachment to quadratus lumborum, the diaphragm and the lumbocostal ligament, and it protects the posterior aspect of the kidney.",
+    "details": [
+      ["Type", "Atypical rib, floating rib"],
+      ["Articulates with", "T12 vertebra only"],
+      ["Key landmarks", "Single-faceted head, short shaft, pointed tip"]
+    ],
+    "clinical": "It is a key landmark for the posterior approach to the kidney; its length varies and it may be mistaken for a transverse process on radiographs or cause flank pain when fractured."
+  },
+  "body-of-sternum": {
+    "summary": "The long flat middle part of the sternum, formed by fused sternebrae and articulating with the second to seventh costal cartilages.",
+    "location": "It lies in the anterior midline of the chest between the manubrium above and the xiphoid process below.",
+    "structure": "It is flat and elongated, wider above than below, with notches along its lateral borders for the second to seventh costal cartilages. Its posterior surface is smooth and related to the pleura and pericardium.",
+    "function": "It protects the heart and great vessels and provides attachment for pectoralis major and the sternocostal ligaments.",
+    "details": [
+      ["Type", "Flat bone, sternal part"],
+      ["Articulates with", "Manubrium, xiphoid process, second to seventh costal cartilages"],
+      ["Key landmarks", "Sternal angle, costal notches, anterior and posterior surfaces"]
+    ],
+    "clinical": "Midline sternotomy through the body gives access to the heart and great vessels; sternal fractures may follow blunt chest trauma and are usually treated conservatively if stable."
+  },
+  "manubrium-of-sternum": {
+    "summary": "The upper and widest segment of the sternum, forming the jugular notch and articulating with the clavicles and first two costal cartilages.",
+    "location": "It lies at the top of the anterior chest wall in the midline, above the body of the sternum and below the jugular notch.",
+    "structure": "It is a quadrangular flat bone with a jugular notch on its superior border, clavicular notches at its superolateral corners, and facets for the first costal cartilage and the upper half of the second. Its lower border meets the sternal body at the sternal angle.",
+    "function": "It anchors the clavicles and first ribs to the axial skeleton and protects the great vessels behind it.",
+    "details": [
+      ["Type", "Flat bone, sternal part"],
+      ["Articulates with", "Clavicles, first costal cartilages, body of sternum, upper half of second costal cartilages"],
+      ["Key landmarks", "Jugular notch, clavicular notch, sternal angle, first costal facet"]
+    ],
+    "clinical": "The sternal angle at its lower border is a key landmark for counting ribs and locating the second intercostal space; manubrial fractures can accompany high-energy chest trauma."
+  },
+  "xiphoid-process": {
+    "summary": "The small pointed lower part of the sternum, cartilaginous in youth and usually ossified in adults.",
+    "location": "It lies at the inferior end of the sternum in the epigastric midline, below the body of the sternum and above the linea alba.",
+    "structure": "It is a thin flat plate, cartilaginous in young people and variably ossified later; it may be bifid or deflected and varies in size and shape.",
+    "function": "It gives attachment to the rectus abdominis, the diaphragm and the abdominal aponeuroses and marks the upper end of the linea alba.",
+    "details": [
+      ["Type", "Flat bone, sternal part with variable ossification"],
+      ["Articulates with", "Body of sternum at the xiphisternal joint"],
+      ["Key landmarks", "Pointed tip, bifid variant, xiphisternal joint"]
+    ],
+    "clinical": "The xiphoid process is a landmark for the infrasternal angle, and during cardiopulmonary resuscitation compressions are placed above it to avoid liver injury; it can fracture after blunt trauma or vigorous compressions."
+  }
+}

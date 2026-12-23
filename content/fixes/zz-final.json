@@ -1,0 +1,124 @@
+{
+ "superior-lingular-artery-of-left-lung": {
+  "summary": "The lingular branch of the left pulmonary artery that supplies the superior lingular segment of the left upper lobe.",
+  "structure": "It usually arises from the interlobar part of the left pulmonary artery, often through a lingular trunk shared with the inferior lingular artery, and accompanies the superior lingular bronchus. It supplies the upper part of the lingula, the tongue-like part of the upper lobe that overlaps the pericardium.",
+  "details": [
+   [
+    "Origin",
+    "Interlobar part of the left pulmonary artery, often through a lingular trunk"
+   ],
+   [
+    "Course",
+    "Anteroinferiorly into the superior part of the lingula"
+   ],
+   [
+    "Supplies",
+    "Superior lingular segment of the left upper lobe"
+   ]
+  ]
+ },
+ "inferior-lingular-artery-of-left-lung": {
+  "summary": "The lingular branch of the left pulmonary artery that supplies the inferior lingular segment of the left upper lobe.",
+  "structure": "It usually arises from the interlobar part of the left pulmonary artery, often through a lingular trunk shared with the superior lingular artery, and accompanies the inferior lingular bronchus. It supplies the lower part of the lingula, the tongue-like part of the upper lobe that overlaps the pericardium.",
+  "details": [
+   [
+    "Origin",
+    "Interlobar part of the left pulmonary artery, often through a lingular trunk"
+   ],
+   [
+    "Course",
+    "Anteroinferiorly into the inferior part of the lingula"
+   ],
+   [
+    "Supplies",
+    "Inferior lingular segment of the left upper lobe"
+   ]
+  ]
+ },
+ "superior-vein-of-right-lung": {
+  "structure": "It collects blood from the superior segment of the right lower lobe and passes medially behind the lower lobe bronchus. It opens into the right inferior pulmonary vein together with the common basal vein."
+ },
+ "superior-vein-of-left-lung": {
+  "structure": "It receives tributaries from the superior segment of the left lower lobe and passes medially behind the lower lobe bronchus. It joins the common basal vein, or opens directly with it into the left inferior pulmonary vein."
+ },
+ "superficial-external-pudendal-artery": {
+  "structure": "Arises from the medial aspect of the femoral artery near the superficial epigastric and superficial circumflex iliac arteries and pierces the femoral sheath and cribriform fascia. It then runs medially, usually crossing in front of the spermatic cord or round ligament."
+ },
+ "superior-labial-vein": {
+  "structure": "It forms a plexus in the upper lip with the matching artery, links across the midline with its fellow and joins the facial vein beside the nose or a little lower."
+ },
+ "posterior-region-of-forearm": {
+  "details": [
+   [
+    "Boundaries",
+    "Lateral and medial borders of forearm, elbow to wrist"
+   ],
+   [
+    "Muscles",
+    "Superficial and deep extensors and supinator"
+   ],
+   [
+    "Nerve supply",
+    "Radial nerve, mostly through its deep branch and the posterior interosseous nerve; brachioradialis and extensor carpi radialis longus are supplied by the radial nerve directly"
+   ]
+  ]
+ },
+ "plantar-cuboideonavicular-ligament": {
+  "structure": "It is a flat band of transverse fibres joining the plantar surfaces of the cuboid and navicular bones. It reinforces the cuboideonavicular joint from below."
+ },
+ "thyroid-gland": {
+  "details": [
+   [
+    "Blood supply",
+    "Superior and inferior thyroid arteries, with an occasional thyroid ima artery"
+   ],
+   [
+    "Nerve supply",
+    "Sympathetic fibres from the superior, middle and inferior cervical ganglia, and parasympathetic fibres from the vagus"
+   ],
+   [
+    "Lymph drainage",
+    "Pretracheal and paratracheal nodes, then the deep cervical nodes"
+   ]
+  ]
+ },
+ "lateral-superior-jugular-node": {
+  "structure": "A single node or small group at the upper end of the deep cervical chain, receiving lymph from the head and upper neck. Descriptions of this exact node are few.",
+  "function": "It filters lymph from the head and upper neck and passes it down the deep cervical chain towards the jugular lymphatic trunk.",
+  "details": [
+   [
+    "Drains",
+    "Head and upper neck"
+   ],
+   [
+    "Drains into",
+    "Lower deep cervical nodes and the jugular lymphatic trunk"
+   ]
+  ]
+ },
+ "base-of-peduncle": {
+  "summary": "The front part of the cerebral peduncle in the midbrain, a thick bundle of fibres descending from the cerebral cortex. It is also called the crus cerebri.",
+  "location": "On the front and side of the midbrain, in front of the substantia nigra. The two sides are separated by the interpeduncular fossa and converge below on the upper border of the pons.",
+  "structure": "A crescent-shaped sheet of white matter continuous above with the internal capsule. Corticospinal and corticonuclear fibres occupy its middle part, with frontopontine fibres medially and parietal, temporal and occipital corticopontine fibres laterally.",
+  "function": "It carries commands for voluntary movement from the cortex to the brainstem and spinal cord, and signals from the cortex to the pontine nuclei for relay to the cerebellum.",
+  "details": [
+   [
+    "Part of",
+    "Cerebral peduncle, midbrain"
+   ],
+   [
+    "Fibres",
+    "Corticospinal, corticonuclear and corticopontine tracts"
+   ],
+   [
+    "Relations",
+    "Substantia nigra behind; interpeduncular fossa medially"
+   ],
+   [
+    "Nearby nerve",
+    "The oculomotor nerve emerges on its medial side"
+   ]
+  ],
+  "clinical": "A stroke here causes weakness of the opposite side of the body, and when the oculomotor fibres are also damaged the eye on the same side is affected, a pattern called Weber syndrome."
+ }
+}

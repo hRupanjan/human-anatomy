@@ -1,0 +1,346 @@
+{
+  "inferior-parathyroid-gland": {
+    "summary": "Lower of the two parathyroid glands on each side, an endocrine gland that secretes parathyroid hormone to raise blood calcium.",
+    "location": "It usually lies on the posterior aspect of the lower pole of the thyroid lobe near the inferior thyroid artery, but its position is more variable than that of the superior gland and it may lie in the lower neck, thyrothymic ligament or superior mediastinum.",
+    "structure": "It is a small ovoid brownish-red endocrine gland developed from the third pharyngeal pouch together with the thymus, which explains its variable and often lower position. Its chief cells secrete parathyroid hormone, and oxyphil cells are also present in the adult gland.",
+    "function": "In response to low serum calcium, its chief cells release parathyroid hormone, which increases bone resorption, renal calcium reabsorption and activation of vitamin D and lowers serum phosphate, raising serum calcium.",
+    "details": [
+      ["Number and position", "Two inferior glands, usually near the inferior poles of the thyroid but more variable in site than the superior glands"],
+      ["Blood supply", "Chiefly the inferior thyroid artery"],
+      ["Nerve supply", "Sympathetic branches from the cervical sympathetic trunk; secretion is regulated mainly by serum calcium rather than nerves"],
+      ["Lymph drainage", "Deep cervical and paratracheal lymph nodes"],
+      ["Role", "Secretes parathyroid hormone to raise serum calcium and lower serum phosphate"]
+    ],
+    "clinical": "It is at risk during thyroidectomy, and removal or devascularisation causes hypocalcaemia with perioral tingling, carpopedal spasm and tetany; a single parathyroid adenoma may cause primary hyperparathyroidism."
+  },
+  "laryngopharynx": {
+    "summary": "Lowest part of the pharynx, from the epiglottis to the lower border of the cricoid cartilage, where the airway and food passages separate into larynx and oesophagus.",
+    "location": "It lies behind the larynx from the level of the hyoid bone and upper border of the epiglottis down to the lower border of the cricoid cartilage at the level of the sixth cervical vertebra, where it is continuous with the oesophagus. It is continuous above with the oropharynx and opens anteriorly into the laryngeal inlet.",
+    "structure": "It includes the pyriform sinuses on either side of the laryngeal inlet, the postcricoid area and the posterior pharyngeal wall. Its wall is formed by the inferior and middle pharyngeal constrictors and it is lined by stratified squamous epithelium. The inferior constrictor becomes continuous with the oesophagus below, and the cricopharyngeus part acts as the upper oesophageal sphincter.",
+    "function": "It conducts air to and from the larynx and food to the oesophagus. During swallowing the larynx elevates, the epiglottis folds over the laryngeal inlet and the bolus passes through the pyriform sinuses into the oesophagus, protecting the airway.",
+    "details": [
+      ["Blood supply", "Superior thyroid, lingual and ascending pharyngeal arteries"],
+      ["Nerve supply", "Pharyngeal plexus from the vagus and glossopharyngeal nerves"],
+      ["Lymph drainage", "Deep cervical lymph nodes"],
+      ["Role", "Passage for air and food where the larynx opens anteriorly and the oesophagus continues posteriorly"]
+    ],
+    "clinical": "Carcinoma of the laryngopharynx often presents late with dysphagia and referred ear pain through the vagus nerve, and the pyriform sinuses are a common site of origin."
+  },
+  "meso-appendix": {
+    "summary": "Short peritoneal fold derived from the mesentery of the terminal ileum that suspends the vermiform appendix and carries its vessels, lymphatics and nerves.",
+    "location": "It lies in the right iliac fossa between the terminal ileum and the vermiform appendix, extending from the lower free edge of the mesentery of the ileum to the appendix along its length.",
+    "structure": "It is a triangular double layer of peritoneum containing the appendicular artery, appendicular veins, lymphatic vessels, autonomic nerve fibres and fat. Its thickness and fat content vary, and it may be absent when the appendix lies retrocaecally.",
+    "function": "It suspends the appendix and conveys its blood supply, lymphatics and nerve supply, allowing the appendix some mobility within the right iliac fossa.",
+    "details": [
+      ["Type", "Fold of peritoneum derived from the mesentery of the terminal ileum"],
+      ["Contents", "Appendicular artery, appendicular veins, lymphatics, autonomic nerve fibres and fat"],
+      ["Blood supply", "Appendicular artery, a branch of the ileocolic artery"],
+      ["Role", "Suspends the appendix and carries its vessels and nerves"]
+    ],
+    "clinical": "In acute appendicitis, inflammation and thrombosis of the appendicular vessels in the meso-appendix can lead to gangrene and perforation, and the meso-appendix is divided and its vessels ligated during appendicectomy."
+  },
+  "mucosa-of-nasal-cavity": {
+    "summary": "Mucous membrane lining the nasal cavity that warms, humidifies and filters inspired air and houses the olfactory receptor cells.",
+    "location": "It lines the nasal cavity from the vestibule to the choanae, covering the septum, conchae, meatuses and floor, and is continuous with the mucosa of the paranasal sinuses, nasopharynx and lacrimal drainage passages.",
+    "structure": "It is typical respiratory mucosa of pseudostratified ciliated columnar epithelium with goblet cells on a vascular lamina propria rich in seromucous glands and thin-walled venous sinusoids, especially over the conchae. The superior region contains olfactory epithelium with bipolar olfactory receptor cells, while the vestibule is lined by stratified squamous epithelium.",
+    "function": "Its venous plexus and glands warm and humidify inspired air, mucus traps particles and cilia move them toward the pharynx, and its immune tissue helps defend the airway. The olfactory region provides the sense of smell.",
+    "details": [
+      ["Epithelium", "Pseudostratified ciliated columnar epithelium with goblet cells"],
+      ["Lamina propria", "Richly vascular with seromucous glands and venous sinusoids, especially over the conchae"],
+      ["Blood supply", "Branches of the ophthalmic and maxillary arteries and the facial artery, including the sphenopalatine artery"],
+      ["Nerve supply", "Sensory fibres from the ophthalmic and maxillary divisions of the trigeminal nerve, and olfactory fibres in the olfactory region"],
+      ["Role", "Warms, humidifies and filters inspired air and supports olfaction"]
+    ],
+    "clinical": "Allergic rhinitis and viral infection cause mucosal swelling and hypersecretion that obstruct the nasal airway, and repeated use of topical decongestants can cause rebound congestion known as rhinitis medicamentosa."
+  },
+  "nasopharynx": {
+    "summary": "Upper part of the pharynx behind the nasal cavity and above the soft palate, forming part of the airway and containing the auditory tube openings and pharyngeal tonsil.",
+    "location": "It extends from the base of the skull to the upper surface of the soft palate, behind the nasal choanae and above the oropharynx. It communicates anteriorly with the nasal cavity, laterally with the middle ear through the auditory tube and inferiorly with the oropharynx.",
+    "structure": "Its lateral wall bears the pharyngeal opening of the auditory tube, the torus tubarius formed by the tube cartilage and the salpingopharyngeal fold containing salpingopharyngeus. The pharyngeal tonsil, or adenoid, lies in the posterior wall, and the pharyngeal recess lies behind the torus. It is lined by pseudostratified ciliated columnar respiratory epithelium.",
+    "function": "It conducts air from the nasal cavity to the oropharynx and its auditory tube openings open during swallowing and yawning to equalise middle ear pressure. Its pharyngeal tonsil forms part of the Waldeyer tonsillar ring and provides immune surveillance.",
+    "details": [
+      ["Epithelium", "Pseudostratified ciliated columnar respiratory epithelium"],
+      ["Key features", "Pharyngeal opening of the auditory tube, torus tubarius, salpingopharyngeal fold, pharyngeal tonsil and pharyngeal recess"],
+      ["Blood supply", "Ascending pharyngeal, sphenopalatine and palatine branches"],
+      ["Nerve supply", "Pharyngeal plexus from the glossopharyngeal and vagus nerves, with maxillary nerve fibres to the mucosa"],
+      ["Role", "Conducts air from the nasal cavity to the oropharynx and equalises middle ear pressure"]
+    ],
+    "clinical": "Adenoid hypertrophy in children causes nasal obstruction, snoring and recurrent otitis media with effusion, while nasopharyngeal carcinoma often arises in the lateral pharyngeal recess and may present with a neck lump or epistaxis."
+  },
+  "oropharynx": {
+    "summary": "Middle part of the pharynx behind the oral cavity between the soft palate and epiglottis, serving as a passage for food and air.",
+    "location": "It lies behind the oral cavity from the soft palate and uvula above to the level of the hyoid bone and upper border of the epiglottis below, opening anteriorly into the mouth through the isthmus of the fauces.",
+    "structure": "Its anterior wall is formed by the base of the tongue and the epiglottic vallecula, its lateral walls by the palatoglossal and palatopharyngeal arches with the palatine tonsil between them, and its roof by the inferior surface of the soft palate and uvula. It is lined by non-keratinised stratified squamous epithelium.",
+    "function": "It is a common passage for food and air, with the palatal arches and tongue controlling movement of the bolus and the epiglottis protecting the laryngeal inlet during swallowing. Its tonsils are part of the immune defence of the upper airway.",
+    "details": [
+      ["Epithelium", "Non-keratinised stratified squamous epithelium"],
+      ["Boundaries", "Soft palate and uvula superiorly, upper border of the epiglottis inferiorly, base of the tongue anteriorly and palatopharyngeal arches laterally"],
+      ["Key features", "Palatine tonsils between the palatoglossal and palatopharyngeal arches and the epiglottic vallecula"],
+      ["Nerve supply", "Glossopharyngeal nerve to the mucosa, with the vagus through the pharyngeal plexus and the tonsillar branch of the glossopharyngeal nerve"],
+      ["Role", "Passage for food and air and immune surveillance by the palatine tonsils"]
+    ],
+    "clinical": "Acute tonsillitis and peritonsillar abscess cause sore throat, painful swallowing and trismus, and the palatine tonsil is a common site of oropharyngeal squamous carcinoma."
+  },
+  "soft-palate": {
+    "summary": "Muscular, movable posterior part of the palate that separates the nasopharynx from the oropharynx and closes the nasopharyngeal isthmus during swallowing and speech.",
+    "location": "It lies at the back of the roof of the mouth behind the hard palate, between the nasopharynx above and the oropharynx below, with its free posterior border and uvula hanging above the tongue.",
+    "structure": "It contains no bone and is supported by the palatine aponeurosis attached to the posterior border of the hard palate. Its five muscles are tensor veli palatini, levator veli palatini, palatoglossus, palatopharyngeus and musculus uvulae. Its oral surface is stratified squamous and its nasal surface is respiratory epithelium.",
+    "function": "It elevates and tenses to close the nasopharyngeal isthmus during swallowing and speech, preventing nasal regurgitation and nasal escape of air, and helps direct food into the oropharynx. Its muscles also work during sneezing and the gag reflex.",
+    "details": [
+      ["Muscles", "Tensor veli palatini, levator veli palatini, palatoglossus, palatopharyngeus and musculus uvulae"],
+      ["Nerve supply", "Pharyngeal plexus through the vagus nerve for all muscles except tensor veli palatini, which is supplied by the mandibular nerve (V3)"],
+      ["Sensory supply", "Lesser palatine branches of the maxillary nerve and pharyngeal plexus fibres"],
+      ["Blood supply", "Greater and lesser palatine arteries and the ascending palatine artery"],
+      ["Role", "Closes the nasopharyngeal isthmus during swallowing and speech and directs the bolus into the oropharynx"]
+    ],
+    "clinical": "Weakness of its vagus-supplied muscles makes the soft palate rise less and the uvula deviate to the opposite side, causing nasal regurgitation and hypernasal speech, while tensor veli palatini dysfunction impairs opening of the auditory tube."
+  },
+  "superior-parathyroid-gland": {
+    "summary": "Higher and usually more constant of the parathyroid glands, an endocrine gland on the posterior thyroid lobe that secretes parathyroid hormone.",
+    "location": "It usually lies on the posterior border of the thyroid lobe near the junction of its upper and middle thirds at the level of the cricoid cartilage, posterior to the recurrent laryngeal nerve, and is more constant in position than the inferior gland.",
+    "structure": "It is a small ovoid brownish-red endocrine gland developed from the fourth pharyngeal pouch. Its chief cells secrete parathyroid hormone and oxyphil cells appear with age. Ectopic superior glands, when they occur, tend to lie posteriorly in the neck or mediastinum.",
+    "function": "In response to low serum calcium, its chief cells release parathyroid hormone, which increases bone resorption, renal calcium reabsorption and vitamin D activation and lowers serum phosphate, raising serum calcium.",
+    "details": [
+      ["Number and position", "Two superior glands, usually on the posterior border of the upper and middle thirds of the thyroid lobes"],
+      ["Blood supply", "Chiefly the inferior thyroid artery, with a variable contribution from the superior thyroid artery"],
+      ["Nerve supply", "Sympathetic branches from the cervical sympathetic trunk; secretion is regulated mainly by serum calcium"],
+      ["Lymph drainage", "Deep cervical and paratracheal lymph nodes"],
+      ["Role", "Secretes parathyroid hormone to raise serum calcium and lower serum phosphate"]
+    ],
+    "clinical": "It is at risk during total thyroidectomy, and injury causes hypocalcaemia and tetany, while a parathyroid adenoma may cause hypercalcaemia, renal stones and bone loss."
+  },
+  "greater-omentum": {
+    "summary": "Large apron-like peritoneal fold hanging from the greater curvature of the stomach that stores fat, conveys blood vessels and limits intraperitoneal inflammation.",
+    "location": "It hangs from the greater curvature of the stomach and first part of the duodenum in front of the small intestine, folds back on itself and ascends to the transverse colon and transverse mesocolon, lying immediately deep to the anterior abdominal wall.",
+    "structure": "It is a double sheet of peritoneum folded on itself so that it has four layers. Two layers descend from the greater curvature, turn upward and ascend to the transverse colon, where they separate and enclose the colon. Its layers contain variable fat and are fenestrated, its left border is continuous with the gastrosplenic ligament and its right border reaches the beginning of the duodenum. Its parts include the gastrophrenic, gastrocolic and gastrosplenic ligaments.",
+    "function": "It stores fat, cushions the abdominal organs and carries the right and left gastro-omental vessels. Its macrophages and milky spots provide immune surveillance, and it migrates to adhere to inflamed or injured viscera to limit peritonitis.",
+    "details": [
+      ["Structure", "Four layers of peritoneum folded on itself, with variable fat and fenestrations"],
+      ["Attachments", "Greater curvature of the stomach and proximal duodenum, transverse colon and transverse mesocolon, and diaphragm"],
+      ["Blood supply", "Right and left gastro-omental arteries from the gastroduodenal and splenic arteries"],
+      ["Nerve supply", "Autonomic fibres from the coeliac plexus accompanying the vessels"],
+      ["Lymph drainage", "Gastric and gastro-omental lymph nodes draining to the coeliac nodes"]
+    ],
+    "clinical": "It is called the abdominal policeman because it adheres to inflamed or perforated viscera and limits peritonitis, and it is harvested as an omental flap for reconstruction after surgery."
+  },
+  "lesser-omentum": {
+    "summary": "Double-layered peritoneal fold extending from the liver to the lesser curvature of the stomach and first part of the duodenum and carrying the portal triad in its free edge.",
+    "location": "It extends from the porta hepatis and fissure for the ligamentum venosum of the liver to the lesser curvature of the stomach and the first part of the duodenum, lying anterior to the lesser sac.",
+    "structure": "It consists of the hepatogastric ligament, which reaches the lesser curvature, and the hepatoduodenal ligament, which reaches the duodenum and forms the thickened free right margin containing the hepatic artery proper, common bile duct and portal vein with lymphatics and the hepatic plexus. Its two layers are continuous with the peritoneal coverings of the stomach, and its right free edge forms the anterior boundary of the omental foramen.",
+    "function": "It suspends and connects the liver to the stomach and duodenum, conveys the right and left gastric vessels along the lesser curvature, and carries the portal triad within its free edge. It also forms the anterior wall of the lesser sac.",
+    "details": [
+      ["Parts", "Hepatogastric ligament and hepatoduodenal ligament"],
+      ["Contents", "Portal triad in the hepatoduodenal ligament, hepatic artery proper, common bile duct and portal vein, with lymphatics and the hepatic nerve plexus"],
+      ["Blood supply", "Right and left gastric arteries and branches of the hepatic artery"],
+      ["Nerve supply", "Hepatic plexus of autonomic nerves"],
+      ["Role", "Connects the liver to the lesser curvature and duodenum and forms the anterior wall of the lesser sac"]
+    ],
+    "clinical": "Its free edge contains the portal triad, so compressing it at the omental foramen controls bleeding during liver surgery (Pringle manoeuvre), and the omental foramen is also a site for internal hernia."
+  },
+  "mesocolon": {
+    "summary": "Peritoneal fold that suspends the colon from the posterior abdominal wall and conveys its blood vessels, lymphatics and nerves.",
+    "location": "It lies in the abdomen as part of the continuous mesentery extending from the duodenojejunal flexure to the rectosigmoid junction, with ascending, transverse, descending and sigmoid portions corresponding to the parts of the colon.",
+    "structure": "It is a double layer of peritoneum containing colic vessels, lymph nodes, lymphatic vessels and autonomic nerves. The transverse and sigmoid mesocolons remain mobile, while the ascending and descending mesocolons usually fuse with the posterior abdominal wall. The mesocolon is continuous through mesenteric confluences at the ileocaecal and rectosigmoid junctions and at the hepatic and splenic flexures.",
+    "function": "It suspends the colon, transmits the colic branches of the superior and inferior mesenteric vessels together with lymphatics and nerves, and allows the mobile transverse and sigmoid colon to move during peristalsis.",
+    "details": [
+      ["Parts", "Ascending, transverse, descending and sigmoid mesocolons, continuous with the mesoappendix and mesorectum"],
+      ["Contents", "Colic branches of the superior and inferior mesenteric arteries and veins, lymph nodes, lymphatics and nerve plexuses"],
+      ["Attachments", "Posterior abdominal wall from the duodenojejunal flexure to the rectosigmoid junction, with the transverse and sigmoid parts remaining mobile"],
+      ["Role", "Suspends the colon and transmits its blood supply, lymphatics and nerves"]
+    ],
+    "clinical": "The mobile sigmoid mesocolon predisposes to sigmoid volvulus, while the attachments of the transverse mesocolon and pericolic peritoneum form important planes in colectomy for colon cancer."
+  },
+  "accessory-pancreatic-duct": {
+    "summary": "Small duct of the pancreas that drains the proximal part of the head through the minor duodenal papilla in most people.",
+    "location": "It runs through the upper part of the head of the pancreas and opens into the second part of the duodenum at the minor duodenal papilla, a little above and in front of the major duodenal papilla.",
+    "structure": "Also called the duct of Santorini, it is an embryological remnant of the dorsal pancreatic duct. It usually communicates with the main pancreatic duct and may drain separately into the duodenum at the minor papilla or open indirectly into the main duct, and it can be functional or non-functional.",
+    "function": "It drains pancreatic exocrine secretion from the proximal part of the head of the pancreas into the duodenum, either directly through the minor papilla or through the main pancreatic duct.",
+    "details": [
+      ["Type", "Pancreatic duct and embryological remnant of the dorsal pancreatic duct"],
+      ["Course", "Runs through the upper head of the pancreas and opens into the second part of the duodenum at the minor duodenal papilla"],
+      ["Connections", "Usually communicates with the main pancreatic duct and may drain separately or into it"],
+      ["Role", "Drains exocrine secretion from the proximal part of the pancreatic head"]
+    ],
+    "clinical": "A patent accessory duct can decompress the pancreas when the main duct is obstructed, but in pancreas divisum it may be the dominant drainage route and predispose to recurrent pancreatitis."
+  },
+  "bile-duct": {
+    "summary": "Any of the ducts carrying bile from the liver to the gallbladder and duodenum; the term often refers specifically to the common bile duct.",
+    "location": "Intrahepatic bile ducts lie within the liver and join at the porta hepatis to form the common hepatic duct, which meets the cystic duct to form the common bile duct. The common bile duct descends in the free edge of the lesser omentum, passes behind the first part of the duodenum and through the head of the pancreas, and opens at the major duodenal papilla.",
+    "structure": "The biliary tree runs from bile canaliculi and canals of Hering through interlobular and intrahepatic ducts to the right and left hepatic ducts, common hepatic duct, cystic duct and common bile duct. The common bile duct joins the pancreatic duct at the hepatopancreatic ampulla and opens into the second part of the duodenum at the major duodenal papilla. Its wall is lined by columnar epithelium and supported by fibrous tissue.",
+    "function": "It transports bile, containing bile salts, bilirubin, cholesterol and bicarbonate, from the liver to the gallbladder for storage and to the duodenum for fat digestion and excretion of bilirubin.",
+    "details": [
+      ["Parts", "Intrahepatic bile ducts, right and left hepatic ducts, common hepatic duct, cystic duct and common bile duct"],
+      ["Course of common bile duct", "Descends in the free edge of the lesser omentum, passes behind the first part of the duodenum and through the head of the pancreas"],
+      ["Blood supply", "Branches of the hepatic artery and the cystic artery, with venous drainage into the portal vein"],
+      ["Nerve supply", "Sympathetic and parasympathetic fibres from the hepatic plexus through the vagus and splanchnic nerves"],
+      ["Role", "Transports bile from the liver to the gallbladder and duodenum"]
+    ],
+    "clinical": "Gallstones in the common bile duct cause obstructive jaundice, biliary colic and ascending cholangitis and may precipitate gallstone pancreatitis, and endoscopic retrograde cholangiopancreatography allows stone removal."
+  },
+  "epiglottis": {
+    "summary": "Leaf-shaped flap of elastic cartilage at the entrance of the larynx that keeps the airway open during breathing and folds over it during swallowing.",
+    "location": "It sits behind the root of the tongue and hyoid bone at the entrance of the larynx, with its stalk attached below to the posterior surface of the thyroid cartilage and its upper part projecting upwards and backwards behind the tongue.",
+    "structure": "It consists of a leaf-shaped plate of elastic cartilage covered by mucosa, with a free upper part and a lower stalk or petiolus attached to the thyroid cartilage by the thyroepiglottic ligament. It is connected to the hyoid bone by the hyoepiglottic ligament, and its sides are joined to the arytenoid cartilages by the aryepiglottic folds. Its anterior surface is covered by non-keratinised stratified squamous epithelium and its laryngeal surface by respiratory epithelium with glands.",
+    "function": "It stays upright during breathing so air passes freely through the larynx. During swallowing the larynx is elevated, the epiglottis folds downwards over the laryngeal inlet and food is deflected laterally toward the oesophagus, preventing aspiration.",
+    "details": [
+      ["Type", "Leaf-shaped flap of elastic cartilage covered by mucosa"],
+      ["Attachments", "Stalk attached to the posterior surface of the thyroid cartilage by the thyroepiglottic ligament and connected to the hyoid bone by the hyoepiglottic ligament"],
+      ["Blood supply", "Superior and inferior laryngeal arteries"],
+      ["Nerve supply", "Internal laryngeal nerve from the vagus, with twigs from the glossopharyngeal nerve to its lingual surface"],
+      ["Role", "Protects the laryngeal inlet during swallowing and keeps the airway open during breathing"]
+    ],
+    "clinical": "Acute epiglottitis causes fever, severe sore throat, drooling and inspiratory stridor and can obstruct the airway, and the epiglottis is an important landmark during laryngoscopy and intubation."
+  },
+  "gallbladder": {
+    "summary": "Pear-shaped hollow organ beneath the liver that stores and concentrates bile and releases it into the duodenum.",
+    "location": "It lies in the gallbladder fossa on the visceral surface of the right lobe of the liver at the junction of segments IVB and V, between the right lobe and the quadrate lobe, with its fundus projecting below the inferior liver border at the tip of the right costal margin.",
+    "structure": "It is divided into a fundus, body and neck, and the neck continues into the cystic duct, which joins the common hepatic duct to form the common bile duct. The neck often shows a mucosal out-pouching near the cystic duct known as Hartmann pouch. Its wall has a folded mucosa of tall columnar epithelium, a muscular layer and an outer serosa or adventitia, and it holds about 50 ml when distended.",
+    "function": "It stores bile received from the liver, concentrates it by absorbing water and electrolytes, and contracts in response to cholecystokinin after a fatty meal to expel bile through the cystic and common bile ducts into the duodenum.",
+    "details": [
+      ["Parts", "Fundus, body and neck"],
+      ["Blood supply", "Cystic artery, usually a branch of the right hepatic artery"],
+      ["Nerve supply", "Parasympathetic fibres from the vagus and sympathetic fibres from the coeliac plexus through the cystic plexus"],
+      ["Lymph drainage", "Cystic lymph nodes and hepatic lymph nodes at the porta hepatis"],
+      ["Role", "Stores and concentrates bile and releases it into the duodenum"]
+    ],
+    "clinical": "Gallstones impacted in the neck or cystic duct cause biliary colic and cholecystitis, with right upper quadrant pain and a positive Murphy sign, and the usual treatment is laparoscopic cholecystectomy."
+  },
+  "liver": {
+    "summary": "Largest internal organ and gland, lying in the upper abdomen beneath the diaphragm, carrying out metabolism, detoxification, bile production and plasma protein synthesis.",
+    "location": "It occupies mainly the right upper quadrant beneath the diaphragm, extending across the epigastrium into the left upper quadrant, and is largely protected by the lower ribs. Its right lobe lies over the right kidney, hepatic flexure and duodenum, while the left lobe lies in front of the stomach.",
+    "structure": "It is a reddish-brown wedge-shaped organ with right, left, caudate and quadrate lobes on its surfaces and eight functional segments based on portal inflow and hepatic venous drainage. It has a dual blood supply from the portal vein and hepatic artery, and its functional units consist of hepatocyte plates separated by sinusoids with portal tracts and central veins. Bile drains into canaliculi and bile ducts, and the organ is covered by Glisson capsule except at the bare area.",
+    "function": "It regulates carbohydrate, lipid and protein metabolism, stores glycogen and vitamins, synthesises albumin and clotting factors, produces bile, detoxifies drugs and metabolites and converts ammonia to urea. Its Kupffer cells remove bacteria and senescent red cells from the portal blood.",
+    "details": [
+      ["Gross lobes", "Right, left, caudate and quadrate lobes, with eight functional segments"],
+      ["Blood supply", "Portal vein (about three quarters) and hepatic artery (about one quarter), draining into the hepatic veins and inferior vena cava"],
+      ["Nerve supply", "Sympathetic fibres from the coeliac plexus and parasympathetic fibres from the vagus through the hepatic plexus"],
+      ["Lymph drainage", "Hepatic lymph nodes at the porta hepatis and coeliac lymph nodes"],
+      ["Role", "Metabolism, detoxification, bile production, plasma protein synthesis and glycogen storage"]
+    ],
+    "clinical": "Cirrhosis from alcohol, viral hepatitis or fatty liver disease causes portal hypertension with ascites and oesophageal varices, jaundice and hepatic encephalopathy, and advanced liver failure may require transplantation."
+  },
+  "mucosa-of-stomach": {
+    "summary": "Mucous membrane lining the stomach that contains gastric pits and glands secreting acid, pepsinogen, mucus and hormones and forms rugae when empty.",
+    "location": "It forms the innermost layer of the stomach wall from cardia to pylorus, lying internal to the submucosa and muscularis externa, and is thrown into longitudinal rugae when the stomach is empty.",
+    "structure": "It consists of surface simple columnar mucous epithelium, a lamina propria containing gastric glands and a muscularis mucosae. Gastric pits open into cardiac glands secreting mucus, fundic glands containing parietal cells, chief cells and enteroendocrine cells, and pyloric glands containing mucus cells and gastrin-producing cells. Rugae flatten as the stomach distends.",
+    "function": "It secretes hydrochloric acid, intrinsic factor, pepsinogen, mucus, bicarbonate and hormones such as gastrin and somatostatin, and protects the stomach wall from acid and peptic digestion. It allows the stomach to expand and absorbs some substances such as alcohol and aspirin.",
+    "details": [
+      ["Epithelium", "Simple columnar surface mucous cells with gastric pits"],
+      ["Glands", "Cardiac, fundic and pyloric glands containing parietal, chief, mucous and enteroendocrine cells"],
+      ["Layers", "Surface epithelium, lamina propria containing glands and muscularis mucosae"],
+      ["Blood supply", "Branches of the left and right gastric and left and right gastro-omental arteries forming a rich submucosal plexus"],
+      ["Nerve supply", "Vagus nerve, which stimulates secretion, together with the enteric nervous system and hormonal control"]
+    ],
+    "clinical": "Helicobacter pylori gastritis damages the mucosa and leads to peptic ulcers and gastric adenocarcinoma, while autoimmune loss of parietal cells causes atrophic gastritis and pernicious anaemia from lack of intrinsic factor."
+  },
+  "pancreas": {
+    "summary": "Retroperitoneal mixed gland behind the stomach that secretes digestive enzymes and bicarbonate into the duodenum and releases insulin and glucagon into the blood.",
+    "location": "It lies retroperitoneally across the upper abdomen behind the stomach and lesser sac, with its head in the curve of the duodenum, its neck over the superior mesenteric vessels, its body crossing the midline and its tail reaching the hilum of the spleen.",
+    "structure": "It is an elongated, lobulated, salmon-coloured gland divided into a head, uncinate process, neck, body and tail. Its exocrine part consists of acini and ducts, including the main pancreatic duct and accessory pancreatic duct, while the endocrine part consists of islets of Langerhans containing beta, alpha, delta and pancreatic polypeptide cells.",
+    "function": "Acinar cells secrete digestive enzymes such as trypsinogen, lipase and amylase, and duct cells secrete bicarbonate to neutralise gastric acid. Islet beta cells secrete insulin to lower blood glucose, alpha cells secrete glucagon to raise it, and delta cells secrete somatostatin.",
+    "details": [
+      ["Parts", "Head, uncinate process, neck, body and tail"],
+      ["Blood supply", "Branches of the splenic artery for the body and tail and of the gastroduodenal and superior mesenteric arteries for the head"],
+      ["Nerve supply", "Coeliac and superior mesenteric autonomic plexuses, with vagal parasympathetic and sympathetic fibres; secretion is mainly hormonal"],
+      ["Lymph drainage", "Pancreatic, splenic and pyloric lymph nodes draining to the coeliac and superior mesenteric nodes"],
+      ["Role", "Secretes pancreatic juice for digestion and hormones for glucose regulation"]
+    ],
+    "clinical": "Gallstones and alcohol are the main causes of acute pancreatitis, chronic pancreatitis causes diabetes and malabsorption, and adenocarcinoma of the pancreatic head presents with progressive painless jaundice."
+  },
+  "pancreatic-duct": {
+    "summary": "Main duct of the pancreas that drains exocrine pancreatic juice to the duodenum and joins the common bile duct at the hepatopancreatic ampulla.",
+    "location": "It begins in the tail of the pancreas, runs through the body from left to right and turns downwards in the head, where it joins the common bile duct near the major duodenal papilla on the posteromedial wall of the second part of the duodenum.",
+    "structure": "The main pancreatic duct, or duct of Wirsung, receives interlobular ducts along its length and joins the common bile duct to form the hepatopancreatic ampulla, which opens at the major duodenal papilla. The accessory pancreatic duct drains the proximal head to the minor duodenal papilla, and the two ducts communicate in most people.",
+    "function": "It transports pancreatic juice containing bicarbonate, digestive enzymes and proenzymes from the acini and duct cells to the duodenum for digestion.",
+    "details": [
+      ["Origin", "Begins in the tail of the pancreas and runs through the body and head"],
+      ["Course", "Joins the common bile duct in the head to form the hepatopancreatic ampulla, which opens into the second part of the duodenum at the major duodenal papilla"],
+      ["Connections", "Receives interlobular ducts along its length and often communicates with the accessory pancreatic duct"],
+      ["Role", "Transports exocrine pancreatic juice to the duodenum"]
+    ],
+    "clinical": "A gallstone lodged at the ampulla of Vater blocks both the pancreatic and common bile ducts, causing gallstone pancreatitis and jaundice, and the duct is cannulated during endoscopic retrograde cholangiopancreatography."
+  },
+  "uvula-of-palate": {
+    "summary": "Small cone-shaped projection hanging from the midpoint of the posterior border of the soft palate, containing muscle and glands.",
+    "location": "It hangs in the midline from the back of the soft palate, above the root of the tongue between the oropharynx and nasopharynx.",
+    "structure": "It is a conical projection of connective tissue containing serous and mucous glands and the muscular fibres of musculus uvulae, which shortens and broadens it. It is covered by stratified squamous epithelium on its oral surface and by respiratory epithelium on its nasal surface.",
+    "function": "It moves with the soft palate to help close the nasopharyngeal isthmus during swallowing and speech, produces thin saliva that lubricates the throat and contributes to uvular speech sounds. Touch to the uvula or soft palate evokes the gag reflex.",
+    "details": [
+      ["Type", "Conical projection of the soft palate"],
+      ["Muscle", "Musculus uvulae, which shortens and broadens the uvula"],
+      ["Nerve supply", "Pharyngeal branch of the vagus nerve through the pharyngeal plexus"],
+      ["Blood supply", "Lesser palatine branches of the maxillary artery and the ascending palatine artery"],
+      ["Role", "Helps close the nasopharynx during swallowing and speech and produces thin saliva"]
+    ],
+    "clinical": "A bifid uvula may be the only sign of a submucous cleft palate, severe uvular swelling in angioedema can threaten the airway, and the uvula is the stimulus for the gag reflex."
+  },
+  "vermiform-appendix": {
+    "summary": "Narrow blind-ended worm-shaped diverticulum of the caecum that contains abundant lymphoid tissue and acts as a reservoir of gut bacteria.",
+    "location": "It arises from the posteromedial wall of the caecum about 2 cm below the ileocaecal junction in the right iliac fossa, with its base at McBurney point and its tip directed variably behind the caecum, into the pelvis or beside the terminal ileum.",
+    "structure": "It is a blind-ended tube with a narrow lumen, its wall containing colonic crypts, abundant lymphoid follicles in the mucosa and submucosa, a continuous longitudinal muscle layer without taeniae coli, and a serosa. It is suspended by the meso-appendix, which carries the appendicular artery, and its length varies from about 5 to 35 cm, averaging about 9 cm.",
+    "function": "Its lymphoid tissue takes part in immune surveillance as part of the gut-associated lymphoid tissue, and it is thought to serve as a reservoir of beneficial colonic bacteria that can repopulate the colon after diarrhoeal illness.",
+    "details": [
+      ["Type", "Blind-ended tubular diverticulum of the caecum"],
+      ["Blood supply", "Appendicular artery, a branch of the ileocolic artery, running in the meso-appendix"],
+      ["Nerve supply", "Sympathetic fibres from the superior mesenteric plexus and parasympathetic fibres from the vagus"],
+      ["Lymph drainage", "Ileocolic and superior mesenteric lymph nodes"],
+      ["Role", "Lymphoid immune function and a reservoir of beneficial colonic bacteria"]
+    ],
+    "clinical": "Obstruction of its lumen by a faecolith or lymphoid hyperplasia causes acute appendicitis, with pain starting around the umbilicus and moving to McBurney point, and appendicectomy is performed before perforation occurs."
+  },
+  "ascending-colon": {
+    "summary": "First part of the colon after the caecum, lying on the right side of the abdomen and ascending to the right colic flexure while absorbing water and electrolytes.",
+    "location": "It begins at the caecum in the right iliac fossa, ascends along the right side of the posterior abdominal wall to the inferior surface of the right lobe of the liver, where it turns forward and left as the right colic flexure. It is secondarily retroperitoneal, with the right paracolic gutter lateral to it.",
+    "structure": "It has the typical colonic features of taeniae coli, haustra and omental appendices, and its mucosa has crypts but no villi. Its anterior and lateral surfaces are covered by peritoneum while its posterior surface is fixed to the posterior abdominal wall.",
+    "function": "It absorbs water, sodium and chloride, hosts bacterial fermentation and moves faecal contents upward toward the transverse colon by haustral churning and mass peristalsis.",
+    "details": [
+      ["Type", "Part of the large intestine, secondarily retroperitoneal"],
+      ["Blood supply", "Ileocolic and right colic branches of the superior mesenteric artery"],
+      ["Nerve supply", "Sympathetic from the superior mesenteric plexus and parasympathetic from the vagus"],
+      ["Lymph drainage", "Epicolic, paracolic and intermediate colic lymph nodes to the superior mesenteric nodes"],
+      ["Role", "Absorbs water and electrolytes and conducts faecal contents toward the transverse colon"]
+    ],
+    "clinical": "Carcinoma of the ascending colon often presents with occult blood loss and iron deficiency anaemia rather than obstruction, and it is treated by right hemicolectomy."
+  },
+  "descending-colon": {
+    "summary": "Left-sided part of the colon that runs from the splenic flexure to the sigmoid colon, absorbing water and storing and propelling faeces.",
+    "location": "It extends from the left colic flexure below the spleen down the left side of the abdomen to the pelvic brim, where it becomes the sigmoid colon. It is secondarily retroperitoneal, lying in the left paracolic gutter lateral to the left kidney.",
+    "structure": "It is narrower than the ascending colon and has taeniae coli, haustra and omental appendices. Its posterior surface is fixed to the posterior abdominal wall while its anterior and lateral surfaces are covered by peritoneum. It lies between the splenic flexure, a watershed zone between the superior and inferior mesenteric arterial territories, and the mobile sigmoid colon.",
+    "function": "It absorbs water and electrolytes, secretes mucus and stores and propels faeces toward the sigmoid colon and rectum.",
+    "details": [
+      ["Type", "Part of the large intestine, secondarily retroperitoneal"],
+      ["Blood supply", "Left colic artery from the inferior mesenteric artery, with collateral supply from the middle colic artery at the splenic flexure"],
+      ["Nerve supply", "Sympathetic from the inferior mesenteric plexus and parasympathetic from the pelvic splanchnic nerves"],
+      ["Lymph drainage", "Left colic and inferior mesenteric lymph nodes"],
+      ["Role", "Absorbs water and electrolytes and propels faeces toward the sigmoid colon"]
+    ],
+    "clinical": "The splenic flexure is a watershed zone between the superior and inferior mesenteric arteries and is susceptible to ischaemic colitis, while left-sided colonic tumours more often cause obstruction and a change in bowel habit."
+  },
+  "duodenum": {
+    "summary": "First and shortest part of the small intestine, a C-shaped tube around the head of the pancreas that receives chyme, bile and pancreatic juice and begins digestion.",
+    "location": "It begins at the pylorus of the stomach at the level of L1, curves around the head of the pancreas and ends at the duodenojejunal flexure at the level of L2 to the left of the midline, where it is held by the suspensory muscle of the duodenum.",
+    "structure": "It is about 25 to 38 cm long and has four parts: superior, descending, horizontal and ascending. The first part, including the duodenal bulb, is intraperitoneal and attached to the lesser omentum, while the remaining parts are secondarily retroperitoneal. The descending part receives the common bile and pancreatic ducts at the major duodenal papilla and the accessory pancreatic duct at the minor papilla, and its submucosa contains alkaline Brunner glands.",
+    "function": "It receives acidic chyme from the stomach, neutralises it with pancreatic bicarbonate and Brunner gland secretion, and mixes it with bile and pancreatic enzymes to digest fat, carbohydrate and protein. It absorbs iron and calcium and its enteroendocrine cells release secretin and cholecystokinin.",
+    "details": [
+      ["Parts", "Superior (first), descending (second), horizontal (third) and ascending (fourth) parts"],
+      ["Blood supply", "Superior and inferior pancreaticoduodenal arteries forming arcades between the coeliac and superior mesenteric systems"],
+      ["Nerve supply", "Sympathetic from the coeliac and superior mesenteric plexuses and parasympathetic from the vagus"],
+      ["Lymph drainage", "Pancreaticoduodenal and pyloric lymph nodes to the coeliac and superior mesenteric nodes"],
+      ["Role", "Receives chyme, bile and pancreatic juice and carries out early digestion and iron absorption"]
+    ],
+    "clinical": "Peptic ulcers most often affect the first part of the duodenum; a posterior duodenal ulcer can erode the gastroduodenal artery and cause severe haemorrhage, while a perforated anterior ulcer leads to peritonitis."
+  },
+  "free-taenia": {
+    "summary": "One of the three longitudinal muscle bands of the colon, lying freely on the anterior surface of most of the colon and inferiorly on the transverse colon.",
+    "location": "It lies anteriorly on the caecum, ascending, descending and sigmoid colon and inferiorly on the transverse colon because of the twist in that segment. It converges with the other taeniae at the base of the vermiform appendix and spreads out at the rectosigmoid junction.",
+    "structure": "It is a ribbon of longitudinal smooth muscle of the muscularis externa, one of the three taeniae coli along with the mesocolic and omental taeniae. Unlike the other two, no mesentery or omentum attaches along it. It runs from the base of the appendix to the rectosigmoid junction, where the taeniae widen and unite to form a continuous longitudinal muscle layer.",
+    "function": "Its tonic contraction shortens the colon and throws the wall into haustra, and it contributes to colonic motility and mass peristalsis.",
+    "details": [
+      ["Type", "Longitudinal smooth muscle band (taenia) of the colon"],
+      ["Position", "Anterior on the caecum, ascending, descending and sigmoid colon; inferior on the transverse colon"],
+      ["Relations", "Converges at the base of the vermiform appendix and spreads out at the rectosigmoid junction"],
+      ["Role", "Contracts lengthwise to produce haustra and assists colonic motility"]
+    ],
+    "clinical": "The free taenia is followed along the caecum to locate the base of the appendix during appendicectomy, and the gaps between the taeniae are weak points where colonic diverticula herniate."
+  }
+}

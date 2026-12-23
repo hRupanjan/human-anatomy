@@ -1,0 +1,345 @@
+{
+  "plantar-aponeurosis": {
+    "summary": "The plantar aponeurosis is the thick fibrous sheet on the sole of the foot from the calcaneus to the toes that supports the longitudinal arch and tightens with toe extension.",
+    "location": "It lies just deep to the fat and skin of the sole, from the calcaneal tuberosity to the bases of the proximal phalanges, over the first layer of intrinsic foot muscles.",
+    "structure": "It has central, medial and lateral parts, with the thick central part arising from the medial process of the calcaneal tuberosity and dividing into five slips for the toes; its fibres are mainly longitudinal collagen, and it is continuous with the calcaneal tendon through the heel periosteum in younger people.",
+    "function": "It supports the medial and lateral longitudinal arches and acts as a tie beam, tightening via the windlass mechanism when the toes are dorsiflexed during walking.",
+    "details": [
+      ["Type", "Deep aponeurosis of the sole."],
+      ["Attachments", "Calcaneal tuberosity to the bases of the proximal phalanges."],
+      ["Parts", "Central, medial and lateral parts."],
+      ["Role", "Supports the longitudinal arches and tightens on toe extension."]
+    ],
+    "clinical": "Plantar fasciitis causes heel pain at the medial calcaneal tubercle, typically worse on first steps in the morning; it is associated with a calcaneal spur and may be treated with stretching."
+  },
+  "psoas-major": {
+    "summary": "Psoas major is a long fusiform muscle of the posterior abdominal wall that joins iliacus to form iliopsoas and flexes the hip and lumbar spine.",
+    "location": "It lies beside the lumbar vertebral column between the upper lumbar vertebrae and the pelvic brim, deep in the posterior abdomen behind the kidney and psoas fascia.",
+    "structure": "It has a superficial part from the lateral surfaces of T12 to L4 and the intervertebral discs and a deep part from the transverse processes of L1 to L5, with the lumbar plexus between them; it passes under the inguinal ligament to insert into the lesser trochanter with iliacus.",
+    "function": "It flexes the hip strongly, especially in walking and running, and acting from the femur it bends the trunk or flexes the lumbar spine to the same side.",
+    "details": [
+      ["Origin", "Lateral surfaces of T12 to L4, intervertebral discs and transverse processes of L1 to L5."],
+      ["Insertion", "Lesser trochanter of the femur via the iliopsoas tendon."],
+      ["Nerve supply", "Anterior rami of L1 to L3."],
+      ["Blood supply", "Lumbar arteries, iliolumbar and obturator arteries."],
+      ["Action", "Flexes the hip and bends the trunk forward."]
+    ],
+    "clinical": "Irritation of psoas major by retroperitoneal inflammation produces a positive psoas sign with pain on hip extension; the muscle can harbour a psoas abscess from spinal or abdominal infection."
+  },
+  "superficial-transverse-metatarsal-ligament": {
+    "summary": "The superficial transverse metatarsal ligament is a narrow band across the sole that connects the heads of all the metatarsal bones and supports the forefoot.",
+    "location": "It lies in the forefoot deep to the interdigital folds and neurovascular bundles, connecting the metatarsophalangeal joints of all five toes.",
+    "structure": "It is a narrow band running across and joining the heads of the metatarsal bones, blended anteriorly with the plantar ligaments of the metatarsophalangeal joints; its plantar surface is concave for the flexor tendons and the interossei tendons pass above it.",
+    "function": "It holds the metatarsal heads together, maintains the transverse arch of the forefoot and forms a tunnel for the digital vessels and nerves.",
+    "details": [
+      ["Type", "Metatarsal ligament."],
+      ["Connects", "Heads of the metatarsal bones."],
+      ["Relations", "Deep to digital vessels and nerves and superficial to interossei tendons."],
+      ["Role", "Maintains the transverse metatarsal arch."]
+    ],
+    "clinical": "It is a key anatomical boundary in Morton neuroma, where the plantar digital nerve is compressed beneath the ligament between adjacent metatarsal heads, most often in the third web space."
+  },
+  "superior-extensor-retinaculum-of-ankle": {
+    "summary": "The superior extensor retinaculum of the ankle is a transverse band on the front of the lower leg that binds down the extensor tendons as they pass toward the foot.",
+    "location": "It lies on the front of the lower leg just above the ankle, attached laterally to the fibula and medially to the tibia.",
+    "structure": "It is the upper part of the extensor retinaculum, attached to the lower ends of the tibia and fibula and continuous above with the fascia of the leg; beneath it pass tibialis anterior, extensor hallucis longus, extensor digitorum longus, fibularis tertius, anterior tibial vessels and deep fibular nerve.",
+    "function": "It restrains the extensor tendons below the level of the ankle joint and prevents bowstringing during dorsiflexion.",
+    "details": [
+      ["Type", "Retinaculum of deep fascia."],
+      ["Attachments", "Tibia and fibula."],
+      ["Contains", "Tendons of tibialis anterior, extensor hallucis longus, extensor digitorum longus and fibularis tertius, anterior tibial vessels and deep fibular nerve."],
+      ["Role", "Binds the extensor tendons above the ankle."]
+    ],
+    "clinical": "It is a landmark in anterior ankle arthroscopy and in surgery for anterior impingement; swelling under it can compress the deep fibular nerve."
+  },
+  "superior-fibular-retinaculum": {
+    "summary": "The superior fibular retinaculum is a fibrous band behind the lateral malleolus that keeps the tendons of fibularis longus and brevis in the retromalleolar groove.",
+    "location": "It lies on the lateral aspect of the ankle behind and below the lateral malleolus, extending from the fibula to the calcaneus and deep fascia.",
+    "structure": "It is a band of deep fascia attached to the posterior border of the lateral malleolus and to the lateral calcaneus, forming a canal with the malleolar groove for the two fibular tendons in a common synovial sheath.",
+    "function": "It holds the fibular tendons behind the lateral malleolus and prevents them from dislocating anteriorly during eversion and dorsiflexion.",
+    "details": [
+      ["Type", "Retinaculum of deep fascia."],
+      ["Attachments", "Lateral malleolus and lateral calcaneus."],
+      ["Contains", "Tendons of fibularis longus and fibularis brevis."],
+      ["Role", "Stabilises the fibular tendons behind the lateral malleolus."]
+    ],
+    "clinical": "Tear of the retinaculum from the fibula, often from ankle sprain or forced dorsiflexion, allows the fibular tendons to dislocate anteriorly over the lateral malleolus; it is repaired in chronic instability."
+  },
+  "extensor-digitorum-longus": {
+    "summary": "Extensor digitorum longus is a pennate muscle of the front of the leg that extends the four lateral toes and dorsiflexes the ankle.",
+    "location": "It lies in the lateral part of the anterior compartment of the leg between extensor hallucis longus medially and fibularis longus laterally, deep to the deep fascia.",
+    "structure": "It arises from the lateral condyle of the tibia, the upper three quarters of the anterior fibula and the interosseous membrane, passes under the extensor retinacula and divides into four tendons that insert into the extensor expansions of the second to fifth toes.",
+    "function": "It extends the metatarsophalangeal and interphalangeal joints of the lateral four toes and dorsiflexes the ankle.",
+    "details": [
+      ["Origin", "Lateral condyle of tibia, upper three quarters of anterior fibula, interosseous membrane and deep fascia."],
+      ["Insertion", "Extensor expansions of the second to fifth toes, inserting into the middle and distal phalanges."],
+      ["Nerve supply", "Deep fibular nerve (L5, S1)."],
+      ["Blood supply", "Anterior tibial artery."],
+      ["Action", "Extends the lateral four toes and dorsiflexes the ankle."]
+    ],
+    "clinical": "Its tendons are at risk in anterior compartment syndrome of the leg and during tendon transfer for foot drop; the fibularis tertius can be mistaken for a fifth tendon of this muscle."
+  },
+  "extensor-hallucis-longus": {
+    "summary": "Extensor hallucis longus is a thin muscle of the front of the leg that extends the great toe and dorsiflexes the ankle.",
+    "location": "It lies deeply between tibialis anterior medially and extensor digitorum longus laterally in the anterior compartment of the leg, with its tendon crossing the dorsum of the foot to the great toe.",
+    "structure": "It arises from the middle part of the anterior fibula and the interosseous membrane and ends in a tendon that passes through the extensor retinacula, crosses the anterior tibial vessels near the ankle and inserts into the base of the distal phalanx of the great toe.",
+    "function": "It extends the great toe at the metatarsophalangeal and interphalangeal joints and dorsiflexes the ankle, with weak eversion and inversion.",
+    "details": [
+      ["Origin", "Middle part of anterior surface of fibula and adjacent interosseous membrane."],
+      ["Insertion", "Base of distal phalanx of the great toe."],
+      ["Nerve supply", "Deep fibular nerve (L4, L5, S1)."],
+      ["Blood supply", "Anterior tibial artery."],
+      ["Action", "Extends the great toe and dorsiflexes the ankle."]
+    ],
+    "clinical": "Its tendon is used as a landmark for the dorsalis pedis pulse, which lies just lateral to it, and is tested by resisting great toe extension in suspected L5 radiculopathy."
+  },
+  "fibularis-tertius-muscle": {
+    "summary": "Fibularis tertius is a variable muscle of the anterior compartment of the leg that dorsiflexes and everts the foot and inserts on the fifth metatarsal.",
+    "location": "It lies at the lower lateral part of the anterior compartment beside extensor digitorum longus, with its tendon crossing the ankle under the extensor retinacula.",
+    "structure": "It arises from the lower third of the anterior fibula and interosseous membrane and ends in a tendon that passes with extensor digitorum longus under the retinacula to insert into the medial part of the dorsum of the base of the fifth metatarsal.",
+    "function": "It weakly dorsiflexes and everts the foot and assists in clearing the toes during the swing phase of walking.",
+    "details": [
+      ["Origin", "Lower third of anterior fibula and adjacent interosseous membrane."],
+      ["Insertion", "Medial part of the posterior surface of the shaft of the fifth metatarsal."],
+      ["Nerve supply", "Deep fibular nerve (L5, S1)."],
+      ["Blood supply", "Anterior tibial artery."],
+      ["Action", "Dorsiflexes and everts the foot."]
+    ],
+    "clinical": "It is absent in a variable proportion of people, from about 5% to over 70% in different populations, and its tendon can be mistaken for a fifth extensor digitorum tendon or an avulsion fracture of the fifth metatarsal."
+  },
+  "tendon-of-extensor-digitorum-longus": {
+    "summary": "The four tendons of extensor digitorum longus cross the dorsum of the foot and form extensor expansions that extend the lateral four toes.",
+    "location": "They pass from the anterior compartment of the leg under the extensor retinacula, across the dorsum of the foot, to the second to fifth toes.",
+    "structure": "Each tendon divides over the metatarsophalangeal joint into a central slip that inserts into the base of the middle phalanx and two lateral slips that unite and insert into the base of the distal phalanx; the tendons of the second to fourth toes receive contributions from extensor digitorum brevis.",
+    "function": "They extend the second to fifth toes at the metatarsophalangeal and interphalangeal joints and assist dorsiflexion of the ankle.",
+    "details": [
+      ["Origin", "Muscle belly in the anterior compartment of the leg."],
+      ["Insertion", "Extensor expansions and phalanges of toes 2 to 5."],
+      ["Nerve supply", "Deep fibular nerve (L5, S1)."],
+      ["Action", "Extends the lateral four toes and dorsiflexes the ankle."]
+    ],
+    "clinical": "The tendons are vulnerable to laceration on the dorsum of the foot and are used in tendon transfers for drop foot; they are also involved in extensor tendinopathy from tight shoe laces."
+  },
+  "tibialis-anterior-muscle": {
+    "summary": "Tibialis anterior is the largest dorsiflexor of the foot and the most medial muscle of the anterior compartment of the leg, also inverting the foot.",
+    "location": "It lies against the lateral surface of the tibia in the front of the leg, from the knee to the ankle, with its tendon crossing the front of the ankle to the medial foot.",
+    "structure": "It arises from the lateral condyle and upper two thirds of the lateral surface of the tibia and the interosseous membrane, and its tendon passes through the extensor retinacula to insert into the medial cuneiform and the base of the first metatarsal.",
+    "function": "It dorsiflexes the ankle and inverts the foot, and helps support the medial longitudinal arch.",
+    "details": [
+      ["Origin", "Lateral condyle and upper two thirds of lateral tibia and interosseous membrane."],
+      ["Insertion", "Medial and inferior surfaces of the medial cuneiform and base of the first metatarsal."],
+      ["Nerve supply", "Deep fibular nerve (L4, L5)."],
+      ["Blood supply", "Anterior tibial artery."],
+      ["Action", "Dorsiflexes and inverts the foot."]
+    ],
+    "clinical": "Weakness causes foot drop with loss of the heel strike, and rupture or tendinopathy of its tendon is a recognised cause of medial ankle pain; it is a landmark for anterior compartment decompression."
+  },
+  "lateral-patellar-retinaculum": {
+    "summary": "The lateral patellar retinaculum is the fibrous sheet on the outer side of the kneecap that stabilises the patella and blends with the iliotibial tract and vastus lateralis.",
+    "location": "It lies on the lateral side of the knee joint, from the lateral border of the patella to the lateral femoral epicondyle and lateral condyle of the tibia.",
+    "structure": "It is a thickening of the deep fascia and quadriceps expansion formed largely by fibres of vastus lateralis and the iliotibial tract, passing from the lateral patella to the lateral condyle of the femur and tibia and blending with the joint capsule.",
+    "function": "It resists medial displacement of the patella and helps keep the patella tracking in the trochlear groove during knee movement.",
+    "details": [
+      ["Type", "Retinaculum of the knee."],
+      ["Attachments", "Lateral border of the patella, lateral femoral epicondyle and lateral tibial condyle."],
+      ["Formed by", "Fibres of vastus lateralis and iliotibial tract."],
+      ["Role", "Resists medial displacement of the patella."]
+    ],
+    "clinical": "Tightening of the lateral retinaculum is associated with lateral patellar compression and tilt, and lateral retinacular release may be used in selected cases of patellofemoral pain."
+  },
+  "medial-patellar-retinaculum": {
+    "summary": "The medial patellar retinaculum is the fibrous sheet on the inner side of the kneecap that connects the patella to the medial femur and tibia and resists lateral patellar displacement.",
+    "location": "It lies on the medial side of the knee, from the medial border of the patella to the medial epicondyle of the femur and the medial tibial condyle, superficial to the joint capsule.",
+    "structure": "It is mainly an expansion of the quadriceps tendon derived from vastus medialis, with fibres passing from the medial patella to the medial femur and tibia and blending with the medial patellofemoral ligament and joint capsule.",
+    "function": "It stabilises the patella against lateral displacement and helps guide patellar tracking during knee extension.",
+    "details": [
+      ["Type", "Retinaculum of the knee."],
+      ["Attachments", "Medial border of the patella, medial femoral epicondyle and medial tibial condyle."],
+      ["Formed by", "Expansion of the quadriceps tendon and vastus medialis."],
+      ["Role", "Resists lateral displacement of the patella."]
+    ],
+    "clinical": "Disruption of the medial patellofemoral ligament and retinaculum is a common consequence of lateral patellar dislocation and is repaired or reconstructed in recurrent instability."
+  },
+  "rectus-femoris-muscle": {
+    "summary": "Rectus femoris is the superficial, two-joint head of quadriceps femoris that flexes the hip and extends the knee.",
+    "location": "It lies in the middle of the front of the thigh, superficial to vastus intermedius, between vastus lateralis and vastus medialis.",
+    "structure": "It arises by a straight head from the anterior inferior iliac spine and a reflected head from the groove above the acetabulum, and its bipennate fibres form a tendon that inserts into the base of the patella and through the patellar ligament into the tibial tuberosity.",
+    "function": "It flexes the hip and extends the knee, and is active in kicking and in rising from a seated position.",
+    "details": [
+      ["Origin", "Straight head from the anterior inferior iliac spine and reflected head from the supra-acetabular groove."],
+      ["Insertion", "Base of the patella via the quadriceps tendon, continuing as the patellar ligament to the tibial tuberosity."],
+      ["Nerve supply", "Femoral nerve (L2 to L4)."],
+      ["Blood supply", "Lateral circumflex femoral and deep femoral arteries."],
+      ["Action", "Flexes the hip and extends the knee."]
+    ],
+    "clinical": "It is the most commonly strained quadriceps muscle in sprinters and footballers, often at the proximal musculotendinous junction, and its avulsion from the anterior inferior iliac spine occurs in adolescents."
+  },
+  "sartorius-muscle": {
+    "summary": "Sartorius is the longest muscle in the body, a strap-like muscle crossing the thigh obliquely that flexes and laterally rotates the hip and flexes the knee.",
+    "location": "It runs superficially from the anterior superior iliac spine across the front of the thigh to the medial side of the knee and upper tibia.",
+    "structure": "It arises from the anterior superior iliac spine and the notch below it, passes downward and medially across the thigh, and its tendon curves forward to insert into the superomedial surface of the tibia as part of the pes anserinus.",
+    "function": "It flexes, abducts and laterally rotates the hip and flexes and medially rotates the knee, acting as in sitting cross-legged.",
+    "details": [
+      ["Origin", "Anterior superior iliac spine and adjacent notch."],
+      ["Insertion", "Superomedial surface of the tibia as part of the pes anserinus."],
+      ["Nerve supply", "Femoral nerve (L2 and L3)."],
+      ["Blood supply", "Branches of the femoral artery."],
+      ["Action", "Flexes, abducts and laterally rotates the hip and flexes the knee."]
+    ],
+    "clinical": "Its tendon forms the lateral border of the femoral triangle and the roof of the adductor canal; pes anserine bursitis causes pain at its tibial insertion."
+  },
+  "vastus-intermedius-muscle": {
+    "summary": "Vastus intermedius is the deep head of quadriceps femoris that covers the front and sides of the femur and extends the knee.",
+    "location": "It lies on the front of the femur deep to rectus femoris, between vastus lateralis and vastus medialis.",
+    "structure": "It arises from the upper two thirds of the anterior and lateral surfaces of the femur, and its flat aponeurosis forms the deep layer of the quadriceps tendon inserting into the base of the patella.",
+    "function": "It extends the knee and stabilises the patella during knee movement.",
+    "details": [
+      ["Origin", "Upper two thirds of the anterior and lateral surfaces of the femur."],
+      ["Insertion", "Base of the patella via the quadriceps tendon."],
+      ["Nerve supply", "Femoral nerve (L2 to L4)."],
+      ["Blood supply", "Deep femoral and lateral circumflex femoral arteries."],
+      ["Action", "Extends the knee."]
+    ],
+    "clinical": "It is the thickest part of the quadriceps seen on ultrasound and is at risk of contusion in anterior thigh trauma; its deep fibres are elevated with the articularis genus in knee surgery."
+  },
+  "vastus-lateralis-muscle": {
+    "summary": "Vastus lateralis is the largest head of quadriceps femoris, on the outer front of the thigh, extending the knee and stabilising the patella.",
+    "location": "It lies on the lateral side of the thigh deep to the fascia lata and iliotibial tract, lateral to rectus femoris and vastus intermedius.",
+    "structure": "It arises from the greater trochanter, the intertrochanteric line, the lateral lip of the linea aspera and the lateral intermuscular septum, and inserts into the lateral part of the quadriceps tendon and base of the patella.",
+    "function": "It extends the knee and pulls the patella laterally and stabilises it during weight bearing.",
+    "details": [
+      ["Origin", "Greater trochanter, intertrochanteric line, lateral lip of the linea aspera and lateral intermuscular septum."],
+      ["Insertion", "Quadriceps tendon and lateral border of the patella."],
+      ["Nerve supply", "Femoral nerve (L2 to L4)."],
+      ["Blood supply", "Lateral circumflex femoral and deep femoral arteries."],
+      ["Action", "Extends the knee."]
+    ],
+    "clinical": "It is a common site for intramuscular injection in infants and adults, and lateral release of its fibres is sometimes performed for patellar maltracking."
+  },
+  "vastus-medialis-muscle": {
+    "summary": "Vastus medialis is the medial head of quadriceps femoris that extends the knee and keeps the patella tracking centrally.",
+    "location": "It lies on the medial side of the thigh, medial to vastus intermedius and rectus femoris, extending lower than the other heads.",
+    "structure": "It arises from the intertrochanteric line, the spiral line, the medial lip of the linea aspera and the medial supracondylar line, and inserts into the medial border of the patella and the quadriceps tendon; its lowest fibres are often called the vastus medialis obliquus.",
+    "function": "It extends the knee and resists lateral displacement of the patella during knee extension.",
+    "details": [
+      ["Origin", "Intertrochanteric line, spiral line, medial lip of the linea aspera and medial supracondylar line."],
+      ["Insertion", "Medial border of the patella and quadriceps tendon."],
+      ["Nerve supply", "Femoral nerve (L2 to L4)."],
+      ["Blood supply", "Deep femoral and femoral arteries."],
+      ["Action", "Extends the knee."]
+    ],
+    "clinical": "Wasting of vastus medialis is an early sign of knee pain and disuse after injury, and weakness of its oblique fibres is linked to patellofemoral instability."
+  },
+  "inferior-gemellus-muscle": {
+    "summary": "The inferior gemellus is a small deep gluteal muscle that arises from the ischial tuberosity and joins obturator internus to laterally rotate and abduct the hip.",
+    "location": "It lies in the deep gluteal region below the obturator internus tendon, between the ischial tuberosity and the greater trochanter, superior to quadratus femoris.",
+    "structure": "It arises from the upper part of the ischial tuberosity immediately below the groove for the obturator internus tendon, blends with the lower part of that tendon and inserts with it into the medial surface of the greater trochanter.",
+    "function": "It laterally rotates the extended hip and abducts the flexed hip, and steadies the femoral head in the acetabulum.",
+    "details": [
+      ["Origin", "Upper part of the ischial tuberosity."],
+      ["Insertion", "Medial surface of the greater trochanter, blending with obturator internus tendon."],
+      ["Nerve supply", "Nerve to quadratus femoris (L4 to S1)."],
+      ["Blood supply", "Inferior gluteal artery."],
+      ["Action", "Laterally rotates the extended hip and abducts the flexed hip."]
+    ],
+    "clinical": "It is separated from obturator internus by a narrow plane used in posterior hip approaches; together with the gemelli it is at risk in posterior dislocation of the hip."
+  },
+  "obturator-externus": {
+    "summary": "Obturator externus is a flat triangular muscle covering the outer surface of the obturator membrane that laterally rotates the hip and stabilises the femoral head.",
+    "location": "It lies at the upper medial thigh and anterior pelvis, covering the outer surface of the obturator membrane deep to pectineus and adductor brevis.",
+    "structure": "It arises from the margin of the obturator membrane, the inferior pubic ramus and the ramus of the ischium, and its fibres converge to a tendon that passes across the back of the femoral neck to insert into the trochanteric fossa.",
+    "function": "It laterally rotates the hip and helps steady the femoral head in the acetabulum.",
+    "details": [
+      ["Origin", "Margin of the obturator membrane, inferior pubic ramus and ischial ramus."],
+      ["Insertion", "Trochanteric fossa of the femur."],
+      ["Nerve supply", "Obturator nerve (L3 and L4)."],
+      ["Blood supply", "Obturator and medial circumflex femoral arteries."],
+      ["Action", "Laterally rotates the hip."]
+    ],
+    "clinical": "The obturator vessels lie between it and the obturator membrane and are at risk in obturator hernia; the muscle is exposed in anterior approaches to the hip."
+  },
+  "obturator-internus": {
+    "summary": "Obturator internus is a deep muscle lining the inner pelvic wall that leaves through the lesser sciatic foramen to laterally rotate the hip and steady the femoral head.",
+    "location": "It lies partly inside the pelvis on the medial surface of the obturator membrane and partly behind the hip joint, with its tendon passing through the lesser sciatic foramen.",
+    "structure": "It arises from the inner surface of the anterolateral pelvic wall, the obturator membrane and the ischial ramus, and its fibres converge through the lesser sciatic foramen into four or five tendons that turn at right angles over the ischium and insert on the greater trochanter.",
+    "function": "It laterally rotates the extended hip and abducts the flexed hip, and steadies the femoral head in the acetabulum.",
+    "details": [
+      ["Origin", "Medial surface of the obturator membrane, ischium, inferior pubic ramus and pelvic surface of the hip bone."],
+      ["Insertion", "Medial surface of the greater trochanter of the femur."],
+      ["Nerve supply", "Nerve to obturator internus (L5, S1 and S2)."],
+      ["Blood supply", "Obturator and internal pudendal arteries."],
+      ["Action", "Laterally rotates the extended hip and abducts the flexed hip."]
+    ],
+    "clinical": "Its tendon and the gemelli are landmarks for the pudendal nerve in the pudendal canal, and the muscle is exposed in posterior and medial approaches to the hip and pelvis."
+  },
+  "piriformis-muscle": {
+    "summary": "Piriformis is a pear-shaped muscle from the sacrum through the greater sciatic foramen to the greater trochanter that laterally rotates and abducts the hip.",
+    "location": "It lies in the gluteal region deep to gluteus maximus and medius, passing from the anterior sacrum through the greater sciatic foramen to the greater trochanter.",
+    "structure": "It arises from the anterior surface of the sacrum by three digitations, the margin of the greater sciatic notch and the sacrotuberous ligament, exits through the greater sciatic foramen and inserts into the upper border of the greater trochanter.",
+    "function": "It laterally rotates the extended hip and abducts the flexed hip, and stabilises the hip joint.",
+    "details": [
+      ["Origin", "Anterior sacrum (S2 to S4), margin of the greater sciatic notch and sacrotuberous ligament."],
+      ["Insertion", "Upper border of the greater trochanter of the femur."],
+      ["Nerve supply", "Nerve to piriformis (S1 and S2)."],
+      ["Blood supply", "Superior and inferior gluteal arteries."],
+      ["Action", "Laterally rotates the extended hip and abducts the flexed hip."]
+    ],
+    "clinical": "The sciatic nerve usually passes below it, but in some people part of the nerve pierces it; piriformis syndrome causes sciatica-like pain from compression of the sciatic nerve."
+  },
+  "quadratus-femoris-muscle": {
+    "summary": "Quadratus femoris is a flat quadrilateral muscle behind the hip joint that strongly laterally rotates and adducts the thigh and steadies the femoral head.",
+    "location": "It lies in the deep gluteal region below the inferior gemellus and above adductor magnus, between the ischial tuberosity and the intertrochanteric crest.",
+    "structure": "It originates from the lateral border of the ischial tuberosity and passes horizontally to insert into the quadrate tubercle on the intertrochanteric crest and the quadrate line of the femur.",
+    "function": "It laterally rotates and adducts the hip and stabilises the femoral head in the acetabulum.",
+    "details": [
+      ["Origin", "Lateral border of the ischial tuberosity."],
+      ["Insertion", "Quadrate tubercle and quadrate line on the posterior femur."],
+      ["Nerve supply", "Nerve to quadratus femoris (L4 to S1)."],
+      ["Blood supply", "Medial circumflex femoral and inferior gluteal arteries."],
+      ["Action", "Laterally rotates and adducts the hip."]
+    ],
+    "clinical": "It is evaluated in ischiofemoral impingement, where narrowing of the space between the ischium and lesser trochanter compresses the muscle and causes groin or buttock pain."
+  },
+  "superior-gemellus-muscle": {
+    "summary": "The superior gemellus is a small deep gluteal muscle from the ischial spine that joins obturator internus to laterally rotate and abduct the hip.",
+    "location": "It lies in the deep gluteal region above the obturator internus tendon, between the ischial spine and the greater trochanter, below piriformis.",
+    "structure": "It arises from the outer surface of the ischial spine and blends with the upper part of the obturator internus tendon before inserting with it into the medial surface of the greater trochanter.",
+    "function": "It laterally rotates the extended hip and abducts the flexed hip, and steadies the femoral head in the acetabulum.",
+    "details": [
+      ["Origin", "Outer surface of the ischial spine."],
+      ["Insertion", "Medial surface of the greater trochanter, blending with obturator internus tendon."],
+      ["Nerve supply", "Nerve to obturator internus (L5, S1 and S2)."],
+      ["Blood supply", "Inferior gluteal artery."],
+      ["Action", "Laterally rotates the extended hip and abducts the flexed hip."]
+    ],
+    "clinical": "It is smaller than the inferior gemellus and lies above the obturator internus tendon; it is encountered in posterior approaches to the hip and is supplied by the nerve to obturator internus."
+  },
+  "fibularis-brevis-muscle": {
+    "summary": "Fibularis brevis is the shorter lateral compartment muscle of the leg that everts and weakly plantarflexes the foot and inserts on the fifth metatarsal.",
+    "location": "It lies in the lower lateral part of the leg deep to fibularis longus, with its tendon passing behind the lateral malleolus above the fibularis longus tendon.",
+    "structure": "It arises from the lower two thirds of the lateral surface of the fibula medial to fibularis longus and from the intermuscular septa, and its tendon runs behind the lateral malleolus in front of the fibularis longus tendon to insert into the tuberosity at the base of the fifth metatarsal.",
+    "function": "It everts the foot, assists plantarflexion and provides lateral stability to the ankle.",
+    "details": [
+      ["Origin", "Lower two thirds of the lateral surface of the fibula and adjacent intermuscular septa."],
+      ["Insertion", "Tuberosity at the base of the fifth metatarsal."],
+      ["Nerve supply", "Superficial fibular nerve (L5, S1)."],
+      ["Blood supply", "Fibular artery."],
+      ["Action", "Everts and weakly plantarflexes the foot."]
+    ],
+    "clinical": "Inversion sprains can avulse the fifth metatarsal tuberosity through its tendon, and the tendon is commonly involved in peroneal tendinopathy behind the lateral malleolus."
+  },
+  "fibularis-longus-muscle": {
+    "summary": "Fibularis longus is the long superficial muscle of the lateral leg that everts and plantarflexes the foot and supports the transverse arch.",
+    "location": "It lies in the lateral compartment of the leg from the head of the fibula, with its long tendon passing behind the lateral malleolus and under the sole to the medial foot.",
+    "structure": "It arises from the head and upper two thirds of the lateral fibula, the deep fascia and adjacent septa, and its tendon runs behind the lateral malleolus, across the cuboid and sole to insert into the lateral side of the base of the first metatarsal and medial cuneiform.",
+    "function": "It everts and plantarflexes the ankle and supports the transverse and lateral arches of the foot.",
+    "details": [
+      ["Origin", "Head and upper two thirds of the lateral surface of the fibula and adjacent septa."],
+      ["Insertion", "Lateral side of the base of the first metatarsal and medial cuneiform."],
+      ["Nerve supply", "Superficial fibular nerve (L5, S1)."],
+      ["Blood supply", "Fibular artery."],
+      ["Action", "Everts and plantarflexes the foot."]
+    ],
+    "clinical": "The common fibular nerve passes through the gap between its attachments to the fibula, where it is vulnerable to compression at the fibular neck; its tendon is also involved in peroneal tendon dislocation."
+  }
+}

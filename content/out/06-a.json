@@ -1,0 +1,331 @@
+{
+  "tensor-fasciae-latae": {
+    "summary": "A short muscle of the buttock region that tenses the fascia lata and helps control the thigh and knee during walking.",
+    "location": "It lies on the front and outer part of the upper thigh, between the gluteus medius behind and the sartorius in front, just below the front of the iliac crest.",
+    "structure": "It arises from the front of the outer lip of the iliac crest and the outer surface of the anterior superior iliac spine. Its fibres run down to merge with the iliotibial tract, a thick band within the fascia lata that continues to the lateral condyle of the tibia.",
+    "function": "It tenses the fascia lata and the iliotibial tract, steadying the knee when the opposite foot leaves the ground. At the hip it assists flexion and medial rotation of the thigh and steadies the pelvis.",
+    "details": [
+      ["Origin", "Front of the outer lip of the iliac crest and the outer surface of the anterior superior iliac spine"],
+      ["Insertion", "Iliotibial tract of the fascia lata, near the junction of the upper and middle thirds of the thigh"],
+      ["Nerve supply", "Superior gluteal nerve (L4 to S1)"],
+      ["Blood supply", "Superior gluteal artery"],
+      ["Action", "Tenses the fascia lata, assists hip flexion and medial rotation, and steadies the knee and pelvis during walking"]
+    ],
+    "clinical": "Rubbing of the iliotibial tract against the lateral femoral condyle during running causes iliotibial band syndrome. Weakness follows injury to the superior gluteal nerve, which produces a gluteus medius limp."
+  },
+  "extensor-retinaculum-of-wrist": {
+    "summary": "A strong fibrous band across the back of the wrist that holds the extensor tendons against the radius and stops them bowstringing.",
+    "location": "It crosses the back of the wrist just above the hand, continuous with the deep fascia of the forearm and with the palmar carpal ligament in front.",
+    "structure": "It is a thickened part of the antebrachial fascia reinforced by transverse fibres, attached laterally to the margin of the radius and reaching medially towards the pisiform and fifth metacarpal. Septa pass from its deep surface to ridges on the radius, dividing the extensor tendons into six compartments.",
+    "function": "It binds the extensor tendons to the wrist so their pull acts on the fingers and thumb instead of lifting away from the bone, and it gives them a smooth gliding surface.",
+    "details": [
+      ["Type", "Thickened part of the deep fascia of the forearm, forming a retinaculum"],
+      ["Connects", "Lateral margin of the radius to the pisiform bone, the fifth metacarpal and the pisometacarpal ligament"],
+      ["Resists", "Bowstringing of the extensor tendons during movement of the wrist and fingers"]
+    ],
+    "clinical": "Ganglia on the back of the wrist arise beneath it and can tether the tendons. A strip of the retinaculum is sometimes used as a graft to replace a damaged annular pulley or joint capsule."
+  },
+  "flexor-retinaculum-of-wrist": {
+    "summary": "A tough fibrous band on the palm side of the wrist that forms the roof of the carpal tunnel and anchors the tendons that flex the fingers.",
+    "location": "It spans the front of the wrist between the forearm and the palm, lying over the carpal bones just distal to the wrist creases.",
+    "structure": "It is attached medially to the pisiform and the hook of the hamate, and laterally to the tubercle of the scaphoid and the ridge of the trapezium. The median nerve and nine flexor tendons pass beneath it, while the ulnar nerve and ulnar artery pass over its medial edge.",
+    "function": "It converts the hollow front of the carpal bones into the carpal tunnel and holds the flexor tendons in place so they can act on the fingers and thumb.",
+    "details": [
+      ["Type", "Thick transverse fibrous band of the wrist, also called the transverse carpal ligament"],
+      ["Connects", "Scaphoid tubercle and trapezium ridge to the pisiform and the hook of the hamate"],
+      ["Resists", "Bowstringing of the flexor tendons and expansion of the carpal tunnel"]
+    ],
+    "clinical": "In carpal tunnel syndrome, swelling of the tunnel contents presses the median nerve against this unyielding band, and surgeons divide it to relieve the pressure."
+  },
+  "superficial-transverse-metacarpal-ligament": {
+    "summary": "A thin transverse band of fascia in the web spaces of the fingers, also called the natatory ligament, that binds adjacent fingers together.",
+    "location": "It lies in the webs at the heads of the metacarpals, superficial in the palm between the bases of the fingers.",
+    "structure": "It runs transversely across each web space deep to the skin and is continuous with the fibrous septa and digital sheaths of the neighbouring fingers. It lies distal to and parallel with the transverse ligament of the palmar aponeurosis, with which it is often confused.",
+    "function": "It braces the web spaces and resists separation of the fingers when they are pulled apart, moving with the fingers during abduction.",
+    "details": [
+      ["Type", "Transverse fibrous band within the distal palmar fascia"],
+      ["Connects", "Fascial septa and sheaths of adjacent fingers across each web space"],
+      ["Resists", "Separation of the finger bases during abduction of the fingers"]
+    ],
+    "clinical": "In Dupuytren's disease this band can thicken and shorten, drawing the fingers together at the webs and limiting finger abduction."
+  },
+  "brachialis-muscle": {
+    "summary": "The main flexor of the elbow, a broad muscle on the front of the lower humerus lying beneath the biceps brachii.",
+    "location": "It covers the front of the distal half of the humerus and forms part of the floor of the cubital fossa, deep to the biceps brachii.",
+    "structure": "Its fibres arise from the front of the lower humerus, embracing the insertion of the deltoid, and end in a thick tendon on the ulnar tuberosity and the front of the coronoid process. The musculocutaneous nerve runs on its superficial surface.",
+    "function": "It flexes the elbow powerfully in every position of the forearm and is the prime mover of elbow flexion. Because it attaches to the ulna rather than the radius, it does not influence pronation or supination.",
+    "details": [
+      ["Origin", "Anterior surface of the distal half of the humerus"],
+      ["Insertion", "Tuberosity of the ulna and the anterior surface of the coronoid process"],
+      ["Nerve supply", "Musculocutaneous nerve (C5, C6), often with a branch from the radial nerve"],
+      ["Blood supply", "Muscular branches of the brachial artery and the radial recurrent artery"],
+      ["Action", "Flexes the elbow"]
+    ],
+    "clinical": "A direct blow to the front of the arm can bleed into the muscle and myositis ossificans may follow. Because the musculocutaneous nerve lies on the muscle, scarring here can affect elbow flexion and sensation over the forearm."
+  },
+  "coracobrachialis-muscle": {
+    "summary": "A small muscle of the upper and inner arm that flexes and adducts the shoulder and is pierced by the musculocutaneous nerve.",
+    "location": "It lies on the upper and medial side of the arm, extending from the coracoid process of the scapula to the middle of the humeral shaft.",
+    "structure": "It arises from the tip of the coracoid process together with the short head of biceps brachii, the two forming the conjoint tendon. The musculocutaneous nerve enters the arm by passing through the muscle, and the muscle inserts on the middle of the medial surface of the humerus.",
+    "function": "It draws the humerus forward and towards the trunk, flexing and adducting the arm, and helps steady the humeral head in the shoulder joint when the arm hangs at the side.",
+    "details": [
+      ["Origin", "Apex of the coracoid process, in common with the short head of biceps brachii"],
+      ["Insertion", "Middle of the medial surface and border of the humeral shaft"],
+      ["Nerve supply", "Musculocutaneous nerve (C5 to C7)"],
+      ["Action", "Flexes and adducts the arm and assists medial rotation"]
+    ],
+    "clinical": "Overuse can stiffen the muscle and trap the musculocutaneous nerve where it passes through it, causing weakness of elbow flexion and numbness over the lateral forearm."
+  },
+  "long-head-of-biceps-brachii": {
+    "summary": "The outer head of the biceps, whose tendon runs through the shoulder joint before joining the muscle that flexes the elbow and supinates the forearm.",
+    "location": "Its tendon starts inside the shoulder joint at the top of the glenoid and runs down the front of the humerus in the intertubercular groove.",
+    "structure": "It arises from the supraglenoid tubercle and the upper glenoid labrum, and its tendon crosses the humeral head within the joint before descending in the groove between the tubercles. It joins the short head in a single belly that inserts on the radial tuberosity.",
+    "function": "It flexes the elbow and supinates the forearm, and its tendon steadies the humeral head in the shoulder joint during movements of the arm.",
+    "details": [
+      ["Origin", "Supraglenoid tubercle of the scapula and the upper part of the glenoid labrum"],
+      ["Insertion", "Radial tuberosity and the bicipital aponeurosis, together with the short head"],
+      ["Nerve supply", "Musculocutaneous nerve (C5, C6)"],
+      ["Action", "Flexes the elbow, supinates the forearm and steadies the shoulder joint"]
+    ],
+    "clinical": "The tendon runs inside the shoulder joint and is a common site of tendinopathy and rupture, especially in older men, leaving a visible bulge of the muscle belly low in the arm."
+  },
+  "short-head-of-biceps-brachii": {
+    "summary": "The inner head of the biceps, arising with coracobrachialis from the coracoid process and inserting on the radius with the long head.",
+    "location": "It lies on the front and inner side of the upper arm, medial to the long head and over the upper humerus.",
+    "structure": "Its tendon arises from the tip of the coracoid process together with coracobrachialis and descends with it as the conjoint tendon before joining the long head. At the elbow it attaches to the distal part of the radial tuberosity, and a bicipitoradial bursa lies between the tendon and the radius.",
+    "function": "With the long head it flexes the elbow and supinates the forearm, and it also assists flexion and adduction of the shoulder.",
+    "details": [
+      ["Origin", "Apex of the coracoid process, forming the conjoint tendon with coracobrachialis"],
+      ["Insertion", "Distal part of the radial tuberosity and the bicipital aponeurosis"],
+      ["Nerve supply", "Musculocutaneous nerve (C5, C6)"],
+      ["Action", "Flexes the elbow, supinates the forearm and assists flexion of the shoulder"]
+    ],
+    "clinical": "The distal tendon shared by both heads can avulse from the radial tuberosity in lifting injuries, which weakens supination more than elbow flexion and is often repaired surgically."
+  },
+  "deep-head-of-pronator-teres": {
+    "summary": "The deeper of the two heads of pronator teres, a thin slip from the ulna that joins the superficial head just above the radius.",
+    "location": "It lies on the front of the elbow between the coronoid process of the ulna and the radius, deep to the superficial head.",
+    "structure": "It arises from the medial side of the coronoid process and joins the superficial head at an acute angle, the two heads forming a fibrous arch beneath which the median nerve passes. Its fibres insert with the superficial head on the lateral surface of the radius.",
+    "function": "It pronates the forearm, pulling the radius over the ulna, and assists flexion of the elbow.",
+    "details": [
+      ["Origin", "Medial side of the coronoid process of the ulna"],
+      ["Insertion", "Lateral surface of the radius, with the superficial head"],
+      ["Nerve supply", "Median nerve (C6, C7)"],
+      ["Action", "Pronates the forearm and assists flexion of the elbow"]
+    ],
+    "clinical": "The median nerve can be compressed between the two heads, a condition known as pronator teres syndrome, which causes forearm pain and weakness of the long flexors of the thumb and index finger."
+  },
+  "flexor-carpi-radialis": {
+    "summary": "A superficial forearm muscle whose tendon at the wrist flexes the hand and draws it towards the thumb side.",
+    "location": "It runs down the front of the forearm on the radial side, and its tendon stands out at the wrist as the most lateral of the cords seen when the wrist is flexed against resistance.",
+    "structure": "It arises from the medial epicondyle as part of the common flexor tendon and descends in its own synovial sheath beneath the flexor retinaculum. It inserts on the front of the base of the second metacarpal, with small slips to the third metacarpal and the trapezium.",
+    "function": "It flexes the wrist and abducts the hand towards the radial side, and it steadies the wrist when the fingers grip.",
+    "details": [
+      ["Origin", "Medial epicondyle of the humerus, via the common flexor tendon"],
+      ["Insertion", "Palmar aspect of the base of the second metacarpal, with slips to the third metacarpal and the trapezium"],
+      ["Nerve supply", "Median nerve (C6, C7)"],
+      ["Blood supply", "Ulnar artery"],
+      ["Action", "Flexes and abducts the wrist"]
+    ],
+    "clinical": "The tendon is widely used as a graft in ligament reconstruction around the wrist, and the radial artery is palpated just lateral to it at the wrist."
+  },
+  "flexor-digitorum-profundus": {
+    "summary": "The deep forearm muscle that bends the end joints of the fingers, the only muscle that flexes the distal interphalangeal joints.",
+    "location": "It lies on the front of the ulna beneath flexor digitorum superficialis, and its four tendons run through the carpal tunnel to the fingertips.",
+    "structure": "It arises from the front and medial side of the ulna and the interosseous membrane and divides into four tendons for the index to little fingers. Each tendon passes through the split in the corresponding superficialis tendon to insert on the base of the distal phalanx, and the lumbricals arise from its tendons.",
+    "function": "It flexes the distal interphalangeal joints of the fingers and assists flexion of the wrist and the more proximal finger joints.",
+    "details": [
+      ["Origin", "Anterior and medial surfaces of the upper three quarters of the ulna, the interosseous membrane and the deep fascia of the forearm"],
+      ["Insertion", "Bases of the distal phalanges of the second to fifth fingers"],
+      ["Nerve supply", "Anterior interosseous branch of the median nerve for the index and middle fingers, ulnar nerve for the ring and little fingers"],
+      ["Blood supply", "Ulnar artery and the anterior interosseous artery"],
+      ["Action", "Flexes the distal interphalangeal joints and assists flexion of the wrist"]
+    ],
+    "clinical": "Sudden forced extension of a flexed finger can avulse the tendon from the distal phalanx, known as a jersey finger, leaving the end joint of that finger unable to bend."
+  },
+  "flexor-pollicis-longus": {
+    "summary": "The long flexor of the thumb, bending the end joint of the thumb and assisting flexion of the wrist.",
+    "location": "It lies on the front of the radius next to flexor digitorum profundus, its tendon passing through the carpal tunnel and along the palmar surface of the thumb.",
+    "structure": "It arises from the front of the radius below the radial tuberosity and from the interosseous membrane, and its tendon runs in a fibrous sheath to insert on the base of the distal phalanx of the thumb. An accessory head arising higher up, when present, is known as Gantzer's muscle.",
+    "function": "It flexes the interphalangeal joint of the thumb and, when the thumb is fixed, assists flexion of the wrist.",
+    "details": [
+      ["Origin", "Anterior surface of the radius below the radial tuberosity, the interosseous membrane and often a slip from the coronoid process"],
+      ["Insertion", "Base of the distal phalanx of the thumb"],
+      ["Nerve supply", "Anterior interosseous branch of the median nerve (C8, T1)"],
+      ["Action", "Flexes the interphalangeal joint of the thumb and assists flexion of the wrist"]
+    ],
+    "clinical": "Division or rupture of the tendon removes flexion at the tip of the thumb, and palsy of the anterior interosseous nerve weakens it together with the deep flexor of the index finger."
+  },
+  "humeral-head-of-flexor-carpi-ulnaris": {
+    "summary": "The upper of the two heads of flexor carpi ulnaris, arising from the humerus and joining the ulnar head to flex and adduct the wrist.",
+    "location": "It lies along the medial side of the forearm near the elbow, above the ulnar head, with the ulnar nerve and ulnar artery passing between the two heads.",
+    "structure": "It arises from the medial epicondyle and the medial supracondylar ridge through the common flexor tendon. Together with the ulnar head it forms a tendon that inserts on the pisiform and continues through the pisihamate and pisometacarpal ligaments to the hook of the hamate and the fifth metacarpal.",
+    "function": "It flexes the wrist and draws the hand towards the ulnar side, helping to steady the wrist during gripping.",
+    "details": [
+      ["Origin", "Medial epicondyle of the humerus and the medial supracondylar ridge, via the common flexor tendon"],
+      ["Insertion", "Pisiform bone, continuing to the hook of the hamate and the fifth metacarpal"],
+      ["Nerve supply", "Ulnar nerve (C8, T1)"],
+      ["Action", "Flexes and adducts the wrist"]
+    ],
+    "clinical": "The ulnar nerve and ulnar artery pass between the humeral and ulnar heads, so swelling or trauma at this level can compress the ulnar nerve and weaken the wrist flexors."
+  },
+  "humero-ulnar-head-of-flexor-digitorum-superficialis": {
+    "summary": "The medial of the two heads of flexor digitorum superficialis, arising from the humerus and ulna and giving the muscle its broad upper part.",
+    "location": "It lies on the front of the forearm medial to the radial head, and the median nerve and ulnar artery pass between the two heads just below the elbow.",
+    "structure": "It arises from the medial epicondyle through the common flexor tendon, from the medial side of the coronoid process of the ulna and from the ulnar collateral ligament. Its four tendons split to allow flexor digitorum profundus to pass through before they insert on the middle phalanges.",
+    "function": "It flexes the middle phalanges at the proximal interphalangeal joints and assists flexion of the wrist.",
+    "details": [
+      ["Origin", "Medial epicondyle of the humerus, the medial side of the coronoid process of the ulna and the ulnar collateral ligament"],
+      ["Insertion", "Sides of the middle phalanges of the second to fifth fingers"],
+      ["Nerve supply", "Median nerve (C7, C8)"],
+      ["Action", "Flexes the proximal interphalangeal joints and assists flexion of the wrist"]
+    ],
+    "clinical": "Its tendons are a common source of graft material, and the digital sheaths in which they run are the usual site of trigger finger."
+  },
+  "palmaris-longus-muscle": {
+    "summary": "A slender superficial forearm muscle whose tendon thickens the palmar aponeurosis, and which is absent in a minority of people.",
+    "location": "It runs down the middle of the front of the forearm, its tendon appearing in the midline of the wrist when the thumb and little finger are pressed together and the wrist is flexed.",
+    "structure": "It arises from the medial epicondyle through the common flexor tendon and ends in a long slender tendon that passes over the flexor retinaculum to the palmar aponeurosis. Its form is variable, and the muscle is missing altogether in a proportion of people.",
+    "function": "It tenses the palmar aponeurosis to improve grip and assists weak flexion of the wrist.",
+    "details": [
+      ["Origin", "Medial epicondyle of the humerus, via the common flexor tendon"],
+      ["Insertion", "Central part of the flexor retinaculum and the palmar aponeurosis"],
+      ["Nerve supply", "Median nerve (C6, C7)"],
+      ["Action", "Tenses the palmar aponeurosis and assists flexion of the wrist"]
+    ],
+    "clinical": "Its tendon is a common donor for reconstructive grafts, and its congenital absence, which causes no loss of grip strength, is often discovered only when such a graft is needed."
+  },
+  "pronator-quadratus": {
+    "summary": "A square deep muscle of the distal forearm that turns the palm downwards and binds the radius and ulna together.",
+    "location": "It lies just above the wrist over the distal radioulnar joint, deep to the flexor tendons.",
+    "structure": "Its fibres run transversely between the front of the distal ulna and the front of the distal radius. It has a superficial head and a deep head, the deep fibres being the strongest and holding the two forearm bones together.",
+    "function": "It is the prime mover of pronation, pulling the radius over the ulna, and its deep fibres stabilise the distal radioulnar joint.",
+    "details": [
+      ["Origin", "Anterior surface of the distal quarter of the ulna"],
+      ["Insertion", "Anterior surface of the distal quarter of the radius"],
+      ["Nerve supply", "Anterior interosseous branch of the median nerve (C8, T1)"],
+      ["Blood supply", "Anterior interosseous artery"],
+      ["Action", "Pronates the forearm and steadies the distal radioulnar joint"]
+    ],
+    "clinical": "Palsy of the anterior interosseous nerve weakens it together with the long flexor of the thumb, and the muscle is raised as a flap to cover scaphoid nonunions and other defects of the distal forearm."
+  },
+  "radial-head-of-flexor-digitorum-superficialis": {
+    "summary": "The lateral head of the superficial finger flexor, arising from the radius and joining the humero-ulnar head to flex the finger joints.",
+    "location": "It lies on the front of the upper radius, lateral to the humero-ulnar head, with the median nerve and ulnar artery passing between the two heads.",
+    "structure": "It arises from the anterior oblique line on the front of the radius and joins the humero-ulnar head to form the belly of the muscle. The two heads are linked by a fibrous arch, and the median nerve passes beneath this arch on its way into the forearm.",
+    "function": "It flexes the middle phalanges of the fingers at the proximal interphalangeal joints and assists flexion of the wrist.",
+    "details": [
+      ["Origin", "Anterior oblique line on the front of the radius"],
+      ["Insertion", "Sides of the middle phalanges of the second to fifth fingers, by tendons split to admit flexor digitorum profundus"],
+      ["Nerve supply", "Median nerve (C7, C8)"],
+      ["Action", "Flexes the proximal interphalangeal joints and assists flexion of the wrist"]
+    ],
+    "clinical": "The median nerve can be compressed beneath the fibrous arch between the two heads, producing weakness of the long flexors of the fingers and thumb."
+  },
+  "superficial-head-of-pronator-teres": {
+    "summary": "The main head of pronator teres, arising from the humerus and turning the palm downwards while helping to bend the elbow.",
+    "location": "It lies across the front of the upper forearm on the medial side of the elbow, superficial to the deep head from the ulna.",
+    "structure": "It arises from the medial supracondylar ridge just above the medial epicondyle and from the common flexor tendon, and its fibres pass obliquely downwards and laterally to the radius. The median nerve passes between it and the deep head.",
+    "function": "It is the quickest pronator of the forearm and also assists flexion of the elbow.",
+    "details": [
+      ["Origin", "Medial supracondylar ridge and the common flexor tendon at the medial epicondyle"],
+      ["Insertion", "Rough impression on the middle of the lateral surface of the radius"],
+      ["Nerve supply", "Median nerve (C6, C7)"],
+      ["Action", "Pronates the forearm and assists flexion of the elbow"]
+    ],
+    "clinical": "Compression of the median nerve between this head and the deep head causes pronator teres syndrome, with forearm pain on resisted pronation and weakness of the long flexors of the thumb and index finger."
+  },
+  "ulnar-head-of-flexor-carpi-ulnaris": {
+    "summary": "The lower head of flexor carpi ulnaris, arising along the ulna and joining the humeral head to flex and adduct the wrist.",
+    "location": "It lies along the medial border of the ulna on the back and inner side of the forearm, its fibres passing to the pisiform bone at the wrist.",
+    "structure": "It arises from the medial margin of the olecranon and the upper two thirds of the dorsal border of the ulna by an aponeurosis. Its tendon inserts on the pisiform and continues through the pisihamate and pisometacarpal ligaments to the hook of the hamate and the fifth metacarpal.",
+    "function": "With the humeral head it flexes the wrist and draws the hand towards the ulnar side, steadying the wrist during gripping.",
+    "details": [
+      ["Origin", "Medial margin of the olecranon and the upper two thirds of the dorsal border of the ulna"],
+      ["Insertion", "Pisiform bone, continuing to the hook of the hamate and the fifth metacarpal"],
+      ["Nerve supply", "Ulnar nerve (C8, T1)"],
+      ["Action", "Flexes and adducts the wrist"]
+    ],
+    "clinical": "Ulnar nerve injury at the elbow weakens this muscle, while injury at the wrist spares it, so testing it helps to localise the site of nerve damage."
+  },
+  "abductor-digiti-minimi-of-hand": {
+    "summary": "The outermost muscle of the little finger side of the palm, which draws the little finger away from the ring finger.",
+    "location": "It forms the ulnar border of the palm within the hypothenar eminence, alongside flexor digiti minimi and opponens digiti minimi.",
+    "structure": "It arises from the pisiform bone, the pisohamate ligament and the flexor retinaculum, and its tendon splits to attach to the ulnar side of the base of the proximal phalanx and the palmar plate, with some fibres reaching the extensor expansion of the little finger.",
+    "function": "It abducts the little finger and, through its attachment to the extensor expansion, helps flex the metacarpophalangeal joint and extend the interphalangeal joint of that finger.",
+    "details": [
+      ["Origin", "Pisiform bone, pisohamate ligament and flexor retinaculum"],
+      ["Insertion", "Ulnar side of the base of the proximal phalanx of the fifth finger and its extensor expansion"],
+      ["Nerve supply", "Deep branch of the ulnar nerve (C8, T1)"],
+      ["Blood supply", "Ulnar artery"],
+      ["Action", "Abducts the little finger and assists flexion of its metacarpophalangeal joint"]
+    ],
+    "clinical": "Ulnar nerve palsy wastes the hypothenar eminence and weakens this muscle, which is also commonly examined in ulnar nerve conduction studies."
+  },
+  "abductor-pollicis-brevis": {
+    "summary": "A flat thenar muscle that lifts the thumb away from the palm, the movement needed to grasp large objects.",
+    "location": "It lies on the radial side of the palm just under the skin, forming the outer part of the thenar eminence.",
+    "structure": "It arises from the flexor retinaculum and the tubercle of the scaphoid, and its thin tendon inserts on the radial side of the base of the proximal phalanx of the thumb and the metacarpophalangeal joint capsule.",
+    "function": "It abducts the thumb at the carpometacarpal and metacarpophalangeal joints and assists opposition and extension of the thumb.",
+    "details": [
+      ["Origin", "Flexor retinaculum, tubercle of the scaphoid and sometimes the tubercle of the trapezium"],
+      ["Insertion", "Radial side of the base of the proximal phalanx of the thumb and its metacarpophalangeal joint capsule"],
+      ["Nerve supply", "Recurrent branch of the median nerve"],
+      ["Action", "Abducts the thumb and assists opposition"]
+    ],
+    "clinical": "Carpal tunnel syndrome eventually wastes the thenar eminence and weakens this muscle, limiting thumb abduction and grip, and severe wasting may persist after surgical decompression."
+  },
+  "deep-head-of-flexor-pollicis-brevis": {
+    "summary": "The deeper part of the short flexor of the thumb, arising from the carpal bones and bending the thumb at its metacarpophalangeal joint.",
+    "location": "It lies on the floor of the carpal tunnel beneath the superficial head, between the trapezoid and capitate bones and the tendon of flexor pollicis longus.",
+    "structure": "It arises from the trapezoid and capitate bones and the ligaments of the distal carpal row, and is often separated from the superficial head by the tendon of flexor pollicis longus. Both heads join to insert on the radial side of the base of the proximal phalanx, with a sesamoid bone at the joint.",
+    "function": "It flexes the thumb at the metacarpophalangeal joint and assists flexion and medial rotation of the first metacarpal.",
+    "details": [
+      ["Origin", "Trapezoid and capitate bones and the ligaments of the distal carpal row"],
+      ["Insertion", "Radial side of the base of the proximal phalanx of the thumb, together with the superficial head"],
+      ["Nerve supply", "Deep branch of the ulnar nerve (C8, T1), though the supply is variable"],
+      ["Action", "Flexes the thumb at the metacarpophalangeal joint"]
+    ],
+    "clinical": "The sesamoid bone in its insertion can be mistaken for a fracture on radiographs of the thumb, and the head itself varies in size and may be absent altogether."
+  },
+  "dorsal-interossei-muscles-of-hand": {
+    "summary": "Four bipennate muscles between the metacarpals that spread the fingers apart and help bend the knuckle joints and straighten the finger joints.",
+    "location": "They fill the spaces between the metacarpal bones on the back of the hand, deep to the extensor tendons.",
+    "structure": "Each arises by two heads from the adjacent sides of neighbouring metacarpals and inserts on the base of the proximal phalanx and the extensor expansion of its finger. The middle finger receives two of them, and the first and largest lies between the thumb and index metacarpals, with the radial artery passing between its heads.",
+    "function": "They abduct the index, middle and ring fingers away from the middle line of the hand and assist flexion at the metacarpophalangeal joints and extension at the interphalangeal joints.",
+    "details": [
+      ["Origin", "Adjacent sides of the metacarpal bones, one from each pair"],
+      ["Insertion", "Bases of the proximal phalanges and the extensor expansions of the index, middle and ring fingers"],
+      ["Nerve supply", "Deep branch of the ulnar nerve (C8, T1)"],
+      ["Action", "Abduct the fingers and assist flexion of the metacarpophalangeal joints and extension of the interphalangeal joints"]
+    ],
+    "clinical": "Wasting of the first dorsal interosseous in the hollow between the thumb and index metacarpals is an early and easily seen sign of ulnar nerve palsy."
+  },
+  "flexor-digiti-minimi-of-hand": {
+    "summary": "A small hypothenar muscle that bends the little finger at its metacarpophalangeal joint.",
+    "location": "It lies on the palmar surface of the fifth metacarpal within the hypothenar eminence, between abductor digiti minimi and opponens digiti minimi.",
+    "structure": "It arises from the hook of the hamate and the palmar surface of the flexor retinaculum, and its tendon inserts on the medial side of the base of the proximal phalanx of the fifth finger. The deep branch of the ulnar nerve and the ulnar artery separate it from abductor digiti minimi at its origin.",
+    "function": "It flexes the little finger at the metacarpophalangeal joint, assisting grip with the ulnar side of the hand.",
+    "details": [
+      ["Origin", "Hook of the hamate and the palmar surface of the flexor retinaculum"],
+      ["Insertion", "Medial side of the base of the proximal phalanx of the fifth finger"],
+      ["Nerve supply", "Deep branch of the ulnar nerve (C8, T1)"],
+      ["Action", "Flexes the little finger at the metacarpophalangeal joint"]
+    ],
+    "clinical": "Repeated impact on the palm can injure the adjacent ulnar artery and produce hypothenar hammer syndrome, and in ulnar nerve palsy the hypothenar muscles including this one waste."
+  },
+  "lumbrical-muscles-of-hand": {
+    "summary": "Four worm-like muscles in the palm that bend the knuckle joints and straighten the finger joints at the same time.",
+    "location": "They lie alongside the tendons of flexor digitorum profundus in the palm, one serving each of the index to little fingers.",
+    "structure": "Each arises from the radial side of a profundus tendon and passes to the extensor expansion of the same finger; the first two are unipennate and the last two bipennate. They are unusual in that their origin is from a tendon rather than from bone.",
+    "function": "They flex the metacarpophalangeal joints while extending the interphalangeal joints, the movement used when holding a pen during writing.",
+    "details": [
+      ["Origin", "Radial sides of the tendons of flexor digitorum profundus in the palm"],
+      ["Insertion", "Extensor expansions of the index, middle, ring and little fingers"],
+      ["Nerve supply", "Median nerve to the first two and deep branch of the ulnar nerve to the third and fourth"],
+      ["Blood supply", "Superficial and deep palmar arches and the digital arteries"],
+      ["Action", "Flex the metacarpophalangeal joints and extend the interphalangeal joints"]
+    ],
+    "clinical": "Ulnar nerve palsy paralyses the two most medial lumbricals and contributes to clawing of the ring and little fingers."
+  }
+}

@@ -1,0 +1,64 @@
+{
+ "posterior-region-of-wrist": {
+  "details": [
+   [
+    "Boundaries",
+    "Distal radius and ulna above, carpal bones and metacarpal bases below"
+   ],
+   [
+    "Roof",
+    "Extensor retinaculum forming six compartments"
+   ],
+   [
+    "Landmarks",
+    "Anatomical snuffbox, extensor tendons, dorsal tubercle of the radius"
+   ]
+  ]
+ },
+ "right-atrium": {
+  "details": [
+   [
+    "Connections",
+    "Superior and inferior venae cavae and coronary sinus enter; tricuspid valve leads to the right ventricle"
+   ],
+   [
+    "Role",
+    "Receives deoxygenated systemic venous return and fills the right ventricle"
+   ],
+   [
+    "Internal features",
+    "Sinoatrial node, fossa ovalis, crista terminalis, pectinate muscles, valve of the inferior vena cava"
+   ],
+   [
+    "Relations",
+    "Right lung and right phrenic nerve laterally, left atrium behind and to the left"
+   ]
+  ]
+ },
+ "right-semilunar-leaflet-of-pulmonary-valve": {
+  "location": "It lies at the right side of the pulmonary valve orifice at the top of the right ventricular outflow tract."
+ },
+ "anterior-basal-segmental-artery-of-right-lung": {
+  "location": "It runs inferoanteriorly into the anterior basal part of the right lower lobe, above the right dome of the diaphragm."
+ },
+ "apicoposterior-vein-of-left-lung": {
+  "structure": "It receives blood from the apical and posterior segments of the left upper lobe, which are often combined as the apicoposterior segment on the left. It passes medially in front of the left upper lobar bronchus to join the left superior pulmonary vein."
+ },
+ "common-interosseous-artery": {
+  "location": "It arises from the ulnar artery just below the radial tuberosity and passes backwards toward the upper border of the interosseous membrane."
+ },
+ "deep-palmar-arch": {
+  "clinical": "The deep and superficial palmar arches communicate through the palmar metacarpal arteries and other connecting branches, so the hand may remain perfused if one inflow is occluded, which is why the Allen test checks both radial and ulnar supply before radial artery procedures."
+ },
+ "dorsal-carpal-anastomosis": {
+  "structure": "It is formed by the dorsal carpal branch of the radial artery, the dorsal carpal branch of the ulnar artery and branches from the anterior and posterior interosseous arteries. From it arise the dorsal metacarpal arteries that pass to the interdigital clefts."
+ },
+ "fibular-artery": {
+  "summary": "The artery of the lateral side of the leg, also called the peroneal artery, arising from the tibiofibular trunk and running down behind and medial to the fibula to supply the lateral compartment and heel.",
+  "structure": "It arises from the tibiofibular trunk, the branch of the popliteal artery that divides into the fibular and posterior tibial arteries, and runs down close to the medial crest of the fibula between tibialis posterior and flexor hallucis longus. It gives a perforating branch to the lateral and anterior compartments, a nutrient artery to the fibula, calcaneal branches and muscular and communicating branches."
+ },
+ "inferior-lateral-genicular-artery": {
+  "summary": "A branch of the popliteal artery that winds around the lateral side of the knee joint above the head of the fibula and supplies the joint and lateral structures.",
+  "structure": "It crosses the popliteus muscle and passes laterally around the tibia above the fibular head, lying deep to the fibular collateral ligament. It gives branches to the knee joint, the lateral meniscus and the adjacent muscles and anastomoses with the superior lateral genicular, inferior medial genicular and anterior tibial recurrent arteries."
+ }
+}

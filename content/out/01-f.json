@@ -1,0 +1,326 @@
+{
+  "costal-cartilage-of-eighth-rib": {
+    "summary": "The hyaline cartilage bar connecting the eighth rib to the seventh costal cartilage and forming part of the costal margin.",
+    "location": "It lies in the lower anterior chest wall below the seventh costal cartilage, sloping medially and upwards to join the cartilage above.",
+    "structure": "It is a bar of hyaline cartilage with a lateral costochondral junction to the eighth rib and a medial union with the seventh cartilage. Together with the ninth and tenth cartilages it forms the costal margin.",
+    "function": "It gives the lower rib cage elasticity during breathing and transmits respiratory movement to the costal margin.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "Eighth rib to seventh costal cartilage"],
+      ["Key landmarks", "Costochondral junction, interchondral joint, costal margin"]
+    ],
+    "clinical": "The eighth to tenth cartilages form the mobile costal margin, and subluxation here can cause slipped rib syndrome with clicking and upper abdominal pain."
+  },
+  "costal-cartilage-of-fifth-rib": {
+    "summary": "The hyaline cartilage bar that connects the fifth rib to the body of the sternum and adds elasticity to the chest wall.",
+    "location": "It lies on the anterior chest wall, medial to the fifth rib and lateral to the sternum, between the fourth and sixth costal cartilages.",
+    "structure": "It is a moderately long bar of hyaline cartilage running medially and slightly upwards to the sternal body. Its lateral end joins the rib at the costochondral junction and its medial end forms a sternocostal joint.",
+    "function": "It allows the rib to move at the sternocostal joint during respiration and contributes to chest wall recoil.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "Fifth rib to body of sternum"],
+      ["Key landmarks", "Costochondral junction, sternocostal joint"]
+    ],
+    "clinical": "Costochondritis at the fifth costochondral junction causes reproducible anterior chest pain that must be distinguished from cardiac ischaemia."
+  },
+  "costal-cartilage-of-first-rib": {
+    "summary": "The short broad cartilage connecting the first rib to the manubrium and forming the first sternocostal joint.",
+    "location": "It lies at the top of the anterior chest wall, between the first rib laterally and the manubrium medially, just below the clavicle.",
+    "structure": "It is short, broad and flatter than the other costal cartilages. Its lateral end joins the first rib at the costochondral junction and its medial end unites with the manubrium, usually as a primary cartilaginous joint.",
+    "function": "It anchors the first rib to the manubrium and contributes to the rigid upper thoracic inlet.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "First rib to the manubrium of the sternum"],
+      ["Key landmarks", "First costochondral junction, first sternocostal joint"]
+    ],
+    "clinical": "The first costal cartilage calcifies with age and forms part of the thoracic inlet; it is less often affected by costochondritis than the second cartilage."
+  },
+  "costal-cartilage-of-fourth-rib": {
+    "summary": "The hyaline cartilage bar connecting the fourth rib to the sternum and allowing chest wall movement during breathing.",
+    "location": "It lies on the anterior chest wall between the fourth rib and the sternum, above the fifth and below the third costal cartilage.",
+    "structure": "It is a bar of hyaline cartilage running medially and upwards to the body of the sternum, with a lateral costochondral junction and a medial sternocostal joint.",
+    "function": "It permits elastic recoil and bucket-handle movement of the fourth rib during respiration.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "Fourth rib to body of sternum"],
+      ["Key landmarks", "Costochondral junction, sternocostal joint"]
+    ],
+    "clinical": "Together with the third and fifth cartilages it is a frequent site of costochondritis, causing local tenderness that worsens with deep breathing or palpation."
+  },
+  "costal-cartilage-of-ninth-rib": {
+    "summary": "The hyaline cartilage bar connecting the ninth rib to the eighth costal cartilage and forming the lower costal margin.",
+    "location": "It lies in the lower anterior chest wall, below the eighth costal cartilage and above the tenth, running medially and upwards to join the eighth.",
+    "structure": "It is a curved bar of hyaline cartilage with a lateral costochondral junction to the ninth rib and a medial union with the eighth cartilage. It forms the inferior part of the costal margin.",
+    "function": "It provides elasticity to the lower rib cage and gives attachment to the diaphragm and abdominal wall muscles.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "Ninth rib to eighth costal cartilage"],
+      ["Key landmarks", "Costochondral junction, interchondral joint, costal margin"]
+    ],
+    "clinical": "Subluxation or hypermobility of the ninth cartilage can produce slipped rib syndrome, with pain along the costal margin aggravated by twisting or bending."
+  },
+  "costal-cartilage-of-second-rib": {
+    "summary": "The hyaline cartilage connecting the second rib to the junction of the manubrium and body of the sternum.",
+    "location": "It lies at the upper anterior chest wall between the second rib and the sternal angle, just below the first costal cartilage.",
+    "structure": "It is a long bar of hyaline cartilage that runs medially and slightly upwards to articulate at the manubriosternal junction. Its costochondral junction is a common site of tenderness.",
+    "function": "It allows the second rib to move during respiration and marks the level of the sternal angle and second intercostal space.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "Second rib to the manubriosternal junction"],
+      ["Key landmarks", "Costochondral junction, sternal angle attachment"]
+    ],
+    "clinical": "The second costochondral junction is the most common site of Tietze syndrome, a painful non-suppurative swelling that can mimic cardiac or pulmonary disease."
+  },
+  "costal-cartilage-of-seventh-rib": {
+    "summary": "The lowest true costal cartilage, connecting the seventh rib to the sternum near the xiphisternal junction.",
+    "location": "It lies in the epigastric region of the anterior chest wall, between the seventh rib laterally and the lower sternum medially.",
+    "structure": "It is a long curved bar of hyaline cartilage running medially and upwards to the lower sternum. Its inferior border gives attachment to the costal margin and linea alba.",
+    "function": "It anchors the seventh rib to the sternum and gives attachment to the diaphragm and rectus abdominis.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "Seventh rib to the sternum near the xiphisternal junction"],
+      ["Key landmarks", "Costochondral junction, sternocostal joint, medial end of costal margin"]
+    ],
+    "clinical": "It is the lowest cartilage directly attached to the sternum, so the seventh costal cartilage marks the upper limit of the costal margin and is a landmark for subcostal procedures."
+  },
+  "costal-cartilage-of-sixth-rib": {
+    "summary": "The hyaline cartilage connecting the sixth rib to the sternum and allowing elastic movement of the mid-chest wall.",
+    "location": "It lies on the anterior chest wall between the sixth rib and the sternum, below the fifth and above the seventh costal cartilage.",
+    "structure": "It is a long bar of hyaline cartilage running medially and slightly upwards to the sternal body, with lateral costochondral and medial sternocostal joints.",
+    "function": "It permits rib movement during breathing and contributes to the elasticity of the anterior chest wall.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "Sixth rib to body of sternum"],
+      ["Key landmarks", "Costochondral junction, sternocostal joint"]
+    ],
+    "clinical": "The sixth to eighth costal cartilages are commonly used as autologous cartilage grafts in reconstructive surgery because of their length and strength."
+  },
+  "costal-cartilage-of-tenth-rib": {
+    "summary": "The hyaline cartilage connecting the tenth rib to the ninth costal cartilage and forming the lower free end of the costal margin.",
+    "location": "It lies at the lower anterior chest wall, below the ninth costal cartilage and above the abdominal wall, joining the cartilage above.",
+    "structure": "It is a short curved bar of hyaline cartilage attached laterally to the tenth rib and medially to the ninth cartilage. Its medial end is the lowest point of the costal margin.",
+    "function": "It provides elastic support to the lower rib cage and gives attachment to the abdominal wall muscles.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "Tenth rib to ninth costal cartilage"],
+      ["Key landmarks", "Costochondral junction, interchondral joint, lowest point of costal margin"]
+    ],
+    "clinical": "The tenth costal cartilage is often involved in costochondral separation after trauma and in slipped rib syndrome, presenting with pain at the costal margin."
+  },
+  "costal-cartilage-of-third-rib": {
+    "summary": "The hyaline cartilage bar connecting the third rib to the sternum, above the fourth and below the second cartilage.",
+    "location": "It lies on the anterior chest wall between the third rib and the lateral border of the sternum.",
+    "structure": "It is a bar of hyaline cartilage running medially and upwards to the body of the sternum, with a lateral costochondral junction and medial sternocostal joint.",
+    "function": "It allows elastic movement of the third rib during breathing and protects the anterior chest contents.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects", "Third rib to body of sternum"],
+      ["Key landmarks", "Costochondral junction, sternocostal joint"]
+    ],
+    "clinical": "The third costochondral junction can be affected by Tietze syndrome or costochondritis, producing local tenderness that can mimic angina."
+  },
+  "atlas-c1": {
+    "summary": "The ring-shaped first cervical vertebra, lacking a body and spinous process, that supports the skull on the vertebral column.",
+    "location": "It lies at the top of the cervical spine between the occipital bone above and the axis below, surrounding the region of the foramen magnum.",
+    "structure": "It consists of anterior and posterior arches and paired lateral masses with concave superior facets for the occipital condyles. The posterior surface of its anterior arch has a facet for the dens of the axis, and each transverse process contains a transverse foramen for the vertebral artery.",
+    "function": "It supports the head and allows nodding at the atlanto-occipital joint, while rotating around the dens at the atlantoaxial joint.",
+    "details": [
+      ["Type", "Atypical cervical vertebra, ring-shaped"],
+      ["Articulates with", "Occipital condyles, axis including the dens"],
+      ["Key landmarks", "Anterior arch, posterior arch, lateral masses, transverse foramina, facet for dens"]
+    ],
+    "clinical": "A Jefferson burst fracture from axial loading can break both arches; atlantoaxial instability occurs in rheumatoid arthritis and trisomy 21."
+  },
+  "axis-c2": {
+    "summary": "The second cervical vertebra, whose upward-projecting dens serves as a pivot for rotation of the atlas and head.",
+    "location": "It lies immediately below the atlas and above the C3 vertebra, at the upper cervical spine.",
+    "structure": "It has a strong body bearing the dens, or odontoid process, a large bifid spinous process, and superior articular facets for the atlas. Its inferior facets articulate with C3, and the transverse processes contain foramina for the vertebral arteries.",
+    "function": "It provides the pivot around which the atlas rotates, allowing most of the rotation of the head.",
+    "details": [
+      ["Type", "Atypical cervical vertebra"],
+      ["Articulates with", "Atlas, C3 vertebra"],
+      ["Key landmarks", "Dens, bifid spinous process, superior and inferior articular facets, transverse foramina"]
+    ],
+    "clinical": "Odontoid fractures follow falls or high-energy trauma and are classified by level; a hangman's fracture is a bilateral fracture through the C2 pars interarticularis."
+  },
+  "vertebra-c3": {
+    "summary": "The first typical cervical vertebra, with a small oval body, uncinate processes and a bifid spinous process.",
+    "location": "It lies below the axis and above C4, in the upper cervical spine behind the pharynx.",
+    "structure": "It has a small oval body with raised uncinate processes, a large triangular vertebral foramen, short transverse processes with anterior and posterior tubercles enclosing a transverse foramen, and a bifid spinous process. Its superior facets face posterosuperiorly.",
+    "function": "It supports the head and neck, protects the cervical spinal cord and permits flexion, extension and rotation of the cervical spine.",
+    "details": [
+      ["Type", "Typical cervical vertebra (C3)"],
+      ["Articulates with", "C2 and C4 vertebrae, intervertebral disc"],
+      ["Key landmarks", "Uncinate processes, bifid spinous process, transverse foramen, triangular vertebral foramen"]
+    ],
+    "clinical": "The C3 transverse process is a guide to the vertebral artery in the neck; C3-C4 degeneration can narrow the intervertebral foramen and irritate the C4 nerve root."
+  },
+  "vertebra-c4": {
+    "summary": "A typical cervical vertebra with a small body, uncinate processes and a bifid spinous process, lying below C3.",
+    "location": "It lies below C3 and above C5 in the mid-cervical spine.",
+    "structure": "It has a small oval body with uncinate processes, a triangular vertebral foramen, transverse foramina for the vertebral arteries, and a bifid spinous process. Its facets and processes resemble those of C3.",
+    "function": "It supports and moves the neck, protects the cervical cord and transmits the vertebral arteries.",
+    "details": [
+      ["Type", "Typical cervical vertebra (C4)"],
+      ["Articulates with", "C3 and C5 vertebrae, intervertebral disc"],
+      ["Key landmarks", "Uncinate processes, bifid spinous process, transverse foramen"]
+    ],
+    "clinical": "The C4 nerve root exits above the C4 vertebra; C4-C5 disc degeneration or facet hypertrophy can cause C5 radiculopathy with shoulder pain."
+  },
+  "vertebra-c5": {
+    "summary": "A typical cervical vertebra in the mid-neck, with a small body, bifid spinous process and transverse foramina.",
+    "location": "It lies below C4 and above C6, in the mid-cervical spine at the level of the laryngeal prominence.",
+    "structure": "It has a small oval body with uncinate processes, a large triangular vertebral foramen, transverse processes with anterior and posterior tubercles, and a bifid spinous process. The superior facets face posterosuperiorly.",
+    "function": "It supports the cervical spine, allows neck movement and protects the cervical spinal cord and vertebral arteries.",
+    "details": [
+      ["Type", "Typical cervical vertebra (C5)"],
+      ["Articulates with", "C4 and C6 vertebrae, intervertebral disc"],
+      ["Key landmarks", "Uncinate processes, bifid spinous process, transverse foramen"]
+    ],
+    "clinical": "C5-C6 is a common level of cervical disc herniation; compression of the C6 nerve root causes pain and weakness in the biceps and radial forearm."
+  },
+  "vertebra-c6": {
+    "summary": "The last typical cervical vertebra, distinguished by its prominent anterior tubercle, the carotid tubercle.",
+    "location": "It lies below C5 and above C7 at the base of the neck, at the level of the cricoid cartilage.",
+    "structure": "It resembles C3 to C5 but has a large anterior tubercle on its transverse process, known as the carotid tubercle, and a long spinous process that may be bifid. Its transverse foramen transmits the vertebral artery.",
+    "function": "It supports the neck and gives attachment to scalene and longus colli muscles; the carotid tubercle is an important surgical landmark.",
+    "details": [
+      ["Type", "Typical cervical vertebra (C6)"],
+      ["Articulates with", "C5 and C7 vertebrae, intervertebral disc"],
+      ["Key landmarks", "Carotid tubercle, bifid spinous process, transverse foramen, uncinate processes"]
+    ],
+    "clinical": "The carotid tubercle can be palpated to compress the common carotid artery and serves as a landmark for stellate ganglion block; C6 is the usual level at which the vertebral artery enters the transverse foramen."
+  },
+  "vertebra-c7": {
+    "summary": "The seventh cervical vertebra, the vertebra prominens, with a long non-bifid spinous process and a small transverse foramen.",
+    "location": "It lies at the base of the neck below C6 and above T1, with its spinous process visible at the back of the neck.",
+    "structure": "It has a larger body than C3 to C6, a long nearly horizontal spinous process that usually does not bifurcate, and large transverse processes with a prominent posterior tubercle. Its transverse foramen is small and usually transmits the accessory vertebral vein rather than the vertebral artery.",
+    "function": "It supports the neck and marks the transition to the thoracic spine; its spinous process is a palpable surface landmark.",
+    "details": [
+      ["Type", "Atypical cervical vertebra (C7)"],
+      ["Articulates with", "C6 and T1 vertebrae, intervertebral disc"],
+      ["Key landmarks", "Long non-bifid spinous process, small transverse foramen, prominent posterior tubercle"]
+    ],
+    "clinical": "Its spinous process is used to count vertebrae; a cervical rib or elongated C7 transverse process may cause thoracic outlet syndrome."
+  },
+  "vertebra-l1": {
+    "summary": "The first lumbar vertebra, with a large kidney-shaped body and hatchet-shaped spinous process, at the thoracolumbar junction.",
+    "location": "It lies below T12 and above L2 in the upper lumbar spine, behind the upper abdominal cavity.",
+    "structure": "It has a large kidney-shaped body, a triangular vertebral foramen, long costal-shaped transverse processes, and a broad hatchet-shaped spinous process. Its superior facets face posteromedially and its inferior facets anterolaterally.",
+    "function": "It supports the upper body weight, protects the conus medullaris and cauda equina and allows movement of the lumbar spine.",
+    "details": [
+      ["Type", "Lumbar vertebra (L1)"],
+      ["Articulates with", "T12 and L2 vertebrae, intervertebral disc"],
+      ["Key landmarks", "Kidney-shaped body, transverse processes, hatchet-shaped spinous process, mammillary processes"]
+    ],
+    "clinical": "Burst fractures of L1 are common at the thoracolumbar junction and may injure the conus medullaris, causing bowel and bladder dysfunction."
+  },
+  "vertebra-l2": {
+    "summary": "The second lumbar vertebra, with a large kidney-shaped body and long transverse processes, below L1.",
+    "location": "It lies below L1 and above L3 in the mid-lumbar spine.",
+    "structure": "It has a large kidney-shaped body, a triangular vertebral foramen, longer and thinner transverse processes than L1, and a broad hatchet-shaped spinous process. Its facets are oriented sagittally to favour flexion and extension.",
+    "function": "It bears weight, protects the cauda equina and contributes to lumbar movement.",
+    "details": [
+      ["Type", "Lumbar vertebra (L2)"],
+      ["Articulates with", "L1 and L3 vertebrae, intervertebral disc"],
+      ["Key landmarks", "Kidney-shaped body, transverse processes, hatchet-shaped spinous process"]
+    ],
+    "clinical": "L2-L3 disc herniation can compress the L3 nerve root; lumbar puncture is often performed at the L3-L4 or L4-L5 interspace below the conus medullaris."
+  },
+  "vertebra-l3": {
+    "summary": "The third lumbar vertebra, with the longest transverse processes of the lumbar spine, in the mid-lumbar region.",
+    "location": "It lies below L2 and above L4 in the mid-lumbar spine.",
+    "structure": "It has a large kidney-shaped body, a triangular vertebral foramen and the longest transverse processes of the lumbar vertebrae. Its spinous process is broad and hatchet-shaped.",
+    "function": "It supports the trunk, protects the cauda equina and gives attachment to psoas major and quadratus lumborum.",
+    "details": [
+      ["Type", "Lumbar vertebra (L3)"],
+      ["Articulates with", "L2 and L4 vertebrae, intervertebral disc"],
+      ["Key landmarks", "Longest transverse processes, kidney-shaped body, hatchet-shaped spinous process"]
+    ],
+    "clinical": "Its transverse process is the longest and most easily fractured in lumbar trauma; the L3 level lies near the umbilicus and is a useful surface landmark."
+  },
+  "vertebra-l4": {
+    "summary": "The fourth lumbar vertebra, with a large body and slender transverse processes, lying above L5.",
+    "location": "It lies below L3 and above L5 in the lower lumbar spine, at the level of the iliac crests.",
+    "structure": "It has a large kidney-shaped body, a triangular vertebral foramen, slender transverse processes that slope slightly upwards, and a broad hatchet-shaped spinous process. Its facets are oriented more sagittally than those of L5.",
+    "function": "It bears weight and transmits forces to the lumbosacral junction, protecting the cauda equina.",
+    "details": [
+      ["Type", "Lumbar vertebra (L4)"],
+      ["Articulates with", "L3 and L5 vertebrae, intervertebral disc"],
+      ["Key landmarks", "Kidney-shaped body, slender transverse processes, hatchet-shaped spinous process"]
+    ],
+    "clinical": "The L4-L5 disc is a common site of herniation; the intercristal line at the level of L4 is used to guide lumbar puncture."
+  },
+  "vertebra-l5": {
+    "summary": "The fifth and lowest lumbar vertebra, with a large wedge-shaped body and stout transverse processes, articulating with the sacrum.",
+    "location": "It lies below L4 and above the sacrum at the lumbosacral junction.",
+    "structure": "It has the largest lumbar body, taller anteriorly than posteriorly, short stout transverse processes and a smaller spinous process. Its inferior facets face anterolaterally to articulate with the sacrum.",
+    "function": "It transmits the weight of the trunk to the sacrum and allows lumbosacral flexion and extension.",
+    "details": [
+      ["Type", "Lumbar vertebra (L5), atypical"],
+      ["Articulates with", "L4 vertebra, sacrum"],
+      ["Key landmarks", "Large wedge-shaped body, short stout transverse processes, smaller spinous process"]
+    ],
+    "clinical": "The pars interarticularis of L5 is a common site of spondylolysis, which can lead to spondylolisthesis of L5 on S1."
+  },
+  "vertebra-t1": {
+    "summary": "The first thoracic vertebra, with a complete superior costal facet for the first rib and a long prominent spinous process.",
+    "location": "It lies below C7 and above T2 at the top of the thoracic spine, between the first ribs.",
+    "structure": "Its heart-shaped body has a complete superior costal facet for the first rib and an inferior demifacet for the second. It has a large transverse process with a facet for the rib tubercle, and a long spinous process projecting posteriorly.",
+    "function": "It supports the neck and upper thorax, protects the spinal cord and articulates with the first rib.",
+    "details": [
+      ["Type", "Thoracic vertebra (T1), atypical"],
+      ["Articulates with", "C7 and T2 vertebrae, first and second ribs, intervertebral disc"],
+      ["Key landmarks", "Complete superior costal facet, inferior demifacet, transverse process, long spinous process"]
+    ],
+    "clinical": "T1 is a landmark for the upper thoracic spine; fractures at the cervicothoracic junction may be unstable and are associated with spinal cord injury."
+  },
+  "vertebra-t10": {
+    "summary": "The tenth thoracic vertebra, with a single complete costal facet for the tenth rib on each side of its body.",
+    "location": "It lies below T9 and above T11 in the lower thoracic spine.",
+    "structure": "It has a heart-shaped body bearing a single complete facet on each side for the head of the tenth rib, sometimes with a small inferior demifacet. Its transverse process has a facet for the tenth rib tubercle, and its spinous process slopes posteroinferiorly.",
+    "function": "It supports the lower thoracic spine, protects the spinal cord and articulates with the tenth rib.",
+    "details": [
+      ["Type", "Thoracic vertebra (T10), atypical"],
+      ["Articulates with", "T9 and T11 vertebrae, tenth ribs, intervertebral disc"],
+      ["Key landmarks", "Single complete costal facet, transverse costal facet, sloping spinous process"]
+    ],
+    "clinical": "T10 fractures may follow falls or osteoporosis; the T10 spinal cord level corresponds to the umbilicus for sensory testing and lies above the conus medullaris."
+  },
+  "vertebra-t11": {
+    "summary": "The eleventh thoracic vertebra, with a single complete costal facet for the eleventh rib and a short transverse process without a costal facet.",
+    "location": "It lies below T10 and above T12 in the lower thoracic spine.",
+    "structure": "Its body has a single complete facet on each side for the eleventh rib. The transverse process is short and has no articular facet, and the spinous process is short and nearly horizontal.",
+    "function": "It supports the lower trunk, protects the spinal cord and articulates with the floating eleventh rib.",
+    "details": [
+      ["Type", "Thoracic vertebra (T11), atypical"],
+      ["Articulates with", "T10 and T12 vertebrae, eleventh ribs, intervertebral disc"],
+      ["Key landmarks", "Single complete costal facet, short transverse process without facet, horizontal spinous process"]
+    ],
+    "clinical": "The T11 vertebra marks a transition to the lumbar pattern; fractures here may be associated with thoracolumbar junction instability and injury to the conus or lower thoracic cord."
+  },
+  "vertebra-t12": {
+    "summary": "The twelfth thoracic vertebra, with a single costal facet for the twelfth rib and lumbar-like facets, at the thoracolumbar junction.",
+    "location": "It lies below T11 and above L1, at the junction of the thoracic and lumbar spine.",
+    "structure": "Its body bears a single complete facet on each side for the twelfth rib and has a short transverse process without a costal facet. Its superior facets face posteriorly and its inferior facets face laterally like lumbar facets, and its spinous process is short and horizontal.",
+    "function": "It supports the trunk, protects the upper lumbar cord and forms the transition between thoracic and lumbar movement.",
+    "details": [
+      ["Type", "Thoracic vertebra (T12), atypical"],
+      ["Articulates with", "T11 and L1 vertebrae, twelfth ribs, intervertebral disc"],
+      ["Key landmarks", "Single complete costal facet, short transverse process, lumbar-type inferior facets, horizontal spinous process"]
+    ],
+    "clinical": "T12 and L1 burst fractures are common at the thoracolumbar junction and may injure the conus medullaris, causing lower limb weakness and sphincter disturbance."
+  },
+  "vertebra-t2": {
+    "summary": "The second thoracic vertebra, with a heart-shaped body, demifacets for the second and third ribs and a transverse facet for the second rib.",
+    "location": "It lies below T1 and above T3 in the upper thoracic spine.",
+    "structure": "Its heart-shaped body bears a superior demifacet for the head of the second rib and an inferior demifacet for the third rib. Its transverse process has a facet for the tubercle of the second rib, and its spinous process slopes posteroinferiorly.",
+    "function": "It supports the thoracic spine, protects the thoracic spinal cord and articulates with the second rib.",
+    "details": [
+      ["Type", "Thoracic vertebra (T2)"],
+      ["Articulates with", "T1 and T3 vertebrae, second and third ribs, intervertebral disc"],
+      ["Key landmarks", "Superior and inferior demifacets, transverse costal facet, sloping spinous process"]
+    ],
+    "clinical": "Thoracic disc herniation at T2 is uncommon but can compress the spinal cord and cause upper back pain with sensory changes in the upper chest."
+  }
+}

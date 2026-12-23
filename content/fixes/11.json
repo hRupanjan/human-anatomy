@@ -1,0 +1,437 @@
+{
+  "musculophrenic-artery": {
+    "clinical": "The musculophrenic artery can be used as a distal extension of an internal thoracic artery graft when additional length is needed for coronary bypass surgery."
+  },
+  "perforating-branches-of-plantar-metatarsal-arteries": {
+    "location": "Distal forefoot, in the spaces between the metatarsal heads."
+  },
+  "proper-palmar-digital-arteries": {
+    "summary": "Arteries that run along both sides of each digit, supplying its skin, pulp and deeper tissues.",
+    "structure": "Most arise from common palmar digital arteries near the finger webs. The ulnar side of the little finger usually receives a direct branch from the superficial palmar arch, while the thumb and radial side of the index finger usually receive branches from the radial artery. The vessels communicate near the fingertips and send branches towards the nail beds.",
+    "details": [
+      [
+        "Origin",
+        "Common palmar digital arteries, superficial palmar arch and branches of the radial artery"
+      ],
+      [
+        "Course",
+        "Run along the sides of the digits"
+      ],
+      [
+        "Anastomoses",
+        "Communicate near the fingertips and with dorsal digital branches"
+      ],
+      [
+        "Supplies",
+        "Digits, including fingertip pulp and nail beds"
+      ]
+    ]
+  },
+  "radial-artery": {
+    "structure": "Arises from the bifurcation of the brachial artery in the cubital fossa and descends along the lateral forearm. The superficial branch of the radial nerve accompanies it for part of this course. The artery crosses the anatomical snuffbox and passes between the heads of the first dorsal interosseous muscle to enter the palm and form the deep palmar arch."
+  },
+  "supreme-intercostal-artery": {
+    "structure": "Arises from the costocervical trunk of the subclavian artery and descends in front of the neck of the first rib. It gives off the first posterior intercostal artery and continues to the second intercostal space as the second posterior intercostal artery."
+  },
+  "thyrocervical-trunk": {
+    "summary": "Short branch of the subclavian artery whose branches supply the thyroid, neck and scapular region.",
+    "structure": "The trunk arises medial to scalenus anterior and usually divides into the inferior thyroid, suprascapular and transverse cervical arteries. The ascending cervical artery usually branches from the inferior thyroid artery, though these branching patterns vary.",
+    "details": [
+      [
+        "Origin",
+        "First part of the subclavian artery"
+      ],
+      [
+        "Course",
+        "Short trunk in the root of the neck, medial to scalenus anterior"
+      ],
+      [
+        "Branches",
+        "Usually the inferior thyroid, suprascapular and transverse cervical arteries"
+      ],
+      [
+        "Variation",
+        "The branching pattern varies, and the ascending cervical artery can arise directly from the trunk"
+      ],
+      [
+        "Supplies",
+        "Thyroid gland, larynx, neck muscles and scapular region"
+      ]
+    ]
+  },
+  "accessory-branch-of-middle-meningeal-artery": {
+    "summary": "Small artery that supplies deep structures of the infratemporal fossa and sends a branch through the foramen ovale to the middle cranial fossa.",
+    "structure": "Arises in the infratemporal fossa and gives branches to nearby muscles and other deep tissues. A smaller branch passes through the foramen ovale to reach the dura and trigeminal ganglion.",
+    "function": "Supplies structures in the infratemporal fossa as well as the dura of the middle cranial fossa and the trigeminal ganglion.",
+    "details": [
+      [
+        "Origin",
+        "Middle meningeal artery or maxillary artery"
+      ],
+      [
+        "Course",
+        "Runs in the infratemporal fossa and sends an intracranial branch through the foramen ovale"
+      ],
+      [
+        "Supplies",
+        "Deep tissues of the infratemporal fossa, middle cranial dura and trigeminal ganglion"
+      ]
+    ]
+  },
+  "anterior-inferior-pancreaticoduodenal-artery": {
+    "summary": "Anterior branch of the inferior pancreaticoduodenal artery that helps supply the head of the pancreas and duodenum.",
+    "location": "Upper abdomen, on the front of the pancreatic head near the duodenum.",
+    "structure": "Usually arises from the inferior pancreaticoduodenal artery, a branch of the superior mesenteric artery. It joins the anterior superior pancreaticoduodenal artery to form the anterior pancreaticoduodenal arcade.",
+    "details": [
+      [
+        "Origin",
+        "Usually the inferior pancreaticoduodenal artery"
+      ],
+      [
+        "Course",
+        "Runs on the anterior aspect of the pancreatic head, near the duodenum"
+      ],
+      [
+        "Anastomoses",
+        "Anterior superior pancreaticoduodenal artery"
+      ],
+      [
+        "Supplies",
+        "Pancreatic head and duodenum"
+      ]
+    ]
+  },
+  "anterior-septal-branches-of-anterior-ethmoidal-artery": {
+    "function": "Supply the mucosa of the anterior nasal septum and contribute to Kiesselbach's plexus on its anteroinferior part."
+  },
+  "artery-of-pterygoid-canal": {
+    "location": "Pterygopalatine fossa and pterygoid canal, which runs backwards through the sphenoid bone from the fossa towards the foramen lacerum."
+  },
+  "central-retinal-artery": {
+    "summary": "Branch of the ophthalmic artery that travels in the optic nerve to supply the inner layers of the retina.",
+    "structure": "Arises from the ophthalmic artery, pierces the optic nerve sheath and enters the nerve behind the eyeball. It emerges at the optic disc and divides into branches on the inner surface of the retina. The centre of the fovea has no retinal vessels and receives oxygen from the choroid.",
+    "details": [
+      [
+        "Origin",
+        "Ophthalmic artery"
+      ],
+      [
+        "Course",
+        "Pierces the optic nerve sheath and runs within the nerve to emerge at the optic disc"
+      ],
+      [
+        "Branches",
+        "Retinal arterioles that arch around the macula"
+      ],
+      [
+        "Supplies",
+        "Inner layers of the retina"
+      ],
+      [
+        "Anastomoses",
+        "The artery functions as an end artery, though a cilioretinal artery may supply part of the retina from a separate source"
+      ]
+    ]
+  },
+  "coeliac-trunk": {
+    "function": "Supplies the distal oesophagus, stomach, proximal duodenum, liver, biliary tree, pancreas and spleen through its branches.",
+    "details": [
+      [
+        "Origin",
+        "Abdominal aorta"
+      ],
+      [
+        "Course",
+        "Short trunk arising just below the aortic hiatus"
+      ],
+      [
+        "Branches",
+        "Left gastric, splenic and common hepatic arteries"
+      ],
+      [
+        "Anastomoses",
+        "Superior mesenteric artery through the pancreaticoduodenal arcades"
+      ],
+      [
+        "Supplies",
+        "Foregut organs and spleen"
+      ]
+    ]
+  },
+  "common-hepatic-artery": {
+    "structure": "Arises from the coeliac trunk and passes to the right along the upper border of the pancreas. It gives off the gastroduodenal artery and continues as the proper hepatic artery. The right gastric artery usually arises from the proper hepatic artery, although its origin varies.",
+    "details": [
+      [
+        "Origin",
+        "Coeliac trunk"
+      ],
+      [
+        "Course",
+        "Passes to the right along the upper border of the pancreas"
+      ],
+      [
+        "Branches",
+        "Gastroduodenal artery and proper hepatic artery"
+      ],
+      [
+        "Supplies",
+        "Liver, biliary tree, stomach, proximal duodenum and pancreas"
+      ]
+    ]
+  },
+  "descending-palatine-artery": {
+    "clinical": "The greater palatine artery emerges beside the greater palatine nerve, which can be blocked for dental procedures. The artery can bleed during palatoplasty or maxillary surgery."
+  },
+  "frontal-branch-of-superficial-temporal-artery": {
+    "structure": "Arises after the superficial temporal artery has crossed the zygomatic arch in front of the ear. It runs upwards and forwards in the temporoparietal fascia and divides into branches over the frontal bone."
+  },
+  "greater-palatine-artery": {
+    "clinical": "The artery accompanies the greater palatine nerve, which can be blocked near the greater palatine foramen for dental and palatal procedures. The artery can bleed during palatoplasty or palatal graft harvest."
+  },
+  "inferior-epigastric-artery": {
+    "function": "Supplies the lower rectus abdominis and anterior abdominal wall. It gives a cremasteric branch in males and a branch to the round ligament of the uterus in females, and it anastomoses with the superior epigastric artery.",
+    "details": [
+      [
+        "Origin",
+        "External iliac artery"
+      ],
+      [
+        "Course",
+        "Ascends in the extraperitoneal tissue and enters the rectus sheath behind rectus abdominis"
+      ],
+      [
+        "Branches",
+        "Muscular branches and a branch to the cremaster or round ligament of the uterus"
+      ],
+      [
+        "Anastomoses",
+        "Superior epigastric artery near the umbilicus"
+      ],
+      [
+        "Supplies",
+        "Rectus abdominis and the lower anterior abdominal wall"
+      ]
+    ]
+  },
+  "inferior-mesenteric-artery": {
+    "clinical": "The artery is a surgical landmark during abdominal aortic aneurysm repair and colorectal resection. The splenic flexure and rectosigmoid junction are particularly vulnerable to ischaemia when collateral flow is poor."
+  },
+  "infra-orbital-artery": {
+    "clinical": "It can bleed when injured in an orbital floor blowout fracture. Injury to the accompanying infraorbital nerve can cause cheek numbness."
+  },
+  "insular-branches-of-middle-cerebral-artery-m2-segment": {
+    "structure": "Small branches arise from the M2 trunks as they run over the insula. They enter the insular cortex, and some penetrate farther into the underlying white matter.",
+    "function": "Supply the insular cortex and parts of the underlying white matter, including the extreme capsule.",
+    "details": [
+      [
+        "Origin",
+        "M2 segment of the middle cerebral artery"
+      ],
+      [
+        "Course",
+        "Pass from the M2 trunks into the insula"
+      ],
+      [
+        "Supplies",
+        "Insular cortex and underlying white matter"
+      ]
+    ],
+    "clinical": "An infarct in the middle cerebral artery territory can involve the insula when blood flow to these branches is interrupted."
+  },
+  "internal-pudendal-artery": {
+    "clinical": "The artery lies beside the pudendal nerve near the ischial spine, where a pudendal nerve block is performed. Injury to the artery can cause significant perineal bleeding."
+  },
+  "long-posterior-ciliary-arteries": {
+    "function": "Supply the iris and ciliary body and contribute to the blood supply of the anterior choroid.",
+    "details": [
+      [
+        "Origin",
+        "Ophthalmic artery"
+      ],
+      [
+        "Course",
+        "Pierce the posterior sclera and run forwards between sclera and choroid to the ciliary body"
+      ],
+      [
+        "Anastomoses",
+        "Join branches of the anterior ciliary arteries to form the major arterial circle of the iris"
+      ],
+      [
+        "Supplies",
+        "Iris, ciliary body and anterior choroid"
+      ]
+    ]
+  },
+  "marginal-artery": {
+    "summary": "Chain of arterial connections along the mesenteric border of the colon that provides collateral flow between colic branches.",
+    "clinical": "Surgeons assess these connections during colectomy because they can maintain blood flow to the remaining bowel. The connections can be small or absent at watershed regions such as the splenic flexure and rectosigmoid junction."
+  },
+  "middle-cerebral-artery-m3-segment": {
+    "summary": "Opercular segment of the middle cerebral artery that passes along the opercula to reach the lateral surface of the brain.",
+    "details": [
+      [
+        "Origin",
+        "M2 segment of the middle cerebral artery"
+      ],
+      [
+        "Course",
+        "Runs from the circular sulcus of the insula along the deep surface of the opercula to the lateral cortical surface"
+      ],
+      [
+        "Continuation",
+        "M4 cortical branches"
+      ],
+      [
+        "Supplies",
+        "Opercular cortex and, through its continuations, the lateral cerebral cortex"
+      ]
+    ]
+  },
+  "obturator-artery": {
+    "structure": "Arises from the internal iliac artery and runs forwards on the lateral pelvic wall below the obturator nerve. It passes through the obturator canal and divides into anterior and posterior branches around the obturator membrane."
+  },
+  "posterior-branch-of-renal-artery": {
+    "details": [
+      [
+        "Origin",
+        "Renal artery"
+      ],
+      [
+        "Course",
+        "Passes behind the renal pelvis in the renal sinus"
+      ],
+      [
+        "Continuation",
+        "Posterior segmental artery"
+      ],
+      [
+        "Supplies",
+        "Posterior renal segment, renal pelvis and upper ureter"
+      ]
+    ]
+  },
+  "posterior-intercostal-arteries": {
+    "structure": "The first two pairs usually arise from the supreme intercostal arteries, and the remaining pairs arise from the thoracic aorta. They run in the intercostal spaces and, where anterior intercostal arteries are present, anastomose with them.",
+    "details": [
+      [
+        "Origin",
+        "Supreme intercostal arteries for the first two pairs and thoracic aorta for the remaining pairs"
+      ],
+      [
+        "Course",
+        "Run laterally in the intercostal spaces, following the costal grooves"
+      ],
+      [
+        "Branches",
+        "Dorsal, spinal, collateral and lateral cutaneous branches"
+      ],
+      [
+        "Anastomoses",
+        "Anterior intercostal branches of the internal thoracic and musculophrenic arteries in the upper nine spaces"
+      ],
+      [
+        "Supplies",
+        "Intercostal muscles, ribs, pleura, spinal cord and chest wall skin"
+      ]
+    ]
+  },
+  "posterior-septal-branches-of-sphenopalatine-artery": {
+    "function": "Supply the posterior septal mucosa. A septal branch anastomoses with the greater palatine artery in the incisive canal.",
+    "details": [
+      [
+        "Origin",
+        "Sphenopalatine artery"
+      ],
+      [
+        "Course",
+        "Cross the undersurface of the sphenoid to the nasal septum, with a branch descending along the vomer"
+      ],
+      [
+        "Anastomoses",
+        "Greater palatine, ethmoidal and superior labial arteries"
+      ],
+      [
+        "Supplies",
+        "Mucosa of the posterior nasal septum"
+      ]
+    ]
+  },
+  "posterior-superior-alveolar-artery": {
+    "clinical": "It can bleed during maxillary sinus floor elevation or posterior maxillary implant placement. The nearby posterior superior alveolar nerve is the target of a local anaesthetic block for upper molar procedures."
+  },
+  "proper-hepatic-artery": {
+    "clinical": "The Pringle manoeuvre compresses the hepatoduodenal ligament to interrupt both hepatic arterial and portal venous inflow during liver haemorrhage. Hepatic artery thrombosis after liver transplantation can cause biliary ischaemia and graft failure.",
+    "details": [
+      [
+        "Origin",
+        "Continuation of the common hepatic artery beyond the gastroduodenal branch"
+      ],
+      [
+        "Course",
+        "Ascends in the hepatoduodenal ligament to the porta hepatis"
+      ],
+      [
+        "Branches",
+        "Right and left hepatic arteries and usually the right gastric artery"
+      ],
+      [
+        "Relations",
+        "Lies anterior to the portal vein and medial to the bile duct"
+      ],
+      [
+        "Supplies",
+        "Liver and bile ducts, and the gallbladder through the cystic artery"
+      ]
+    ]
+  },
+  "superior-anorectal-artery": {
+    "clinical": "It is divided during anterior resection of the rectum, and its branches are targeted in transanal haemorrhoidal dearterialisation."
+  },
+  "superior-gluteal-artery": {
+    "function": "Supplies gluteus maximus through its superficial branch and gluteus medius, gluteus minimus and tensor fasciae latae through its deep branch. It also sends branches to piriformis and the hip joint.",
+    "details": [
+      [
+        "Origin",
+        "Posterior division of the internal iliac artery"
+      ],
+      [
+        "Course",
+        "Leaves the pelvis through the greater sciatic foramen above piriformis"
+      ],
+      [
+        "Branches",
+        "Superficial and deep branches, with nutrient and muscular branches"
+      ],
+      [
+        "Anastomoses",
+        "Lateral circumflex femoral and inferior gluteal arteries"
+      ],
+      [
+        "Supplies",
+        "Gluteal muscles, tensor fasciae latae, piriformis and hip joint"
+      ]
+    ],
+    "clinical": "Injury in pelvic fractures or hip surgery can cause severe gluteal haemorrhage or a pseudoaneurysm."
+  },
+  "prefrontal-artery": {
+    "summary": "Cortical branch of the middle cerebral artery that supplies the lateral prefrontal cortex.",
+    "location": "Lateral surface of the frontal lobe, anterior to the precentral sulcus.",
+    "structure": "Arises from the middle cerebral artery and runs forwards over the lateral frontal cortex. Its branches spread over the anterior parts of the middle and inferior frontal gyri.",
+    "function": "Supplies lateral prefrontal cortex involved in planning and other executive functions.",
+    "details": [
+      [
+        "Origin",
+        "Middle cerebral artery"
+      ],
+      [
+        "Course",
+        "Runs forwards over the lateral surface of the frontal lobe"
+      ],
+      [
+        "Supplies",
+        "Anterior parts of the middle and inferior frontal gyri"
+      ]
+    ],
+    "clinical": "This artery can be affected in middle cerebral artery territory infarction involving the lateral frontal lobe."
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "left-coronary-leaflet": {
+    "summary": "The left posterior semilunar cusp of the aortic valve, from the sinus above which the left coronary artery arises and which helps seal the aortic root in diastole.",
+    "location": "It sits in the left posterior part of the aortic root at the junction of the left ventricle and ascending aorta.",
+    "structure": "It is one of the three pocket-shaped semilunar cusps of the aortic valve, with a thin wall and a central nodule at the free edge. Above it, the aortic wall bulges to form the left coronary sinus, from which the left coronary artery takes origin.",
+    "function": "It opens passively as the left ventricle ejects blood into the aorta and closes in diastole, with its sinus collecting blood that passes into the left coronary artery.",
+    "details": [
+      ["Attachments", "Aortic annulus at the left posterior aspect of the aortic root"],
+      ["Role", "Guards the left ventricular outflow tract and admits blood to the left coronary artery"],
+      ["Relations", "Adjacent to the mitral valve and the left atrium"]
+    ],
+    "clinical": "The left coronary leaflet is important during transcatheter aortic valve implantation because calcification or a bulky prosthesis near its sinus can obstruct the left coronary artery."
+  },
+  "left-semilunar-leaflet-of-pulmonary-valve": {
+    "summary": "The left cusp of the pulmonary valve, one of three semilunar leaflets that prevent blood returning from the pulmonary trunk into the right ventricle.",
+    "location": "It lies at the left side of the pulmonary valve orifice at the top of the right ventricular outflow tract.",
+    "structure": "It is a thin pocket-shaped cusp with a concave sinus above it on the pulmonary trunk wall and a central nodule on its free margin. Together with the anterior and right cusps it forms a three-part seal that closes during diastole.",
+    "function": "It opens during right ventricular ejection and closes in diastole to prevent pulmonary regurgitation.",
+    "details": [
+      ["Attachments", "Pulmonary root at the junction of the conus arteriosus and pulmonary trunk"],
+      ["Role", "Seals the left part of the pulmonary orifice in diastole"],
+      ["Relations", "Left cusp of the pulmonary valve, adjacent to the anterior and right cusps"]
+    ],
+    "clinical": "Pulmonary valve cusps are occasionally malformed in congenital heart disease, and a bicuspid or dysplastic pulmonary valve causes stenosis that presents with a systolic murmur."
+  },
+  "left-ventricle": {
+    "summary": "The thick-walled chamber of the heart that receives oxygenated blood from the left atrium and pumps it under high pressure into the aorta and systemic circulation.",
+    "location": "It forms the left border and apex of the heart and lies behind and to the left of the right ventricle, resting on the diaphragm.",
+    "structure": "Its wall is about three times thicker than that of the right ventricle and is lined by trabeculae carneae. It has two papillary muscles, an anterior and a posterior, with chordae to the mitral valve, and its outflow tract leads up to the aortic valve.",
+    "function": "It generates the pressure that drives blood around the systemic circulation and sustains coronary perfusion, contracting during systole after filling from the left atrium.",
+    "details": [
+      ["Connections", "Left atrium through the mitral valve; aorta through the aortic valve"],
+      ["Role", "Pumps oxygenated blood into the aorta and systemic circulation"],
+      ["Wall", "Thickest chamber wall, about three times that of the right ventricle"],
+      ["Internal features", "Trabeculae carneae, anterior and posterior papillary muscles, mitral chordae"]
+    ],
+    "clinical": "The left ventricle is the chamber assessed by ejection fraction on echocardiography, and its hypertrophy in hypertension or aortic stenosis eventually leads to heart failure."
+  },
+  "non-coronary-leaflet": {
+    "summary": "The posterior cusp of the aortic valve that has no coronary artery arising from the sinus above it and helps close the aortic root during diastole.",
+    "location": "It lies at the posterior part of the aortic root, related to the interatrial septum and the transverse pericardial sinus.",
+    "structure": "It is the third semilunar cusp of the aortic valve, also called the posterior cusp, and the aortic sinus above it gives off no coronary artery. Its pocket shape and central nodule match the other two cusps and it coapts with them along the free margins.",
+    "function": "It takes part in sealing the aortic orifice in diastole, preventing blood from re-entering the left ventricle.",
+    "details": [
+      ["Attachments", "Posterior aspect of the aortic annulus"],
+      ["Role", "Closes the posterior part of the aortic orifice in diastole"],
+      ["Relations", "Adjacent to the interatrial septum and the membranous septum"]
+    ],
+    "clinical": "Because of its proximity to the conduction tissue and membranous septum, calcification or surgery involving the non-coronary leaflet can be associated with atrioventricular conduction disturbances."
+  },
+  "posterior-leaflet-of-left-atrioventricular-valve": {
+    "summary": "The posterior cusp of the mitral valve, attached to the posterior part of the left atrioventricular annulus and usually divided into three scallops.",
+    "location": "It lies on the posterior and inferior aspect of the mitral orifice, between the left atrium and left ventricle.",
+    "structure": "It is a broad, shallow leaflet attached to the posterior two thirds of the annulus and divided into lateral, middle and medial scallops. Chordae tendineae from both the anterior and posterior papillary muscles insert into its free edge.",
+    "function": "It coapts with the anterior leaflet during systole to prevent blood from flowing back into the left atrium.",
+    "details": [
+      ["Attachments", "Posterior part of the mitral annulus and chordae tendineae"],
+      ["Role", "Seals the posterior part of the mitral orifice during systole"],
+      ["Relations", "Faces the anterior leaflet across the mitral orifice"]
+    ],
+    "clinical": "Myxomatous degeneration most often causes prolapse of the posterior mitral leaflet, producing a mid-systolic click and often mitral regurgitation requiring repair."
+  },
+  "right-atrium": {
+    "summary": "The chamber that receives deoxygenated systemic venous blood from the superior and inferior venae cavae and the coronary sinus and passes it through the tricuspid valve into the right ventricle.",
+    "location": "It forms the right border of the heart and lies anteriorly and to the right of the left atrium, just above the diaphragm.",
+    "structure": "Its smooth posterior part, the sinus venarum, receives the caval veins, while its rough anterior wall and right auricle contain pectinate muscles. It contains the sinoatrial node near the superior vena cava opening, the fossa ovalis on the interatrial septum and the tricuspid valve at its outlet.",
+    "function": "It collects returning venous blood and delivers it to the right ventricle, and its pressure gives the central venous pressure used to assess volume status.",
+    "details": [
+      ["Connections", "Superior and inferior venae cavae and coronary sinus enter; tricuspid valve leads to the right ventricle"],
+      ["Role", "Receives deoxygenated systemic venous return and fills the right ventricle"],
+      ["Internal features", "Sinoatrial node, fossa ovalis, crista terminalis, pectinate muscles, valve of the inferior vena cava"],
+      ["Relations", "Adjacent to the right lung, right phrenic nerve and oesophagus"]
+    ],
+    "clinical": "The right atrium is the chamber cannulated for cardiopulmonary bypass and where a central venous catheter tip should lie, and its enlargement occurs in tricuspid valve disease and pulmonary hypertension."
+  },
+  "right-coronary-leaflet": {
+    "summary": "The right semilunar cusp of the aortic valve, from the sinus above which the right coronary artery arises and which helps close the aortic root in diastole.",
+    "location": "It sits in the right anterior part of the aortic root at the junction of the left ventricle and ascending aorta.",
+    "structure": "It is one of the three semilunar cusps of the aortic valve, with a pocket shape and a central nodule on its free edge. The aortic wall above it bulges as the right coronary sinus, from which the right coronary artery arises.",
+    "function": "It opens during left ventricular ejection and closes in diastole, with blood collecting in its sinus to supply the right coronary artery.",
+    "details": [
+      ["Attachments", "Aortic annulus at the right anterior aspect of the aortic root"],
+      ["Role", "Guards the right anterior outflow tract and admits blood to the right coronary artery"],
+      ["Relations", "Adjacent to the right ventricular outflow tract and the membranous septum"]
+    ],
+    "clinical": "The right coronary leaflet lies closest to the right ventricular outflow tract and the membranous septum, so procedures on it carry a risk of damaging the bundle of His."
+  },
+  "right-semilunar-leaflet-of-pulmonary-valve": {
+    "summary": "The right cusp of the pulmonary valve, one of three semilunar leaflets that prevent blood returning from the pulmonary trunk into the right ventricle.",
+    "location": "It lies at the right anterior part of the pulmonary valve orifice at the top of the right ventricular outflow tract.",
+    "structure": "It is a thin pocket-shaped cusp with a sinus above it against the wall of the pulmonary trunk and a small nodule on its free edge. It coapts with the anterior and left cusps during diastole.",
+    "function": "It opens during right ventricular ejection and closes in diastole to prevent pulmonary regurgitation.",
+    "details": [
+      ["Attachments", "Pulmonary root at the junction of the conus arteriosus and pulmonary trunk"],
+      ["Role", "Seals the right part of the pulmonary orifice in diastole"],
+      ["Relations", "Right cusp of the pulmonary valve, adjacent to the anterior and left cusps"]
+    ],
+    "clinical": "Pulmonary valve endocarditis is uncommon but can damage the cusps, and right-sided valve lesions are seen more often in intravenous drug use."
+  },
+  "right-ventricle": {
+    "summary": "The crescent-shaped chamber that receives deoxygenated blood from the right atrium and pumps it through the pulmonary valve into the pulmonary trunk and lungs.",
+    "location": "It forms most of the sternocostal surface of the heart and lies in front of and to the right of the left ventricle.",
+    "structure": "Its wall is much thinner than that of the left ventricle and its cavity wraps around the left ventricle in cross-section. It has a smooth outflow tract, the conus arteriosus, trabeculae carneae, three papillary muscles and the moderator band crossing from the septum to the anterior wall.",
+    "function": "It pumps blood at low pressure into the pulmonary circulation, and its pressure is normally about a fifth of systemic arterial pressure.",
+    "details": [
+      ["Connections", "Right atrium through the tricuspid valve; pulmonary trunk through the pulmonary valve"],
+      ["Role", "Pumps deoxygenated blood into the pulmonary circulation"],
+      ["Internal features", "Conus arteriosus, trabeculae carneae, three papillary muscles, moderator band"],
+      ["Wall", "Thinner than the left ventricle; crescent-shaped in cross-section"]
+    ],
+    "clinical": "Right ventricular infarction complicates inferior myocardial infarction and causes hypotension with raised jugular venous pressure and clear lungs, while chronic pressure overload from pulmonary hypertension leads to right heart failure."
+  },
+  "septal-leaflet-of-right-atrioventricular-valve": {
+    "summary": "The septal cusp of the tricuspid valve, attached to the medial wall of the right ventricle over the membranous septum and adjacent to the atrioventricular node.",
+    "location": "It lies on the medial or septal aspect of the right atrioventricular orifice, between the right atrium and right ventricle.",
+    "structure": "It is the most medially placed tricuspid leaflet, attached to the interventricular septum and fibrous skeleton. Its chordae attach to the septal papillary muscle and sometimes to the posterior papillary muscle.",
+    "function": "It coapts with the anterior and inferior leaflets during systole to prevent tricuspid regurgitation.",
+    "details": [
+      ["Attachments", "Septal wall of the right ventricle and chordae tendineae"],
+      ["Role", "Seals the medial part of the tricuspid orifice during systole"],
+      ["Relations", "Overlies the membranous septum and lies close to the atrioventricular node"]
+    ],
+    "clinical": "The septal leaflet is the landmark for the atrioventricular node during tricuspid surgery, and its tethering in Ebstein anomaly causes significant tricuspid regurgitation."
+  },
+  "septal-papillary-muscle-of-right-ventricle": {
+    "summary": "The small septal papillary muscle or muscles of the right ventricle, which arise from the interventricular septum and give chordae to the tricuspid valve, often near the moderate band.",
+    "location": "They arise from the septal wall of the right ventricle, above and near the moderator band.",
+    "structure": "The septal papillary muscle is small and often represented by several separate slips, one of which is attached to the moderator band and is called the medial papillary muscle of Lancisi. Its chordae tendineae run to the septal and anterior cusps of the tricuspid valve.",
+    "function": "It tenses the tricuspid chordae during systole and anchors the valve near the septum, working with the anterior and posterior papillary muscles.",
+    "details": [
+      ["Origin", "Interventricular septum of the right ventricle"],
+      ["Insertion", "Chordae tendineae to the septal and anterior cusps of the right atrioventricular valve"],
+      ["Blood supply", "Septal branches of the anterior interventricular and posterior interventricular arteries"],
+      ["Action", "Tenses chordae to prevent tricuspid prolapse during systole"]
+    ],
+    "clinical": "The septal papillary muscle lies close to the right bundle branch and the conduction system, so surgery or ablation in this area can cause right bundle branch block or complete heart block."
+  },
+  "bifurcation-of-pulmonary-trunk": {
+    "summary": "The division of the pulmonary trunk into the left and right pulmonary arteries beneath the aortic arch, where a saddle embolus can lodge and obstruct both lungs.",
+    "location": "It lies at the upper border of the heart, below the aortic arch at about the level of the sternal angle, in front of the left main bronchus.",
+    "structure": "The pulmonary trunk divides into the left pulmonary artery, which passes forward and left toward the left hilum, and the longer right pulmonary artery, which runs behind the ascending aorta toward the right hilum. The ligamentum arteriosum connects the upper aspect of the bifurcation to the concavity of the aortic arch.",
+    "function": "It distributes the whole right ventricular output into the two lungs and anchors the fibrous ligamentum arteriosum that is the remnant of the fetal ductus arteriosus.",
+    "details": [
+      ["Origin", "Pulmonary trunk above the pulmonary valve"],
+      ["Branches", "Left and right pulmonary arteries"],
+      ["Relations", "Beneath the aortic arch and to the left of the ascending aorta; left main bronchus behind"],
+      ["Landmark", "Ligamentum arteriosum connects it to the aortic arch"]
+    ],
+    "clinical": "A large pulmonary embolus that straddles the bifurcation is called a saddle embolus and can cause acute right heart failure or sudden death; the ligamentum arteriosum is the landmark for the site of a patent ductus arteriosus."
+  },
+  "pulmonary-trunk": {
+    "summary": "The wide short artery that carries deoxygenated blood from the right ventricle to the lungs and divides into the left and right pulmonary arteries.",
+    "location": "It arises from the right ventricular outflow tract, passes upward and backward to the left of the ascending aorta, and divides below the aortic arch.",
+    "structure": "It begins at the pulmonary valve at the summit of the conus arteriosus and is about 5 cm long and 3 cm wide. It is enclosed with the ascending aorta in the pericardial sleeve, and its bifurcation is connected to the aortic arch by the ligamentum arteriosum.",
+    "function": "It conveys the entire right ventricular output into the pulmonary circulation, carrying deoxygenated blood to the lungs for gas exchange.",
+    "details": [
+      ["Origin", "Right ventricular outflow tract at the pulmonary valve"],
+      ["Course", "Upward and backward, to the left of the ascending aorta, then bifurcates"],
+      ["Branches", "Left and right pulmonary arteries"],
+      ["Supplies", "Both lungs for gas exchange"]
+    ],
+    "clinical": "A massive pulmonary embolism can obstruct the pulmonary trunk, and the trunk and its branches are dilated in pulmonary hypertension; it is also the outflow vessel in transposition of the great arteries."
+  },
+  "anterior-basal-segmental-artery-of-left-lung": {
+    "summary": "The segmental branch of the left pulmonary arterial tree that supplies the anterior basal segment of the left lower lobe.",
+    "location": "It runs within the anterior basal segment of the left lower lobe, in the lower part of the left hemithorax.",
+    "structure": "It usually arises from the left inferior lobar artery or its basal trunk, often sharing a common origin with the medial basal segmental artery. It follows the anterior basal segmental bronchus toward the anterior costodiaphragmatic region.",
+    "function": "It carries deoxygenated blood to the anterior basal segment of the left lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Left inferior lobar artery or its basal trunk"],
+      ["Course", "Into the anterior basal segment of the left lower lobe alongside the segmental bronchus"],
+      ["Supplies", "Anterior basal segment of the left lower lobe"]
+    ],
+    "clinical": "The anterior basal artery is one of the basal segmental branches preserved or divided in segmentectomy for localised lung cancer, and its origin with the medial basal branch is variable at surgery."
+  },
+  "anterior-segmental-artery-of-left-lung": {
+    "summary": "The segmental branch of the left superior lobar artery that supplies the anterior segment of the left upper lobe.",
+    "location": "It runs forward and downward into the anterior part of the left upper lobe, behind the chest wall.",
+    "structure": "It arises from the left superior lobar artery, usually below the apicoposterior branch, and travels with the anterior segmental bronchus. It may arise separately or share a trunk with the lingular arteries.",
+    "function": "It delivers deoxygenated blood to the anterior segment of the left upper lobe for gas exchange.",
+    "details": [
+      ["Origin", "Left superior lobar artery"],
+      ["Course", "Anteriorly and inferiorly within the left upper lobe along its segmental bronchus"],
+      ["Supplies", "Anterior segment of the left upper lobe"]
+    ],
+    "clinical": "Its origin may be a single trunk with the lingular artery, so the surgeon identifies it carefully during left upper lobectomy or segmentectomy."
+  },
+  "apical-segmental-artery-of-left-lung": {
+    "summary": "The segmental branch supplying the apical segment of the left upper lobe, often arising together with the posterior segmental artery as an apicoposterior trunk.",
+    "location": "It ascends toward the apex of the left upper lobe in the superior part of the left hemithorax.",
+    "structure": "It arises from the left superior lobar artery in the left hilum and runs upward with the apical segmental bronchus. On the left it frequently shares a common trunk with the posterior segmental artery.",
+    "function": "It carries deoxygenated blood to the apical segment of the left upper lobe for gas exchange.",
+    "details": [
+      ["Origin", "Left superior lobar artery, often by an apicoposterior trunk"],
+      ["Course", "Superiorly toward the apex of the left upper lobe"],
+      ["Supplies", "Apical segment of the left upper lobe"]
+    ],
+    "clinical": "The apicoposterior trunk is a key structure in the left hilum during upper lobectomy and is a typical site for segmental resection of apical lesions."
+  },
+  "inferior-lingular-artery-of-left-lung": {
+    "summary": "The lingular branch of the left superior lobar artery that supplies the inferior lingular segment of the left upper lobe.",
+    "location": "It passes anteroinferiorly into the lower part of the lingula, beside the left cardiac border.",
+    "structure": "It arises from the left superior lobar artery, often with the superior lingular artery as a lingular trunk, and accompanies the inferior lingular bronchus. It supplies a tongue-like part of the upper lobe that overlaps the pericardium.",
+    "function": "It supplies deoxygenated blood to the inferior lingular segment for gas exchange.",
+    "details": [
+      ["Origin", "Left superior lobar artery, often through a lingular trunk"],
+      ["Course", "Anteroinferiorly into the inferior part of the lingula"],
+      ["Supplies", "Inferior lingular segment of the left upper lobe"]
+    ],
+    "clinical": "The lingular arteries and bronchi are at risk during left upper lobectomy, and lesions of the lingula are managed by lingular segmentectomy or wedge resection."
+  },
+  "lateral-basal-segmental-artery-of-left-lung": {
+    "summary": "The basal segmental branch of the left inferior lobar artery that supplies the lateral basal segment of the left lower lobe.",
+    "location": "It courses inferolaterally toward the lateral costodiaphragmatic part of the left lower lobe.",
+    "structure": "It arises from the basal part of the left inferior lobar artery and runs with the lateral basal segmental bronchus. It lies in the lateral part of the left lower lobe and supplies the adjacent pleura and lung tissue.",
+    "function": "It carries deoxygenated blood to the lateral basal segment of the left lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Left inferior lobar artery or its basal trunk"],
+      ["Course", "Inferolaterally within the lateral basal segment of the left lower lobe"],
+      ["Supplies", "Lateral basal segment of the left lower lobe"]
+    ],
+    "clinical": "The basal arterial branches vary in their branching pattern, which matters during basal segmentectomy for lung-sparing resection of small tumours."
+  },
+  "left-pulmonary-artery": {
+    "summary": "The shorter branch of the pulmonary trunk that passes horizontally in front of the descending aorta to the left hilum, where it divides into lobar arteries for the left lung.",
+    "location": "It runs from the bifurcation of the pulmonary trunk to the root of the left lung, lying in front of the descending aorta and left main bronchus.",
+    "structure": "It is shorter and slightly smaller than the right pulmonary artery and is connected to the concavity of the aortic arch by the ligamentum arteriosum. At the left hilum it divides into the left superior and inferior lobar arteries, which supply the upper lobe, lingula and lower lobe.",
+    "function": "It carries the whole output of the right ventricle that is destined for the left lung to the pulmonary capillary bed for gas exchange.",
+    "details": [
+      ["Origin", "Bifurcation of the pulmonary trunk"],
+      ["Course", "Horizontally in front of the descending aorta and left main bronchus to the left hilum"],
+      ["Branches", "Left superior lobar and left inferior lobar arteries"],
+      ["Supplies", "Left lung (deoxygenated blood for gas exchange)"]
+    ],
+    "clinical": "The left pulmonary artery is the shorter of the two and is related to the aortic arch and ligamentum arteriosum, which is relevant in pulmonary artery banding and in imaging of pulmonary embolism."
+  },
+  "medial-basal-segmental-artery-of-left-lung": {
+    "summary": "The segmental branch of the left inferior lobar artery that supplies the medial basal segment of the left lower lobe.",
+    "location": "It runs inferomedially in the lower part of the left lower lobe, toward the medial diaphragmatic surface.",
+    "structure": "It usually arises from the left inferior lobar artery, often together with the anterior basal segmental artery, forming a common anteromedial basal trunk. It accompanies the medial basal segmental bronchus.",
+    "function": "It delivers deoxygenated blood to the medial basal segment of the left lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Left inferior lobar artery, often with the anterior basal artery"],
+      ["Course", "Inferomedially within the left lower lobe along the segmental bronchus"],
+      ["Supplies", "Medial basal segment of the left lower lobe"]
+    ],
+    "clinical": "The medial basal segment is often poorly developed as a separate unit on the left, and the anteromedial basal trunk is the usual branch encountered during left lower lobectomy."
+  },
+  "posterior-basal-segmental-artery-of-left-lung": {
+    "summary": "The largest basal branch of the left inferior lobar artery, supplying the posterior basal segment of the left lower lobe.",
+    "location": "It passes inferiorly and backward into the posterior costodiaphragmatic part of the left lower lobe.",
+    "structure": "It is the continuation of the left inferior lobar artery after its basal branching and runs with the posterior basal segmental bronchus. It supplies a large part of the lower lobe that fills the posterior costodiaphragmatic recess.",
+    "function": "It carries deoxygenated blood to the posterior basal segment of the left lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Left inferior lobar artery (as its main continuation)"],
+      ["Course", "Inferiorly and posteriorly in the posterior basal segment of the left lower lobe"],
+      ["Supplies", "Posterior basal segment of the left lower lobe"]
+    ],
+    "clinical": "The posterior basal segment is the most dependent part of the lung in the upright position, so aspiration pneumonia and lung abscesses occur here, and its artery is the main basal branch divided during lobectomy."
+  },
+  "posterior-segmental-artery-of-left-lung": {
+    "summary": "The segmental branch of the left superior lobar artery that supplies the posterior segment of the left upper lobe, often sharing an apicoposterior trunk with the apical artery.",
+    "location": "It runs upward and backward into the posterior part of the left upper lobe, near the upper posterior chest wall.",
+    "structure": "It arises from the left superior lobar artery and passes with the posterior segmental bronchus. On the left it commonly arises with the apical segmental artery as an apicoposterior trunk before dividing.",
+    "function": "It delivers deoxygenated blood to the posterior segment of the left upper lobe for gas exchange.",
+    "details": [
+      ["Origin", "Left superior lobar artery, often via an apicoposterior trunk"],
+      ["Course", "Posteriorly and superiorly within the left upper lobe"],
+      ["Supplies", "Posterior segment of the left upper lobe"]
+    ],
+    "clinical": "The apicoposterior segment is a common site for reactivation tuberculosis, and its artery is identified during left upper lobectomy."
+  },
+  "superior-lingular-artery-of-left-lung": {
+    "summary": "The lingular branch of the left superior lobar artery that supplies the superior lingular segment of the left upper lobe.",
+    "location": "It runs anteriorly and inferiorly into the upper part of the lingula near the left border of the heart.",
+    "structure": "It arises from the left superior lobar artery, often sharing a lingular trunk with the inferior lingular artery, and accompanies the superior lingular bronchus. It supplies the upper part of the lingula, which lies against the left pericardium.",
+    "function": "It carries deoxygenated blood to the superior lingular segment for gas exchange.",
+    "details": [
+      ["Origin", "Left superior lobar artery, often through a lingular trunk"],
+      ["Course", "Anteroinferiorly into the superior part of the lingula"],
+      ["Supplies", "Superior lingular segment of the left upper lobe"]
+    ],
+    "clinical": "The lingular branches are preserved in lingular-sparing surgery and are at risk during anterior approaches to the left lower lobe; lingular pneumonia can silhouette the left heart border on chest radiography."
+  },
+  "superior-segmental-artery-of-left-lung": {
+    "summary": "The first branch of the left inferior lobar artery, supplying the superior segment of the left lower lobe at the top of the lower lobe.",
+    "location": "It arises soon after the left inferior lobar artery enters the lower lobe and passes posteriorly and upward to the superior segment.",
+    "structure": "It is usually the first and most superior branch of the left inferior lobar artery, arising for the superior segment sometimes very near the lobar origin. It courses posteriorly with the superior segmental bronchus.",
+    "function": "It supplies deoxygenated blood to the superior segment of the left lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Left inferior lobar artery"],
+      ["Course", "Posteriorly and superiorly to the superior segment of the left lower lobe"],
+      ["Supplies", "Superior segment of the left lower lobe"]
+    ],
+    "clinical": "The superior segment of the lower lobe is a common site for aspiration in the supine position, and its artery must be controlled separately during left lower lobectomy."
+  },
+  "anterior-basal-segmental-artery-of-right-lung": {
+    "summary": "The segmental branch of the right inferior lobar artery that supplies the anterior basal segment of the right lower lobe.",
+    "location": "It runs inferoanteriorly into the anterior basal part of the right lower lobe, behind the right dome of the diaphragm.",
+    "structure": "It arises from the basal portion of the right inferior lobar artery and follows the anterior basal segmental bronchus. Its origin varies and it may share a trunk with an adjacent basal branch.",
+    "function": "It delivers deoxygenated blood to the anterior basal segment of the right lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right inferior lobar artery or its basal trunk"],
+      ["Course", "Inferoanteriorly within the right lower lobe along the segmental bronchus"],
+      ["Supplies", "Anterior basal segment of the right lower lobe"]
+    ],
+    "clinical": "Basal segmental branches of the right lower lobe are individually isolated in segmentectomy, and the anterior basal artery lies close to the middle lobe vessels near the hilum."
+  }
+}

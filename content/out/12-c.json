@@ -1,0 +1,277 @@
+{
+  "genicular-veins": {
+    "summary": "The veins around the knee joint that drain the joint and its surroundings into the deep veins of the leg and thigh.",
+    "location": "They surround the knee joint, with the main genicular veins running above and below the joint on the front and sides of the knee.",
+    "structure": "They accompany the genicular arteries and form networks around the patella and the joint capsule, linking with each other and with the veins of the lower leg and thigh.",
+    "function": "They drain the knee joint, its capsule and ligaments, the surrounding muscles and the ends of the femur and tibia.",
+    "details": [
+      ["Drains", "Knee joint, capsule, ligaments and surrounding muscles, with the popliteal and lower femoral regions"],
+      ["Drains into", "Popliteal vein, which continues upward as the femoral vein"]
+    ],
+    "clinical": "Clot can form around the knee after injury or joint surgery, so these veins are checked on ultrasound when the knee or calf swells."
+  },
+  "great-saphenous-vein": {
+    "summary": "The longest vein in the body, running up the inner side of the leg to drain the foot, leg and thigh into the femoral vein.",
+    "location": "It starts on the inner side of the foot and passes in front of the medial malleolus, then climbs the medial side of the leg and thigh to the groin.",
+    "structure": "It runs behind the medial epicondyle of the femur at the knee and dives through the saphenous opening in the fascia lata to reach the femoral vein. Along its length it receives many tributaries and connects with the deep veins through perforating veins.",
+    "function": "It drains blood from the skin and superficial tissues of the whole medial side of the lower limb.",
+    "details": [
+      ["Drains", "Foot, leg and thigh on the medial side, with the superficial epigastric, superficial external pudendal and superficial circumflex iliac veins near its upper end"],
+      ["Drains into", "Femoral vein, at the saphenofemoral junction in the groin"]
+    ],
+    "clinical": "It commonly becomes varicose and is treated by stripping or by closing it with heat, and it is the vessel most often used as a graft for coronary artery bypass surgery."
+  },
+  "hemi-azygos-vein": {
+    "summary": "The vein of the lower left chest wall that drains the lower intercostal spaces into the azygos vein.",
+    "location": "It begins behind the left side of the diaphragm and rises along the left side of the vertebral column in the posterior mediastinum.",
+    "structure": "It usually starts from the left ascending lumbar vein or the left renal vein and passes upward through the left crus of the diaphragm. Around the level of the ninth thoracic vertebra it crosses to the right behind the aorta, oesophagus and thoracic duct to join the azygos vein.",
+    "function": "It drains the lower left posterior intercostal spaces and links the lumbar veins with the azygos system.",
+    "details": [
+      ["Drains", "Lower left posterior intercostal veins, the left subcostal vein and small oesophageal and mediastinal veins"],
+      ["Drains into", "Azygos vein, after crossing the midline behind the aorta"]
+    ],
+    "clinical": "When the inferior vena cava is blocked this system enlarges to carry collateral blood, and on a chest film the dilated vein can be mistaken for a mass in the mediastinum."
+  },
+  "hepatic-portal-vein": {
+    "summary": "The large vein that carries nutrient-rich blood from the gut, pancreas and spleen to the liver for processing.",
+    "location": "It forms behind the neck of the pancreas and runs up to the porta hepatis, where it divides into right and left branches inside the liver.",
+    "structure": "It is usually formed by the union of the superior mesenteric and splenic veins and often receives the inferior mesenteric vein as well. Unlike most veins it ends in capillary beds in the liver rather than running straight back to the heart.",
+    "function": "It delivers blood from the digestive tract to the liver, so absorbed nutrients can be processed and toxins handled before the blood reaches the rest of the body.",
+    "details": [
+      ["Drains", "Gastrointestinal tract, gallbladder, pancreas and spleen, through the superior and inferior mesenteric and splenic veins"],
+      ["Drains into", "Liver sinusoids, through the right and left branches within the porta hepatis"]
+    ],
+    "clinical": "In cirrhosis the pressure within it rises and blood is forced into bypass channels at the gullet and navel, where the swollen veins can bleed heavily."
+  },
+  "hepatic-veins": {
+    "summary": "The veins that drain blood from the liver into the inferior vena cava.",
+    "location": "They lie on the back of the liver and open into the inferior vena cava just before the vessel passes through the diaphragm.",
+    "structure": "Usually three large hepatic veins drain the left, middle and right parts of the liver, while a group of smaller veins from the caudate and right lobes opens into the cava separately. They have no valves.",
+    "function": "They return blood from the liver to the heart, completing the passage of portal blood through the liver sinusoids.",
+    "details": [
+      ["Drains", "Liver, receiving blood from the central veins of the liver lobules"],
+      ["Drains into", "Inferior vena cava, at the back of the liver below the diaphragm"]
+    ],
+    "clinical": "Blockage of these veins, for example by clot, backs blood up in the liver and causes pain, a swollen abdomen and an enlarged tender liver."
+  },
+  "iliolumbar-vein": {
+    "summary": "A small vein beside the lower lumbar spine that drains the last lumbar vertebral segments and the iliac fossa region.",
+    "location": "It runs across the ala of the sacrum near the sacroiliac joint, close to the iliolumbar artery and the ascending lumbar vein.",
+    "structure": "It is the companion vein of the iliolumbar artery and is more often single than paired. The obturator nerve crosses in front of it on its way toward the front of the pelvis.",
+    "function": "It drains the fourth and fifth lumbar vertebral segments and the muscles of the posterior abdominal wall.",
+    "details": [
+      ["Drains", "Lower lumbar vertebral segments and the muscles around the iliac fossa"],
+      ["Drains into", "Common iliac vein"]
+    ],
+    "clinical": "It can bleed during surgery on the posterior abdominal wall or the sacroiliac region, where the obturator nerve crossing it must also be protected."
+  },
+  "inferior-epigastric-vein": {
+    "summary": "A vein of the lower abdominal wall that drains the rectus region into the external iliac vein.",
+    "location": "It runs up behind the rectus abdominis from the groin toward the navel, alongside the inferior epigastric artery.",
+    "structure": "It begins below in the groin and ascends between the rectus muscle and its posterior sheath, opening into the external iliac vein just above the inguinal ligament. Above, it links with the superior epigastric vein.",
+    "function": "It drains the muscles and skin of the lower part of the front of the abdominal wall.",
+    "details": [
+      ["Drains", "Lower anterior abdominal wall and the rectus abdominis region"],
+      ["Drains into", "External iliac vein, just above the inguinal ligament"]
+    ],
+    "clinical": "It must be avoided when a catheter is passed through the groin or a laparoscopic port is placed through the abdominal wall, because cutting it causes brisk bleeding."
+  },
+  "inferior-gluteal-veins": {
+    "summary": "The companion veins of the inferior gluteal artery, draining the buttock and the back of the thigh into the internal iliac vein.",
+    "location": "They begin on the upper back of the thigh and enter the pelvis through the lower part of the greater sciatic foramen, beside the inferior gluteal artery and the sciatic nerve.",
+    "structure": "They start by joining with the medial femoral circumflex and first perforating veins, then unite into a single stem that opens into the lower part of the internal iliac vein.",
+    "function": "They drain the gluteal muscles and the upper part of the back of the thigh.",
+    "details": [
+      ["Drains", "Gluteal region and the upper back of the thigh, with the medial femoral circumflex and first perforating veins"],
+      ["Drains into", "Internal iliac vein, at its lower part"]
+    ],
+    "clinical": "They are at risk when injections are given into the buttock and during surgery around the greater sciatic foramen, and clot within them can spread into the pelvic veins."
+  },
+  "inferior-labial-veins": {
+    "summary": "Small veins draining the lower lip and the front of the chin region into the facial vein.",
+    "location": "They run along the lower lip below the mouth and pass toward the side of the nose and the cheek.",
+    "structure": "They form a plexus in the lower lip with the matching arteries and join the facial vein near the angle of the mouth, linking with the veins of the opposite side across the midline.",
+    "function": "They drain the lower lip, the front of the lower gum and the skin of the chin.",
+    "details": [
+      ["Drains", "Lower lip, the front of the lower gum and the chin region"],
+      ["Drains into", "Facial vein"]
+    ],
+    "clinical": "Cuts to the lower lip bleed briskly from these veins and are controlled with pressure or sutures when the lip is repaired."
+  },
+  "inferior-mesenteric-vein": {
+    "summary": "The vein that drains the left side of the large intestine, from the transverse colon down to the upper rectum, into the splenic vein.",
+    "location": "It runs up on the back of the abdomen behind the pancreas, to the left of the superior mesenteric vessels.",
+    "structure": "It is formed by tributaries from the left colon, sigmoid and rectum and usually opens into the splenic vein behind the body of the pancreas. It sometimes drains instead into the superior mesenteric vein or into the junction of the two.",
+    "function": "It returns blood from the distal part of the large intestine to the liver through the portal system.",
+    "details": [
+      ["Drains", "Descending colon, sigmoid colon and upper rectum, through the left colic, sigmoid and superior rectal veins"],
+      ["Drains into", "Splenic vein, behind the body of the pancreas"]
+    ],
+    "clinical": "It can be damaged during surgery on the pancreas or colon, and because other veins can take over its drainage it is sometimes tied off without harm to the bowel."
+  },
+  "inferior-ophthalmic-vein": {
+    "summary": "A vein of the orbit that drains the lower part of the eye socket toward the cavernous sinus and the pterygoid plexus.",
+    "location": "It begins in a network on the floor and medial wall of the orbit and runs backward through the lower part of the orbit, above the inferior rectus muscle.",
+    "structure": "It receives veins from the inferior rectus, inferior oblique and lateral rectus muscles, the lacrimal sac and the conjunctiva. It splits into two branches, one passing to the pterygoid plexus through the inferior orbital fissure and the other to the cavernous sinus through the superior orbital fissure.",
+    "function": "It drains the lower and medial parts of the orbit and the front of the eye.",
+    "details": [
+      ["Drains", "Inferior rectus, inferior oblique and lateral rectus muscles, the lacrimal sac and the conjunctiva"],
+      ["Drains into", "Cavernous sinus through the superior orbital fissure and the pterygoid venous plexus through the inferior orbital fissure"]
+    ],
+    "clinical": "Infection around the eye can compress it and worsen the swelling, and it is one route by which infection spreads back to the cavernous sinus."
+  },
+  "inferior-petrosal-sinus": {
+    "summary": "A small dural sinus that drains the cavernous sinus into the top of the internal jugular vein.",
+    "location": "It runs in the groove between the petrous part of the temporal bone and the basilar part of the occipital bone, from below and behind the cavernous sinus to the jugular foramen.",
+    "structure": "It passes through the front part of the jugular foramen and ends in the superior bulb of the internal jugular vein. It receives the internal auditory veins and veins from the medulla, pons and the underside of the cerebellum.",
+    "function": "It drains the cavernous sinus together with the veins of the inner ear and hindbrain into the internal jugular vein.",
+    "details": [
+      ["Drains", "Cavernous sinus, internal auditory veins and veins of the medulla, pons and cerebellum"],
+      ["Drains into", "Superior bulb of the internal jugular vein, at the jugular foramen"]
+    ],
+    "clinical": "A catheter can be passed into it from the jugular vein to sample blood from the pituitary region when a hormone-secreting tumour is being investigated."
+  },
+  "inferior-sagittal-sinus": {
+    "summary": "A small sinus in the lower edge of the falx cerebri that drains the inner surfaces of the brain toward the straight sinus.",
+    "location": "It courses along the free lower border of the falx cerebri, just above the corpus callosum in the midline.",
+    "structure": "It runs backward between the two cerebral hemispheres and ends at the front of the straight sinus, where it meets the great cerebral vein. It receives veins from the deep and medial surfaces of the hemispheres.",
+    "function": "It drains the medial surfaces of the frontal and parietal lobes and deep structures near the midline.",
+    "details": [
+      ["Drains", "Medial and deep surfaces of the cerebral hemispheres along the lower edge of the falx cerebri"],
+      ["Drains into", "Straight sinus, where the falx cerebri meets the tentorium"]
+    ],
+    "clinical": "Thrombosis of this sinus, though uncommon, can follow dehydration or a clotting disorder and presents with headache and raised pressure inside the skull."
+  },
+  "inferior-vena-cava-abdominal-part": {
+    "summary": "The abdominal segment of the great vein that returns blood from the lower half of the body toward the heart.",
+    "location": "It begins where the common iliac veins meet in front of the fifth lumbar vertebra and rises on the right of the spine, behind the abdominal organs, to the diaphragm.",
+    "structure": "It lies to the right of the aorta and passes through the caval opening of the diaphragm at the level of the lower thoracic vertebrae. Its tributaries include the lumbar, gonadal, renal, suprarenal and hepatic veins, and the drainage is not symmetrical because the vessel sits to the right.",
+    "function": "It collects blood from the pelvis, legs and abdominal organs and carries it toward the right atrium.",
+    "details": [
+      ["Drains", "Pelvis, lower limbs and abdominal organs, received from the common iliac, lumbar, gonadal, renal, suprarenal and hepatic veins"],
+      ["Drains into", "Right atrium of the heart, continuing upward as the thoracic part of the vein"]
+    ],
+    "clinical": "Clot travelling up this large vein can reach the lungs directly, so a filter is sometimes placed inside it to trap clot coming from the legs."
+  },
+  "inferior-vena-cava-thoracic-part": {
+    "summary": "The short thoracic segment of the inferior vena cava, passing through the diaphragm to open into the right atrium.",
+    "location": "It passes through the caval opening of the diaphragm in front of the eighth thoracic vertebra and runs upward behind the fibrous pericardium on the right of the midline.",
+    "structure": "This segment is only a few centimetres long and lies behind the right pleura and the fibrous pericardium. The hepatic veins empty into it just below the diaphragm.",
+    "function": "It completes the return of blood from the lower half of the body into the right atrium.",
+    "details": [
+      ["Drains", "Lower half of the body, received from the abdominal part of the vein and the phrenic veins"],
+      ["Drains into", "Right atrium of the heart"]
+    ],
+    "clinical": "It can be damaged during surgery on the right side of the diaphragm or the liver, and a central line pushed in too far passes along it into the right atrium."
+  },
+  "intercapitular-veins-of-foot": {
+    "summary": "Tiny veins in the web spaces of the toes that link the sole of the foot with the top of the foot.",
+    "location": "They run in the clefts between the toes, passing from the plantar venous arch up to the dorsum of the foot.",
+    "structure": "They connect the plantar venous arch with the dorsal digital veins in the clefts between the toes, allowing blood from the sole to reach the superficial veins on top of the foot.",
+    "function": "They drain the web spaces of the toes and link the venous drainage of the sole with that of the dorsum.",
+    "details": [
+      ["Drains", "Web spaces between the toes and the front of the sole"],
+      ["Drains into", "Dorsal digital veins of the foot, in the clefts between the toes"]
+    ],
+    "clinical": "In people with diabetes, infection between the toes can spread along these veins, so even small lesions in the web spaces need prompt attention."
+  },
+  "internal-iliac-vein": {
+    "summary": "The main vein of the pelvis, draining the pelvic organs, the buttock and the sacrum into the common iliac vein.",
+    "location": "It begins above the greater sciatic foramen and runs upward and medially behind and slightly medial to the internal iliac artery, to the brim of the pelvis.",
+    "structure": "It is formed where several pelvic veins unite above the greater sciatic foramen and is only a few centimetres long. Its tributaries do not exactly follow the pattern of the internal iliac artery but drain the same regions.",
+    "function": "It drains the pelvic organs, the pelvic walls, the sacrum and the buttock.",
+    "details": [
+      ["Drains", "Pelvic organs and walls, through the gluteal, internal pudendal, obturator, lateral sacral, middle rectal and vesical veins"],
+      ["Drains into", "Common iliac vein, joining the external iliac vein in front of the sacroiliac joint"]
+    ],
+    "clinical": "When the external iliac vein is blocked its tributaries offer an alternative route of return from the leg, but damage to them during pelvic surgery can leave the leg swollen."
+  },
+  "internal-jugular-vein": {
+    "summary": "The large vein of the neck that drains the brain, face and neck and empties into the brachiocephalic vein.",
+    "location": "It begins at the jugular foramen in the base of the skull and runs down the side of the neck within the carotid sheath, beside the common carotid artery and the vagus nerve.",
+    "structure": "It starts with a dilation called the superior bulb and shows a second dilation, the inferior bulb, just above its end. It receives the inferior petrosal sinus and the facial, lingual, superior thyroid and pharyngeal veins and holds a pair of valves near its termination.",
+    "function": "It carries blood from the brain and the deeper parts of the head and neck back toward the heart.",
+    "details": [
+      ["Drains", "Brain and dural sinuses, face, tongue, thyroid and neck, through the inferior petrosal sinus and the facial, lingual and superior thyroid veins"],
+      ["Drains into", "Brachiocephalic vein, joining the subclavian vein at the root of the neck"]
+    ],
+    "clinical": "It is the usual vein for central venous catheterisation in the neck, and because its size and course vary considerably, ultrasound guidance is often used before puncture."
+  },
+  "internal-pudendal-vein": {
+    "summary": "The companion veins of the internal pudendal artery, draining the external genitalia and the perineum into the internal iliac vein.",
+    "location": "They run in the pudendal canal on the side wall of the ischioanal fossa, with the internal pudendal artery and the pudendal nerve.",
+    "structure": "They begin in the deep veins of the penis or vulva and unite into a single vessel that ends in the internal iliac vein, receiving the veins of the urethral bulb, the perineum and the inferior rectal region.",
+    "function": "They drain the perineum, the external genitalia and the region around the anal canal.",
+    "details": [
+      ["Drains", "Deep veins of the penis or vulva, the urethral bulb, the perineum and the inferior rectal region"],
+      ["Drains into", "Internal iliac vein"]
+    ],
+    "clinical": "Injury to them during childbirth or surgery in the perineum causes heavy bleeding that is difficult to control."
+  },
+  "internal-thoracic-veins": {
+    "summary": "Paired veins behind the rib cartilages that drain the chest wall and breasts into the brachiocephalic vein.",
+    "location": "They run one on each side of the sternum just behind the costal cartilages, beside the internal thoracic artery.",
+    "structure": "Each begins below as the continuation of the superior epigastric vein and ascends with the artery, receiving the anterior intercostal veins. There may be one or two veins on each side, and they end in the brachiocephalic vein.",
+    "function": "They drain the front of the chest wall, the breasts and the upper part of the abdominal wall.",
+    "details": [
+      ["Drains", "Anterior chest wall, breasts and upper abdominal wall, received from the anterior intercostal and superior epigastric veins"],
+      ["Drains into", "Brachiocephalic vein"]
+    ],
+    "clinical": "Their position beside the sternum matters when a needle is passed through the chest wall to drain fluid, because puncturing one causes bleeding that may need surgery."
+  },
+  "lateral-circumflex-femoral-veins": {
+    "summary": "Companion veins of the lateral circumflex femoral artery that drain the outer side of the thigh.",
+    "location": "They run around the front and outer side of the upper thigh, near the shaft of the femur and the region of the greater trochanter.",
+    "structure": "They accompany the ascending, transverse and descending branches of the lateral circumflex femoral artery and link with the veins of the buttock above and the front of the knee below.",
+    "function": "They drain the muscles of the outer thigh, including vastus lateralis, and the region around the greater trochanter.",
+    "details": [
+      ["Drains", "Outer side of the thigh and the region of the greater trochanter, with the vastus lateralis and tensor fasciae latae"],
+      ["Drains into", "Deep femoral vein and the femoral vein"]
+    ],
+    "clinical": "They are at risk during operations on the upper femur, such as nailing of a fracture, where bleeding from them can be brisk."
+  },
+  "lateral-plantar-veins": {
+    "summary": "The companion veins of the lateral plantar artery that drain the outer side of the sole into the plantar venous arch.",
+    "location": "They run along the outer part of the sole, from the base of the little toe back toward the heel, beside the lateral plantar artery.",
+    "structure": "They are venae comitantes that join the medial plantar veins to form the plantar venous arch and receive digital and metatarsal veins from the outer toes.",
+    "function": "They drain the outer side of the sole and the outer toes.",
+    "details": [
+      ["Drains", "Outer side of the sole and the lateral toes, with the plantar digital and metatarsal veins"],
+      ["Drains into", "Plantar venous arch"]
+    ],
+    "clinical": "Clot can form in these deep veins of the sole after injury or immobility and may travel to the lungs."
+  },
+  "lateral-sacral-veins": {
+    "summary": "Small veins on the front of the sacrum that drain the sacral segments into the internal iliac vein.",
+    "location": "They run in grooves on the anterior surface of the sacrum beside the sacral foramina, with the lateral sacral arteries.",
+    "structure": "They accompany the lateral sacral arteries and link with the veins inside the sacral canal and with those of the opposite side before ending in the internal iliac vein.",
+    "function": "They drain the sacrum and the membranes and muscles covering it.",
+    "details": [
+      ["Drains", "Anterior surface of the sacrum and the sacral vertebral segments"],
+      ["Drains into", "Internal iliac vein"]
+    ],
+    "clinical": "They bleed during operations on the front of the sacrum and the pelvis, and are one reason such surgery can lose a good deal of blood."
+  },
+  "lateral-thoracic-vein": {
+    "summary": "A vein along the side of the chest that drains the serratus anterior and pectoralis major into the axillary vein.",
+    "location": "It runs down the side of the chest wall over the serratus anterior, with the lateral thoracic artery, from the armpit toward the ribs.",
+    "structure": "It is a tributary of the axillary vein and drains the outer chest wall and, in women, the breast region. Below, it links with the thoracoepigastric vein on the flank.",
+    "function": "It drains the serratus anterior, pectoralis major and the side of the chest wall.",
+    "details": [
+      ["Drains", "Serratus anterior, pectoralis major and the side of the chest wall and breast"],
+      ["Drains into", "Axillary vein"]
+    ],
+    "clinical": "It forms a collateral route between the upper and lower body when a vena cava is blocked, and it is at risk during mastectomy and surgery to the armpit lymph nodes."
+  },
+  "left-ascending-lumbar-vein": {
+    "summary": "A vein on the left of the lumbar spine that links the pelvic veins with the hemiazygos system.",
+    "location": "It runs up the left side of the vertebral column behind the aorta, in front of the lumbar transverse processes, from the iliac region toward the lower chest.",
+    "structure": "It begins near the left common iliac vein and ascends to join the hemiazygos vein or the left renal vein, linking the left lumbar veins at different levels along its course.",
+    "function": "It drains the left lumbar veins and carries blood from the pelvis upward toward the chest.",
+    "details": [
+      ["Drains", "Left lumbar veins and the left iliac region"],
+      ["Drains into", "Hemiazygos vein or the left renal vein"]
+    ],
+    "clinical": "It forms part of the collateral circulation when the inferior vena cava is obstructed and can enlarge enough to show up on imaging as an unexpected vessel."
+  }
+}

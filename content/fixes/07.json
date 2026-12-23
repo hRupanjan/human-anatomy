@@ -1,0 +1,522 @@
+{
+  "biventral-lobule": {
+    "summary": "A lobule of the inferior cerebellar hemisphere, lateral to the cerebellar tonsil. It belongs to the posterior lobe and corresponds to hemispheric lobule VIII.",
+    "location": "It lies on the inferior cerebellar hemisphere, lateral to the tonsil and between the more anterior floccular region and the more posterior gracile lobule.",
+    "structure": "It consists of two groups of folia separated by a shallow groove and is continuous medially with the pyramis of the vermis."
+  },
+  "gracile-lobule": {
+    "summary": "A slender lobule on the inferior cerebellar hemisphere between the inferior semilunar and biventral lobules.",
+    "location": "It lies on the inferior surface of the cerebellar hemisphere, between the inferior semilunar lobule posteriorly and the biventral lobule anteriorly.",
+    "structure": "Its curved folia form part of hemispheric lobule VII of the cerebellar posterior lobe.",
+    "details": [
+      [
+        "Part of",
+        "Posterior lobe of the cerebellum (hemisphere)"
+      ],
+      [
+        "Location",
+        "Inferior surface, between the inferior semilunar and biventral lobules"
+      ],
+      [
+        "Role",
+        "Part of cerebellar circuits that coordinate movement"
+      ]
+    ]
+  },
+  "inferior-semilunar-lobule": {
+    "location": "It lies on the inferior surface of the hemisphere below the horizontal fissure, next to the tuber of the vermis medially.",
+    "structure": "It consists of many parallel folia and corresponds to crus II of the ansiform lobule. The gracile lobule lies between it and the biventral lobule."
+  },
+  "lingula-of-cerebellum": {
+    "details": [
+      [
+        "Part of",
+        "Anterior lobe of the cerebellum (superior vermis)"
+      ],
+      [
+        "Relations",
+        "Superior medullary velum below and central lobule behind"
+      ],
+      [
+        "Role",
+        "Postural and axial motor control"
+      ]
+    ]
+  },
+  "pyramis-of-vermis": {
+    "summary": "A pyramid-shaped lobule in the inferior vermis between the tuber and the uvula. It belongs to the posterior lobe and is continuous with the biventral lobules.",
+    "location": "It lies in the midline of the inferior cerebellum between the tuber and uvula, medial to the hemispheric biventral lobules.",
+    "details": [
+      [
+        "Part of",
+        "Posterior lobe of the cerebellum (inferior vermis)"
+      ],
+      [
+        "Boundaries",
+        "Uvula in front, tuber behind and biventral lobules laterally"
+      ],
+      [
+        "Connections",
+        "Spinocerebellar and pontocerebellar afferents"
+      ],
+      [
+        "Role",
+        "Postural and locomotor control"
+      ]
+    ]
+  },
+  "tonsil-of-cerebellum": {
+    "structure": "It is a rounded mass of cerebellar folia with a white matter core. It faces the uvula medially, the medulla anteriorly across the tonsillomedullary fissure and the biventral lobule laterally."
+  },
+  "superior-cerebellar-peduncle": {
+    "details": [
+      [
+        "Connects",
+        "Cerebellum with brainstem and thalamic targets"
+      ],
+      [
+        "Main efferents",
+        "Fibres from deep cerebellar nuclei to the red nucleus and motor thalamus"
+      ],
+      [
+        "Main afferents",
+        "Ventral spinocerebellar and tectocerebellar fibres"
+      ],
+      [
+        "Decussation",
+        "Most efferents cross in the caudal midbrain at the level of the inferior colliculi"
+      ],
+      [
+        "Role",
+        "Principal route of cerebellar output to the motor system"
+      ]
+    ]
+  },
+  "lateral-geniculate-body": {
+    "structure": "It has six main neuronal layers, two magnocellular and four parvocellular, with thinner koniocellular layers between them. The main layers receive alternating input from the two eyes, with both eyes contributing information about the opposite visual field."
+  },
+  "caudate-nucleus": {
+    "location": "It follows the lateral ventricle. The head bulges into the lateral wall of the anterior horn, the body lies alongside the thalamus in the floor of the ventricular body, and the tail curves into the roof of the inferior horn.",
+    "details": [
+      [
+        "Part of",
+        "Dorsal striatum (basal ganglia)"
+      ],
+      [
+        "Parts",
+        "Head, body and tail"
+      ],
+      [
+        "Connections",
+        "Corticostriatal and nigrostriatal afferents; pallidal and nigral efferents"
+      ],
+      [
+        "Arterial supply",
+        "Recurrent artery of Heubner, lenticulostriate arteries and contributions from the anterior choroidal artery"
+      ],
+      [
+        "Role",
+        "Motor planning, procedural learning, eye movements and inhibitory control"
+      ]
+    ]
+  },
+  "orbital-sulci-lateral-orbital-sulcus": {
+    "summary": "The lateral limb of the H-shaped orbital sulci on the inferior frontal lobe. It separates the lateral orbital gyrus from parts of the anterior and posterior orbital gyri.",
+    "details": [
+      [
+        "Type",
+        "Sulcus of the inferior frontal lobe"
+      ],
+      [
+        "Part of",
+        "H-shaped orbital sulci"
+      ],
+      [
+        "Separates",
+        "Lateral orbital gyrus from anterior and posterior orbital gyri"
+      ],
+      [
+        "Variation",
+        "Course and continuity vary between hemispheres"
+      ]
+    ]
+  },
+  "insula-subcentral-gyrus-and-ant-and-post-sulci": {
+    "summary": "The subcentral gyrus joins the lower ends of the precentral and postcentral gyri. Its anterior and posterior sulci help mark this junction near the lateral sulcus.",
+    "location": "It lies at the inferior end of the central sulcus, along the upper margin of the lateral sulcus and over the insula.",
+    "structure": "A short bridge of cortex connects the precentral and postcentral gyri below the end of the central sulcus. Anterior and posterior subcentral sulci help delimit the bridge.",
+    "function": "It forms part of the opercular sensorimotor cortex near the representations of the mouth and face.",
+    "details": [
+      [
+        "Region",
+        "Frontoparietal operculum"
+      ],
+      [
+        "Relations",
+        "Inferior ends of the precentral and postcentral gyri, above the lateral sulcus"
+      ],
+      [
+        "Landmarks",
+        "Anterior and posterior subcentral sulci"
+      ]
+    ],
+    "clinical": "The subcentral gyrus helps locate the inferior end of the motor and sensory strips on brain imaging."
+  },
+  "circular-sulcus-of-insula": {
+    "location": "It lies deep in the lateral sulcus, between the insular cortex and the overlying frontal, parietal and temporal opercula.",
+    "function": "It marks the border of the insula where its cortex meets the surrounding opercula."
+  },
+  "collateral-sulcus": {
+    "summary": "A long sulcus on the inferior surface of the hemisphere that separates the parahippocampal and lingual gyri medially from the fusiform gyrus laterally.",
+    "details": [
+      [
+        "Type",
+        "Sulcus of the inferior cerebral surface"
+      ],
+      [
+        "Separates",
+        "Parahippocampal and lingual gyri medially from the fusiform gyrus laterally"
+      ],
+      [
+        "Relations",
+        "Calcarine sulcus, lingual gyrus and parahippocampal gyrus"
+      ],
+      [
+        "Role",
+        "Landmark of the tentorial surface and inferior horn"
+      ]
+    ]
+  },
+  "posterior-transverse-collateral-sulcus": {
+    "location": "It lies on the inferior cerebral surface near the posterior collateral sulcus, between the lingual gyrus and the fusiform gyrus."
+  },
+  "lateral-ventricle": {
+    "structure": "Each lateral ventricle has a body extending forward into the anterior horn. The trigone joins the body to the posterior and inferior horns. Choroid plexus is present in the body, trigone and inferior horn.",
+    "function": "It contains and conducts cerebrospinal fluid from the choroid plexus towards the third ventricle through the interventricular foramen."
+  },
+  "hippocampus": {
+    "structure": "The hippocampus proper, or cornu ammonis, is a curved sheet of cortex that forms a ridge in the temporal horn. It lies beside the dentate gyrus and subiculum, together forming the hippocampal formation. Fibres along its ventricular surface collect into the fimbria.",
+    "details": [
+      [
+        "Part of",
+        "Hippocampal formation, alongside the dentate gyrus and subiculum"
+      ],
+      [
+        "Connections",
+        "Entorhinal input and outputs through the fimbria and fornix"
+      ],
+      [
+        "Arterial supply",
+        "Mainly branches of the posterior cerebral artery, with variable anterior choroidal supply"
+      ],
+      [
+        "Role",
+        "Memory consolidation and spatial navigation"
+      ]
+    ]
+  },
+  "cuneus": {
+    "structure": "It is a wedge-shaped lobule whose inferior border forms the upper bank of the calcarine sulcus. This bank contains primary visual cortex representing the contralateral lower visual field.",
+    "function": "Its primary visual cortex receives information from the superior retinal quadrants of both eyes, representing the contralateral lower visual field. It relays visual signals to neighbouring association areas."
+  },
+  "lingual-gyrus": {
+    "structure": "It forms the lower bank of the calcarine sulcus and continues anteriorly into the parahippocampal gyrus. The collateral sulcus separates it from the fusiform gyrus laterally."
+  },
+  "superior-temporal-sulcus": {
+    "structure": "It is a deep, often continuous groove with a posterior branch that commonly turns upwards into the angular gyrus. Its banks belong to the superior temporal gyrus above and the middle temporal gyrus below."
+  },
+  "superior-temporal-gyrus-lateral-part": {
+    "summary": "The exposed lateral part of the superior temporal gyrus lies between the lateral and superior temporal sulci. It contributes to auditory association and speech processing.",
+    "structure": "The lateral part is visible on the side of the temporal lobe. The separate superior surface turns into the lateral sulcus and bears the transverse temporal gyri containing primary auditory cortex.",
+    "function": "Its cortex processes complex sounds and speech. In the dominant hemisphere the posterior lateral region contributes to language comprehension.",
+    "details": [
+      [
+        "Part of",
+        "Superior temporal gyrus"
+      ],
+      [
+        "Boundaries",
+        "Lateral sulcus above and superior temporal sulcus below"
+      ],
+      [
+        "Connections",
+        "Auditory association cortex and frontal and parietal language areas"
+      ],
+      [
+        "Role",
+        "Auditory association and language comprehension"
+      ]
+    ],
+    "clinical": "Damage to the dominant posterior superior temporal region can impair speech comprehension and produce fluent aphasia."
+  },
+  "temporal-plane": {
+    "summary": "The superior surface of the temporal lobe buried within the lateral sulcus. It contains the transverse temporal gyri and surrounding auditory association cortex.",
+    "location": "It forms the temporal floor of the lateral sulcus, below the frontal and parietal opercula and lateral to the insula.",
+    "structure": "It includes the planum polare in front, the transverse temporal gyri of Heschl and the planum temporale behind them.",
+    "function": "The transverse temporal gyri contain primary auditory cortex. Adjacent regions process complex sounds and contribute to speech perception.",
+    "details": [
+      [
+        "Part of",
+        "Superior surface of the temporal lobe"
+      ],
+      [
+        "Parts",
+        "Planum polare, transverse temporal gyri and planum temporale"
+      ],
+      [
+        "Connections",
+        "Auditory radiation and temporal association areas"
+      ],
+      [
+        "Role",
+        "Primary and association processing of sound"
+      ]
+    ],
+    "clinical": "The planum temporale is often larger on the left, an asymmetry studied in relation to language lateralisation."
+  },
+  "transverse-temporal-gyri": {
+    "structure": "The number and shape of the gyri vary. Primary auditory cortex is usually centred on the posteromedial part of the first transverse gyrus, with auditory association cortex around it."
+  },
+  "septum-pellucidum": {
+    "function": "It forms a thin partition between the frontal horns of the lateral ventricles. A persistent cavity between the two layers is usually separate from the ventricular system.",
+    "clinical": "An absent septum pellucidum can occur in septo-optic dysplasia, together with optic nerve hypoplasia or pituitary dysfunction. A septostomy creates an opening between the lateral ventricles in selected cases of obstruction."
+  },
+  "cauda-equina": {
+    "structure": "It consists of paired anterior and posterior lumbar, sacral and coccygeal nerve roots. The roots descend through cerebrospinal fluid alongside the filum terminale inside the dural sac, which ends around S2.",
+    "details": [
+      [
+        "Contents",
+        "Lumbar, sacral and coccygeal nerve roots"
+      ],
+      [
+        "Location",
+        "Lumbar cistern below the conus medullaris"
+      ],
+      [
+        "Relations",
+        "Filum terminale between the roots and spinal dura around the cistern"
+      ],
+      [
+        "Role",
+        "Conduction between the spinal cord and the lower limbs, perineum and pelvic organs"
+      ]
+    ]
+  },
+  "anterior-root-of-spinal-nerve": {
+    "structure": "Its rootlets carry axons of somatic motor neurons in the anterior horn. They also carry preganglionic sympathetic fibres at thoracolumbar levels and preganglionic parasympathetic fibres at sacral levels.",
+    "details": [
+      [
+        "Type",
+        "Efferent root of a spinal nerve"
+      ],
+      [
+        "Origin",
+        "Somatic and visceral motor neurons in the spinal cord"
+      ],
+      [
+        "Course",
+        "Rootlets leave the anterolateral surface and unite into an anterior root"
+      ],
+      [
+        "Joins",
+        "Posterior root beyond the dorsal root ganglion to form a mixed spinal nerve"
+      ],
+      [
+        "Role",
+        "Somatic motor and preganglionic autonomic output"
+      ]
+    ]
+  },
+  "spinal-dura": {
+    "structure": "It is a dense fibrous tube and represents the continuation of the meningeal layer of cranial dura. It gives sleeves to the spinal nerve roots that blend with epineurium. The subdural plane between it and the arachnoid is normally only a potential space."
+  },
+  "facial-nerve-vii": {
+    "structure": "Its large motor root arises from the facial motor nucleus in the pons. The smaller nervus intermedius carries sensory fibres with cell bodies in the geniculate ganglion and parasympathetic fibres from the superior salivatory nucleus. Branches in the facial canal include the greater petrosal nerve, nerve to stapedius and chorda tympani.",
+    "details": [
+      [
+        "Origin",
+        "Facial motor and superior salivatory nuclei in the pons; sensory cell bodies in the geniculate ganglion"
+      ],
+      [
+        "Course",
+        "Cerebellopontine angle, internal acoustic meatus, facial canal, stylomastoid foramen and parotid gland"
+      ],
+      [
+        "Motor",
+        "Muscles of facial expression, stapedius, stylohyoid and posterior belly of digastric"
+      ],
+      [
+        "Sensory",
+        "Taste from most of the anterior two thirds of the tongue and some sensation around the ear"
+      ],
+      [
+        "Branches",
+        "Greater petrosal, nerve to stapedius, chorda tympani and terminal facial branches"
+      ]
+    ]
+  },
+  "chorda-tympani": {
+    "structure": "Its taste fibres have cell bodies in the geniculate ganglion and project centrally to the nucleus of the solitary tract. Its parasympathetic fibres originate in the superior salivatory nucleus and synapse in the submandibular ganglion."
+  },
+  "glossopharyngeal-nerve-ix": {
+    "structure": "Motor fibres arise from the nucleus ambiguus and parasympathetic fibres from the inferior salivatory nucleus. Sensory neurons in its glossopharyngeal ganglia project centrally to the solitary and spinal trigeminal nuclei. Branches include the tympanic nerve, carotid sinus nerve and branches to the pharynx, tonsil, tongue and stylopharyngeus.",
+    "details": [
+      [
+        "Origin",
+        "Medullary rootlets emerge behind the olive; sensory cell bodies lie in the superior and inferior glossopharyngeal ganglia"
+      ],
+      [
+        "Course",
+        "Jugular foramen, upper neck, pharynx and posterior tongue"
+      ],
+      [
+        "Motor",
+        "Stylopharyngeus; parasympathetic fibres to the parotid gland via the otic ganglion"
+      ],
+      [
+        "Sensory",
+        "Posterior tongue, tonsil, pharynx, middle ear, carotid sinus and carotid body"
+      ],
+      [
+        "Role",
+        "Swallowing, the afferent limb of the gag reflex and carotid reflex control"
+      ]
+    ]
+  },
+  "olfactory-nerve-i": {
+    "structure": "It consists of groups of small unmyelinated axons called fila olfactoria, supported by olfactory ensheathing cells. The bundles pass through the cribriform plate and synapse in the olfactory bulb."
+  },
+  "optic-nerve-ii": {
+    "location": "It leaves the eye at the optic disc and passes through the optic canal into the cranial cavity. It then runs backwards above the region of the pituitary gland to the optic chiasm.",
+    "structure": "It contains myelinated retinal ganglion cell axons and is surrounded by dura, arachnoid and pia mater. The central retinal vessels run within part of the orbital nerve before reaching the optic disc."
+  },
+  "inferior-alveolar-nerve": {
+    "summary": "A branch of the mandibular nerve that supplies the lower teeth and gives off the motor nerve to mylohyoid before entering the mandibular canal.",
+    "details": [
+      [
+        "Origin",
+        "Posterior division of the mandibular nerve (V3)"
+      ],
+      [
+        "Course",
+        "Infratemporal fossa, mandibular foramen and mandibular canal"
+      ],
+      [
+        "Sensory",
+        "Lower teeth and gingiva, and lower lip and chin via the mental nerve"
+      ],
+      [
+        "Motor",
+        "Gives off the nerve to mylohyoid, which supplies mylohyoid and anterior digastric before the parent nerve enters the canal"
+      ]
+    ]
+  },
+  "meningeal-branch-of-maxillary-nerve": {
+    "summary": "A small sensory branch of the maxillary nerve that supplies dura near the middle cranial fossa.",
+    "location": "It branches from the maxillary nerve in the middle cranial fossa before the nerve passes through the foramen rotundum.",
+    "structure": "It is a fine recurrent sensory branch in the dura near the greater wing of the sphenoid.",
+    "function": "It carries sensation, including pain, from part of the dura of the middle cranial fossa.",
+    "details": [
+      [
+        "Origin",
+        "Intracranial part of the maxillary nerve (V2)"
+      ],
+      [
+        "Sensory",
+        "Dura of the middle cranial fossa"
+      ]
+    ]
+  },
+  "mental-nerve": {
+    "clinical": "A mental nerve block anaesthetises the lower lip, chin and nearby labial mucosa. Injury during implant placement or mandibular surgery can cause numbness in these areas."
+  },
+  "maxillary-nerve": {
+    "structure": "Its branches include the meningeal, zygomatic and posterior superior alveolar nerves. Sensory fibres also pass through connections with the pterygopalatine ganglion into its palatine, nasal and pharyngeal branches. The infraorbital continuation gives off superior alveolar branches before dividing into cutaneous branches on the face."
+  },
+  "trigeminal-nerve-v": {
+    "structure": "The large sensory root carries afferents into the pons. Most primary sensory cell bodies are in the trigeminal ganglion, while jaw proprioceptive cell bodies are in the mesencephalic nucleus. The smaller motor root passes beneath the ganglion and joins the mandibular division."
+  },
+  "sensory-root-of-trigeminal-nerve": {
+    "summary": "The larger lateral root of the trigeminal nerve carries most facial and oral sensation into the pons. Its fibres arise mainly from neurons in the trigeminal ganglion.",
+    "structure": "Central processes from the trigeminal ganglion enter the pons and relay chiefly in the principal and spinal trigeminal nuclei. Primary jaw proprioceptive neurons are an exception, with their cell bodies in the mesencephalic trigeminal nucleus.",
+    "details": [
+      [
+        "Origin",
+        "Mainly the trigeminal ganglion"
+      ],
+      [
+        "Course",
+        "Meckel cave to the lateral mid-pons"
+      ],
+      [
+        "Connections",
+        "Principal sensory and spinal trigeminal nuclei"
+      ],
+      [
+        "Sensory",
+        "Face, scalp, cornea, oral and nasal cavities, teeth and dura"
+      ],
+      [
+        "Role",
+        "Afferent input for facial sensation and trigeminal reflexes"
+      ]
+    ]
+  },
+  "vagus-nerve-x": {
+    "summary": "A mixed cranial nerve carrying motor fibres to the pharynx and larynx, and sensory and parasympathetic fibres to thoracic and abdominal organs.",
+    "structure": "Its branchial motor fibres arise from the nucleus ambiguus and much of its parasympathetic outflow from the dorsal motor nucleus. Sensory cell bodies lie in two vagal ganglia. In the chest the vagus contributes to the oesophageal plexus, which reforms as the anterior and posterior vagal trunks.",
+    "details": [
+      [
+        "Origin",
+        "Rootlets from the medulla behind the olive; sensory cell bodies in the superior and inferior vagal ganglia"
+      ],
+      [
+        "Course",
+        "Jugular foramen, carotid sheath, neck, thorax and abdomen"
+      ],
+      [
+        "Motor",
+        "Most pharyngeal muscles and the laryngeal muscles; parasympathetic supply to thoracic and abdominal viscera"
+      ],
+      [
+        "Sensory",
+        "Visceral sensation, taste near the epiglottis and some external ear sensation"
+      ],
+      [
+        "Role",
+        "Swallowing, phonation, visceral autonomic control and cough reflex"
+      ]
+    ]
+  },
+  "posterior-root-of-posterior-femoral-cutaneous-nerve": {
+    "summary": "The posterior contribution of the sacral plexus to the posterior femoral cutaneous nerve, which carries sensation from the buttock, posterior thigh and part of the perineum.",
+    "location": "It lies in the sacral plexus within the pelvis, proximal to the formation of the posterior femoral cutaneous nerve.",
+    "structure": "In the usual pattern, posterior divisions of the S1 and S2 ventral rami contribute to the posterior femoral cutaneous nerve alongside fibres from anterior divisions of S2 and S3.",
+    "function": "It carries part of the sensory supply distributed through the posterior femoral cutaneous nerve.",
+    "details": [
+      [
+        "Origin",
+        "Posterior divisions of the S1 and S2 ventral rami"
+      ],
+      [
+        "Joins",
+        "Anterior division contributions to the posterior femoral cutaneous nerve"
+      ],
+      [
+        "Role",
+        "Contribution to cutaneous sensation from the posterior thigh, buttock and perineum"
+      ]
+    ],
+    "clinical": ""
+  },
+  "pudendal-nerve": {
+    "summary": "The main somatic nerve of the perineum. It supplies perineal muscles, the external anal and urethral sphincters, and sensation from the external genitalia."
+  },
+  "trochlear-nerve-iv": {
+    "location": "Its fibres arise at the level of the inferior colliculus and cross in the superior medullary velum before leaving the dorsal midbrain. The nerve winds around the cerebral peduncle and passes through the cavernous sinus and superior orbital fissure.",
+    "function": "It supplies the superior oblique, which intorts, depresses and helps abduct the eye. Its depressor action is strongest when the eye is adducted."
+  },
+  "lateral-antebrachial-cutaneous-nerve": {
+    "function": "It carries sensation from the radial side of the forearm to the wrist."
+  }
+}

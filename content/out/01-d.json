@@ -1,0 +1,307 @@
+{
+  "medial-cuneiform-bone": {
+    "summary": "The largest cuneiform bone, at the medial side of the midfoot, articulating with the navicular and first metatarsal.",
+    "location": "It lies on the medial side of the midfoot, between the navicular proximally and the first metatarsal distally, medial to the intermediate cuneiform.",
+    "structure": "It is wedge-shaped with its broad edge plantar and narrow edge dorsal. It articulates with the navicular, first metatarsal, intermediate cuneiform and occasionally the second metatarsal. Its medial surface is subcutaneous and gives attachment to tibialis anterior and fibularis longus.",
+    "function": "It supports the medial longitudinal arch and receives key insertions of tibialis anterior and fibularis longus, which balance the midfoot.",
+    "details": [
+      ["Type", "Tarsal bone, short bone"],
+      ["Articulates with", "Navicular, first and second metatarsals, intermediate cuneiform"],
+      ["Key landmarks", "Wedge-shaped body, medial surface, tibialis anterior insertion"]
+    ],
+    "clinical": "Fractures are uncommon and usually high-energy; instability at the medial tarsometatarsal joint contributes to flatfoot and requires careful surgical assessment."
+  },
+  "middle-phalanx-of-fifth-finger-of-foot": {
+    "summary": "The short intermediate bone of the fifth toe, which may be fused with the distal phalanx as a normal variant.",
+    "location": "It lies in the middle of the fifth toe, between the proximal and distal phalanges.",
+    "structure": "It is short and broad, often quadrate, with a concave base and a pulley-like head. In many people the distal interphalangeal joint is absent because the middle and distal phalanges fuse.",
+    "function": "It gives attachment to flexor digitorum brevis and the extensor expansion and assists flexion of the lesser toe.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal and distal phalanges of fifth toe"],
+      ["Key landmarks", "Base, short shaft, head"]
+    ],
+    "clinical": "The fifth toe is frequently deformed by footwear, and fusion of its middle and distal phalanges can limit the range of motion without causing symptoms."
+  },
+  "middle-phalanx-of-fourth-finger-of-foot": {
+    "summary": "The intermediate bone of the fourth toe, lying between its proximal and distal phalanges.",
+    "location": "It lies in the middle of the fourth toe, between the proximal and distal phalanges.",
+    "structure": "It is a short quadrate bone with a concave base and a small head, usually separate from its distal phalanx. It is slightly larger than the middle phalanx of the fifth toe.",
+    "function": "It receives flexor digitorum brevis and the extensor expansion and allows flexion at the proximal interphalangeal joint.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal and distal phalanges of fourth toe"],
+      ["Key landmarks", "Base, short shaft, head"]
+    ],
+    "clinical": "Crossover toe or hammer toe deformity may involve contracture at its joints; symptomatic cases may need tendon release or arthroplasty."
+  },
+  "middle-phalanx-of-second-finger-of-foot": {
+    "summary": "The intermediate bone of the second toe, typically the longest middle phalanx of the foot.",
+    "location": "It lies in the middle of the second toe, between the proximal and distal phalanges.",
+    "structure": "It has a broad base, slender shaft and small trochlear head. It is longer than the middle phalanges of the third to fifth toes.",
+    "function": "It receives flexor digitorum brevis and the extensor expansion and acts as a lever for the proximal interphalangeal joint.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal and distal phalanges of second toe"],
+      ["Key landmarks", "Base, slender shaft, head"]
+    ],
+    "clinical": "The second toe frequently develops hammer or claw deformity from tendon imbalance, and its middle phalanx may need shortening or fusion for severe deformity."
+  },
+  "middle-phalanx-of-third-finger-of-foot": {
+    "summary": "The intermediate bone of the middle toe, between the proximal and distal phalanges.",
+    "location": "It lies in the middle of the third toe, between the proximal and distal phalanges.",
+    "structure": "It is short and quadrangular with a concave base and a small head. It is intermediate in length between the middle phalanges of the second and fourth toes.",
+    "function": "It anchors flexor digitorum brevis and the extensor apparatus and flexes the proximal interphalangeal joint.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal and distal phalanges of third toe"],
+      ["Key landmarks", "Base, short shaft, head"]
+    ],
+    "clinical": "It may be involved in hammer toe deformity or stubbed-toe injury; fractures are usually treated with neighbour strapping."
+  },
+  "navicular-bone": {
+    "summary": "The boat-shaped tarsal bone on the medial side of the midfoot, between the talus and the three cuneiform bones.",
+    "location": "It lies on the medial side of the foot, lateral to the cuboid, proximal to the cuneiforms and distal to the talus.",
+    "structure": "It has a convex proximal surface for the talar head, a concave distal surface with three facets for the cuneiforms, and a medial tuberosity. The tuberosity gives attachment to tibialis posterior.",
+    "function": "It forms the keystone of the medial longitudinal arch and receives the main insertion of tibialis posterior.",
+    "details": [
+      ["Type", "Tarsal bone, short bone"],
+      ["Articulates with", "Talus, medial, intermediate and lateral cuneiforms, cuboid"],
+      ["Key landmarks", "Navicular tuberosity, proximal articular concavity, facets for cuneiforms"]
+    ],
+    "clinical": "A navicular stress fracture causes midfoot pain in athletes; an accessory navicular can cause medial foot pain and tibialis posterior tendinopathy."
+  },
+  "patella": {
+    "summary": "The large sesamoid bone embedded in the quadriceps tendon, forming the kneecap and increasing the leverage of knee extension.",
+    "location": "It lies at the front of the knee, within the quadriceps tendon, anterior to the distal femur and femoral trochlea.",
+    "structure": "It is a flat, rounded triangular bone with a superior base, inferior apex, and anterior and posterior surfaces. The posterior surface has facets for the femoral condyles and is covered by thick cartilage.",
+    "function": "It protects the knee and increases the moment arm of the quadriceps femoris, improving extension torque.",
+    "details": [
+      ["Type", "Sesamoid bone"],
+      ["Articulates with", "Femur at the patellofemoral joint"],
+      ["Key landmarks", "Base, apex, medial and lateral facets, posterior articular surface"]
+    ],
+    "clinical": "The patella may dislocate laterally, especially with trochlear dysplasia, and fractures with extensor mechanism disruption require operative fixation."
+  },
+  "proximal-phalanx-of-fifth-finger-of-foot": {
+    "summary": "The first bone of the fifth toe, articulating with the fifth metatarsal and the middle phalanx.",
+    "location": "It lies at the base of the fifth toe, distal to the fifth metatarsal and proximal to the middle phalanx.",
+    "structure": "It is the shortest proximal phalanx of the foot, with a concave base, slender shaft and trochlear head. It is much smaller than the proximal phalanx of the hallux.",
+    "function": "It receives interossei and flexor tendon attachments and acts as the proximal lever of the fifth toe.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Fifth metatarsal, middle phalanx of fifth toe"],
+      ["Key landmarks", "Base, shaft, head"]
+    ],
+    "clinical": "Fractures usually follow stubbing or crush injuries and are treated with neighbour strapping; the fifth toe is often mobile and may curve inwards."
+  },
+  "proximal-phalanx-of-first-finger-of-foot": {
+    "summary": "The stout first bone of the big toe, larger than the other toe phalanges and articulating with the first metatarsal and distal phalanx.",
+    "location": "It lies at the base of the hallux, distal to the first metatarsal and proximal to the distal phalanx of the great toe.",
+    "structure": "It is the largest proximal phalanx of the foot, with a broad concave base, strong shaft and wide head. It has no middle phalanx, so its head meets the distal phalanx directly.",
+    "function": "It transmits weight and push-off force through the hallux and gives attachment to flexor hallucis brevis, abductor hallucis and adductor hallucis.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "First metatarsal, distal phalanx of hallux"],
+      ["Key landmarks", "Broad base, stout shaft, condylar head"]
+    ],
+    "clinical": "Fractures may follow crush injury or stubbing; displacement or intra-articular extension can disturb the first metatarsophalangeal joint and gait."
+  },
+  "proximal-phalanx-of-fourth-finger-of-foot": {
+    "summary": "The proximal bone of the fourth toe, between the fourth metatarsal and the middle phalanx.",
+    "location": "It lies at the base of the fourth toe, distal to the fourth metatarsal and proximal to the middle phalanx.",
+    "structure": "It has a concave base and a narrow shaft ending in a trochlear head. It is shorter than the proximal phalanges of the second and third toes but longer than that of the fifth.",
+    "function": "It receives interosseous muscle attachments and the extensor and flexor tendons and flexes the fourth toe.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Fourth metatarsal, middle phalanx of fourth toe"],
+      ["Key landmarks", "Base, shaft, trochlear head"]
+    ],
+    "clinical": "It is prone to hammer toe deformity when the plantar plate or flexor tendons contract; fractures are usually managed by neighbour strapping."
+  },
+  "proximal-phalanx-of-second-finger-of-foot": {
+    "summary": "The proximal bone of the second toe, typically the longest of the lesser toe phalanges.",
+    "location": "It lies at the base of the second toe, distal to the second metatarsal and proximal to the middle phalanx.",
+    "structure": "It has a concave base, long slender shaft and narrow trochlear head. It is longer than the proximal phalanges of the other lesser toes.",
+    "function": "It stabilises and flexes the second toe and provides attachment for interossei and the extensor expansion.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Second metatarsal, middle phalanx of second toe"],
+      ["Key landmarks", "Base, long shaft, trochlear head"]
+    ],
+    "clinical": "The long second toe is prone to hammer toe and to stress symptoms from footwear; its proximal phalanx may be shortened in surgery for an overriding toe."
+  },
+  "proximal-phalanx-of-third-finger-of-foot": {
+    "summary": "The proximal bone of the middle toe, between the third metatarsal and the middle phalanx.",
+    "location": "It lies at the base of the third toe, distal to the third metatarsal and proximal to the middle phalanx.",
+    "structure": "It has a concave base, slender shaft and trochlear head. It is intermediate in length between the proximal phalanges of the second and fourth toes.",
+    "function": "It supports the third toe and gives attachment to interossei and flexor tendons.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Third metatarsal, middle phalanx of third toe"],
+      ["Key landmarks", "Base, shaft, trochlear head"]
+    ],
+    "clinical": "It may be injured by stubbing or involved in claw or hammer toe deformity, which usually responds to footwear modification or tendon surgery."
+  },
+  "second-metatarsal-bone": {
+    "summary": "The second metatarsal, the longest and most firmly fixed metatarsal, recessed into the cuneiforms and key to the tarsometatarsal joint.",
+    "location": "It lies in the medial midfoot, between the intermediate cuneiform proximally and the proximal phalanx of the second toe distally.",
+    "structure": "It is the longest metatarsal. Its base is recessed between the medial and lateral cuneiforms, articulating with the intermediate cuneiform and with the adjacent cuneiforms and first metatarsal.",
+    "function": "It forms the central stable ray of the forefoot and a key component of Lisfranc stability, transmitting weight during gait.",
+    "details": [
+      ["Type", "Long bone, metatarsal"],
+      ["Articulates with", "Intermediate, medial and lateral cuneiforms, first and third metatarsals, proximal phalanx of second toe"],
+      ["Key landmarks", "Recessed base, long slender shaft, head"]
+    ],
+    "clinical": "The base is the key landmark in Lisfranc injuries; stress fractures of the second metatarsal shaft occur in runners and military recruits."
+  },
+  "sesamoid-bones-of-foot": {
+    "summary": "The small ossicles in the plantar tendons of the foot, chiefly the two beneath the first metatarsal head that protect the flexor hallucis longus tendon.",
+    "location": "They lie under the head of the first metatarsal in the tendons of flexor hallucis brevis, medial and lateral to the flexor hallucis longus tendon; the fifth metatarsal may also have one.",
+    "structure": "There are usually two constant sesamoids at the first metatarsophalangeal joint, one medial (tibial) and one lateral (fibular). They are embedded in the plantar plate and flexor hallucis brevis tendons.",
+    "function": "They absorb weight under the hallux, protect the flexor hallucis longus tendon and increase the lever arm of flexor hallucis brevis.",
+    "details": [
+      ["Type", "Sesamoid bones"],
+      ["Articulates with", "Plantar facets of the first metatarsal head"],
+      ["Key landmarks", "Medial and lateral sesamoids, plantar groove for flexor hallucis longus"]
+    ],
+    "clinical": "Sesamoiditis causes plantar forefoot pain, and fractures or bipartite sesamoids must be distinguished on radiographs or MRI."
+  },
+  "talus": {
+    "summary": "The ankle bone that articulates with the tibia and fibula above and the calcaneus and navicular below, transmitting weight to the foot.",
+    "location": "It lies at the back of the foot, between the distal tibia and fibula and the calcaneus, above the heel.",
+    "structure": "It has a body with a trochlear dome for the tibia, a posterior process, a neck and a rounded head articulating with the navicular. It has no muscle attachments and is covered largely by articular cartilage.",
+    "function": "It transmits body weight from the leg to the foot and allows dorsiflexion and plantarflexion at the ankle and inversion and eversion at the subtalar joint.",
+    "details": [
+      ["Type", "Tarsal bone, short bone"],
+      ["Articulates with", "Tibia, fibula, calcaneus, navicular"],
+      ["Key landmarks", "Trochlea, head, neck, posterior process"]
+    ],
+    "clinical": "Talar neck fractures may follow forced dorsiflexion and risk avascular necrosis of the talar body; posterior process fractures can be mistaken for an os trigonum."
+  },
+  "third-metatarsal-bone": {
+    "summary": "The middle metatarsal, articulating with the lateral cuneiform and supporting the transverse and medial arches.",
+    "location": "It lies in the central midfoot, between the lateral cuneiform proximally and the proximal phalanx of the third toe distally.",
+    "structure": "Its base articulates with the lateral cuneiform and has facets for the second and fourth metatarsals. It has a slender shaft, convex dorsally, and a rounded head.",
+    "function": "It forms the central ray of the forefoot and transmits load through the lateral cuneiform; interossei attach to its shaft.",
+    "details": [
+      ["Type", "Long bone, metatarsal"],
+      ["Articulates with", "Lateral cuneiform, second and fourth metatarsals, proximal phalanx of third toe"],
+      ["Key landmarks", "Base, shaft, head"]
+    ],
+    "clinical": "Stress fractures can affect the second and third metatarsal shafts, especially with increased training; most are managed with protected weight bearing."
+  },
+  "tibia": {
+    "summary": "The larger medial bone of the leg, the main weight-bearing bone between the knee and the ankle.",
+    "location": "It lies on the medial side of the leg, below the femur and medial to the fibula, extending from the knee to the ankle.",
+    "structure": "Its proximal end expands into medial and lateral condyles forming the tibial plateau and bearing the tibial tuberosity. The triangular shaft has a sharp anterior border, and the distal end forms the medial malleolus and the articular surface for the talus.",
+    "function": "It transmits body weight from the femur to the talus and provides attachment for the knee extensors, hamstrings and leg muscles.",
+    "details": [
+      ["Type", "Long bone"],
+      ["Articulates with", "Femur, fibula, talus"],
+      ["Key landmarks", "Tibial plateau, tibial tuberosity, medial malleolus, anterior border"]
+    ],
+    "clinical": "Tibial shaft fractures are common after direct trauma and may be open; a toddler fracture of the distal shaft can present with refusal to weight-bear."
+  },
+  "clavicle": {
+    "summary": "The S-shaped collarbone that props the shoulder away from the thorax and transmits forces from the upper limb to the axial skeleton.",
+    "location": "It lies at the top of the chest, between the manubrium of the sternum medially and the acromion of the scapula laterally.",
+    "structure": "It has a medial two-thirds convex forwards and a lateral third concave forwards. The medial end articulates at the sternoclavicular joint and the lateral end at the acromioclavicular joint. It is the first bone to ossify.",
+    "function": "It holds the shoulder laterally and transmits forces from the arm to the trunk while allowing a range of shoulder movement.",
+    "details": [
+      ["Type", "Long bone, modified"],
+      ["Articulates with", "Manubrium of sternum, scapula at the acromion"],
+      ["Key landmarks", "Sternal end, shaft, conoid tubercle, acromial end"]
+    ],
+    "clinical": "Fractures most often affect the middle third after a fall onto the shoulder; displaced fractures may tether the subclavian vessels or brachial plexus."
+  },
+  "scapula": {
+    "summary": "The flat triangular shoulder blade that lies on the back of the thorax and links the upper limb to the clavicle.",
+    "location": "It lies on the posterolateral thoracic wall, overlying the second to seventh ribs, with the humerus laterally and the clavicle anteriorly.",
+    "structure": "It has a body with subscapular and infraspinous fossae, a spine ending in the acromion, and a shallow glenoid cavity at its lateral angle. The coracoid process projects anteriorly.",
+    "function": "It gives attachment to the rotator cuff and periscapular muscles and forms the mobile base of the shoulder joint.",
+    "details": [
+      ["Type", "Flat bone"],
+      ["Articulates with", "Clavicle at the acromioclavicular joint, humerus at the glenohumeral joint"],
+      ["Key landmarks", "Glenoid cavity, acromion, coracoid process, spine, subscapular fossa"]
+    ],
+    "clinical": "Scapular fractures usually indicate high-energy trauma and may coexist with rib fractures or chest injury; winging of the scapula suggests long thoracic nerve palsy."
+  },
+  "maxilla": {
+    "summary": "The paired upper jaw bone that forms the midface, floor of the orbit, lateral nasal wall and upper dental arch.",
+    "location": "It lies in the centre of the face, below the orbit and above the mouth, articulating with the frontal, zygomatic, nasal, lacrimal, ethmoid, inferior concha, palatine and vomer bones.",
+    "structure": "It has a body with four surfaces and four processes: frontal, zygomatic, alveolar and palatine. The body contains the maxillary sinus, and the alveolar process carries the upper teeth.",
+    "function": "It supports the upper teeth, shapes the midface and encloses the maxillary sinus; muscles of facial expression and mastication attach to it.",
+    "details": [
+      ["Type", "Irregular facial bone, paired"],
+      ["Articulates with", "Frontal, zygomatic, nasal, lacrimal, ethmoid, inferior nasal concha, palatine, vomer, opposite maxilla"],
+      ["Key landmarks", "Alveolar process, infraorbital foramen, frontal and zygomatic processes, maxillary sinus"]
+    ],
+    "clinical": "Le Fort fractures involve the maxilla and can cause malocclusion and midface instability; maxillary sinusitis may cause facial pain and dental referral."
+  },
+  "upper-canine": {
+    "summary": "The pointed upper permanent tooth at the corner of the dental arch that guides the bite and has the longest root in the mouth.",
+    "location": "It lies at the corner of the upper dental arch, distal to the upper lateral incisor and mesial to the upper first premolar.",
+    "structure": "It has a single sturdy cusp, a convex labial surface with a prominent labial ridge, and a large single root that produces the canine eminence on the maxilla. Its cingulum is well developed on the palatal surface.",
+    "function": "It tears food and guides the mandible during lateral excursion, protecting the posterior teeth and supporting the facial profile at the corner of the mouth.",
+    "details": [
+      ["Type", "Permanent canine, single cusped"],
+      ["Roots", "Single long root"],
+      ["Key landmarks", "Cusp tip, labial ridge, cingulum, canine eminence"],
+      ["Occludes with", "Lower canine and first premolar"]
+    ],
+    "clinical": "A palatally impacted maxillary canine is common and may be detected when a primary canine is retained; orthodontic exposure or extraction may be needed."
+  },
+  "upper-first-molar-tooth": {
+    "summary": "The largest upper permanent molar, with three roots and an oblique ridge on its chewing surface.",
+    "location": "It lies at the back of the upper dental arch, distal to the upper second premolar and mesial to the upper second molar.",
+    "structure": "It has a broad rhomboidal crown with four main cusps and sometimes a fifth cusp, the cusp of Carabelli, on the mesiopalatal surface. Its three roots are palatal, mesiobuccal and distobuccal.",
+    "function": "It grinds food during chewing and takes a major share of the occlusal load of the upper arch.",
+    "details": [
+      ["Type", "Permanent molar, multirooted"],
+      ["Roots", "Three roots: palatal, mesiobuccal and distobuccal"],
+      ["Key landmarks", "Oblique ridge, cusp of Carabelli, rhomboidal occlusal outline"],
+      ["Occludes with", "Lower first and second molars"]
+    ],
+    "clinical": "It is commonly the first permanent tooth to erupt and is highly susceptible to caries; a retained root may require extraction, and its palatal root lies close to the maxillary sinus floor."
+  },
+  "upper-first-premolar": {
+    "summary": "The upper permanent premolar with two cusps and usually two roots, situated between the canine and the second premolar.",
+    "location": "It lies in the upper dental arch, distal to the upper canine and mesial to the upper second premolar.",
+    "structure": "It has a crown with buccal and palatal cusps of similar size, well-developed mesial and distal marginal ridges, and usually two roots, buccal and palatal. It has a distinctive mesial concavity on the root trunk.",
+    "function": "It assists in tearing and grinding food and can provide a guide plane for the mandible during lateral movement.",
+    "details": [
+      ["Type", "Permanent premolar, bicuspid"],
+      ["Roots", "Usually two roots, buccal and palatal"],
+      ["Key landmarks", "Buccal and palatal cusps, mesial concavity, root bifurcation"],
+      ["Occludes with", "Lower first and second premolars"]
+    ],
+    "clinical": "It is frequently extracted for orthodontic space; its roots lie close to the floor of the maxillary sinus, so extraction can create an oroantral communication."
+  },
+  "upper-lateral-incisor": {
+    "summary": "The smaller upper permanent incisor beside the central incisor, with a single root and a short blade-like crown.",
+    "location": "It lies in the upper dental arch between the upper medial incisor and the upper canine.",
+    "structure": "It has a chisel-shaped crown narrower than the central incisor, with a palatal fossa and cingulum. Its single root is slender and often curved distally at the apex.",
+    "function": "It cuts food and helps shape the upper dental arch and speech, particularly articulation of lingual sounds.",
+    "details": [
+      ["Type", "Permanent incisor, single cusped"],
+      ["Roots", "Single slender root, often curved distally"],
+      ["Key landmarks", "Labial surface, palatal cingulum, incisal edge"],
+      ["Occludes with", "Lower lateral incisor and canine"]
+    ],
+    "clinical": "It is frequently congenitally absent or peg-shaped in the maxilla, and its root may be injured in dental trauma or during extraction of an adjacent canine."
+  },
+  "upper-medial-incisor": {
+    "summary": "The broad upper permanent front tooth with a chisel-shaped crown and a single conical root.",
+    "location": "It lies at the front of the upper dental arch, medial to the upper lateral incisor and adjacent to the midline.",
+    "structure": "It has a wide shovel-shaped crown with distinct mesial and distal incisal angles, a smooth convex labial surface and a palatal cingulum. Its single root is conical and typically straight.",
+    "function": "It cuts food during biting and supports the upper lip and dental arch; the mesial surfaces of the two medial incisors meet at the midline.",
+    "details": [
+      ["Type", "Permanent incisor, single cusped"],
+      ["Roots", "Single conical root"],
+      ["Key landmarks", "Incisal edge, palatal cingulum, mesial contact area"],
+      ["Occludes with", "Lower medial and lateral incisors"]
+    ],
+    "clinical": "It is the tooth most often injured in facial trauma, and an avulsed tooth needs immediate replantation or storage in a suitable medium."
+  }
+}

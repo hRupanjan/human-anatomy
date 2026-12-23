@@ -1,0 +1,564 @@
+{
+  "anterior-cells-of-ethmoid-bone": {
+    "function": "Their mucosa produces secretions that reach the middle nasal meatus, often through the ethmoidal infundibulum.",
+    "details": [
+      [
+        "Type",
+        "Paranasal air cells"
+      ],
+      [
+        "Location",
+        "Anterior ethmoidal labyrinth"
+      ],
+      [
+        "Drains into",
+        "Middle nasal meatus, often via the ethmoidal infundibulum"
+      ],
+      [
+        "Relations",
+        "Medial to the lamina papyracea and orbit"
+      ]
+    ]
+  },
+  "posterior-cells-of-ethmoid-bone": {
+    "structure": "These thin-walled cavities are usually fewer and larger than those of the anterior group. In some people a posterior cell extends above or lateral to the sphenoid sinus and lies against the optic canal.",
+    "details": [
+      [
+        "Type",
+        "Paranasal air cells"
+      ],
+      [
+        "Location",
+        "Posterior ethmoidal labyrinth"
+      ],
+      [
+        "Drains into",
+        "Superior nasal meatus"
+      ],
+      [
+        "Relations",
+        "Near the sphenoid sinus, with a variable relationship to the optic canal"
+      ]
+    ],
+    "clinical": "In a posterior ethmoidal cell that borders the optic canal, inflammation or endoscopic surgery can threaten the optic nerve and vision."
+  },
+  "pisiform-bone": {
+    "location": "It sits on the palmar surface of the triquetrum on the medial side of the wrist, where it forms the medial boundary of Guyon's canal."
+  },
+  "hamate-bone": {
+    "location": "It lies on the medial side of the distal carpal row, proximal to the fourth and fifth metacarpals and distal to the triquetrum.",
+    "structure": "Its body has a narrow proximal apex and a broad distal base with two facets for the fourth and fifth metacarpals. The hook projects into the palm, forming the lateral boundary of Guyon's canal and the medial boundary of the carpal tunnel.",
+    "function": "It supports the ulnar side of the wrist and gives attachment to the flexor retinaculum and hypothenar muscles.",
+    "details": [
+      [
+        "Type",
+        "Carpal bone, short bone"
+      ],
+      [
+        "Articulates with",
+        "Triquetrum, capitate, fourth and fifth metacarpals, and sometimes the lunate"
+      ],
+      [
+        "Key landmarks",
+        "Hook of hamate, body, facets"
+      ]
+    ]
+  },
+  "lunate-bone": {
+    "details": [
+      [
+        "Type",
+        "Carpal bone, short bone"
+      ],
+      [
+        "Articulates with",
+        "Radius, scaphoid, triquetrum, capitate, and sometimes the hamate"
+      ],
+      [
+        "Key landmarks",
+        "Crescentic body, proximal surface, distal concavity"
+      ]
+    ]
+  },
+  "first-metacarpal-bone": {
+    "clinical": "A Bennett fracture is an intra-articular fracture-dislocation at the base. A Rolando fracture is a comminuted intra-articular fracture at the base."
+  },
+  "distal-phalanx-of-first-finger-of-hand": {
+    "clinical": "Crush injuries can fracture the tuft and tear the nail bed. Flexor pollicis longus can avulse a fragment from the palmar base of the bone."
+  },
+  "proximal-phalanx-of-fifth-finger-of-hand": {
+    "structure": "Its concave base meets the rounded fifth metacarpal head, its shaft is flattened, and its head has two condyles.",
+    "function": "It gives attachment to intrinsic hand muscles, supports the flexor tendon sheath and forms part of the proximal interphalangeal joint."
+  },
+  "proximal-phalanx-of-first-finger-of-hand": {
+    "function": "It gives attachment to intrinsic thumb muscles and extensor pollicis brevis. It forms a lever for thumb motion at the metacarpophalangeal joint.",
+    "clinical": "The ulnar collateral ligament can avulse a fragment from the base of the bone at the thumb metacarpophalangeal joint."
+  },
+  "second-metacarpal-bone": {
+    "structure": "Its grooved base articulates chiefly with the trapezoid, with smaller facets for the trapezium, capitate and third metacarpal. Its shaft is stout and its head is rounded.",
+    "details": [
+      [
+        "Type",
+        "Long bone, metacarpal"
+      ],
+      [
+        "Articulates with",
+        "Trapezium, trapezoid, capitate, third metacarpal and proximal phalanx of second finger"
+      ],
+      [
+        "Key landmarks",
+        "Grooved base, long shaft, rounded head"
+      ]
+    ]
+  },
+  "triquetrum-bone": {
+    "structure": "It is pyramidal, with a lateral facet for the lunate and a curved distal facet for the hamate. A small oval facet on its palmar surface articulates with the pisiform."
+  },
+  "arytenoid-cartilage": {
+    "details": [
+      [
+        "Type",
+        "Paired cartilage, mostly hyaline with elastic cartilage at the apex and vocal process"
+      ],
+      [
+        "Articulates with",
+        "Cricoid lamina, corniculate cartilage"
+      ],
+      [
+        "Key landmarks",
+        "Vocal process, muscular process, apex, base"
+      ]
+    ]
+  },
+  "cricoid-cartilage": {
+    "structure": "It has a narrow anterior arch and broad posterior lamina. The arytenoid facets are on the upper border of the lamina, and the thyroid facets lie on the lateral surfaces near the arch and lamina junction. The posterior cricoarytenoid muscles attach to the back of the lamina.",
+    "details": [
+      [
+        "Type",
+        "Hyaline cartilage"
+      ],
+      [
+        "Articulates with",
+        "Thyroid cartilage and arytenoid cartilages"
+      ],
+      [
+        "Key landmarks",
+        "Anterior arch, posterior lamina, cricothyroid joint"
+      ]
+    ]
+  },
+  "incus": {
+    "location": "Its body and short process lie in the epitympanic recess of the middle ear. The long process descends to meet the stapes.",
+    "function": "It transfers vibrations from the malleus to the stapes. Together the ossicles improve the transfer of sound energy from air to the fluid of the inner ear."
+  },
+  "malleus": {
+    "location": "Its head lies in the epitympanic recess of the middle ear. Its handle descends along the inner surface of the tympanic membrane.",
+    "details": [
+      [
+        "Type",
+        "Auditory ossicle"
+      ],
+      [
+        "Articulates with",
+        "Incus"
+      ],
+      [
+        "Key landmarks",
+        "Head, neck, manubrium, lateral process"
+      ]
+    ]
+  },
+  "nasal-septal-cartilage": {
+    "details": [
+      [
+        "Type",
+        "Hyaline cartilage"
+      ],
+      [
+        "Relations",
+        "Perpendicular plate of the ethmoid, vomer and maxillary crest. It is continuous with the upper lateral nasal cartilages."
+      ],
+      [
+        "Key landmarks",
+        "Anterior septal angle, posteroinferior border, mucoperichondrium"
+      ]
+    ]
+  },
+  "palatine-bone": {
+    "structure": "Its horizontal plate forms the back of the hard palate, and its perpendicular plate forms part of the lateral nasal wall. It has orbital, sphenoidal and pyramidal processes and carries the palatine canals."
+  },
+  "parietal-bone": {
+    "structure": "It is quadrilateral and curved, with superior and inferior temporal lines externally and grooves for meningeal vessels internally. Its anteroinferior angle contributes to the pterion, and its posteroinferior angle contributes to the asterion.",
+    "function": "It protects the brain. Its inferior temporal line marks the upper limit of the origin of temporalis, and its superior temporal line gives attachment to the temporal fascia."
+  },
+  "sinus-of-frontal-bone": {
+    "structure": "The sinuses are usually asymmetrical and separated by a thin septum. They vary in size and drain through the frontal recess, either directly into the middle meatus or via the ethmoidal infundibulum.",
+    "details": [
+      [
+        "Type",
+        "Paranasal air sinus"
+      ],
+      [
+        "Drains into",
+        "Middle nasal meatus through the frontal recess"
+      ],
+      [
+        "Relations",
+        "Above the orbit and anterior to the anterior cranial fossa"
+      ]
+    ]
+  },
+  "thyroid-cartilage": {
+    "details": [
+      [
+        "Type",
+        "Hyaline cartilage"
+      ],
+      [
+        "Articulates with",
+        "Cricoid cartilage via the inferior horns"
+      ],
+      [
+        "Connections",
+        "Hyoid bone via the thyrohyoid membrane"
+      ],
+      [
+        "Key landmarks",
+        "Laminae, laryngeal prominence, superior and inferior horns, anterior commissure"
+      ]
+    ],
+    "clinical": "Thyroid cartilage fractures can threaten the airway. The median cricothyroid ligament lies between the lower border of the thyroid cartilage and the cricoid arch."
+  },
+  "vomer": {
+    "structure": "It is a flat quadrilateral plate. The paired alae on its upper border embrace the rostrum of the sphenoid. Its lower border meets the nasal crests of the maxillae and palatine bones, and its anterior border meets the perpendicular plate of the ethmoid and septal cartilage."
+  },
+  "distal-phalanx-of-fifth-finger-of-foot": {
+    "location": "It lies at the tip of the fifth toe. When the toe has two phalanges, the distal segment follows the proximal phalanx.",
+    "structure": "It has a short body and small distal tuberosity. In a three-phalanged fifth toe its base meets the middle phalanx. The middle and distal phalanges are often fused."
+  },
+  "distal-phalanx-of-fourth-finger-of-foot": {
+    "function": "It supports the nail bed and toe pulp. Flexor digitorum longus inserts on the plantar aspect of its base."
+  },
+  "fourth-metatarsal-bone": {
+    "summary": "The metatarsal of the fourth toe, articulating chiefly with the cuboid and supporting the transverse arch.",
+    "structure": "Its base meets the cuboid and has facets for the third and fifth metatarsals. It may also meet the lateral cuneiform. Its slender shaft ends in a rounded head.",
+    "details": [
+      [
+        "Type",
+        "Long bone, metatarsal"
+      ],
+      [
+        "Articulates with",
+        "Cuboid, third and fifth metatarsals, proximal phalanx of fourth toe, and sometimes the lateral cuneiform"
+      ],
+      [
+        "Key landmarks",
+        "Base, shaft, head"
+      ]
+    ]
+  },
+  "lateral-cuneiform-bone": {
+    "structure": "It is wedge-shaped with a broad dorsal surface and a narrow plantar edge. It meets the navicular proximally, the intermediate cuneiform medially, the cuboid laterally and the third metatarsal distally. Smaller facets may meet the second and fourth metatarsals.",
+    "details": [
+      [
+        "Type",
+        "Tarsal bone, short bone"
+      ],
+      [
+        "Articulates with",
+        "Navicular, cuboid, intermediate cuneiform, third metatarsal, with facets for the second and fourth metatarsals that may vary"
+      ],
+      [
+        "Key landmarks",
+        "Wedge-shaped body, dorsal surface, plantar edge"
+      ]
+    ]
+  },
+  "navicular-bone": {
+    "location": "It lies on the medial side of the midfoot, medial to the cuboid, proximal to the cuneiforms and distal to the talus.",
+    "structure": "Its concave proximal surface receives the talar head. Its convex distal surface has three facets for the cuneiforms. The medial tuberosity gives attachment to tibialis posterior.",
+    "details": [
+      [
+        "Type",
+        "Tarsal bone, short bone"
+      ],
+      [
+        "Articulates with",
+        "Talus, medial, intermediate and lateral cuneiforms, and sometimes the cuboid"
+      ],
+      [
+        "Key landmarks",
+        "Navicular tuberosity, concave proximal surface, facets for cuneiforms"
+      ]
+    ]
+  },
+  "medial-cuneiform-bone": {
+    "structure": "It is wedge-shaped with a broad plantar edge and narrow dorsal edge. It articulates with the navicular, first and second metatarsals and intermediate cuneiform. Its medial surface is subcutaneous.",
+    "function": "It supports the medial longitudinal arch. Tibialis anterior attaches on its medial and plantar aspect and fibularis longus attaches on its plantar aspect."
+  },
+  "proximal-phalanx-of-fifth-finger-of-foot": {
+    "summary": "The first bone of the fifth toe, forming the toe's joint with the fifth metatarsal.",
+    "location": "It lies at the base of the fifth toe, distal to the fifth metatarsal and proximal to the middle or fused distal segment.",
+    "function": "It forms the proximal lever of the fifth toe and gives attachment to abductor digiti minimi and flexor digiti minimi brevis.",
+    "details": [
+      [
+        "Type",
+        "Long bone, phalanx"
+      ],
+      [
+        "Articulates with",
+        "Fifth metatarsal and middle phalanx, or the fused distal segment in a two-phalanged toe"
+      ],
+      [
+        "Key landmarks",
+        "Base, shaft, head"
+      ]
+    ]
+  },
+  "proximal-phalanx-of-fourth-finger-of-foot": {
+    "function": "It receives the fourth toe's plantar interosseous muscle at its base and supports the extensor expansion and flexor tendon sheath.",
+    "clinical": "The proximal interphalangeal joint can develop a fixed flexion deformity in hammer toe. Stable fractures are usually managed with neighbour strapping."
+  },
+  "proximal-phalanx-of-third-finger-of-foot": {
+    "function": "It supports the third toe and provides attachment for dorsal and plantar interossei and the flexor tendon sheath."
+  },
+  "second-metatarsal-bone": {
+    "structure": "It is the longest metatarsal. Its base is recessed between the medial and lateral cuneiforms and articulates with all three cuneiforms and the third metatarsal. A facet for the first metatarsal may also be present.",
+    "details": [
+      [
+        "Type",
+        "Long bone, metatarsal"
+      ],
+      [
+        "Articulates with",
+        "All three cuneiforms, third metatarsal and proximal phalanx of second toe, sometimes also the first metatarsal"
+      ],
+      [
+        "Key landmarks",
+        "Recessed base, long slender shaft, head"
+      ]
+    ]
+  },
+  "talus": {
+    "summary": "The ankle bone that transmits weight from the tibia to the foot and articulates with the fibula, calcaneus and navicular."
+  },
+  "upper-first-premolar": {
+    "structure": "Its crown has a prominent buccal cusp and a shorter palatal cusp. It commonly has separate buccal and palatal roots, with a distinctive mesial concavity that can extend from the crown onto the root."
+  },
+  "upper-lateral-incisor": {
+    "details": [
+      [
+        "Type",
+        "Permanent incisor"
+      ],
+      [
+        "Roots",
+        "Single slender root, often curved distally"
+      ],
+      [
+        "Key landmarks",
+        "Labial surface, palatal cingulum, incisal edge"
+      ],
+      [
+        "Occludes with",
+        "Lower lateral incisor and canine"
+      ]
+    ]
+  },
+  "upper-medial-incisor": {
+    "details": [
+      [
+        "Type",
+        "Permanent incisor"
+      ],
+      [
+        "Roots",
+        "Single conical root"
+      ],
+      [
+        "Key landmarks",
+        "Incisal edge, palatal cingulum, mesial contact area"
+      ],
+      [
+        "Occludes with",
+        "Lower medial and lateral incisors"
+      ]
+    ]
+  },
+  "upper-second-premolar": {
+    "summary": "The usually single-rooted upper permanent premolar between the first premolar and first molar, with two cusps of nearly equal height.",
+    "structure": "It has a rounded crown with buccal and palatal cusps of nearly equal height and usually a single root. Its cusps are less sharply pointed than those of the first premolar.",
+    "details": [
+      [
+        "Type",
+        "Permanent premolar, bicuspid"
+      ],
+      [
+        "Roots",
+        "Usually single root"
+      ],
+      [
+        "Key landmarks",
+        "Buccal and palatal cusps, rounded occlusal surface"
+      ],
+      [
+        "Occludes with",
+        "Lower second premolar and first molar"
+      ]
+    ]
+  },
+  "lower-lateral-incisor": {
+    "summary": "The lower permanent incisor beside the central incisor, with a chisel-shaped crown that is usually slightly wider than the central incisor's.",
+    "details": [
+      [
+        "Type",
+        "Permanent incisor"
+      ],
+      [
+        "Roots",
+        "Single slender root"
+      ],
+      [
+        "Key landmarks",
+        "Narrow incisal edge, lingual cingulum, distal twist"
+      ],
+      [
+        "Occludes with",
+        "Upper medial and lateral incisors"
+      ]
+    ]
+  },
+  "lower-medial-incisor": {
+    "details": [
+      [
+        "Type",
+        "Permanent incisor"
+      ],
+      [
+        "Roots",
+        "Single slender root"
+      ],
+      [
+        "Key landmarks",
+        "Narrow incisal edge, lingual cingulum, midline contact"
+      ],
+      [
+        "Occludes with",
+        "Upper medial incisor"
+      ]
+    ]
+  },
+  "mandible": {
+    "summary": "The lower jaw bone carries the lower teeth and moves at the paired temporomandibular joints.",
+    "details": [
+      [
+        "Type",
+        "Irregular facial bone, unpaired"
+      ],
+      [
+        "Articulates with",
+        "Temporal bones at the temporomandibular joints"
+      ],
+      [
+        "Key landmarks",
+        "Mental protuberance, mental foramen, angle, ramus, condylar and coronoid processes"
+      ]
+    ]
+  },
+  "seventh-rib": {
+    "clinical": "A seventh rib fracture can injure the lung or the upper abdominal organs, depending on the site of fracture and the position of the diaphragm."
+  },
+  "tenth-rib": {
+    "summary": "A lower false rib whose head usually has a single facet. Its costal cartilage may join the ninth cartilage or end freely.",
+    "location": "It lies below the ninth rib and above the eleventh, curving forwards from the T10 vertebra towards the costal margin.",
+    "structure": "Its head usually has one facet for T10, though a second facet can occur. It has a tubercle for the T10 transverse process, an angle and a costal groove. Its costal cartilage sometimes ends freely.",
+    "details": [
+      [
+        "Type",
+        "Atypical rib, false rib"
+      ],
+      [
+        "Articulates with",
+        "Usually T10 only posteriorly. Its cartilage may connect with the ninth costal cartilage."
+      ],
+      [
+        "Key landmarks",
+        "Head, tubercle, angle, costal groove"
+      ]
+    ],
+    "clinical": "A tenth rib fracture after blunt trauma can accompany splenic or hepatic injury."
+  },
+  "eleventh-rib": {
+    "clinical": "Fracture after blunt flank trauma can accompany injury to the kidney or other nearby organs."
+  },
+  "body-of-sternum": {
+    "structure": "It is flat and elongated and is broader in its lower part. Its lateral borders have notches for the second to seventh costal cartilages. The second cartilage meets it at the manubriosternal junction, and the seventh lies next to the xiphisternal junction."
+  },
+  "costal-cartilage-of-fourth-rib": {
+    "function": "It permits movement of the fourth rib and contributes to elastic recoil of the anterior chest wall during breathing."
+  },
+  "costal-cartilage-of-seventh-rib": {
+    "structure": "It is a long curved bar of hyaline cartilage running medially and upwards to the lower sternum. Its lower border forms the upper part of the costal margin and meets the eighth costal cartilage."
+  },
+  "costal-cartilage-of-tenth-rib": {
+    "summary": "The hyaline cartilage at the front of the tenth rib. It may join the ninth costal cartilage or end freely.",
+    "location": "It lies at the lower edge of the rib cage, below the ninth costal cartilage.",
+    "structure": "It is a short curved bar attached laterally to the tenth rib. Its medial end varies and may be continuous with the costal margin or lie free in the abdominal wall.",
+    "details": [
+      [
+        "Type",
+        "Hyaline cartilage"
+      ],
+      [
+        "Connects",
+        "Tenth rib to the ninth costal cartilage when joined to the costal margin"
+      ],
+      [
+        "Key landmarks",
+        "Costochondral junction, variable medial end"
+      ]
+    ]
+  },
+  "vertebra-c5": {
+    "clinical": "A disc herniation at C5-C6 can compress the C6 root, causing pain or altered sensation along the radial forearm and thumb, with possible weakness of elbow flexion or wrist extension."
+  },
+  "vertebra-l3": {
+    "clinical": "The L3 transverse process can fracture after blunt trauma. Such a fracture can accompany other injuries of the abdomen or spine."
+  },
+  "vertebra-t10": {
+    "structure": "The body usually bears one complete facet on each side for the head of the tenth rib. In a variant with a double-faceted tenth rib, T10 bears a superior demifacet and the rib also meets T9. The transverse process has a facet for the tenth rib tubercle.",
+    "clinical": "A fracture of the T10 vertebra may follow a fall or occur in osteoporosis. The T10 dermatome is tested at the umbilicus and refers to a spinal nerve level."
+  },
+  "vertebra-t12": {
+    "function": "It supports the trunk and forms the transition between thoracic and lumbar movement. The spinal canal at this level contains the lower spinal cord."
+  },
+  "zygomatic-bone": {
+    "structure": "It has frontal and temporal processes and lateral, temporal and orbital surfaces. The orbital surface has one or more zygomatico-orbital openings. The zygomaticofacial and zygomaticotemporal foramina open on the lateral and temporal surfaces respectively."
+  },
+  "cuboid-bone": {
+    "structure": "It is roughly cube-shaped, with a posterior facet for the calcaneus, anterior facets for the fourth and fifth metatarsals and a medial facet for the lateral cuneiform. A navicular facet may also be present. The fibularis longus tendon runs in a groove on its plantar surface.",
+    "details": [
+      [
+        "Type",
+        "Tarsal bone, short bone"
+      ],
+      [
+        "Articulates with",
+        "Calcaneus, fourth and fifth metatarsals, lateral cuneiform, and sometimes the navicular"
+      ],
+      [
+        "Key landmarks",
+        "Groove for fibularis longus tendon, plantar tuberosity, calcaneal process"
+      ]
+    ]
+  },
+  "stapes": {
+    "location": "It lies in the middle ear next to its medial wall, between the incus and the oval window of the vestibule."
+  },
+  "fifth-rib": {
+    "location": "It lies below the fourth rib and above the sixth, curving from its joints with T4 and T5 to the fifth costal cartilage near the sternum."
+  },
+  "fourth-rib": {
+    "location": "It lies below the third rib and above the fifth, curving from its joints with T3 and T4 to the fourth costal cartilage near the sternum."
+  }
+}

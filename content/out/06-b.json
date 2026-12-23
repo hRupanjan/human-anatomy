@@ -1,0 +1,333 @@
+{
+  "oblique-head-of-adductor-pollicis": {
+    "summary": "The upper, fan-shaped head of the thumb's adductor, which draws the thumb back into the plane of the palm.",
+    "location": "It lies deep in the palm above the metacarpal bones, medial to the thenar muscles and beneath the flexor tendons and lumbricals.",
+    "structure": "It arises by several slips from the capitate bone, the bases of the second and third metacarpals, the intercarpal ligaments and the sheath of flexor carpi radialis. Its fibres pass obliquely to join the transverse head and flexor pollicis brevis in inserting on the ulnar side of the base of the proximal phalanx of the thumb.",
+    "function": "It adducts the thumb, bringing it back into the plane of the palm, and assists flexion of the thumb at the metacarpophalangeal joint.",
+    "details": [
+      ["Origin", "Capitate bone, bases of the second and third metacarpals, intercarpal ligaments and the sheath of flexor carpi radialis"],
+      ["Insertion", "Ulnar side of the base of the proximal phalanx of the thumb, with the transverse head and flexor pollicis brevis"],
+      ["Nerve supply", "Deep branch of the ulnar nerve (C8, T1)"],
+      ["Action", "Adducts the thumb and assists flexion of its metacarpophalangeal joint"]
+    ],
+    "clinical": "Froment's test, in which the patient grips a card between the thumb and index finger, exposes weakness of this muscle in ulnar nerve palsy because the thumb flexes to compensate."
+  },
+  "opponens-digiti-minimi-muscle-of-hand": {
+    "summary": "A small hypothenar muscle that draws the little finger across the palm so that it can face the thumb.",
+    "location": "It lies deep in the hypothenar eminence beneath abductor digiti minimi and flexor digiti minimi, covering the palmar surface of the fifth metacarpal.",
+    "structure": "It arises from the convexity of the hook of the hamate and the adjacent part of the flexor retinaculum and runs along the whole length of the ulnar margin of the fifth metacarpal bone.",
+    "function": "It flexes and rotates the fifth metacarpal at the carpometacarpal joint, cupping the palm and bringing the little finger round to face the thumb.",
+    "details": [
+      ["Origin", "Hook of the hamate and the adjacent part of the flexor retinaculum"],
+      ["Insertion", "Ulnar margin of the whole length of the fifth metacarpal bone"],
+      ["Nerve supply", "Deep branch of the ulnar nerve (C8, T1)"],
+      ["Action", "Flexes and rotates the fifth metacarpal, opposing the little finger to the thumb"]
+    ],
+    "clinical": "Ulnar nerve palsy weakens it with the other hypothenar muscles, limiting the ability to cup the palm and oppose the little finger to the thumb."
+  },
+  "opponens-pollicis-muscle": {
+    "summary": "The deepest thenar muscle, which draws the thumb across the palm so that its tip can meet the fingers.",
+    "location": "It lies on the radial side of the palm deep to abductor pollicis brevis and lateral to flexor pollicis brevis, over the first metacarpal.",
+    "structure": "It arises from the flexor retinaculum and the tubercle of the trapezium and passes downwards and laterally to insert along the whole length of the radial side of the first metacarpal bone.",
+    "function": "It flexes and rotates the first metacarpal at the carpometacarpal joint, cupping the palm and bringing the thumb round to face the fingers.",
+    "details": [
+      ["Origin", "Flexor retinaculum and the tubercle of the trapezium"],
+      ["Insertion", "Radial margin of the whole length of the first metacarpal bone"],
+      ["Nerve supply", "Recurrent branch of the median nerve, supplied by the ulnar nerve in a minority of people"],
+      ["Blood supply", "Superficial palmar arch"],
+      ["Action", "Flexes and medially rotates the first metacarpal, producing opposition of the thumb"]
+    ],
+    "clinical": "Median nerve palsy paralyses this muscle and destroys opposition of the thumb, and restoration of opposition by tendon transfer is a classic reconstructive operation."
+  },
+  "palmar-interossei-muscles": {
+    "summary": "Three or four small unipennate muscles between the metacarpals that draw the fingers together towards the middle line of the hand.",
+    "location": "They lie on the palmar surfaces of the metacarpal bones deep in the palm, and are smaller than the dorsal interossei.",
+    "structure": "Each arises from the shaft of the metacarpal of the finger it acts on and inserts into the base of the proximal phalanx and the extensor expansion of that finger, serving the index, ring and little fingers. A first slip on the medial side of the thumb metacarpal is present in most people but is often counted with adductor pollicis.",
+    "function": "They adduct the fingers towards the middle line of the hand and assist flexion at the metacarpophalangeal joints and extension at the interphalangeal joints.",
+    "details": [
+      ["Origin", "Palmar surfaces of the shafts of the metacarpal bones of the fingers on which they act"],
+      ["Insertion", "Bases of the proximal phalanges and the extensor expansions of the index, ring and little fingers"],
+      ["Nerve supply", "Deep branch of the ulnar nerve (C8, T1)"],
+      ["Blood supply", "Palmar metacarpal arteries from the deep palmar arch"],
+      ["Action", "Adduct the fingers towards the middle line of the hand and assist flexion of the metacarpophalangeal joints"]
+    ],
+    "clinical": "Ulnar nerve palsy paralyses these muscles along with adductor pollicis, weakening grip between the fingers and producing Froment's sign when the patient pinches an object."
+  },
+  "superficial-head-of-flexor-pollicis-brevis": {
+    "summary": "The upper head of the short flexor of the thumb, arising from the flexor retinaculum and bending the thumb at its metacarpophalangeal joint.",
+    "location": "It lies within the thenar eminence on the radial side of the palm, superficial to the deep head and lateral to the tendon of flexor pollicis longus.",
+    "structure": "It arises from the distal edge of the flexor retinaculum and the tubercle of the trapezium and runs along the radial side of the flexor pollicis longus tendon. It joins the deep head to insert on the radial side of the base of the proximal phalanx, with a sesamoid bone between the two tendons.",
+    "function": "It flexes the thumb at the metacarpophalangeal joint and assists flexion and medial rotation of the first metacarpal.",
+    "details": [
+      ["Origin", "Distal edge of the flexor retinaculum and the tubercle of the trapezium"],
+      ["Insertion", "Radial side of the base of the proximal phalanx of the thumb, together with the deep head"],
+      ["Nerve supply", "Lateral terminal branch of the median nerve"],
+      ["Blood supply", "Superficial palmar branches of the radial artery"],
+      ["Action", "Flexes the thumb at the metacarpophalangeal joint"]
+    ],
+    "clinical": "Carpal tunnel compression weakens this head with the other thenar muscles, while ulnar nerve lesions usually spare it, so testing the heads separately helps to distinguish the two injuries."
+  },
+  "transverse-head-of-adductor-pollicis": {
+    "summary": "The broad, straight head of the thumb's adductor, stretching across the palm from the third metacarpal.",
+    "location": "It lies deep in the middle of the palm across the metacarpal bones, beneath the long flexor tendons and the lumbricals.",
+    "structure": "It is triangular and arises by a broad base from the palmar surface of the lower two thirds of the third metacarpal bone. Its fibres converge to insert with the oblique head and flexor pollicis brevis on the ulnar side of the base of the proximal phalanx of the thumb.",
+    "function": "It adducts the thumb strongly into the plane of the palm, the movement used when gripping an object between the thumb and the fingers.",
+    "details": [
+      ["Origin", "Palmar surface of the lower two thirds of the third metacarpal bone"],
+      ["Insertion", "Ulnar side of the base of the proximal phalanx of the thumb, with the oblique head"],
+      ["Nerve supply", "Deep branch of the ulnar nerve (C8, T1)"],
+      ["Action", "Adducts the thumb"]
+    ],
+    "clinical": "The radial artery passes between the two heads of adductor pollicis as it enters the palm to form the deep palmar arch, and weakness of the muscle from ulnar nerve palsy is revealed by Froment's sign."
+  },
+  "lateral-head-of-triceps-brachii": {
+    "summary": "The outer head of the triceps, arising above the groove for the radial nerve and straightening the elbow.",
+    "location": "It lies on the back of the humerus lateral to the long head, covering the upper part of the groove for the radial nerve.",
+    "structure": "It arises from the posterior surface of the humerus above and lateral to the radial nerve groove, and from the lateral intermuscular septum. Its fibres converge with the other heads into the common tendon on the olecranon.",
+    "function": "It extends the elbow powerfully and is most active when extension is resisted.",
+    "details": [
+      ["Origin", "Posterior surface of the humerus above and lateral to the radial nerve groove, and the lateral intermuscular septum"],
+      ["Insertion", "Olecranon process of the ulna, via the common triceps tendon"],
+      ["Nerve supply", "Radial nerve (C6 to C8)"],
+      ["Action", "Extends the elbow"]
+    ],
+    "clinical": "Fractures of the humeral shaft can injure the radial nerve where it lies against the bone between the lateral and medial heads, weakening all three heads of the triceps and the extensors of the wrist and fingers."
+  },
+  "long-head-of-triceps-brachii": {
+    "summary": "The inner head of the triceps, arising from the scapula and so acting at both the shoulder and the elbow.",
+    "location": "It runs down the back of the arm between teres minor above and teres major below, medial to the lateral and medial heads.",
+    "structure": "It arises from the infraglenoid tubercle of the scapula and descends between teres minor and teres major before joining the common tendon. Because it crosses the shoulder joint, it acts at both the shoulder and the elbow.",
+    "function": "It extends the elbow and assists extension and adduction of the shoulder, steadying the humeral head during movements of the arm.",
+    "details": [
+      ["Origin", "Infraglenoid tubercle of the scapula"],
+      ["Insertion", "Olecranon process of the ulna, via the common triceps tendon"],
+      ["Nerve supply", "Radial nerve (C6 to C8)"],
+      ["Action", "Extends the elbow and assists extension and adduction of the shoulder"]
+    ],
+    "clinical": "It forms the medial boundary of the quadrangular space, through which the axillary nerve and posterior circumflex humeral artery pass, so injuries in this region can damage those structures."
+  },
+  "medial-head-of-triceps-brachii": {
+    "summary": "The deep lower head of the triceps, largely hidden by the other two heads and visible only just above the elbow.",
+    "location": "It lies on the back of the distal half of the humerus deep to the lateral and long heads, and can be seen and felt only above the elbow.",
+    "structure": "It arises from the posterior surface of the humerus below the radial nerve groove and from both intermuscular septa. It is the broadest of the three heads and joins the common tendon that inserts on the olecranon.",
+    "function": "It extends the elbow and is the head most active in slow extension and when the elbow is already partly bent.",
+    "details": [
+      ["Origin", "Posterior surface of the humerus below the radial nerve groove, and the medial and lateral intermuscular septa"],
+      ["Insertion", "Olecranon process of the ulna, via the common triceps tendon"],
+      ["Nerve supply", "Radial nerve (C6 to C8)"],
+      ["Action", "Extends the elbow"]
+    ],
+    "clinical": "The radial nerve lies against the humerus just above this muscle in the spiral groove, so a mid-shaft fracture can damage the nerve and weaken elbow extension along with wrist and finger extension."
+  },
+  "abductor-pollicis-longus": {
+    "summary": "A deep muscle of the forearm whose tendon runs round the radius to pull the thumb away from the palm at the wrist.",
+    "location": "It lies on the back of the forearm just below the supinator, its tendon crossing the lower radius to reach the base of the thumb metacarpal.",
+    "structure": "It arises from the back of the ulna below the anconeus, from the interosseous membrane and from the middle third of the back of the radius. Its tendon runs with that of extensor pollicis brevis in a groove on the lateral side of the distal radius and forms the front border of the anatomical snuffbox.",
+    "function": "It abducts the thumb at the wrist and assists extension of the carpometacarpal joint of the thumb.",
+    "details": [
+      ["Origin", "Dorsal surface of the ulna below the anconeus, the interosseous membrane and the middle third of the dorsal surface of the radius"],
+      ["Insertion", "Radial side of the base of the first metacarpal, with deep fibres reaching the trapezium and the thenar muscles"],
+      ["Nerve supply", "Posterior interosseous nerve (C7, C8)"],
+      ["Blood supply", "Posterior interosseous artery"],
+      ["Action", "Abducts the thumb at the wrist and assists its extension"]
+    ],
+    "clinical": "Together with extensor pollicis brevis its tendon forms de Quervain's tenosynovitis when their shared sheath at the radial styloid becomes inflamed, causing pain on movement of the wrist towards the ulnar side."
+  },
+  "anconeus-muscle": {
+    "summary": "A small triangular muscle behind the elbow that assists extension and keeps the joint capsule clear of the bone.",
+    "location": "It lies over the back of the elbow joint just lateral to the olecranon, between the lateral epicondyle and the upper end of the ulna.",
+    "structure": "It arises from the back of the lateral epicondyle of the humerus and passes obliquely downwards and medially to insert on the upper part of the back of the ulna and the side of the olecranon.",
+    "function": "It assists extension of the elbow and steadies the joint, keeping the capsule from being pinched in the olecranon fossa as the elbow straightens.",
+    "details": [
+      ["Origin", "Posterior surface of the lateral epicondyle of the humerus"],
+      ["Insertion", "Superior posterior surface of the ulna and the lateral aspect of the olecranon"],
+      ["Nerve supply", "Radial nerve (C7, C8), by a branch given off in the groove of the humerus"],
+      ["Blood supply", "Middle collateral artery from the profunda brachii artery"],
+      ["Action", "Assists extension of the elbow and steadies the joint"]
+    ],
+    "clinical": "Radial nerve injury from a humeral fracture paralyses it with the other extensors of the forearm, and the muscle can be felt just lateral to the olecranon when the elbow is extended against resistance."
+  },
+  "brachioradialis-muscle": {
+    "summary": "A superficial muscle along the outer forearm that flexes the elbow, especially with the forearm halfway between palm up and palm down.",
+    "location": "It runs along the lateral side of the forearm from the lower humerus to the upper radius and forms the lateral boundary of the cubital fossa.",
+    "structure": "It arises from the upper two thirds of the lateral supracondylar ridge of the humerus and ends in a flat tendon that inserts on the base of the radial styloid process. Although most of its bulk is seen from the front of the forearm, it belongs to the posterior compartment.",
+    "function": "It flexes the elbow most strongly with the forearm in mid position, and it brings the forearm back towards that position whether it starts palm up or palm down.",
+    "details": [
+      ["Origin", "Lateral supracondylar ridge of the humerus and the lateral intermuscular septum"],
+      ["Insertion", "Base of the styloid process of the radius"],
+      ["Nerve supply", "Radial nerve (C5, C6)"],
+      ["Action", "Flexes the elbow and returns the forearm to mid position"]
+    ],
+    "clinical": "Radial nerve palsy paralyses it together with the wrist extensors, and testing elbow flexion with the forearm midway between pronation and supination is a quick check of the nerve."
+  },
+  "extensor-carpi-radialis-brevis": {
+    "summary": "A short thick muscle of the outer forearm that extends and steadies the wrist.",
+    "location": "It lies on the lateral side of the forearm beneath extensor carpi radialis longus, its tendon passing to the back of the hand beneath the extensor retinaculum.",
+    "structure": "It arises from the lateral epicondyle through the common extensor tendon, from the radial collateral ligament and from the aponeurosis covering it. Its tendon runs in a shallow groove on the back of the radius beside that of the longus and inserts on the back of the base of the third metacarpal.",
+    "function": "It extends the wrist and abducts the hand towards the radial side, and it steadies the wrist when the fingers grip.",
+    "details": [
+      ["Origin", "Lateral epicondyle of the humerus via the common extensor tendon, and the radial collateral ligament"],
+      ["Insertion", "Dorsal surface of the base of the third metacarpal, with fibres to the second metacarpal"],
+      ["Nerve supply", "Posterior interosseous nerve (C7, C8)"],
+      ["Action", "Extends and abducts the wrist"]
+    ],
+    "clinical": "Its origin at the lateral epicondyle is the usual source of the pain of tennis elbow, and the muscle is also a frequent target of tendon transfer surgery."
+  },
+  "extensor-carpi-radialis-longus": {
+    "summary": "A long muscle of the outer forearm arising from the humerus that extends and steadies the wrist.",
+    "location": "It runs from the lower humerus down the lateral side of the forearm, its tendon passing to the back of the hand beneath the extensor retinaculum.",
+    "structure": "It arises from the lower part of the lateral supracondylar ridge and becomes tendinous in the upper third of the forearm. Its tendon runs with extensor carpi radialis brevis in the second dorsal compartment and inserts on the radial side of the base of the second metacarpal.",
+    "function": "It extends the wrist and abducts the hand towards the radial side, helping to position the hand for gripping.",
+    "details": [
+      ["Origin", "Lateral supracondylar ridge of the humerus and the lateral intermuscular septum"],
+      ["Insertion", "Radial side of the dorsal surface of the base of the second metacarpal"],
+      ["Nerve supply", "Radial nerve (C6, C7)"],
+      ["Action", "Extends and abducts the wrist"]
+    ],
+    "clinical": "It is supplied before the deep branch of the radial nerve arises, so it keeps working in posterior interosseous nerve palsy and residual wrist extension points to it."
+  },
+  "extensor-digiti-minimi": {
+    "summary": "A slender muscle on the ulnar side of extensor digitorum that straightens the little finger.",
+    "location": "It lies along the back of the forearm next to extensor digitorum, its tendon running in its own compartment beneath the extensor retinaculum to the little finger.",
+    "structure": "It arises from the lateral epicondyle through the common extensor tendon and often blends with extensor digitorum. Its tendon divides on the back of the hand and joins the extensor expansion of the fifth finger, with a slip sometimes reaching the fourth.",
+    "function": "It extends the little finger at the metacarpophalangeal and interphalangeal joints and assists extension of the wrist.",
+    "details": [
+      ["Origin", "Lateral epicondyle of the humerus, via the common extensor tendon"],
+      ["Insertion", "Extensor expansion of the fifth finger, often with a slip to the fourth"],
+      ["Nerve supply", "Posterior interosseous nerve (C7, C8)"],
+      ["Action", "Extends the little finger and assists extension of the wrist"]
+    ],
+    "clinical": "Its tendon can rupture one after another in rheumatoid disease of the wrist, so that the little finger can no longer be straightened, and the fifth dorsal compartment is a recognised site of tenosynovitis."
+  },
+  "extensor-digitorum": {
+    "summary": "The main muscle that straightens the four fingers, sending one tendon to each finger from the back of the forearm.",
+    "location": "It lies in the superficial layer of the back of the forearm, its four tendons passing beneath the extensor retinaculum to the index to little fingers.",
+    "structure": "It arises from the lateral epicondyle through the common extensor tendon and divides into four tendons. On the back of each finger the tendon spreads into the extensor expansion, which is reinforced by the tendons of the lumbricals and interossei before reaching the middle and distal phalanges.",
+    "function": "It extends the fingers at the metacarpophalangeal and interphalangeal joints and assists extension of the wrist.",
+    "details": [
+      ["Origin", "Lateral epicondyle of the humerus via the common extensor tendon, the intermuscular septa and the antebrachial fascia"],
+      ["Insertion", "Extensor expansions and the middle and distal phalanges of the second to fifth fingers"],
+      ["Nerve supply", "Posterior interosseous nerve (C7, C8)"],
+      ["Action", "Extends the fingers and assists extension of the wrist"]
+    ],
+    "clinical": "Injury to the extensor expansion, as in a mallet finger or a boutonniere deformity, disrupts the balance between this muscle and the flexors and leaves the finger clawed."
+  },
+  "extensor-indicis": {
+    "summary": "A small deep muscle of the back of the forearm that gives the index finger its own extensor, so it can be straightened alone.",
+    "location": "It lies on the back of the distal ulna and interosseous membrane, medial to extensor pollicis longus, its tendon joining that of extensor digitorum to the index finger.",
+    "structure": "It arises from the distal third of the back of the ulna and the interosseous membrane and runs with extensor digitorum in the fourth dorsal compartment. Its tendon joins the ulnar side of the index tendon of extensor digitorum and, unlike that muscle, it has no connecting bands to the neighbouring tendons.",
+    "function": "It extends the index finger independently of the other fingers and assists extension of the wrist.",
+    "details": [
+      ["Origin", "Distal third of the dorsal surface of the ulna and the interosseous membrane"],
+      ["Insertion", "Extensor expansion of the index finger, joining the ulnar side of the extensor digitorum tendon"],
+      ["Nerve supply", "Posterior interosseous nerve (C7, C8)"],
+      ["Action", "Extends the index finger and assists extension of the wrist"]
+    ],
+    "clinical": "The tendon is commonly transferred to the thumb to restore thumb extension after radial nerve palsy, because the index finger keeps its own extensor in extensor digitorum."
+  },
+  "extensor-pollicis-brevis": {
+    "summary": "A small deep muscle of the forearm that extends and abducts the thumb at its base joint.",
+    "location": "It lies on the back of the forearm alongside abductor pollicis longus, its tendon crossing the radial styloid to the proximal phalanx of the thumb.",
+    "structure": "It arises from the ulna just distal to abductor pollicis longus, from the interosseous membrane and the back of the radius. Its tendon runs with abductor pollicis longus in the first dorsal compartment and forms the front border of the anatomical snuffbox.",
+    "function": "It extends and abducts the thumb at the carpometacarpal and metacarpophalangeal joints.",
+    "details": [
+      ["Origin", "Dorsal surface of the ulna distal to abductor pollicis longus, the interosseous membrane and the dorsal surface of the radius"],
+      ["Insertion", "Base of the proximal phalanx of the thumb"],
+      ["Nerve supply", "Posterior interosseous nerve (C7, C8)"],
+      ["Action", "Extends and abducts the thumb at the carpometacarpal and metacarpophalangeal joints"]
+    ],
+    "clinical": "Its tendon is involved with abductor pollicis longus in de Quervain's tenosynovitis of the first dorsal compartment, and it is occasionally absent or fused with the neighbouring tendon."
+  },
+  "extensor-pollicis-longus": {
+    "summary": "The long extensor of the thumb, whose tendon hooks around a bony tubercle on the radius to straighten the tip of the thumb.",
+    "location": "It lies on the back of the forearm, its tendon crossing the wrist close to the midline before turning towards the thumb.",
+    "structure": "It arises from the back of the ulna and the interosseous membrane and runs in the third dorsal compartment, looping around Lister's tubercle on the radius as a pulley. It crosses the extensor carpi radialis tendons obliquely and inserts on the base of the distal phalanx of the thumb.",
+    "function": "It extends the thumb at the interphalangeal and carpometacarpal joints and abducts it slightly, forming the ulnar border of the anatomical snuffbox.",
+    "details": [
+      ["Origin", "Dorsal surface of the ulna and the interosseous membrane"],
+      ["Insertion", "Base of the distal phalanx of the thumb"],
+      ["Nerve supply", "Posterior interosseous nerve (C7, C8)"],
+      ["Blood supply", "Anterior and posterior interosseous arteries and the radial artery"],
+      ["Action", "Extends the thumb and assists its abduction"]
+    ],
+    "clinical": "Fractures of the distal radius can damage the tendon where it loops around Lister's tubercle, and a tight plaster cast can cause rupture that leaves the thumb unable to straighten at the tip."
+  },
+  "humeral-head-of-extensor-carpi-ulnaris": {
+    "summary": "The upper head of extensor carpi ulnaris, arising from the humerus and joining the ulnar head to extend and adduct the wrist.",
+    "location": "It lies along the back of the forearm on its ulnar side, rising from the humerus just above the ulnar head.",
+    "structure": "It arises from the lateral epicondyle through the common extensor tendon and joins the ulnar head from the dorsal border of the ulna. Together they form a tendon that runs in the sixth dorsal compartment behind the distal radioulnar joint to the fifth metacarpal.",
+    "function": "It extends the wrist and draws the hand towards the ulnar side, balancing the pull of the radial extensors.",
+    "details": [
+      ["Origin", "Lateral epicondyle of the humerus, via the common extensor tendon"],
+      ["Insertion", "Dorsal surface of the base of the fifth metacarpal, together with the ulnar head"],
+      ["Nerve supply", "Posterior interosseous nerve (C7, C8)"],
+      ["Action", "Extends and adducts the wrist"]
+    ],
+    "clinical": "Its tendon lies in a groove behind the distal radioulnar joint, and instability of that joint can make the tendon snap over the edge of the groove, causing pain on the ulnar side of the wrist."
+  },
+  "supinator": {
+    "summary": "A broad muscle that wraps around the upper radius and turns the palm upwards.",
+    "location": "It lies around the upper third of the radius, deep to the superficial extensors and just below the elbow.",
+    "structure": "It has two layers arising in common from the supinator crest of the ulna, the lateral epicondyle and the collateral and annular ligaments. The deep branch of the radial nerve passes between the two layers and becomes the posterior interosseous nerve as it leaves the muscle.",
+    "function": "It supinates the forearm, turning the palm upwards, and is the main supinator when the elbow is extended.",
+    "details": [
+      ["Origin", "Supinator crest of the ulna, lateral epicondyle of the humerus, and the radial collateral and annular ligaments"],
+      ["Insertion", "Lateral edge of the radial tuberosity, the oblique line and the dorsal and lateral surfaces of the radius"],
+      ["Nerve supply", "Deep branch of the radial nerve (C5, C6)"],
+      ["Action", "Supinates the forearm"]
+    ],
+    "clinical": "The deep branch of the radial nerve can be compressed between the muscle's two layers beneath the fibrous arch at its upper border, producing weakness of the finger extensors without the classic wrist drop."
+  },
+  "ulnar-head-of-extensor-carpi-ulnaris": {
+    "summary": "The lower head of extensor carpi ulnaris, arising along the ulna and joining the humeral head to extend and adduct the wrist.",
+    "location": "It lies along the back of the ulna on the ulnar side of the forearm, its tendon passing behind the distal radioulnar joint.",
+    "structure": "It arises from the proximal two thirds of the dorsal border of the ulna and joins the humeral head to form a tendon that runs in the sixth dorsal compartment and inserts on the fifth metacarpal.",
+    "function": "It extends the wrist and draws the hand towards the ulnar side, balancing the pull of the radial extensors.",
+    "details": [
+      ["Origin", "Dorsal border of the ulna"],
+      ["Insertion", "Dorsal surface of the base of the fifth metacarpal, together with the humeral head"],
+      ["Nerve supply", "Posterior interosseous nerve (C7, C8)"],
+      ["Action", "Extends and adducts the wrist"]
+    ],
+    "clinical": "The tendon can sublux over the edge of its groove when the distal radioulnar joint is injured, and this is a recognised cause of persistent ulnar-sided wrist pain in racquet players."
+  },
+  "acromial-part-of-deltoid-muscle": {
+    "summary": "The middle part of the deltoid, arising from the acromion, that lifts the arm out to the side.",
+    "location": "It forms the rounded outer contour of the shoulder, between the clavicular part in front and the spinal part behind.",
+    "structure": "It arises from the upper surface of the acromion and descends to the deltoid tuberosity of the humerus, where its fibres interlace with those of the other parts. Its fan-shaped fibres give it the best mechanical advantage for abduction of the arm.",
+    "function": "It abducts the arm at the shoulder beyond the first few degrees and is the main muscle that lifts the arm sideways.",
+    "details": [
+      ["Origin", "Superior surface of the acromion"],
+      ["Insertion", "Deltoid tuberosity of the humerus"],
+      ["Nerve supply", "Axillary nerve (C5, C6)"],
+      ["Action", "Abducts the arm at the shoulder"]
+    ],
+    "clinical": "The axillary nerve winds around the surgical neck of the humerus deep to the muscle, so fracture or dislocation at that level can paralyse the muscle and flatten the contour of the shoulder."
+  },
+  "clavicular-part-of-deltoid-muscle": {
+    "summary": "The front part of the deltoid, arising from the outer clavicle, that flexes and turns the arm inwards.",
+    "location": "It lies on the front of the shoulder between the acromial part behind and pectoralis major in front, separated from the latter by the deltopectoral groove.",
+    "structure": "It arises from the anterior border and upper surface of the lateral third of the clavicle and passes downwards to the deltoid tuberosity of the humerus. The cephalic vein runs in the groove between it and pectoralis major.",
+    "function": "It flexes and medially rotates the arm at the shoulder and assists abduction once the arm is already raised.",
+    "details": [
+      ["Origin", "Anterior border and upper surface of the lateral third of the clavicle"],
+      ["Insertion", "Deltoid tuberosity of the humerus"],
+      ["Nerve supply", "Axillary nerve (C5, C6)"],
+      ["Action", "Flexes and medially rotates the arm and assists abduction"]
+    ],
+    "clinical": "The deltopectoral groove between this part and pectoralis major is the standard surgical approach to the shoulder joint, and the cephalic vein within it is a useful landmark."
+  },
+  "scapular-spinal-part-of-deltoid-muscle": {
+    "summary": "The back part of the deltoid, arising from the spine of the scapula, that extends and turns the arm outwards.",
+    "location": "It lies on the back of the shoulder behind the acromial part, above infraspinatus and teres minor.",
+    "structure": "It arises from the lower lip of the posterior border of the spine of the scapula and passes forwards and downwards to the deltoid tuberosity, blending with the other parts of the muscle.",
+    "function": "It extends and laterally rotates the arm at the shoulder and helps steady the humeral head when the arm is carried backwards.",
+    "details": [
+      ["Origin", "Lower lip of the posterior border of the spine of the scapula"],
+      ["Insertion", "Deltoid tuberosity of the humerus"],
+      ["Nerve supply", "Axillary nerve (C5, C6)"],
+      ["Action", "Extends and laterally rotates the arm and assists abduction"]
+    ],
+    "clinical": "Axillary nerve injury from shoulder dislocation or fracture of the surgical neck weakens this part along with the others, and it is tested by asking the patient to push the arm backwards against resistance."
+  }
+}

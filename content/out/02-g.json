@@ -1,0 +1,26 @@
+{
+  "articular-capsules-of-metacarpophalangeal-joints": {
+    "summary": "The fibrous capsules enclosing the metacarpophalangeal joints of the hand.",
+    "location": "They surround the joints between the heads of the metacarpals and the bases of the proximal phalanges.",
+    "structure": "Each capsule attaches to the margin of the metacarpal head and the base of the proximal phalanx and is reinforced by collateral ligaments at the sides and a palmar ligament beneath. The extensor tendons cover the dorsal aspect.",
+    "function": "They enclose the synovial cavities and stabilise the joints during grip, flexion, extension and finger spread.",
+    "details": [
+      ["Type", "Synovial joint capsules"],
+      ["Connects", "Metacarpal heads and proximal phalanges"],
+      ["Resists", "Lateral deviation and hyperextension"]
+    ],
+    "clinical": "They may be injured in metacarpophalangeal dislocations or inflamed in rheumatoid arthritis, which commonly affects these joints."
+  },
+  "collateral-metacarpophalangeal-ligaments": {
+    "summary": "The radial and ulnar collateral ligaments of the metacarpophalangeal joints that stabilise the fingers.",
+    "location": "They lie on the radial and ulnar sides of each metacarpophalangeal joint, deep to the extensor tendons.",
+    "structure": "Each has a cord-like proper collateral ligament running from the side of the metacarpal head to the base of the proximal phalanx, and an accessory collateral ligament inserting into the palmar plate. They are dorsal to the axis of rotation.",
+    "function": "They are taut in flexion and lax in extension, stabilising the joint in a fist while allowing spread of the fingers when the hand is open.",
+    "details": [
+      ["Type", "Collateral ligaments of the metacarpophalangeal joints"],
+      ["Connects", "Metacarpal heads and bases of proximal phalanges"],
+      ["Resists", "Medial and lateral deviation at the metacarpophalangeal joints in flexion"]
+    ],
+    "clinical": "The ulnar collateral ligament of the first metacarpophalangeal joint is injured in gamekeeper's thumb from forced abduction, and the ligaments are assessed in finger injuries."
+  }
+}

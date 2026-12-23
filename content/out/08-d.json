@@ -1,0 +1,348 @@
+{
+  "dorsal-digital-branches-of-deep-fibular-nerve": {
+    "summary": "Terminal sensory branches of the deep fibular nerve that supply the skin of the first web space and the adjacent sides of the great and second toes.",
+    "location": "They arise on the dorsum of the foot at the first interosseous space from the medial terminal branch of the deep fibular nerve and run toward the adjacent sides of the great and second toes.",
+    "structure": "The medial terminal branch of the deep fibular nerve divides at the first interosseous space into two dorsal digital nerves. They communicate with the medial dorsal cutaneous branch of the superficial fibular nerve.",
+    "function": "They carry sensation from the skin of the first web space between the great and second toes and the adjacent sides of those toes.",
+    "details": [
+      ["Origin", "Medial terminal branch of the deep fibular nerve, root values L4, L5 and S1"],
+      ["Course", "Divide at the first interosseous space and run toward the adjacent sides of the great and second toes"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the first web space and the adjacent sides of the great and second toes"]
+    ],
+    "clinical": "They are affected by deep fibular nerve compression at the ankle and can be injured in dorsal foot lacerations, causing numbness in the first web space."
+  },
+  "muscular-branches-of-deep-fibular-nerve": {
+    "summary": "Branches of the deep fibular nerve that supply the anterior compartment muscles of the leg and the short extensors on the dorsum of the foot.",
+    "location": "They arise from the deep fibular nerve in the anterior compartment of the leg and from its lateral terminal branch on the dorsum of the foot.",
+    "structure": "In the leg the branches supply tibialis anterior, extensor hallucis longus, extensor digitorum longus and fibularis tertius. On the foot the lateral terminal branch supplies extensor digitorum brevis and extensor hallucis brevis.",
+    "function": "They dorsiflex the ankle, extend the toes at the interphalangeal and metatarsophalangeal joints and assist inversion and eversion of the foot.",
+    "details": [
+      ["Origin", "Deep fibular nerve, root values L4, L5 and S1"],
+      ["Course", "Arise in the anterior compartment of the leg and from the lateral terminal branch on the dorsum of the foot"],
+      ["Motor", "Tibialis anterior, extensor hallucis longus, extensor digitorum longus, fibularis tertius, extensor digitorum brevis and extensor hallucis brevis"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "They are weakened in deep fibular nerve injury or anterior compartment syndrome, producing foot drop and loss of toe extension when the nerve is affected at or above the ankle."
+  },
+  "dorsal-digital-branches-of-superficial-fibular-nerve": {
+    "summary": "Terminal sensory branches of the superficial fibular nerve that supply the dorsal skin of the toes and adjacent dorsum of the foot.",
+    "location": "They arise on the dorsum of the foot from the medial and intermediate dorsal cutaneous nerves, the terminal branches of the superficial fibular nerve, and run toward the toes with the dorsal digital arteries.",
+    "structure": "The medial and intermediate dorsal cutaneous nerves divide into dorsal digital branches that supply the dorsal surfaces of most toes, except the lateral side of the little toe and the adjacent sides of the great and second toes. Their distribution varies and branches may be replaced by the sural nerve.",
+    "function": "They carry sensation from the dorsal skin of the toes and adjoining dorsum of the foot, excluding the first web space and the lateral side of the little toe.",
+    "details": [
+      ["Origin", "Superficial fibular nerve via its medial and intermediate dorsal cutaneous nerves, root values L5 and S1"],
+      ["Course", "Run across the dorsum of the foot with the dorsal digital arteries"],
+      ["Motor", "None"],
+      ["Sensory", "Dorsal skin of the toes, excluding the lateral side of the little toe and the adjacent sides of the great and second toes"]
+    ],
+    "clinical": "They are at risk during dorsal foot surgery or from tight footwear, causing numbness over the dorsal toes."
+  },
+  "intermediate-dorsal-cutaneous-nerve-of-foot": {
+    "summary": "Smaller terminal branch of the superficial fibular nerve that supplies the lateral part of the dorsum of the foot and the adjacent sides of the third, fourth and fifth toes.",
+    "location": "It arises from the superficial fibular nerve at the junction of the middle and lower thirds of the leg, passes along the lateral part of the dorsum of the foot and divides into dorsal digital branches.",
+    "structure": "It is the smaller of the two terminal branches of the superficial fibular nerve. It divides into dorsal digital branches for the adjoining sides of the third and fourth toes and of the fourth and fifth toes, and communicates with the sural nerve.",
+    "function": "It carries sensation from the skin of the lateral dorsum of the foot and ankle and the contiguous sides of the third, fourth and fifth toes.",
+    "details": [
+      ["Origin", "Superficial fibular nerve, root values L5 and S1"],
+      ["Course", "Passes along the lateral part of the dorsum of the foot and divides into dorsal digital branches"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the lateral dorsum of the foot and ankle and the contiguous sides of the third, fourth and fifth toes"]
+    ],
+    "clinical": "Pressure from tight shoes or dorsal foot surgery can injure it, causing numbness over the lateral dorsum of the foot and lateral toes."
+  },
+  "medial-dorsal-cutaneous-nerve-of-foot": {
+    "summary": "Terminal branch of the superficial fibular nerve that supplies the medial dorsum of the foot and the adjacent sides of the great, second and third toes.",
+    "location": "It arises from the superficial fibular nerve at the junction of the middle and lower thirds of the leg, passes in front of the ankle joint and divides into dorsal digital branches on the medial dorsum of the foot.",
+    "structure": "It is one of the two terminal branches of the superficial fibular nerve. It divides into dorsal digital branches, one supplying the medial side of the great toe and the other the adjacent sides of the second and third toes, and communicates with the saphenous and deep fibular nerves.",
+    "function": "It carries sensation from the skin of the medial side of the foot and ankle, the medial side of the great toe and the adjoining sides of the second and third toes.",
+    "details": [
+      ["Origin", "Superficial fibular nerve, root values L5 and S1"],
+      ["Course", "Passes in front of the ankle joint and divides into dorsal digital branches on the medial dorsum of the foot"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the medial side of the foot and ankle, the medial side of the great toe and the adjacent sides of the second and third toes"]
+    ],
+    "clinical": "Tight footwear or medial ankle procedures can injure it, causing numbness over the medial dorsum of the foot and the adjacent sides of the second and third toes."
+  },
+  "superficial-fibular-nerve": {
+    "summary": "Terminal branch of the common fibular nerve that supplies fibularis longus and brevis and sensation from the lower anterolateral leg and most of the dorsum of the foot.",
+    "location": "It begins at the division of the common fibular nerve at the neck of the fibula, passes between fibularis longus and brevis, pierces the deep fascia at the junction of the middle and lower thirds of the leg, and divides into the medial and intermediate dorsal cutaneous nerves.",
+    "structure": "It carries fibres from L5 and S1 and supplies the muscles of the lateral compartment of the leg. In the lower leg it becomes superficial and divides into the medial dorsal cutaneous nerve and the intermediate dorsal cutaneous nerve, which supply most of the dorsum of the foot except the first web space and the lateral side of the little toe.",
+    "function": "It moves fibularis longus and fibularis brevis, producing eversion and weak plantarflexion of the foot, and supplies sensation to the lower anterolateral leg and the greater part of the dorsum of the foot.",
+    "details": [
+      ["Origin", "Common fibular nerve at the neck of the fibula, root values L5 and S1"],
+      ["Course", "Passes between fibularis longus and brevis, pierces the deep fascia in the lower leg and divides into the medial and intermediate dorsal cutaneous nerves"],
+      ["Motor", "Fibularis longus and fibularis brevis"],
+      ["Sensory", "Skin of the lower anterolateral leg and the greater part of the dorsum of the foot, excluding the first web space and the lateral side of the little toe"]
+    ],
+    "clinical": "Entrapment where it pierces the deep fascia in the lower leg, or compression from tight boots or ankle sprains, causes pain or numbness over the dorsum of the foot and weakness of foot eversion."
+  },
+  "tibial-nerve": {
+    "summary": "Larger terminal branch of the sciatic nerve that supplies the posterior compartment muscles of the leg, the intrinsic muscles of the sole and the skin of the sole.",
+    "location": "It arises from the sciatic nerve in the popliteal fossa, lies posterior to the popliteal vessels, passes deep to the tendinous arch of soleus into the posterior compartment of the leg, runs down to the posteromedial ankle and passes deep to the flexor retinaculum in the tarsal tunnel.",
+    "structure": "It carries fibres from L4 to S3. In the popliteal fossa it gives muscular branches to gastrocnemius, soleus, plantaris and popliteus, the medial sural cutaneous nerve and articular branches to the knee. In the leg it supplies tibialis posterior, flexor digitorum longus and flexor hallucis longus, then divides beneath the flexor retinaculum into the medial and lateral plantar nerves.",
+    "function": "It plantarflexes the ankle through gastrocnemius, soleus and plantaris, inverts the foot through tibialis posterior, flexes the toes through the long flexors and supplies the intrinsic muscles of the sole. It carries sensation from the sole and heel and, through the sural nerve, the posterolateral leg and lateral foot.",
+    "details": [
+      ["Origin", "Sciatic nerve in the popliteal fossa, root values L4 to S3"],
+      ["Course", "Passes through the popliteal fossa, enters the posterior compartment of the leg deep to the tendinous arch of soleus and passes behind the medial malleolus in the tarsal tunnel"],
+      ["Motor", "Gastrocnemius, soleus, plantaris, popliteus, tibialis posterior, flexor digitorum longus, flexor hallucis longus and the intrinsic muscles of the sole through the medial and lateral plantar nerves"],
+      ["Sensory", "Skin of the sole and heel and, through the medial sural cutaneous nerve, the posterior calf and lateral foot via the sural nerve"]
+    ],
+    "clinical": "Compression in the tarsal tunnel behind the medial malleolus causes burning and tingling in the sole, while a proximal injury in the popliteal fossa weakens plantarflexion and inversion and causes sensory loss on the sole."
+  },
+  "common-plantar-digital-branches-of-lateral-plantar-nerve": {
+    "summary": "Branches of the superficial branch of the lateral plantar nerve that run to the fifth toe and the cleft between the fourth and fifth toes.",
+    "location": "They arise in the sole of the foot from the superficial branch of the lateral plantar nerve and pass toward the fifth toe and the space between the fourth and fifth toes.",
+    "structure": "There are two branches: one runs to the fifth toe and the other to the space between the fourth and fifth toes, where it divides into proper plantar digital nerves. The first gives a branch to flexor digiti minimi brevis.",
+    "function": "They carry sensation from the lateral side of the fifth toe and the adjacent sides of the fourth and fifth toes and give a motor twig to flexor digiti minimi brevis.",
+    "details": [
+      ["Origin", "Superficial branch of the lateral plantar nerve, root values S1 and S2"],
+      ["Course", "Pass across the sole of the foot toward the fifth toe and the cleft between the fourth and fifth toes"],
+      ["Motor", "Twig to flexor digiti minimi brevis"],
+      ["Sensory", "Skin of the lateral side of the fifth toe and the adjacent sides of the fourth and fifth toes"]
+    ],
+    "clinical": "Compression or laceration in the lateral sole can damage them, producing numbness of the lateral toes and weakness of the little toe flexor."
+  },
+  "lateral-plantar-nerve": {
+    "summary": "Smaller terminal branch of the tibial nerve that supplies most of the deep intrinsic muscles of the sole and the skin of the lateral sole, resembling the ulnar nerve in the hand.",
+    "location": "It arises beneath the flexor retinaculum in the tarsal tunnel, passes obliquely forwards and laterally with the lateral plantar artery between flexor digitorum brevis and quadratus plantae, and divides into superficial and deep branches between flexor digitorum brevis and abductor digiti minimi.",
+    "structure": "It carries fibres from S1 and S2. Before dividing it supplies quadratus plantae and abductor digiti minimi. Its superficial branch supplies flexor digiti minimi brevis and divides into proper and common plantar digital branches, while its deep branch accompanies the deep plantar arch and supplies the remaining deep intrinsic muscles.",
+    "function": "It moves quadratus plantae, abductor digiti minimi, flexor digiti minimi brevis, adductor hallucis, the lateral lumbricals and the plantar and dorsal interossei, and supplies sensation to the lateral sole and lateral one and a half toes.",
+    "details": [
+      ["Origin", "Tibial nerve in the tarsal tunnel, root values S1 and S2"],
+      ["Course", "Passes obliquely forwards and laterally between flexor digitorum brevis and quadratus plantae, then divides into superficial and deep branches"],
+      ["Motor", "Quadratus plantae, abductor digiti minimi, flexor digiti minimi brevis, adductor hallucis, the lateral two lumbricals and the interossei"],
+      ["Sensory", "Skin of the lateral sole and the lateral one and a half toes"]
+    ],
+    "clinical": "Tarsal tunnel syndrome or direct injury to the lateral sole can damage the nerve, producing pain and numbness along the lateral sole and weakness of the intrinsic foot muscles."
+  },
+  "proper-plantar-digital-branches-of-lateral-plantar-nerve": {
+    "summary": "Terminal sensory branches of the lateral plantar nerve that supply the lateral side of the little toe and the adjacent sides of the fourth and fifth toes.",
+    "location": "They arise in the sole from the superficial branch of the lateral plantar nerve and run along the sides of the fourth and fifth toes.",
+    "structure": "The superficial branch gives a proper plantar digital nerve to the lateral side of the little toe and a common plantar digital nerve that divides into two proper plantar digital nerves for the adjacent sides of the fourth and fifth toes. The common branch communicates with the third common digital branch of the medial plantar nerve.",
+    "function": "They carry sensation from the skin of the lateral side of the little toe and the adjoining sides of the fourth and fifth toes.",
+    "details": [
+      ["Origin", "Superficial branch of the lateral plantar nerve, root values S1 and S2"],
+      ["Course", "Run along the sides of the fourth and fifth toes in the sole"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the lateral side of the fifth toe and the adjoining sides of the fourth and fifth toes"]
+    ],
+    "clinical": "They are at risk in plantar lacerations and forefoot surgery, causing numbness on the lateral little toe and the adjacent sides of the fourth and fifth toes."
+  },
+  "common-plantar-digital-branches-of-medial-plantar-nerve": {
+    "summary": "Three branches of the medial plantar nerve in the sole that divide into proper plantar digital nerves for the adjoining sides of the first four toes.",
+    "location": "They pass between the divisions of the plantar aponeurosis in the sole and divide into proper plantar digital nerves between the bases of the metatarsals and the toes.",
+    "structure": "The first common digital nerve supplies the adjacent sides of the great and second toes and gives a twig to the first lumbrical; the second supplies the adjacent sides of the second and third toes; the third supplies the adjacent sides of the third and fourth toes and receives a communicating branch from the lateral plantar nerve.",
+    "function": "They carry sensation from the adjoining sides of the first four toes and give a motor twig to the first lumbrical.",
+    "details": [
+      ["Origin", "Medial plantar nerve, root values L4 and L5"],
+      ["Course", "Pass between the divisions of the plantar aponeurosis and divide into proper plantar digital nerves"],
+      ["Motor", "Twig to the first lumbrical"],
+      ["Sensory", "Skin of the adjoining sides of the first to fourth toes"]
+    ],
+    "clinical": "The third common digital nerve, which receives a communication from the lateral plantar nerve, is the usual site of Morton neuroma, causing burning pain in the third interdigital space."
+  },
+  "medial-plantar-nerve": {
+    "summary": "Larger terminal branch of the tibial nerve that supplies the medial sole muscles and the skin of the medial sole and medial three and a half toes.",
+    "location": "It arises beneath the flexor retinaculum in the tarsal tunnel, passes forwards under cover of abductor hallucis and between it and flexor digitorum brevis, and divides opposite the bases of the metatarsals into common plantar digital nerves.",
+    "structure": "It carries fibres from L4 and L5 and accompanies the medial plantar artery. Its branches include cutaneous branches to the sole, muscular branches to abductor hallucis, flexor digitorum brevis, flexor hallucis brevis and the first lumbrical, articular branches to the tarsus and metatarsus, a proper digital nerve to the medial side of the great toe and three common plantar digital nerves.",
+    "function": "It moves abductor hallucis, flexor digitorum brevis, flexor hallucis brevis and the first lumbrical and supplies sensation to the medial sole and the medial three and a half toes.",
+    "details": [
+      ["Origin", "Tibial nerve in the tarsal tunnel, root values L4 and L5"],
+      ["Course", "Passes forwards under cover of abductor hallucis and between it and flexor digitorum brevis, dividing opposite the metatarsal bases into common plantar digital nerves"],
+      ["Motor", "Abductor hallucis, flexor digitorum brevis, flexor hallucis brevis and the first lumbrical"],
+      ["Sensory", "Skin of the medial sole and the medial three and a half toes"]
+    ],
+    "clinical": "Compression in the tarsal tunnel or under abductor hallucis causes burning pain and numbness along the medial sole and medial toes."
+  },
+  "proper-plantar-digital-branches-of-medial-plantar-nerve": {
+    "summary": "Terminal sensory branches of the medial plantar nerve that supply the plantar aspects of the medial toes and the dorsal skin over their distal phalanges.",
+    "location": "They arise in the sole and toes from the proper digital nerve to the great toe and the common plantar digital branches of the medial plantar nerve, running along the sides of the medial three and a half toes.",
+    "structure": "They include the proper digital nerve to the medial side of the great toe and the proper plantar digital nerves from the three common digital branches. Each supplies the skin on the corresponding sides of the medial three and a half toes and sends a dorsal branch to the nail region.",
+    "function": "They carry sensation from the plantar skin of the medial three and a half toes and the dorsal skin over their distal phalanges.",
+    "details": [
+      ["Origin", "Medial plantar nerve through its proper and common plantar digital branches, root values L4 and L5"],
+      ["Course", "Run along the sides of the medial three and a half toes in the sole"],
+      ["Motor", "None"],
+      ["Sensory", "Plantar skin of the medial three and a half toes and the dorsal aspect of their distal phalanges"]
+    ],
+    "clinical": "They may be injured in plantar lacerations or forefoot surgery, causing numbness over the medial toes."
+  },
+  "intercostal-nerves": {
+    "summary": "Anterior rami of the thoracic spinal nerves T1 to T11 that supply the intercostal and abdominal wall muscles and the skin and parietal lining of the trunk in segmental bands.",
+    "location": "Each runs forward in the costal groove below its rib between the internal and innermost intercostal muscles with the intercostal vein and artery. The lower five continue between internal oblique and transversus abdominis to the anterior abdominal wall, with T7 reaching the xiphoid, T10 the umbilicus and T12 the suprapubic region as the subcostal nerve.",
+    "structure": "They are the anterior rami of T1 to T11 and unlike limb plexus nerves each follows its own segmental course without forming a plexus. Each gives a lateral cutaneous branch and an anterior cutaneous branch to skin and branches to intercostal muscles, parietal pleura and, for the lower nerves, peritoneum. The first thoracic nerve contributes to the brachial plexus and gives the intercostobrachial nerve to the medial arm.",
+    "function": "They move the intercostal, subcostal, transversus thoracis and levator costae muscles and the abdominal wall muscles supplied by the lower nerves. They carry sensation from the skin and parietal pleura of the thorax and, through the lower nerves, from the skin and peritoneum of the abdominal wall, with T1 supplying the medial arm.",
+    "details": [
+      ["Origin", "Anterior rami of thoracic spinal nerves T1 to T11"],
+      ["Course", "Run in the costal grooves below the intercostal vessels, with the lower five continuing between internal oblique and transversus abdominis to the anterior abdominal wall"],
+      ["Motor", "Intercostal, subcostal, transversus thoracis and levator costae muscles and the abdominal wall muscles supplied by the lower intercostal nerves"],
+      ["Sensory", "Skin and parietal pleura of the thorax and, for the lower nerves, skin and peritoneum of the abdominal wall in segmental bands"]
+    ],
+    "clinical": "Herpes zoster reactivation in a thoracic dorsal root ganglion produces a painful vesicular rash in one intercostal dermatome, and intercostal nerve blocks are used for pain from rib fractures and thoracotomy."
+  },
+  "tympanic-membrane": {
+    "summary": "Thin cone-shaped membrane separating the external acoustic meatus from the tympanic cavity that transmits airborne sound to the auditory ossicles.",
+    "location": "It forms the medial end of the external acoustic meatus in the temporal bone and the lateral wall of the tympanic cavity, lying obliquely so that its posterosuperior part is lateral to its anteroinferior part. It lies inferior to the middle cranial fossa and posterior to the temporomandibular joint.",
+    "structure": "It has three layers: an outer ectodermal epidermis, a middle fibrous lamina propria and an inner mucosal layer. The larger pars tensa has a fibrocartilaginous ring, the annulus fibrocartilagineus, around its periphery and is drawn inward at the umbo by the manubrium of the malleus. The smaller, fragile pars flaccida lies above the lateral process of the malleus and lacks the dense fibrous layer.",
+    "function": "It converts vibrations of air into mechanical vibrations of the malleus, which are transmitted across the ossicular chain to the oval window and amplified to match the impedance of the cochlear fluids.",
+    "details": [
+      ["Parts", "Pars tensa and pars flaccida"],
+      ["Layers", "Outer epidermis, middle fibrous lamina propria and inner mucosa"],
+      ["Nerve supply", "Anterosuperior lateral surface by the auriculotemporal nerve, posteroinferior lateral surface by the auricular branch of the vagus nerve, and medial surface by the tympanic plexus"],
+      ["Blood supply", "Deep auricular artery laterally and anterior tympanic and stylomastoid branches medially"],
+      ["Role", "Transmits sound vibrations from the external ear to the ossicles"]
+    ],
+    "clinical": "Perforation from infection or trauma causes conductive hearing loss, while retraction of the pars flaccida is associated with cholesteatoma, and the intact membrane is inspected with an otoscope for its cone of light and malleolar landmarks."
+  },
+  "anterior-semicircular-canal": {
+    "summary": "Bony semicircular canal of the inner ear that detects rotation of the head in the sagittal plane, such as nodding.",
+    "location": "It lies vertically in the petrous part of the temporal bone, transversely to the long axis of the petrous bone, where its arch forms a round projection on the anterior surface. Its ampullated lateral end opens into the upper part of the vestibule and its opposite end joins the posterior canal to form the crus commune.",
+    "structure": "It measures about 15 to 20 mm and describes about two-thirds of a circle. It houses the anterior semicircular duct, whose lateral end has an ampulla containing a crista ampullaris. Its non-ampullated end unites with the posterior canal at the crus commune, which opens into the upper and medial part of the vestibule.",
+    "function": "It detects rotation of the head around the lateral axis, that is rotation in the sagittal plane during nodding, and its hair cells drive the vestibulo-ocular reflex for vertical eye movements.",
+    "details": [
+      ["Type", "Bony canal of the inner ear containing the anterior semicircular duct"],
+      ["Length", "About 15 to 20 mm"],
+      ["Openings", "Ampullated lateral end opens into the vestibule; opposite end joins the posterior canal to form the crus commune"],
+      ["Nerve supply", "Vestibular nerve through its superior division"],
+      ["Role", "Detects rotation of the head in the sagittal plane"]
+    ],
+    "clinical": "The anterior canal is much less often affected by benign paroxysmal positional vertigo than the posterior canal, though canalithiasis there can cause positional vertigo with vertical and torsional nystagmus."
+  },
+  "cochlea": {
+    "summary": "Spiral-shaped organ of hearing in the inner ear that converts fluid waves into auditory nerve signals.",
+    "location": "It lies in the anterior part of the bony labyrinth within the petrous part of the temporal bone, anterior to the vestibule and medial to the tympanic cavity, with its base facing the internal acoustic meatus and its apex directed anterolaterally.",
+    "structure": "It is a spiralled bony canal of about 30 mm making some 2.75 turns around the modiolus. It contains three chambers: the scala vestibuli and scala tympani, which contain perilymph and communicate at the helicotrema at the apex, and the cochlear duct, which contains endolymph and houses the organ of Corti on the basilar membrane. The scala vestibuli abuts the oval window and the scala tympani ends at the round window.",
+    "function": "It transduces vibrations of the stapes at the oval window into travelling waves along the basilar membrane, where hair cells of the organ of Corti depolarise and activate cochlear nerve fibres. Its arrangement is tonotopic, with high frequencies detected at the base and low frequencies near the apex.",
+    "details": [
+      ["Parts", "Scala vestibuli, scala tympani and cochlear duct"],
+      ["Key structures", "Organ of Corti, basilar membrane, vestibular membrane, helicotrema and spiral ganglion"],
+      ["Blood supply", "Labyrinthine artery, usually a branch of the anterior inferior cerebellar artery"],
+      ["Nerve supply", "Cochlear division of the vestibulocochlear nerve (CN VIII)"],
+      ["Role", "Converts sound vibrations into action potentials sent to the auditory pathway"]
+    ],
+    "clinical": "Damage to hair cells from noise, ototoxic drugs or ageing causes sensorineural hearing loss, and severe deafness may be treated with a cochlear implant that stimulates the spiral ganglion fibres."
+  },
+  "lateral-semicircular-canal": {
+    "summary": "Shortest semicircular canal of the inner ear, directed horizontally, that detects rotation of the head around a vertical axis such as turning the head from side to side.",
+    "location": "It lies horizontally in the petrous part of the temporal bone with its arch directed posterolaterally. Its ampullated end opens at the upper and lateral angle of the vestibule just above the oval window and its opposite end opens at the upper and back part of the vestibule.",
+    "structure": "It measures about 12 to 15 mm and is the shortest of the three canals. It houses the lateral semicircular duct with an ampulla at one end, and the lateral canals of the two ears lie nearly in the same plane.",
+    "function": "It detects rotation of the head around the vertical axis, that is rotation in the transverse plane when turning the head from side to side, and drives the horizontal vestibulo-ocular reflex.",
+    "details": [
+      ["Type", "Bony canal of the inner ear containing the lateral semicircular duct"],
+      ["Length", "About 12 to 15 mm"],
+      ["Openings", "Both ends open separately into the vestibule, one of them dilated as the ampulla"],
+      ["Nerve supply", "Vestibular nerve through its superior division"],
+      ["Role", "Detects rotation of the head around the vertical axis"]
+    ],
+    "clinical": "Horizontal canal benign paroxysmal positional vertigo causes positional vertigo with direction-changing horizontal nystagmus, and the lateral canal is often involved in vestibular neuritis."
+  },
+  "posterior-semicircular-canal": {
+    "summary": "Longest semicircular canal of the inner ear, directed posteriorly, that detects rotation of the head in the coronal plane such as tilting the head toward a shoulder.",
+    "location": "It lies in the petrous part of the temporal bone, nearly parallel to the posterior surface of the petrous bone and immediately lateral to the vestibular aqueduct. Its ampullated lower end opens into the lower and back part of the vestibule and its upper end joins the anterior canal to form the crus commune.",
+    "structure": "It measures about 18 to 22 mm and is the longest of the three canals. It contains the posterior semicircular duct, whose lower end has an ampulla containing a crista ampullaris, and its upper end shares the crus commune with the anterior canal.",
+    "function": "It detects rotation of the head around the anteroposterior axis, that is rotation in the coronal plane when moving the head to touch the shoulders, and contributes to vertical and rotational vestibulo-ocular reflexes.",
+    "details": [
+      ["Type", "Bony canal of the inner ear containing the posterior semicircular duct"],
+      ["Length", "About 18 to 22 mm"],
+      ["Openings", "Ampullated lower end opens into the vestibule; upper end joins the anterior canal to form the crus commune"],
+      ["Nerve supply", "Vestibular nerve through its inferior division, by the posterior ampullary nerve"],
+      ["Role", "Detects rotation of the head in the coronal plane"]
+    ],
+    "clinical": "It is the commonest site of benign paroxysmal positional vertigo, in which displaced otoconia make the cupula sensitive to gravity and cause brief positional vertigo with torsional nystagmus that responds to canalith repositioning."
+  },
+  "vestibule-of-inner-ear": {
+    "summary": "Central oval cavity of the bony labyrinth containing the utricle and saccule and linking the semicircular canals with the cochlea.",
+    "location": "It lies in the petrous part of the temporal bone, medial to the tympanic cavity, anterior to the semicircular canals and posterior to the cochlea. Its lateral wall contains the oval window above and the round window below.",
+    "structure": "It is the central chamber of the bony labyrinth. The membranous labyrinth within it consists of the utricle, lying posterosuperiorly in the elliptical recess, and the saccule, lying anteroinferiorly in the spherical recess. It communicates with the semicircular canals through five openings and with the cochlea anteriorly, and its medial wall is related to the internal acoustic meatus.",
+    "function": "Its utricular and saccular maculae detect linear acceleration and the position of the head relative to gravity, while the utricle also receives the semicircular ducts so that vestibular signals are integrated for balance and eye movement.",
+    "details": [
+      ["Type", "Central cavity of the bony labyrinth of the inner ear"],
+      ["Contents", "Utricle and saccule of the membranous labyrinth"],
+      ["Openings", "Five openings to the semicircular canals, the oval and round windows laterally and the opening to the cochlea anteriorly"],
+      ["Nerve supply", "Vestibular nerve (CN VIII) through its superior and inferior divisions"],
+      ["Role", "Detects linear acceleration and head position relative to gravity"]
+    ],
+    "clinical": "Ménière disease causes endolymphatic hydrops that can distend the membranous labyrinth of the vestibule and cochlea, producing episodic vertigo, fluctuating hearing loss and tinnitus, while vestibular neuritis causes acute prolonged vertigo."
+  },
+  "suspensory-ligament-of-eyeball": {
+    "summary": "Thickening of the fascial sheath of the eyeball that forms a hammock beneath the globe, supporting it and limiting downward displacement.",
+    "location": "It stretches beneath the eyeball in the orbit between the medial and lateral check ligaments, enclosing the inferior rectus and inferior oblique muscles and blending with Tenon capsule around the globe.",
+    "structure": "It is a thickening of the bulbar sheath, or Tenon capsule, and is also called Lockwood ligament. It blends medially and laterally with the check ligaments of the rectus muscles, which attach to the orbital walls, and supports the eyeball like a sling.",
+    "function": "It holds the eyeball in its normal upward and forward position and resists downward displacement of the globe.",
+    "details": [
+      ["Type", "Thickening of the fascial sheath of the eyeball (Tenon capsule)"],
+      ["Attachments", "Blends with the medial and lateral check ligaments of the rectus muscles"],
+      ["Relations", "Forms a hammock below the globe enclosing the inferior rectus and inferior oblique muscles"],
+      ["Role", "Supports the eyeball and resists downward displacement"]
+    ],
+    "clinical": "In an orbital floor fracture the suspensory ligament helps keep the globe in position when the bony floor gives way, and damage to this support contributes to hypoglobus and enophthalmos after orbital trauma."
+  },
+  "ampulla-of-lacrimal-canaliculus": {
+    "summary": "Small dilatation at the bend of each lacrimal canaliculus that receives tears from the punctum and marks the transition from vertical to horizontal drainage.",
+    "location": "It lies in the medial part of each eyelid just deep to the lacrimal punctum, at the point where the lacrimal canaliculus turns medially from its vertical segment.",
+    "structure": "It is the dilated ampulla of the lacrimal canaliculus at its bend, present in both the superior and inferior eyelids. The canaliculus is lined by non-keratinised stratified squamous epithelium and is surrounded by fibres of orbicularis oculi.",
+    "function": "It collects tears entering the punctum and, together with the surrounding orbicularis oculi fibres, helps prime the canaliculus and move tears toward the lacrimal sac during blinking.",
+    "details": [
+      ["Part of", "Lacrimal canaliculus"],
+      ["Shape", "Dilated bend where the canaliculus turns medially from its vertical segment"],
+      ["Relations", "Surrounded by fibres of orbicularis oculi"],
+      ["Role", "Receives tears from the punctum and helps propel them toward the lacrimal sac"]
+    ],
+    "clinical": "Inflammation of the canaliculus in canaliculitis often produces a swollen red punctum and ampulla, and recognising the ampulla during punctal dilation or probing helps avoid creating a false passage."
+  },
+  "lacrimal-canaliculus": {
+    "summary": "Small channel in each eyelid that carries tears from the lacrimal punctum to the lacrimal sac.",
+    "location": "Each canaliculus begins at the lacrimal punctum on the medial eyelid margin, runs vertically a short distance, bends medially at the ampulla and passes horizontally near the medial canthus to open into the lateral wall of the lacrimal sac.",
+    "structure": "There is a superior canaliculus in the upper eyelid and an inferior canaliculus in the lower eyelid. Each has a vertical segment and a horizontal segment joined at the ampulla, and the two usually unite to form a common canaliculus before entering the lacrimal sac. The mucosa is non-keratinised stratified squamous epithelium on an elastic lamina propria and is surrounded by orbicularis oculi fibres.",
+    "function": "It drains lacrimal fluid from the puncta into the lacrimal sac, with the surrounding orbicularis oculi helping to draw tears along during blinking.",
+    "details": [
+      ["Parts", "Superior and inferior canaliculi, each with an ampulla at the bend and usually a common canaliculus"],
+      ["Lining", "Non-keratinised stratified squamous epithelium on an elastic lamina propria"],
+      ["Relations", "Surrounded by fibres of orbicularis oculi continuous with its sphincter"],
+      ["Role", "Drains tears from the puncta to the lacrimal sac"]
+    ],
+    "clinical": "Canaliculitis causes a red pouting punctum with discharge and concretions, and canalicular laceration in medial eyelid trauma must be repaired over a stent to prevent persistent epiphora."
+  },
+  "lacrimal-gland": {
+    "summary": "Paired exocrine gland in the superolateral orbit that secretes the aqueous layer of the tear film.",
+    "location": "It sits in the lacrimal fossa of the frontal bone at the upper lateral part of each orbit. Its orbital lobe lies in the fossa and its smaller palpebral lobe lies close to the eye along the inner surface of the upper eyelid.",
+    "structure": "It is a compound tubuloacinar serous gland divided into an orbital lobe and a palpebral lobe by the lateral horn of the levator palpebrae superioris aponeurosis. Interlobular ducts from the orbital lobe pass into the palpebral lobe, and three to five main ducts open into the superior conjunctival fornix. Its acini contain serous cells with myoepithelial cells and a sparse vascular stroma.",
+    "function": "It produces the aqueous layer of tears, containing water, electrolytes, lysozyme, lactoferrin and immunoglobulin A, which spreads over the ocular surface during blinking and drains through the puncta and lacrimal passages.",
+    "details": [
+      ["Type", "Compound tubuloacinar serous exocrine gland"],
+      ["Parts", "Orbital lobe and palpebral lobe"],
+      ["Blood supply", "Lacrimal artery from the ophthalmic artery"],
+      ["Nerve supply", "Secretomotor parasympathetic fibres from the facial nerve (CN VII) through the greater petrosal nerve and pterygopalatine ganglion, and sensory fibres from the lacrimal nerve of the ophthalmic nerve (CN V1)"],
+      ["Ducts", "Three to five main ducts open into the superior conjunctival fornix"]
+    ],
+    "clinical": "Inflammation of the gland, dacryoadenitis, causes painful swelling of the upper lateral eyelid, and reduced secretion in Sjögren syndrome causes dry eyes and keratoconjunctivitis sicca."
+  },
+  "lacrimal-sac": {
+    "summary": "Dilated upper end of the nasolacrimal duct that collects tears from the canaliculi and passes them into the nasolacrimal duct.",
+    "location": "It lies in the lacrimal fossa on the medial wall of the orbit between the lacrimal bone and the frontal process of the maxilla, at the medial canthus. It lies behind the medial palpebral ligament, and its deep surface is crossed by the lacrimal part of orbicularis oculi.",
+    "structure": "It is an oval membranous sac whose upper end is closed and rounded and whose lower end continues as the nasolacrimal duct. The superior and inferior canaliculi, often through a common canaliculus, open into its lateral wall. It is lined by stratified columnar epithelium with mucus-secreting goblet cells.",
+    "function": "It acts as a reservoir for tears and is compressed by orbicularis oculi during blinking, drawing tears in from the canaliculi and pumping them down into the nasolacrimal duct.",
+    "details": [
+      ["Parts", "Closed rounded upper end, body and lower end continuous with the nasolacrimal duct"],
+      ["Relations", "Medial palpebral ligament lies anteriorly and the lacrimal part of orbicularis oculi crosses its deep surface"],
+      ["Lining", "Stratified columnar epithelium with mucus-secreting goblet cells"],
+      ["Nerve supply", "Sensory fibres from the infratrochlear nerve and secretomotor parasympathetic fibres from the facial nerve through the pterygopalatine ganglion"],
+      ["Role", "Collects tears from the canaliculi and passes them to the nasolacrimal duct"]
+    ],
+    "clinical": "Obstruction below the sac or inflammation causes dacryocystitis, a painful red swelling below the medial canthus that may discharge pus from the puncta, and dacryocystorhinostomy creates a new drainage opening into the nasal cavity."
+  },
+  "nasolacrimal-duct": {
+    "summary": "Duct in the medial orbit and lateral nose that carries tears from the lacrimal sac into the inferior nasal meatus.",
+    "location": "It begins at the lower end of the lacrimal sac between the maxilla and the lacrimal bone, passes downwards and backwards in its bony canal and opens into the inferior nasal meatus beneath the inferior nasal concha.",
+    "structure": "It continues the lacrimal sac downwards through the bony nasolacrimal canal and is lined by stratified columnar epithelium with mucus-secreting goblet cells. Its opening into the inferior nasal meatus is partly covered by a mucosal fold, the plica lacrimalis or valve of Hasner.",
+    "function": "It drains tears from the lacrimal sac into the nasal cavity, which is why the nose runs during crying and why eye drops can reach the nasal cavity and pharynx.",
+    "details": [
+      ["Course", "Runs from the lacrimal sac downwards and backwards through the nasolacrimal canal to open into the inferior nasal meatus"],
+      ["Lining", "Stratified columnar epithelium with mucus-secreting goblet cells"],
+      ["Opening", "Opens into the inferior nasal meatus, partly covered by the plica lacrimalis (valve of Hasner)"],
+      ["Role", "Drains tears from the lacrimal sac into the nasal cavity"]
+    ],
+    "clinical": "Obstruction of the duct causes epiphora, and congenital obstruction at its lower opening causes a dacryocystocele or persistent tearing in infants; punctal plugs can be used to limit drainage in dry eye disease."
+  }
+}

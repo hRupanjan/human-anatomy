@@ -1,0 +1,1838 @@
+[
+ {
+  "slug": "sigmoid-nodes",
+  "name": "Sigmoid nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "splenic-nodes",
+  "name": "Splenic nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SPLENIC NODES\nThe splenic lymph nodes are found at the splenic hilum and in relation to the tail of the pancreas (pancreaticolienal lymph nodes).\nTheir afferents are derived from the stomach, spleen, and pancreas. \nThe splenic lymph nodes empty into the suprapancreatic, infrapancreatic and omental lymph nodes, which then drain to the coeliac nodes and cisterna chyli.\nhttps://en.wikipedia.org/wiki/Splenic_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Splenic_lymph_nodes"
+ },
+ {
+  "slug": "subaortic-nodes",
+  "name": "Subaortic nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subpyloric-nodes",
+  "name": "Subpyloric nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "superficial-lateral-cervical-nodes",
+  "name": "Superficial lateral cervical nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "superficial-parotid-nodes",
+  "name": "Superficial parotid nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "superior-diaphragmatic-nodes",
+  "name": "Superior diaphragmatic nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": null,
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUPERIOR DIAPHRAGMATIC LYMPH NODES\nThe superior diaphragmatic lymph nodes lie on the thoracic aspect of the diaphragm, and consist of three sets – anterior, middle, and posterior.\nThe anterior set comprises \n(a) two or three small nodes behind the base of the xiphoid process, which receive afferents from the convex surface of the liver, and \n(b) one or two nodes on either side near the junction of the seventh rib with its cartilage, which receive lymphatic vessels from the front part of the diaphragm. \nThe efferent vessels of the anterior set pass to the parasternal lymph nodes.\nThe middle set consists of two or three nodes on either side close to where the phrenic nerves enter the diaphragm. \nOn the right side some of the lymph nodes of this group lie within the fibrous sac of the pericardium, on the front of the termination of the inferior vena cava. \nThe afferents of this set are derived from the middle part of the diaphragm, those on the right side also receiving afferents from the convex surface of the liver. \nTheir efferents pass to the posterior mediastinal lymph nodes.\nThe posterior set consists of a few nodes situated on the back of the crura of the diaphragm, and connected on one side with the lumbar lymph nodes and on the other with the posterior mediastinal nodes.\nhttps://en.wikipedia.org/wiki/Superior_diaphragmatic_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Superior_diaphragmatic_lymph_nodes"
+ },
+ {
+  "slug": "superior-gluteal-nodes",
+  "name": "Superior gluteal nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "superior-pancreaticoduodenal-nodes",
+  "name": "Superior pancreaticoduodenal nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "superior-tracheobronchial-nodes",
+  "name": "Superior tracheobronchial nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": null,
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "superolateral-superficial-inguinal-nodes",
+  "name": "Superolateral superficial inguinal nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": null,
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "superomedial-superficial-inguinal-nodes",
+  "name": "Superomedial superficial inguinal nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": null,
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "suprapyloric-node",
+  "name": "Suprapyloric node",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "thyroid-nodes",
+  "name": "Thyroid nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "THYROID NODES\nThe thyroid lymph nodes are deep anterior cervical lymph nodes found near the thyroid gland on the neck. \nhttps://en.wikipedia.org/wiki/Thyroid_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Thyroid_lymph_nodes"
+ },
+ {
+  "slug": "anterior-axillary-nodes",
+  "name": "Anterior axillary nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "ANTERIOR AXILLARY NODES\nAn anterior or pectoral group consists of four or five glands along the lower border of the Pectoralis minor, in relation with the lateral thoracic artery.\nTheir afferents drain the skin and muscles of the anterior and lateral thoracic walls, and the central and lateral parts of the mamma; their efferents pass partly to the central and partly to the subclavicular groups of axillary glands. \nhttps://en.wikipedia.org/wiki/Pectoral_axillary_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Pectoral_axillary_lymph_nodes"
+ },
+ {
+  "slug": "anterior-tibial-node",
+  "name": "Anterior tibial node",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "brachial-nodes",
+  "name": "Brachial nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": null,
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "bucinator-node",
+  "name": "Bucinator node",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "BUCINATOR NODE\nThe bucinator lymph node or nodes are one or more lymph nodes placed on the Buccinator opposite the angle of the mouth. \nhttps://en.wikipedia.org/wiki/Buccinator_lymph_node",
+  "url": "https://en.wikipedia.org/wiki/Buccinator_lymph_node"
+ },
+ {
+  "slug": "cystic-node",
+  "name": "Cystic node",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "deep-popliteal-nodes",
+  "name": "Deep popliteal nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "inferior-epigastric-nodes",
+  "name": "Inferior epigastric nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "infra-auricular-nodes",
+  "name": "Infra-auricular nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "infraclavicular-nodes",
+  "name": "Infraclavicular nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": null,
+  "sexes": [
+   "male"
+  ],
+  "reference": "INFRACLAVICULAR NODES\nOne or two deltopectoral lymph nodes (or infraclavicular nodes) are found beside the cephalic vein, between the pectoralis major and deltoideus, immediately below the clavicle.\nThey are situated in the course of the external collecting trunks of the arm. \nhttps://en.wikipedia.org/wiki/Deltopectoral_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Deltopectoral_lymph_nodes"
+ },
+ {
+  "slug": "intermediate-deep-inguinal-node",
+  "name": "Intermediate deep inguinal node",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": null,
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "left-lobe-of-thymus",
+  "name": "Left lobe of thymus",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "mastoid-nodes",
+  "name": "Mastoid nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "MASTOID NODES\nThe mastoid lymph nodes (retroauricular lymph nodes or posterior auricular glands) are a small group of lymph nodes, usually two in number, located just beneath the ear, on the mastoid insertion of the sternocleidomastoideus muscle, beneath the posterior auricular muscle.\nTheir mastoid lymph nodes receives lymph from the posterior part of the temporoparietal region, the upper part of the cranial surface of the visible ear and the back of the ear canal. \nThe lymph then passes to the superior deep cervical glands.\nhttps://en.wikipedia.org/wiki/Mastoid_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Mastoid_lymph_nodes"
+ },
+ {
+  "slug": "medial-common-iliac-nodes",
+  "name": "Medial common iliac nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "medial-external-iliac-nodes",
+  "name": "Medial external iliac nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "occipital-nodes",
+  "name": "Occipital nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "OCCIPITAL NODES\nThe occipital lymph nodes, one to three in number, are located on the back of the head close to the margin of the trapezius and resting on the insertion of the semispinalis capitis.\nTheir afferent vessels drain the occipital region of the scalp, while their efferents pass to the superior deep cervical glands. \nhttps://en.wikipedia.org/wiki/Occipital_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Occipital_lymph_nodes"
+ },
+ {
+  "slug": "palatine-tonsil",
+  "name": "Palatine tonsil",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "PALATINE TONSIL\nPalatine tonsils, commonly called the tonsils and occasionally called the faucial tonsils, are tonsils located on the left and right sides at the back of the throat, which can often be seen as flesh-colored, pinkish lumps. \nTonsils only present as \"white lumps\" if they are inflamed or infected with symptoms of exudates (pus drainage) and severe swelling.\nTonsillitis is an inflammation of the tonsils and will often, but not necessarily, cause a sore throat and fever. \nIn chronic cases tonsillectomy may be indicated.\n== Structure ==\nThe palatine tonsils are located in the isthmus of the fauces, between the palatoglossal arch and the palatopharyngeal arch of the soft palate.\nThe palatine tonsil is one of the mucosa-associated lymphoid tissues (MALT), located at the entrance to the upper respiratory and gastrointestinal tracts to protect the body from the entry of exogenous material through mucosal sites. \nIn consequence it is a site of, and potential focus for, infections, and is one of the chief immunocompetent tissues in the oropharynx. \nIt forms part of the Waldeyer's ring, which comprises the adenoid, the paired tubal tonsils, the paired palatine tonsils and the lingual tonsils. \nFrom the pharyngeal side, they are covered with a stratified squamous epithelium, whereas a fibrous capsule links them to the wall of the pharynx. \nThrough the capsule pass trabecules that contain small blood vessels, nerves and lymphatic vessels. \nThese trabecules divide the tonsil into lobules.\n=== Blood supply and innervation ===\nThe nerves supplying the palatine tonsils come from the maxillary division of the trigeminal nerve via the lesser palatine nerves, and from the tonsillar branches of the glossopharyngeal nerve. \nThe glossopharyngeal nerve continues past the palatine tonsil and innervates the posterior 1/3 of the tongue to provide general and taste sensation. \nThis nerve is most likely to be damaged during a tonsillectomy, which leads to reduced or lost general sensation and taste sensation to the posterior third of the tongue.Blood supply is provided by tonsillar branches of five arteries: the dorsal lingual artery (of the lingual artery), ascending palatine",
+  "url": "https://en.wikipedia.org/wiki/Palatine_tonsil"
+ },
+ {
+  "slug": "posterior-tibial-node",
+  "name": "Posterior tibial node",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "postvesical-nodes",
+  "name": "Postvesical nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "precaecal-nodes",
+  "name": "Precaecal nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "proximal-deep-inguinal-node",
+  "name": "Proximal deep inguinal node",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": null,
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "retro-aortic-nodes",
+  "name": "Retro-aortic nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "RETRO-AORTIC LYMPH NODES\nThe retroaortic lymph nodes (or postaortic lymph nodes) are placed below the cisterna chyli, on the bodies of the third and fourth lumbar vertebrae.\nThey receive lymphatic trunks from the lateral and preaortic glands, while their efferents end in the cisterna chyli.\nhttps://en.wikipedia.org/wiki/Retroaortic_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Retroaortic_lymph_nodes"
+ },
+ {
+  "slug": "retrocaecal-nodes",
+  "name": "Retrocaecal nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "retrocaval-nodes",
+  "name": "Retrocaval nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "retropharyngeal-nodes",
+  "name": "Retropharyngeal nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "RETROPHARYNGEAL NODES\nThe retropharyngeal lymph nodes, from one to three in number, lie in the buccopharyngeal fascia, behind the upper part of the pharynx and in front of the arch of the atlas, being separated, however, from the latter by the Longus capitis.\nTheir afferents drain the nasal cavities, the nasal part of the pharynx, and the auditory tubes.\nTheir efferents pass to the superior deep cervical lymph nodes.\nThey are in the retropharyngeal space.\nThey frequently disappear by age 4-5.\n(This is why retropharyngeal abscess is rare in older children.) \nhttps://en.wikipedia.org/wiki/Retropharyngeal_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Retropharyngeal_lymph_nodes"
+ },
+ {
+  "slug": "right-lobe-of-thymus",
+  "name": "Right lobe of thymus",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "spleen",
+  "name": "Spleen",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SPLEEN\nThe spleen is an organ found in all vertebrates. \nSimilar in structure to a large lymph node, it acts primarily as a blood filter. \nThe word spleen comes from Ancient Greek σπλήν (splḗn).The spleen plays important roles in regard to red blood cells (erythrocytes) and the immune system. \nIt removes old red blood cells and holds a reserve of blood, which can be valuable in case of hemorrhagic shock, and also recycles iron. \nAs a part of the mononuclear phagocyte system, it metabolizes hemoglobin removed from senescent red blood cells (erythrocytes). \nThe globin portion of hemoglobin is degraded to its constitutive amino acids, and the heme portion is metabolized to bilirubin, which is removed in the liver.\nThe spleen houses antibody-producing lymphocytes in its white pulp and monocytes which remove antibody-coated bacteria and antibody-coated blood cells by way of blood and lymph node circulation. \nThese monocytes, upon moving to injured tissue (such as the heart after myocardial infarction), turn into dendritic cells and macrophages while promoting tissue healing. \nThe spleen is a center of activity of the mononuclear phagocyte system and is analogous to a large lymph node, as its absence causes a predisposition to certain infections.In humans the spleen is purple in color and is in the left upper quadrant of the abdomen.\n== Anatomy ==\nThe spleen is underneath the left part of the diaphragm, and has a smooth, convex surface that faces the diaphragm. \nIt is underneath the ninth, tenth, and eleventh ribs. \nThe other side of the spleen is divided by a ridge into two regions: an anterior gastric portion, and a posterior renal portion. \nThe gastric surface is directed forward, upward, and toward the middle, is broad and concave, and is in contact with the posterior wall of the stomach. \nBelow this it is in contact with the tail of the pancreas. \nThe renal surface is directed medialward and downward. \nIt is somewhat flattened, considerably narrower than the gastric surface, and is in relation with the upper part of the anterior surface of the left kidney and occasionally with the left adrenal gland.\nThere are four ligaments attached to the spleen: gastrosplenic ",
+  "url": "https://en.wikipedia.org/wiki/Spleen"
+ },
+ {
+  "slug": "submandibular-nodes",
+  "name": "Submandibular nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUBMANDIBULAR NODES\nThe submandibular lymph nodes (submaxillary glands in older texts), three to six in number, are lymph nodes beneath the body of the mandible in the submandibular triangle, and rest on the superficial surface of the submandibular gland.\nOne gland, the middle gland of Stahr, which lies on the facial artery as it turns over the mandible, is the most constant of the series; small lymph glands are sometimes found on the deep surface of the submandibular gland.\nThe afferents of the submandibular glands drain the medial canthus, the cheek, the side of the nose, the upper lip, the lateral part of the lower lip, the gums, and the anterior part of the margin of the tongue.\nEfferent lymph vessels from the facial and submental lymph nodes also enter the submandibular glands. Their efferent vessels pass to the superior deep cervical lymph nodes. \nhttps://en.wikipedia.org/wiki/Submandibular_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Submandibular_lymph_nodes"
+ },
+ {
+  "slug": "submental-nodes",
+  "name": "Submental nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUBMENTAL NODES\nThe submental glands (or suprahyoid) are situated between the anterior bellies of the digastric muscle and the hyoid bone.\nTheir afferents drain the central portions of the lower lip and floor of the mouth and the apex of the tongue.\nTheir efferents pass partly to the submandibular lymph nodes and partly to a gland of the deep cervical group situated on the internal jugular vein at the level of the cricoid cartilage. \nhttps://en.wikipedia.org/wiki/Submental_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Submental_lymph_nodes"
+ },
+ {
+  "slug": "superficial-anterior-cervical-nodes",
+  "name": "Superficial anterior cervical nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "superficial-popliteal-nodes",
+  "name": "Superficial popliteal nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUPERFICIAL POPLITEAL NODES\nThe superficial popliteal nodes are located at the proximal extremity of the lesser saphenous vein and drain the lymph of the lateral border of the foot and of the leg.\nEvacuation: frontwards through the adductor hiatus of the adductor magnus, in the deep inguinal nodes.\nFeneis 310.25",
+  "url": null
+ },
+ {
+  "slug": "superior-pancreatic-nodes",
+  "name": "Superior pancreatic nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "supraclavicular-nodes",
+  "name": "Supraclavicular nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUPRACLAVICULAR (LYMPH) NODES\nSupraclavicular lymph nodes are lymph nodes found above the clavicle, that can be felt in the supraclavicular fossa. \nThe supraclavicular lymph nodes on the left side are called Virchow's nodes. \nIt leads to an appreciable mass that can be recognized clinically, called Troisier sign.\n== Structure ==\nA Virchow's node is a left-sided supraclavicular lymph node. \n== Clinical significance ==\nMalignancies of the internal organs can reach an advanced stage before giving symptoms. \nStomach cancer, for example, can remain asymptomatic while metastasizing. \nOne of the first visible spots where these tumors metastasize is one of the left supraclavicular lymph node.\nVirchow's nodes take their supply from lymph vessels in the abdominal cavity, and are therefore sentinel lymph nodes of cancer in the abdomen, particularly gastric cancer, ovarian cancer, testicular cancer and kidney cancer, that has spread through the lymph vessels, and Hodgkin's lymphoma. \nSuch spread typically results in Troisier's sign, which is the finding of an enlarged, hard Virchow's node.\nThe left supraclavicular nodes are the classical Virchow's node because they receive lymphatic drainage of most of the body (from the thoracic duct) and enters the venous circulation via the left subclavian vein. \nThe metastasis may block the thoracic duct leading to regurgitation into the surrounding Virchow's nodes. \nAnother concept is that one of the supraclavicular nodes corresponds to the end node along the thoracic duct and hence the enlargement.\nDifferential diagnosis of an enlarged Virchow's node includes lymphoma, various intra-abdominal malignancies, breast cancer, and infection (e.g. of the arm). \nSimilarly, an enlarged right supraclavicular lymph node tends to drain thoracic malignancies such as lung and esophageal cancer, as well as Hodgkin's lymphoma.\n== History ==\nVirchow's nodes are named after Rudolf Virchow (1821–1902), the German pathologist who first described the nodes and their association with gastric cancer in 1848. \nThe French pathologist Charles Emile Troisier noted in 1889 that other abdominal cancers, too, could spread to the nodes.\nhttps://en.wikipedia.org/wik",
+  "url": "https://en.wikipedia.org/wiki/Supraclavicular_lymph_nodes"
+ },
+ {
+  "slug": "supratrochlear-nodes",
+  "name": "Supratrochlear nodes",
+  "system": "lymphatic",
+  "layer": "lymph",
+  "group": "Visceral systems > Lymphoid system",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUPRATROCHLEAR NODES\nOne or two supratrochlear lymph nodes are placed above the medial epicondyle of the humerus, medial to the basilic vein.\nTheir afferents drain the middle, ring, and little fingers, the medial portion of the hand, and the superficial area over the ulnar side of the forearm; these vessels are, however, in free communication with the other lymphatic vessels of the forearm.\nTheir efferents accompany the basilic vein and join the deeper vessels.\nThey are distinguished in Terminologia anatomica from the \"epitrochlear\" (or \"cubital\") lymph nodes, but the region is similar.\n==Clinical significance==\nThe supratrochlear lymph nodes swell up when an infection is detected in the hand or forearm areas.\nThey may be palpable.\nhttps://en.wikipedia.org/wiki/Supratrochlear_lymph_nodes",
+  "url": "https://en.wikipedia.org/wiki/Supratrochlear_lymph_nodes"
+ },
+ {
+  "slug": "cruciform-part-of-fibrous-sheath-of-digit-of-hand",
+  "name": "Cruciform part of fibrous sheath of digit of hand",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "external-abdominal-oblique-muscle",
+  "name": "External abdominal oblique muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Abdominal part of muscular system > Muscles of abdomen",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "EXTERNAL ABDOMINAL OBLIQUE MUSCLE\nThe abdominal external oblique muscle (also external oblique muscle, or exterior oblique) is the largest and outermost of the three flat abdominal muscles of the lateral anterior abdomen.\n== Structure ==\nThe external oblique is situated on the lateral and anterior parts of the abdomen. \nIt is broad, thin, and irregularly quadrilateral, its muscular portion occupying the side, its aponeurosis the anterior wall of the abdomen. \nIn most humans (especially females), the oblique is not visible, due to subcutaneous fat deposits and the small size of the muscle.\nIt arises from eight fleshy digitations, each from the external surfaces and inferior borders of the fifth to twelfth ribs (lower eight ribs). \nThese digitations are arranged in an oblique line which runs inferiorly and anteriorly, with the upper digitations being attached close to the cartilages of the corresponding ribs, the lowest to the apex of the cartilage of the last rib, the intermediate ones to the ribs at some distance from their cartilages.\nThe five superior serrations increase in size from above downward, and are received between corresponding processes of the serratus anterior muscle; the three lower ones diminish in size from above downward and receive between them corresponding processes from the latissimus dorsi. \nFrom these attachments the fleshy fibers proceed in various directions. \nIts posterior fibers from the ribs to the iliac crest form a free posterior border.\nThose from the lowest ribs pass nearly vertically downward, and are inserted into the anterior half of the outer lip of the iliac crest; the middle and upper fibers, directed downward (inferiorly) and forward (anteriorly), become aponeurotic at approximately the midclavicular line and form the anterior layer of the rectus sheath. \nThis aponeurosis formed from fibres from either side of the external oblique decussates at the linea alba.\nThe aponeurosis of the external oblique muscle forms the inguinal ligament. \nThe muscle also contributes to the inguinal canal.\nThe internal oblique muscle is just deep to the external oblique muscle.\n=== Nerve supply ===\nThe external oblique muscle is supplied by ve",
+  "url": "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle"
+ },
+ {
+  "slug": "inguinal-ligament",
+  "name": "Inguinal ligament",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Abdominal part of muscular system > Muscles of abdomen",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "INGUINAL LIGAMENT\nThe inguinal ligament (), also known as Poupart's ligament or groin ligament, is a band running from the pubic tubercle to the anterior superior iliac spine. \nIt forms the base of the inguinal canal through which an indirect inguinal hernia may develop.\n== Structure ==\nThe inguinal ligament runs from the anterior superior iliac crest of the ilium to the pubic tubercle of the pubic bone. \nIt is formed by the external abdominal oblique aponeurosis and is continuous with the fascia lata of the thigh.\nThere is some dispute over the attachments.Structures that pass deep to the inguinal ligament include:\nPsoas major, iliacus, pectineus\nFemoral nerve, artery, and vein\nLateral cutaneous nerve of thigh\nLymphatics\n== Function ==\nThe ligament serves to contain soft tissues as they course anteriorly from the trunk to the lower extremity. \nThis structure demarcates the superior border of the femoral triangle. \nIt demarcates the inferior border of the inguinal triangle.\nThe midpoint of the inguinal ligament, halfway between the anterior superior iliac spine and pubic tubercle, is the landmark for the femoral nerve.\nThe mid-inguinal point, halfway between the anterior superior iliac spine and the pubic symphysis, is the landmark for the femoral artery.\nThe external iliac arteries pass the inguinal ligament posteriorly and inferiorly.\n== History ==\nIt is also referred to as Poupart's ligament, because François Poupart gave it relevance in relation to hernial repair, calling it \"the suspender of the abdomen\" (French: \"le suspenseur de l'abdomen\"). \nIt is sometimes termed the Fallopian ligament. \nColles' ligament is the reflex ligament and not the inguinal ligament.\nhttps://en.wikipedia.org/wiki/Inguinal_ligament",
+  "url": "https://en.wikipedia.org/wiki/Inguinal_ligament"
+ },
+ {
+  "slug": "internal-abdominal-oblique-muscle",
+  "name": "Internal abdominal oblique muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Abdominal part of muscular system > Muscles of abdomen",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "INTERNAL ABDOMINAL OBLIQUE MUSCLE\nThe abdominal internal oblique muscle, also internal oblique muscle or interior oblique, is an abdominal muscle in the abdominal wall that lies below the external oblique muscle and just above the transverse abdominal muscle.\n== Structure ==\nIts fibers run perpendicular to the external oblique muscle, beginning in the thoracolumbar fascia of the lower back, the anterior 2/3 of the iliac crest (upper part of hip bone) and the lateral half of the inguinal ligament. \nThe muscle fibers run from these points superiomedially (up and towards midline) to the muscle's insertions on the inferior borders of the 10th through 12th ribs and the linea alba.\nIn males, the cremaster muscle is also attached to the internal oblique.\n=== Nerve supply ===\nThe internal oblique is supplied by the lower intercostal nerves, as well as the iliohypogastric nerve and the ilioinguinal nerve.\n== Function ==\nThe internal oblique performs two major functions. \nFirstly as an accessory muscle of respiration, it acts as an antagonist (opponent) to the diaphragm, helping to reduce the volume of the chest cavity during exhalation. \nWhen the diaphragm contracts, it pulls the lower wall of the chest cavity down, increasing the volume of the lungs which then fill with air. \nConversely, when the internal obliques contract they compress the organs of the abdomen, pushing them up into the diaphragm which intrudes back into the chest cavity reducing the volume of the air-filled lungs, producing an exhalation.\nSecondly, its contraction causes ipsilateral rotation and side-bending. \nIt acts with the external oblique muscle of the opposite side to achieve this torsional movement of the trunk. \nFor example, the right internal oblique and the left external oblique contract as the torso flexes and rotates to bring the left shoulder towards the right hip. \nFor this reason, the internal obliques are referred to as \"same-side rotators.\"\nhttps://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle",
+  "url": "https://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle"
+ },
+ {
+  "slug": "linea-alba",
+  "name": "Linea alba",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Abdominal part of muscular system > Muscles of abdomen",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "LINEA ALBA\nThe linea alba (Latin: for white line) is a fibrous structure that runs down the midline of the abdomen in humans and other vertebrates.\n== Structure ==\nIn humans, the linea alba runs from the xiphoid process to the pubic symphysis down the midline of the abdomen. \nThe name means white line as it is composed mostly of collagen connective tissue, which has a white appearance.\nIt is formed by the fusion of the aponeuroses of the muscles of the anterior abdominal wall. \nIt separates the left and right rectus abdominis muscles. \nIn muscular individuals, its presence can be seen on the skin, forming the depression between the left and right halves of a \"six pack\".\n== Function ==\nThe linea alba stabilises the anterior abdominal wall, as it balances contractile forces from the muscles attached to it.\n== Clinical significance ==\nA median incision through the linea alba is a common surgical approach for abdominal surgery. \nThis is because it consists of mostly connective tissue, and does not contain any primary nerves or blood vessels.\nhttps://en.wikipedia.org/wiki/Linea_alba_(abdomen)",
+  "url": "https://en.wikipedia.org/wiki/Linea_alba_(abdomen)"
+ },
+ {
+  "slug": "pyramidalis-muscle",
+  "name": "Pyramidalis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Abdominal part of muscular system > Muscles of abdomen",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "PYRAMIDALIS MUSCLE\nThe pyramidalis muscle is a small triangular muscle, anterior to the rectus abdominis muscle, and contained in the rectus sheath.\n== Structure ==\nThe pyramidalis muscle is part of the anterior abdominal wall. \nInferiorly, the pyramidalis muscle attaches to the pelvis in two places: the pubic symphysis and pubic crest, arising by tendinous fibers from the anterior part of the pubis and the anterior pubic ligament.\nSuperiorly, the fleshy portion of the pyramidalis muscle passes upward, diminishing in size as it ascends, and ends by a pointed extremity which is inserted into the linea alba, midway between the umbilicus and pubis.\n=== Nerve supply ===\nThe pyramidalis muscle is innervated by the ventral portion of T12.\n=== Blood supply ===\nThe inferior and superior epigastric arteries supply blood to the pyramidalis muscle.\n=== Variation ===\nThe pyramidalis muscle is present in 80% of human population. \nIt may be absent on one or both sides; the lower end of the rectus then becomes proportionately increased in size.\nOccasionally, it is doubled on one side, and the muscles of the two sides are sometimes of unequal size. \nIt may also extend higher than the usual level.\n== Function ==\nThe pyramidalis muscle tenses the linea alba when contracting.\n== Clinical significance ==\nWhile making the longitudinal incision for a classical caesarean section, the pyramidalis muscle is used to determine midline and location of the linea alba.\nhttps://en.wikipedia.org/wiki/Pyramidalis_muscle",
+  "url": "https://en.wikipedia.org/wiki/Pyramidalis_muscle"
+ },
+ {
+  "slug": "quadratus-lumborum-muscle",
+  "name": "Quadratus lumborum muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Abdominal part of muscular system > Muscles of abdomen",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "QUADRATUS LUMBORUM MUSCLE\nThe quadratus lumborum muscle, informally called the QL, is a paired muscle of the left and right posterior abdominal wall. \nIt is the deepest abdominal muscle, and commonly referred to as a back muscle. \nEach is irregular and quadrilateral in shape.\nThe quadratus lumborum muscles originate from the wings of the ilium; their insertions are on the transverse processes of the upper four lumbar vertebrae plus the lower posterior border of the twelfth rib. \nContraction of one of the pair of muscles causes lateral flexion of the lumbar spine, elevation of the pelvis, or both. \nContraction of both causes extension of the lumbar spine.\nA disorder of the quadratus lumborum muscles is pain due to muscle fatigue from constant contraction due to prolonged sitting, such as at a computer or in a car. \nKyphosis and weak gluteal muscles can also contribute to the likelihood of quadratus lumborum pain.\n== Structure ==\nThe quadratus lumborum muscle originates by aponeurotic fibers into the iliolumbar ligament and the internal lip of the iliac crest for about 5 centimetres (2.0 in). \nIt inserts from the lower border of the last rib for about half its length and by four small tendons from the apices of the transverse processes of the upper four lumbar vertebrae.\n \nThe number of attachments to the vertebræ, and the extent of its attachment to the last rib, may vary. \nAlso, occasionally, a second portion of this muscle is found in front of the preceding. \nIt arises from the upper borders of the transverse processes of the lower three or four lumbar vertebræ, and is inserted into the lower margin of the last rib.\n=== Relationships ===\n\t\t\nAnterior to the quadratus lumborum are the colon, the kidney, the psoas major muscle, (if present) the psoas minor muscle, and the diaphragm; between the fascia and the muscle are the twelfth thoracic, ilioinguinal, and iliohypogastric nerves. \nThe quadratus lumborum muscle is a continuation of transverse abdominal muscle.\n=== Nerve supply ===\nAnterior branches of the ventral rami of T12 to L4.\n== Functions ==\nThe quadratus lumborum can perform four actions:\n-Lateral flexion of vertebral column, with ipsilateral contraction\n",
+  "url": "https://en.wikipedia.org/wiki/Quadratus_lumborum_muscle"
+ },
+ {
+  "slug": "rectus-abdominis-muscle",
+  "name": "Rectus abdominis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Abdominal part of muscular system > Muscles of abdomen",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "RECTUS ABDOMINIS MUSCLE\nThe rectus abdominis muscle, also known as the \"abdominal muscle\", is a paired muscle running vertically on each side of the anterior wall of the human abdomen, as well as that of some other mammals. \nThere are two parallel muscles, separated by a midline band of connective tissue called the linea alba. \nIt extends from the pubic symphysis, pubic crest and pubic tubercle inferiorly, to the xiphoid process and costal cartilages of ribs V to VII superiorly. \nThe proximal attachments are the pubic crest and the pubic symphysis. \nIt attaches distally at the costal cartilages of ribs 5-7 and the xiphoid process of the sternum.The rectus abdominis muscle is contained in the rectus sheath, which consists of the aponeuroses of the lateral abdominal muscles. \nThe outer, most lateral line, defining the rectus is the linea semilunaris. \nBands of connective tissue traverse the rectus abdominis, separating it into distinct muscle bellies. \nIn the abdomens of people with low body fat, these muscle bellies can be viewed externally. \nThey can appear in sets of as few as two to as many as twelve. \nAlthough, six is the most common.\n== Structure ==\nThe rectus abdominis is a very long flat muscle, which extends along the whole length of the front of the abdomen, and is separated from its fellow of the opposite side by the linea alba. \nTendinous intersections (intersectiones tendineae) further subdivide each rectus abdominis muscle into a series of smaller muscle bellies. \nTensing of the rectus abdominis causes the muscle to expand between each tendinous intersection.The upper portion, attached principally to the cartilage of the fifth rib, usually has some fibers of insertion into the anterior extremity of the rib itself.\n=== Size ===\nIt is typically around 10 mm thick. \nAlthough, some athletes can have a rectus up to 20 mm thick.\nTypical volume is around 300 cm³ in non-active individuals and 500 cm³ in athletes.\n=== Blood supply ===\nThe rectus abdominis has many sources of arterial blood supply. \nClassification of the vascular anatomy of muscles: First, the inferior epigastric artery and vein (or veins) run superiorly on the posterior surface of the rectus ",
+  "url": "https://en.wikipedia.org/wiki/Rectus_abdominis_muscle"
+ },
+ {
+  "slug": "transversus-abdominis-muscle",
+  "name": "Transversus abdominis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Abdominal part of muscular system > Muscles of abdomen",
+  "region": "Trunk",
+  "sexes": [
+   "male"
+  ],
+  "reference": "TRANSVERSUS ABDOMINIS MUSCLE/\nTRANSVERSE ABDOMINAL MUSCLE\nThe transverse abdominal muscle (TVA), also known as the transverse abdominis, transversalis muscle and transversus abdominis muscle, is a muscle layer of the anterior and lateral (front and side) abdominal wall which is deep to (layered below) the internal oblique muscle. \nIt is thought by most fitness instructors to be a significant component of the core.\n== Structure ==\nThe transverse abdominal, so called for the direction of its fibers, is the innermost of the flat muscles of the abdomen. \nIt is positioned immediately inside of the internal oblique muscle.\nThe transverse abdominal arises as fleshy fibers, from the lateral third of the inguinal ligament, from the anterior three-fourths of the inner lip of the iliac crest, from the inner surfaces of the cartilages of the lower six ribs, interdigitating with the diaphragm, and from the thoracolumbar fascia. \nIt ends anteriorly in a broad aponeurosis (the Spigelian fascia), the lower fibers of which curve inferomedially (medially and downward), and are inserted, together with those of the internal oblique muscle, into the crest of the pubis and pectineal line, forming the inguinal conjoint tendon also called the aponeurotic falx. \nIn layman's terms, the muscle ends in the middle line of a person's abdomen.: 248–250 Throughout the rest of its extent the aponeurosis passes horizontally to the middle line, and is inserted into the linea alba; its upper three-fourths lie behind the rectus muscle and blend with the posterior lamella of the aponeurosis of the internal oblique; its lower fourth is in front of the rectus abdominis.\n=== Innervation ===\nThe transverse abdominal is innervated by the lower intercostal nerves (thoracoabdominal, nerve roots T7-T11), as well as the iliohypogastric nerve and the ilioinguinal nerve.\n== Function ==\nThe transverse abdominal helps to compress the ribs and viscera, providing thoracic and pelvic stability. \nThis is explained further here. \nThe transverse abdominal also helps a pregnant woman to deliver her child.\nWithout a stable spine, one aided by proper contraction of the TVA, the nervous system fails to recruit the muscles",
+  "url": "https://en.wikipedia.org/wiki/Transverse_abdominal_muscle"
+ },
+ {
+  "slug": "anserine-bursa",
+  "name": "Anserine bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ],
+  "reference": "ANSERINE BURSA\nThe anserine bursa (tibial intertendinous bursa) is a sub muscular bursa located deep to the pes anserinus on the anteromedial proximal tibia. \nPes anserine bursitis is a common inflammatory condition of the anserine bursa.\nhttps://en.wikipedia.org/wiki/Anserine_bursa",
+  "url": "https://en.wikipedia.org/wiki/Anserine_bursa"
+ },
+ {
+  "slug": "bicipitoradial-bursa",
+  "name": "Bicipitoradial bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ],
+  "reference": "BICIPITORADIAL BURSA\nThe bicipitoradial bursa is a bursa located between the distal tendon of the biceps brachii muscle and the anterior part of the tuberosity of the radius. \nIt partially or completely wraps around the biceps tendon. \nIt ensures frictionless motion between the biceps tendon and the proximal radius during pronation and supination of the forearm. \nWith pronation, the tuberosity of the radius rotates posteriorly, causing compression of the bursa between the biceps tendon and the radial tuberosity.\nThe bicipitoradial bursa is one of the two bursae in the cubital fossa, the other being the interosseous bursa.\nInflammation of the bicipitoradial bursa or bicipitoradial bursitis is a rare condition and only few reports can be found in literature. \nIn severe cases, the bursa is distended by synovial debris and can cause compression of the posterior interosseous nerve.\nhttps://en.wikipedia.org/wiki/Bicipitoradial_bursa",
+  "url": "https://en.wikipedia.org/wiki/Bicipitoradial_bursa"
+ },
+ {
+  "slug": "bursa-of-piriformis-muscle",
+  "name": "Bursa of piriformis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "coracobrachial-bursa",
+  "name": "Coracobrachial bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "deep-infrapatellar-bursa",
+  "name": "Deep infrapatellar bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "iliopectineal-bursa",
+  "name": "Iliopectineal bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ],
+  "reference": "ILIOPECTINEAL BURSA\nThe iliopectineal bursa or the iliopsoas bursa is a large synovial bursa that separates the external surface of the hip joint capsule from the normally just the tendon of the iliopsoas muscle.\nThe most proximal of part the iliopectineal bursa lies on the iliopubic eminence of the superior pubic ramus. \nThe iliopectineal bursa passes across the front of the capsule of the hip joint and extends distally downwards almost as far as to the lesser trochanter.\nThe iliopectineal bursa frequently communicates by a circular aperture with the cavity of the hip joint.\nIn 13% of all cases the iliopectineal bursa is partly separated by a septum into two cavities. \nHere the tendon of the psoas major muscle passes over the medial chamber and the tendon of the iliacus muscle runs over the lateral chamber.\nInflammation of the iliopectineal bursa is called iliopectineal bursitis or iliopsoas bursitis.\nhttps://en.wikipedia.org/wiki/Iliopectineal_bursa",
+  "url": "https://en.wikipedia.org/wiki/Iliopectineal_bursa"
+ },
+ {
+  "slug": "inferior-subtendinous-bursa-of-biceps-femoris-muscle",
+  "name": "Inferior subtendinous bursa of biceps femoris muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "intermuscular-gluteal-bursae",
+  "name": "Intermuscular gluteal bursae",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "lateral-subtendinous-bursa-of-gastrocnemius-muscle",
+  "name": "Lateral subtendinous bursa of gastrocnemius muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "medial-subtendinous-bursa-of-gastrocnemius-muscle",
+  "name": "Medial subtendinous bursa of gastrocnemius muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "sciatic-bursa-of-gluteus-maximus-muscle",
+  "name": "Sciatic bursa of gluteus maximus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "sciatic-bursa-of-obturator-internus",
+  "name": "Sciatic bursa of obturator internus",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "semimembranosus-bursa",
+  "name": "Semimembranosus bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subacromial-bursa",
+  "name": "Subacromial bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUBACROMIAL BURSA\nThe subacromial bursa is the synovial cavity located just below the acromion, which communicates with the subdeltoid bursa in most individuals, forming the so-called subacromial-subdeltoid bursa (SSB).\nThe SSB bursa is located deep to the deltoid muscle and the coracoacromial arch and extends laterally beyond the humeral attachment of the rotator cuff, anteriorly to overlie the intertubercular groove, medially to the acromioclavicular joint, and posteriorly over the rotator cuff. \nThe SSB decreases friction, and allows free motion of the rotator cuff relative to the coracoacromial arch and the deltoid muscle.\nSince then, histologic studies have documented that synovial membrane may undergo inflammatory and/or degenerative changes and many now believe that they correspond to different stages in the spectrum of disease, with long-lasting inflammation leading to degeneration and fibrosis.\nhttps://en.wikipedia.org/wiki/Subacromial_bursa",
+  "url": "https://en.wikipedia.org/wiki/Subacromial_bursa"
+ },
+ {
+  "slug": "subcutaneous-acromial-bursa",
+  "name": "Subcutaneous acromial bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subcutaneous-bursa-of-lateral-malleolus",
+  "name": "Subcutaneous bursa of lateral malleolus",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subcutaneous-bursa-of-medial-malleolus",
+  "name": "Subcutaneous bursa of medial malleolus",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subcutaneous-bursa-of-tuberosity-of-tibia",
+  "name": "Subcutaneous bursa of tuberosity of tibia",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subcutaneous-calcaneal-bursa",
+  "name": "Subcutaneous calcaneal bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subcutaneous-infrapatellar-bursa",
+  "name": "Subcutaneous infrapatellar bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subcutaneous-prepatellar-bursa",
+  "name": "Subcutaneous prepatellar bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subcutaneous-trochanteric-bursa",
+  "name": "Subcutaneous trochanteric bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subdeltoid-bursa",
+  "name": "Subdeltoid bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subfacial-prepatellar-bursa",
+  "name": "Subfacial prepatellar bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-bursa-of-iliacus-muscle",
+  "name": "Subtendinous bursa of iliacus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-bursa-of-infraspinatus-muscle",
+  "name": "Subtendinous bursa of infraspinatus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-bursa-of-obturator-internus",
+  "name": "Subtendinous bursa of obturator internus",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-bursa-of-sartorius-muscle",
+  "name": "Subtendinous bursa of sartorius muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-bursa-of-teres-major-muscle",
+  "name": "Subtendinous bursa of teres major muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-bursa-of-tibialis-anterior",
+  "name": "Subtendinous bursa of tibialis anterior",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-bursa-of-trapezius-muscle",
+  "name": "Subtendinous bursa of trapezius muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-bursa-of-triceps-brachii-muscle",
+  "name": "Subtendinous bursa of triceps brachii muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Upper limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-calcaneal-bursa",
+  "name": "Subtendinous calcaneal bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "subtendinous-prepatellar-bursa",
+  "name": "Subtendinous prepatellar bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "superior-bursa-of-biceps-femoris-muscle",
+  "name": "Superior bursa of biceps femoris muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "suprapatellar-bursa",
+  "name": "Suprapatellar bursa",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "trochanteric-bursa-of-gluteus-maximus-muscle",
+  "name": "Trochanteric bursa of gluteus maximus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "trochanteric-bursa-of-gluteus-medius-muscle",
+  "name": "Trochanteric bursa of gluteus medius muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "trochanteric-bursa-of-gluteus-minimus-muscle",
+  "name": "Trochanteric bursa of gluteus minimus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Bursae",
+  "region": "Lower limb",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "anterior-belly-of-digastric-muscle",
+  "name": "Anterior belly of digastric muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "DIGASTRIC MUSCLE\nThe digastric muscle (also digastricus) (named digastric as it has two 'bellies') is a small muscle located under the jaw. \nThe term \"digastric muscle\" refers to this specific muscle. \nHowever, other muscles that have two separate muscle bellies include the suspensory muscle of duodenum, omohyoid, occipitofrontalis.\nIt lies below the body of the mandible, and extends, in a curved form, from the mastoid notch to the mandibular symphysis. \nIt belongs to the suprahyoid muscles group.\nA broad aponeurotic layer is given off from the tendon of the digastric muscle on either side, to be attached to the body and greater cornu of the hyoid bone; this is termed the suprahyoid aponeurosis.\n== Structure ==\nThe digastricus (digastric muscle) consists of two muscular bellies united by an intermediate rounded tendon.\nThe two bellies of the digastric muscle have different embryological origins, and are supplied by different cranial nerves.\nEach person has a right and left digastric muscle. \nIn most anatomical discussions, the singular is used to refer to a muscle, even when each person actually has two of that muscle—one on the right side, and another on the left. \nFor example, we speak of the deltoid, even though there is one deltoid in each shoulder. \nLikewise, we speak of the digastric even though there is a right and left digastric muscle.\n=== Posterior belly ===\nThe posterior belly, longer than the anterior belly, arises from the mastoid notch which is on the inferior surface of the skull, medial to the mastoid process of the temporal bone. \nIt lies posterior to the parotid gland and the facial nerve. \nThe mastoid notch is a deep groove between the mastoid process and the styloid process. \nThe mastoid notch is also referred to as the digastric groove or the digastric fossa.\nThe posterior belly is supplied by the digastric branch of facial nerve.\nThe digastric muscle stretches between the mastoid process of the cranium to the mandible at the chin, and part-way between, it becomes a tendon which passes through a tendinous pulley attached to the hyoid bone. \nIt originates from the second pharyngeal arch.\n=== Anterior belly ===\nThe anterior belly arises from a",
+  "url": "https://en.wikipedia.org/wiki/Digastric_muscle"
+ },
+ {
+  "slug": "geniohyoid-muscle",
+  "name": "Geniohyoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "GENIOHYOID MUSCLE\nThe geniohyoid muscle is a narrow muscle situated superior to the medial border of the mylohyoid muscle. \nIt is named for its passage from the chin (\"genio-\" is a standard prefix for \"chin\") to the hyoid bone.\n== Structure ==\nIt arises from the inferior mental spine, on the back of the mandibular symphysis, and runs backward and slightly downward, to be inserted into the anterior surface of the body of the hyoid bone.\nIt lies in contact with its fellow of the opposite side. \nIt thus belongs to the suprahyoid muscles. \nThe muscle is supplied by branches of the lingual artery.\n=== Innervation ===\nThe geniohyoid muscle is innervated by fibres from the first cervical nerve travelling alongside the hypoglossal nerve. \nAlthough the first three cervical nerves give rise to the ansa cervicalis, the geniohyoid muscle is said to be innervated by the first cervical nerve, as some of its efferent fibers do not contribute to ansa cervicalis.\n=== Variations ===\nIt may be blended with the one on opposite side or double; slips to greater cornu of hyoid bone and genioglossus occur.\n== Function ==\nThe geniohyoid muscle brings the hyoid bone forward and upwards. \nThis dilates the upper airway, assisting respiration. \nDuring the first act of deglutition, when the mass of food is being driven from the mouth into the pharynx, the hyoid bone, and with it the tongue, is carried upward and forward by the anterior bellies of the Digastrici, the Mylohyoidei, and Geniohyoidei. \nIt also assists in depressing the mandible\n== History ==\nThe inclined position of the geniohyoid muscle has been contrasted to the horizontal position in neanderthals.\nhttps://en.wikipedia.org/wiki/Geniohyoid_muscle",
+  "url": "https://en.wikipedia.org/wiki/Geniohyoid_muscle"
+ },
+ {
+  "slug": "intermediate-tendon-of-digastric-muscle",
+  "name": "Intermediate tendon of digastric muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "INTERMEDIATE TENDON OF DIGASTRIC MUSCLE\nThe two bellies end in an intermediate tendon which perforates the stylohyoideus muscle, and is held in connection with the side of the body and the greater cornu of the hyoid bone by a fibrous loop, which is sometimes lined by a mucous sheath. \nhttps://en.wikipedia.org/wiki/Digastric_muscle#Intermediate_tendon",
+  "url": "https://en.wikipedia.org/wiki/Digastric_muscle#Intermediate_tendon"
+ },
+ {
+  "slug": "longus-capitis-muscle",
+  "name": "Longus capitis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "LONGUS CAPITIS MUSCLE\nThe longus capitis muscle (Latin for long muscle of the head, alternatively rectus capitis anticus major), is broad and thick above, narrow below, and arises by four tendinous slips, from the anterior tubercles of the transverse processes of the third, fourth, fifth, and sixth cervical vertebræ, and ascends, converging toward its fellow of the opposite side, to be inserted into the inferior surface of the basilar part of the occipital bone.\nIt is innervated by a branch of cervical plexus.\nLongus capitis has several actions:\nacting unilaterally, to:\n-flex the head and neck laterally\n-rotate the head ipsilaterallyacting bilaterally:\n-flex the head and neck\nhttps://en.wikipedia.org/wiki/Longus_capitis_muscle",
+  "url": "https://en.wikipedia.org/wiki/Longus_capitis_muscle"
+ },
+ {
+  "slug": "longus-colli-muscle",
+  "name": "Longus colli muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "LONGUS COLLI MUSCLE\nThe longus colli muscle (Latin for long muscle of the neck) is a muscle of the human body.\nThe longus colli is situated on the anterior surface of the vertebral column, between the atlas and the third thoracic vertebra.\nIt is broad in the middle, narrow and pointed at either end, and consists of three portions, a superior oblique, an inferior oblique, and a vertical.\nThe superior oblique portion arises from the anterior tubercles of the transverse processes of the third, fourth, and fifth cervical vertebrae and, ascending obliquely with a medial inclination, is inserted by a narrow tendon into the tubercle on the anterior arch of the atlas.\nThe inferior oblique portion, the smallest part of the muscle, arises from the front of the bodies of the first two or three thoracic vertebrae; and, ascending obliquely in a lateral direction, is inserted into the anterior tubercles of the transverse processes of the fifth and sixth cervical vertebrae.\nThe vertical portion arises, below, from the front of the bodies of the upper three thoracic and lower three cervical vertebrae, and is inserted into the front of the bodies of the second, third, and fourth cervical vertebrae.\n== Clinical significance ==\nIt is commonly injured in rear end whiplash injuries, usually resulting from a car crash.\nThis muscle is in front of the spine and is thought by some scientists that it may cause some whiplash patients to have an unnatural lack of curvature in the patients' neck.\nAcute calcific tendinitis of the longus colli muscle can occur. \nThis presents with acute onset of neck pain, stiffness, dysphagia and odynophagia, and must be distinguished from retropharyngeal abscess and other sinister conditions. \nImaging diagnosis is by CT or MRI, demonstrating calcification in the muscle in addition to retropharyngeal oedema. \nTreatment is supportive, with non-steroidal anti-inflammatory drugs.\nhttps://en.wikipedia.org/wiki/Longus_colli_muscle",
+  "url": "https://en.wikipedia.org/wiki/Longus_colli_muscle"
+ },
+ {
+  "slug": "mylohyoid-muscle",
+  "name": "Mylohyoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "MYLOHYOID MUSCLE\nThe mylohyoid muscle or diaphragma oris is a paired muscle of the neck. \nIt runs from the mandible to the hyoid bone, forming the floor of the oral cavity of the mouth. \nIt is named after its two attachments near the molar teeth. \nIt forms the floor of the submental triangle. \nIt elevates the hyoid bone and the tongue, important during swallowing and speaking.\n== Structure ==\nThe mylohyoid muscle is flat and triangular, and is situated immediately superior to the anterior belly of the digastric muscle. \nIt is a pharyngeal muscle (derived from the first pharyngeal arch) and classified as one of the suprahyoid muscles. \nTogether, the paired mylohyoid muscles form a muscular floor for the oral cavity of the mouth.\nThe two mylohyoid muscles arise from the mandible at the mylohyoid line, which extends from the mandibular symphysis in front to the last molar tooth behind. \nThe posterior fibers pass inferomedially and insert at anterior surface of the hyoid bone. \nThe medial fibres of the two mylohyoid muscles unite in a midline raphe (where the two muscles intermesh).\nThe mylohyoid muscle separates the sublingual space from the submandibular space, which communicate via a lateral gap between the mylohyoid and hyoglossus muscles at the posterior free margin of mylohyoid muscle. \nThe submandibular gland wraps around the edges of the mylohyoid, and is divided into superficial and deep lobes above and below the muscle.\n=== Nerve supply ===\nThe mylohyoid muscle is supplied by a branch of the mandibular nerve, the inferior alveolar nerve. \nThe mylohyoid nerve is a branch of the inferior alveolar nerve. \nThe mylohyoid nerve emerges to give motor supply to the mylohyoid muscle.\n=== Development ===\nThe mylohyoid muscles are derived from embryonic mesoderm, specifically the first pharyngeal arch.\n=== Variations ===\nThe mylohyoid muscle may be united to or replaced by the anterior belly of the digastric muscle; accessory slips to other hyoid muscles are frequent. \nThis median raphé is sometimes absent; the fibers of the two muscles are then continuous. \nVariations in the mylohyoid muscle itself are not common. \nAccessory mylohyoid muscles have been seen in some ",
+  "url": "https://en.wikipedia.org/wiki/Mylohyoid_muscle"
+ },
+ {
+  "slug": "omohyoid-muscle",
+  "name": "Omohyoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "OMOHYOID MUSCLE\nThe omohyoid muscle is a muscle that depresses the hyoid. \nIt is located in the front of the neck, and consists of two bellies separated by an intermediate tendon. \nThe omohyoid muscle is proximally attached to the scapula and distally attached to the hyoid bone, stabilising it. \nIts superior belly serves as the most lateral member of the infrahyoid muscles, located lateral to both the sternothyroid muscles and the thyrohyoid muscles.\n== Structure ==\nThe omohyoid muscle arises from the upper border of the scapula, inserting into the lower border of the body of the hyoid bone.\nIt has two separate bellies, superior and inferior:\n-The inferior belly forms a flat, narrow fasciculus, which inclines forward and slightly upward across the lower part of the neck, being bound down to the clavicle by a fibrous expansion; it then passes behind the sternocleidomastoid, becomes tendinous and changes its direction, forming an obtuse angle.\n-The superior belly passes almost vertically upward, close to the lateral border of the sternohyoid, to be inserted into the lower border of the body of the hyoid bone, lateral to the insertion of the sternohyoid.\n-The central tendon of this muscle varies much in length and form, and is held in position by a process of the deep cervical fascia, which sheaths it, and is prolonged down to be attached to the clavicle and first rib; it is by this means that the angular form of the muscle is maintained. \nThe tendon overlies the internal jugular vein, and can be used as a landmark for this vein during surgery.\n=== Variation ===\nThe omohyoid muscle may be doubled or completely absent in some people. \nIt may originate from the clavicle rather than the scapula.It occasionally arises from the superior transverse scapular ligament, which crosses the scapular notch, its extent of attachment to the scapula varying from a few millimetres to 2.5 cm.\n=== Innervation ===\nThe omohyoid is innervated by a branch of the cervical plexus, the ansa cervicalis. \nThe inferior belly of the omohyoid is innervated by the three cervical branches (C1-C3) that make up the ansa cervicalis, while the superior belly is innervated by the superior root of ansa ",
+  "url": "https://en.wikipedia.org/wiki/Omohyoid_muscle"
+ },
+ {
+  "slug": "platysma",
+  "name": "Platysma",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "PLATYSMA (MUSCLE)\nThe platysma muscle is a superficial muscle of the human neck that overlaps the sternocleidomastoid. \nIt covers the anterior surface of the neck superficially. \nWhen it contracts, it produces a slight wrinkling of the neck, and a \"bowstring\" effect on either side of the neck.\n== Structure ==\nThe platysma muscle is a broad sheet of muscle arising from the fascia covering the upper parts of the pectoralis major muscle and deltoid muscle. \nIts fibers cross the clavicle, and proceed obliquely upward and medially along the side of the neck. \nThis leaves the inferior part of the neck in the midline deficient of significant muscle cover.Fibres at the front of the muscle from the left and right sides intermingle together below and behind the mandibular symphysis, the junction where the two lateral halves of the mandible are fused at an early period of life (although not a true symphysis). \nFibres at the back of the muscle cross the mandible, some being inserted into the bone below the oblique line, others into the skin and subcutaneous tissue of the lower part of the face. \nMany of these fibers blend with the muscles about the angle and lower part of the mouth.Sometimes fibers can be traced to the zygomaticus major muscle, or to the margin of the orbicularis oris muscle. \nBeneath the platysma, the external jugular vein descends from the angle of the mandible to the clavicle.\n=== Nerve supply ===\nThe platysma muscle is supplied by the cervical branch of the facial nerve.\n=== Blood supply ===\nThe platysma muscle is supplied by branches of the submental artery and suprascapular artery.\n=== Relations ===\nThe platysma muscle lies just deep to the subcutaneous fascia and fat. \nIt covers many structures found deeper in the neck, such as the external carotid artery, the external jugular vein, the parotid gland, the lesser occipital nerve, the great auricular nerve, and the marginal mandibular branch of the facial nerve.\n=== Variation ===\nVariations occur in the extension over the face and over the clavicle and shoulder. \nThe platysma muscle may be absent or interdigitate with the muscle of the opposite side in front of the neck; attachment to clavicle, mastoid",
+  "url": "https://en.wikipedia.org/wiki/Platysma_muscle"
+ },
+ {
+  "slug": "posterior-belly-of-digastric-muscle",
+  "name": "Posterior belly of digastric muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "DIGASTRIC MUSCLE\nThe digastric muscle (also digastricus) (named digastric as it has two 'bellies') is a small muscle located under the jaw. \nThe term \"digastric muscle\" refers to this specific muscle. \nHowever, other muscles that have two separate muscle bellies include the suspensory muscle of duodenum, omohyoid, occipitofrontalis.\nIt lies below the body of the mandible, and extends, in a curved form, from the mastoid notch to the mandibular symphysis. \nIt belongs to the suprahyoid muscles group.\nA broad aponeurotic layer is given off from the tendon of the digastric muscle on either side, to be attached to the body and greater cornu of the hyoid bone; this is termed the suprahyoid aponeurosis.\n== Structure ==\nThe digastricus (digastric muscle) consists of two muscular bellies united by an intermediate rounded tendon.\nThe two bellies of the digastric muscle have different embryological origins, and are supplied by different cranial nerves.\nEach person has a right and left digastric muscle. \nIn most anatomical discussions, the singular is used to refer to a muscle, even when each person actually has two of that muscle—one on the right side, and another on the left. \nFor example, we speak of the deltoid, even though there is one deltoid in each shoulder. \nLikewise, we speak of the digastric even though there is a right and left digastric muscle.\n=== Posterior belly ===\nThe posterior belly, longer than the anterior belly, arises from the mastoid notch which is on the inferior surface of the skull, medial to the mastoid process of the temporal bone. \nIt lies posterior to the parotid gland and the facial nerve. \nThe mastoid notch is a deep groove between the mastoid process and the styloid process. \nThe mastoid notch is also referred to as the digastric groove or the digastric fossa.\nThe posterior belly is supplied by the digastric branch of facial nerve.\nThe digastric muscle stretches between the mastoid process of the cranium to the mandible at the chin, and part-way between, it becomes a tendon which passes through a tendinous pulley attached to the hyoid bone. \nIt originates from the second pharyngeal arch.\n=== Anterior belly ===\nThe anterior belly arises from a",
+  "url": "https://en.wikipedia.org/wiki/Digastric_muscle"
+ },
+ {
+  "slug": "rectus-anterior-capitis-muscle",
+  "name": "Rectus anterior capitis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "rectus-lateralis-capitis-muscle",
+  "name": "Rectus lateralis capitis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "scalenus-anterior-muscle",
+  "name": "Scalenus anterior muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SCALENE MUSCLES\nThe scalene muscles are a group of three pairs of muscles in the lateral neck, namely the anterior scalene, middle scalene, and posterior scalene. \nThey are innervated by the fourth, fifth, and sixth cervical spinal nerves (C4-C6).\nThe anterior and middle scalene muscles lift the first rib and bend the neck to the same side; the posterior scalene lifts the second rib and tilts the neck to the same side.\nThe muscles are named from Ancient Greek σκαληνός (skalenos) 'uneven'.\n== Structure ==\nThe scalene muscles originate from the transverse processes from the cervical vertebrae of C2 to C7 and insert onto the first and second ribs.\n=== Anterior scalene ===\nThe anterior scalene muscle (Latin: scalenus anterior), lies deeply at the side of the neck, behind the sternocleidomastoid muscle. \nIt arises from the anterior tubercles of the transverse processes of the third, fourth, fifth, and sixth cervical vertebrae, and descending, almost vertically, is inserted by a narrow, flat tendon into the scalene tubercle on the inner border of the first rib, and into the ridge on the upper surface of the second rib in front of the subclavian groove. \nIt is supplied by the anterior ramus of cervical nerve 5 and 6.\n=== Variation ===\nA fourth muscle, the scalenus minimus (Sibson's muscle), is sometimes present behind the lower portion of the anterior scalene.\n== Function ==\nThe anterior and middle scalene muscles lifts the first rib and bends the neck to the same side as the acting muscle; the posterior scalene lifts the second rib and tilts the neck to the same side.\nBecause they elevate the upper ribs they also act as accessory muscles of respiration, along with the sternocleidomastoids.\n=== Relations ===\nThe scalene muscles have an important relationship to other structures in the neck. \nThe brachial plexus and subclavian artery pass between the anterior and middle scalenes. \nThe subclavian vein and phrenic nerve pass anteriorly to the anterior scalene as the muscle crosses over the first rib. \nThe phrenic nerve is oriented vertically as it passes in front of the anterior scalene, while the subclavian vein is oriented horizontally as it passes in front of the anter",
+  "url": "https://en.wikipedia.org/wiki/Scalene_muscles"
+ },
+ {
+  "slug": "scalenus-medius-muscle",
+  "name": "Scalenus medius muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SCALENE MUSCLES\nThe scalene muscles are a group of three pairs of muscles in the lateral neck, namely the anterior scalene, middle scalene, and posterior scalene. \nThey are innervated by the fourth, fifth, and sixth cervical spinal nerves (C4-C6).\nThe anterior and middle scalene muscles lift the first rib and bend the neck to the same side; the posterior scalene lifts the second rib and tilts the neck to the same side.\nThe muscles are named from Ancient Greek σκαληνός (skalenos) 'uneven'.\n== Structure ==\nThe scalene muscles originate from the transverse processes from the cervical vertebrae of C2 to C7 and insert onto the first and second ribs.\n=== Middle scalene ===\nThe middle scalene, (Latin: scalenus medius), is the largest and longest of the three scalene muscles. \nThe middle scalene arises from the posterior tubercles of the transverse processes of the lower six cervical vertebrae. \nIt descends along the side of the vertebral column to insert by a broad attachment into the upper surface of the first rib, posterior to the subclavian groove. \nThe brachial plexus and the subclavian artery pass anterior to it.\n=== Variation ===\nA fourth muscle, the scalenus minimus (Sibson's muscle), is sometimes present behind the lower portion of the anterior scalene.\n== Function ==\nThe anterior and middle scalene muscles lifts the first rib and bends the neck to the same side as the acting muscle; the posterior scalene lifts the second rib and tilts the neck to the same side.\nBecause they elevate the upper ribs they also act as accessory muscles of respiration, along with the sternocleidomastoids.\n=== Relations ===\nThe scalene muscles have an important relationship to other structures in the neck. \nThe brachial plexus and subclavian artery pass between the anterior and middle scalenes. \nThe subclavian vein and phrenic nerve pass anteriorly to the anterior scalene as the muscle crosses over the first rib. \nThe phrenic nerve is oriented vertically as it passes in front of the anterior scalene, while the subclavian vein is oriented horizontally as it passes in front of the anterior scalene muscle.The passing of the brachial plexus and the subclavian artery through the space of ",
+  "url": "https://en.wikipedia.org/wiki/Scalene_muscles"
+ },
+ {
+  "slug": "scalenus-posterior-muscle",
+  "name": "Scalenus posterior muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SCALENE MUSCLES\nThe scalene muscles are a group of three pairs of muscles in the lateral neck, namely the anterior scalene, middle scalene, and posterior scalene. \nThey are innervated by the fourth, fifth, and sixth cervical spinal nerves (C4-C6).\nThe anterior and middle scalene muscles lift the first rib and bend the neck to the same side; the posterior scalene lifts the second rib and tilts the neck to the same side.\nThe muscles are named from Ancient Greek σκαληνός (skalenos) 'uneven'.\n== Structure ==\nThe scalene muscles originate from the transverse processes from the cervical vertebrae of C2 to C7 and insert onto the first and second ribs.\n=== Posterior scalene ===\nThe posterior scalene, (Latin: scalenus posterior) is the smallest and most deeply seated of the scalene muscles. \nIt arises, by two or three separate tendons, from the posterior tubercles of the transverse processes of the lower two or three cervical vertebrae, and is inserted by a thin tendon into the outer surface of the second rib, behind the attachment of the anterior scalene. \nIt is supplied by cervical nerves C5, C6 and C7. \nIt is occasionally blended with the middle scalene.\n=== Variation ===\nA fourth muscle, the scalenus minimus (Sibson's muscle), is sometimes present behind the lower portion of the anterior scalene.\n== Function ==\nThe anterior and middle scalene muscles lifts the first rib and bends the neck to the same side as the acting muscle; the posterior scalene lifts the second rib and tilts the neck to the same side.\nBecause they elevate the upper ribs they also act as accessory muscles of respiration, along with the sternocleidomastoids.\n=== Relations ===\nThe scalene muscles have an important relationship to other structures in the neck. \nThe brachial plexus and subclavian artery pass between the anterior and middle scalenes. \nThe subclavian vein and phrenic nerve pass anteriorly to the anterior scalene as the muscle crosses over the first rib. \nThe phrenic nerve is oriented vertically as it passes in front of the anterior scalene, while the subclavian vein is oriented horizontally as it passes in front of the anterior scalene muscle.The passing of the brachial plexus and the s",
+  "url": "https://en.wikipedia.org/wiki/Scalene_muscles"
+ },
+ {
+  "slug": "sternocleidomastoid-muscle",
+  "name": "Sternocleidomastoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "STERNOCLEIDOMASTOID MUSCLE\nThe sternocleidomastoid muscle is one of the largest and most superficial cervical muscles. \nThe primary actions of the muscle are rotation of the head to the opposite side and flexion of the neck. \nThe sternocleidomastoid is innervated by the accessory nerve.\nIt is given the name sternocleidomastoid because it originates at the manubrium of the sternum (sterno-) and the clavicle (cleido-) and has an insertion at the mastoid process of the temporal bone of the skull.\n== Structure ==\nThe sternocleidomastoid muscle originates from two locations: the manubrium of the sternum and the clavicle. \nIt travels obliquely across the side of the neck and inserts at the mastoid process of the temporal bone of the skull by a thin aponeurosis. \nThe sternocleidomastoid is thick and narrow at its centre, and broader and thinner at either end.\nThe sternal head is a round fasciculus, tendinous in front, fleshy behind, arising from the upper part of the front of the manubrium sterni. \nIt travels superiorly, laterally, and posteriorly.\nThe clavicular head is composed of fleshy and aponeurotic fibers, arises from the upper, frontal surface of the medial third of the clavicle; it is directed almost vertically upward.\nThe two heads are separated from one another at their origins by a triangular interval (lesser supraclavicular fossa) but gradually blend, below the middle of the neck, into a thick, rounded muscle which is inserted, by a strong tendon, into the lateral surface of the mastoid process, from its apex to its superior border, and by a thin aponeurosis into the lateral half of the superior nuchal line of the occipital bone.\n=== Nerve supply ===\nThe sternocleidomastoid is innervated by accessory nerve of the same side. \nIt supplies only motor fibres. \nThe cervical plexus supplies sensation, including proprioception, from the ventral primary rami of C2 and C3.\n=== Variation ===\nThe clavicular origin of the sternocleidomastoid varies greatly: in some cases the clavicular head may be as narrow as the sternal; in others it may be as much as 7.5 millimetres (0.30 in) in breadth.\nWhen the clavicular origin is broad, it is occasionally subdivided into severa",
+  "url": "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle"
+ },
+ {
+  "slug": "sternohyoid-muscle",
+  "name": "Sternohyoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "STERNOHYOID MUSCLE\nThe sternohyoid muscle is a thin, narrow muscle attaching the hyoid bone to the sternum. \nIt is one of the paired strap muscles of the infrahyoid muscles. \nIt is supplied by the ansa cervicalis. \nIt depresses the hyoid bone.\n== Structure ==\nThe sternohyoid muscle is one of the paired strap muscles of the infrahyoid muscles. \nIt arises from the posterior border of the medial end of the clavicle, the posterior sternoclavicular ligament, and the upper and posterior part of the manubrium of the sternum. \nPassing upward and medially, it is inserted by short tendinous fibers into the lower border of the body of the hyoid bone. \nIt runs lateral to the trachea.\n=== Nerve supply ===\nThe sternohyoid muscle is supplied by a branch of the ansa cervicalis.\n=== Variations ===\nThe sternohyoid muscle may be doubled, have accessory slips (Cleidohyoideus) or be completely absent in some people.\nIt sometimes presents a transverse tendinous inscription immediately above its origin.\n== Function ==\nThe sternohyoid muscle performs a number of functions:\n-depresses the hyoid bone.\n-helps with speech, primarily to do with volume rather than intonation.\n-helps to move the head and neck.\nhttps://en.wikipedia.org/wiki/Sternohyoid_muscle",
+  "url": "https://en.wikipedia.org/wiki/Sternohyoid_muscle"
+ },
+ {
+  "slug": "sternothyroid-muscle",
+  "name": "Sternothyroid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "STERNOTHYROID MUSCLE\nThe sternothyroid muscle, or sternothyroideus, is an infrahyoid muscle in the neck. \nIt acts to depress the hyoid bone. \nIt is below the sternohyoid muscle. \nIt is shorter and wider than the sternohyoid.\n== Structure ==\nThe sternothyroid arises from the posterior surface of the manubrium of the sternum, below the origin of the sternohyoid. \nIt also arises from the edge of the cartilage of the first rib. \nIt is inserted into the oblique line on the lamina of the thyroid cartilage. \nIt is in close contact with its fellow at the lower part of the neck, but diverges somewhat as it ascends. \nIt is occasionally traversed by a transverse or oblique tendinous inscription.\n=== Innervation ===\nThe sternothyroid muscle is innervated by the ansa cervicalis.\n=== Variations ===\nDoubling; absence; accessory slips to the thyrohyoid, inferior pharyngeal constrictor, or to the carotid sheath.\n== Function ==\nThe sternothyroid muscle depresses the hyoid bone, along with the other infrahyoid muscle.\n== Clinical significance ==\nThe upward extension of a thyroid swelling (goitre) is prevented by the attachment of the sternothyroid to the thyroid cartilage. \nA goitre can therefore only grow to the front, back or middle but no higher.\nhttps://en.wikipedia.org/wiki/Sternothyroid_muscle",
+  "url": "https://en.wikipedia.org/wiki/Sternothyroid_muscle"
+ },
+ {
+  "slug": "stylohyoid-muscle",
+  "name": "Stylohyoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "STYLOHYOID MUSCLE\nThe stylohyoid muscle is a slender muscle, lying anterior and superior of the posterior belly of the digastric muscle. \nIt is one of the suprahyoid muscles. \nIt shares this muscle's innervation by the facial nerve, and functions to draw the hyoid bone backwards and elevate the tongue. \nIts origin is the styloid process of the temporal bone. \nIt inserts on the body of the hyoid.\n== Structure ==\nThe stylohyoid muscle originates from the posterior and lateral surface of the styloid process of the temporal bone, near the base. \nPassing inferior and anterior, it inserts into the body of the hyoid bone, at its junction with the greater cornu, and just superior to the omohyoid muscle. \nIt belongs to the group of suprahyoid muscles.It is perforated, near its insertion, by the intermediate tendon of the digastric muscle.\nThe stylohyoid muscle has vascular supply from the lingual artery, a branch of the external carotid artery.\n=== Nerve supply ===\nA branch of the facial nerve (CN VII) innervates the stylohyoid muscle.\n=== Variation ===\nIt may be absent or doubled, lie beneath the carotid artery, or be inserted into the omohyoid, or mylohyoid muscles.\n== Function ==\nThe stylohyoid muscle elevates and retracts hyoid bone. \nIt initiates a swallowing action by pulling the hyoid bone in a posterior and superior direction.\nhttps://en.wikipedia.org/wiki/Stylohyoid_muscle",
+  "url": "https://en.wikipedia.org/wiki/Stylohyoid_muscle"
+ },
+ {
+  "slug": "thyrohyoid-muscle",
+  "name": "Thyrohyoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "THYROHYOID MUSCLE\nThe thyrohyoid muscle is a small skeletal muscle on the neck. \nIt originates from the lamina of the thyroid cartilage, and inserts into the greater cornu of the hyoid bone. \nIt is supplied by the hypoglossal nerve, and a branch of the ventral rami of the cervical plexus, spinal nerve C1, which travels with the hypoglossal nerve. \nThe thyrohyoid muscle depresses the hyoid bone and elevates the larynx. \nBy controlling the position and shape of the larynx, it aids in making sound.\n== Structure ==\nThe thyrohyoid muscle is a quadrilateral muscle in shape. \nIt appears like an upward continuation of the sternothyroid muscle. \nIt belongs to the infrahyoid muscles group. \nIt lies in the carotid triangle.\nIt arises from the oblique line on the lamina of the thyroid cartilage. \nIt is inserted into the lower border of the greater cornu of the hyoid bone.\n=== Nerve supply ===\nThe thyrohyoid muscle is supplied by the hypoglossal nerve (XII). \nIt is the only infrahyoid muscle that is not supplied by the ansa cervicalis. \nIt is also supplied by the thyrohyoid branch of cervical spinal nerve 1 (C1). \nThis is via the cervical plexus. \nThis nerve branches from the first cervical nerve as it joins the hypoglossal nerve for a short distance.\n== Function ==\nThe thyrohyoid muscle depresses the hyoid bone and elevates the larynx and the thyroid cartilage, drawing them together. \nBy controlling the position and shape of the larynx, it aids in making sound.\n== Other animals ==\nThe thyrohyoid muscle is found in many other animals, including horses.\nhttps://en.wikipedia.org/wiki/Thyrohyoid_muscle",
+  "url": "https://en.wikipedia.org/wiki/Thyrohyoid_muscle"
+ },
+ {
+  "slug": "ary-epiglottic-part-of-oblique-arytenoid-muscle",
+  "name": "Ary-epiglottic part of oblique arytenoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Laryngeal muscles",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "ARY-EPIGLOTTIC PART OF OBLIQUE ARYENOID MUSCLE\nOrigin apex of arytenoid cartilage.\nInsertion: border of epiglottis.\nSupport of the ary-epiglottic fold.\nLower the epiglottis.",
+  "url": null
+ },
+ {
+  "slug": "external-part-of-thyro-arytenoid-muscle",
+  "name": "External part of thyro-arytenoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Laryngeal muscles",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "EXTERNAL PART OF THYRO-ARYTENOID MUSCLE\nMain external part of the thyro-arytenoid muscle, by opposition to the thyro-epiglottic part of thyro-arytenoid muscle and the\nvocalis muscle.",
+  "url": null
+ },
+ {
+  "slug": "lateral-crico-arytenoid-muscle",
+  "name": "Lateral crico-arytenoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Laryngeal muscles",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "LATERAL CRICO-ARYTENOID MUSCLE\nOrigin: superior border and lateral external surface of the cricoid cartilage.\nInsertion: lateral border of muscular process of arytenoid cartilage and surrounding region.\nSynergic of the closing of the rima glottidis.\nInnervation: recurrent laryngeal nerve",
+  "url": null
+ },
+ {
+  "slug": "oblique-part-of-cricothyroid-muscle",
+  "name": "Oblique part of cricothyroid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Laryngeal muscles",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "posterior-crico-arytenoid-muscle",
+  "name": "Posterior crico-arytenoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Laryngeal muscles",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "POSTERIOR CRICO-ARYTENOID MUSCLE\nThe posterior cricoarytenoid muscles are small, paired intrinsic muscles of the larynx that extend between cricoid cartilage to the arytenoid cartilages in the larynx. \nStructure\nOrigin and insertion\nThe posterior cricoarytenoid originates from the posterior surface of the posterior quadrate lamina of the cricoid cartilage. \nIt inserts onto the muscular process of the arytenoid cartilage.\nIts distinct medial and lateral bellies insert onto opposite surfaces of the muscular process.\nNerve supply\nThe posterior cricoarytenoid muscles are supplied by the anterior division of the recurrent laryngeal nerve, a branch of the vagus nerve (CN X).\nSometimes, different parts of the muscle (such as the medial and lateral muscle bellies) are supplied by separate branches.\nThis may vary between 1 and 6 branches, usually 2 or 3. \nThese may connect within the muscle.\nFunction\nThe posterior cricoarytenoid muscles are the only muscles to open the vocal cords.\nBy rotating the arytenoid cartilages laterally, these muscles abduct the vocal cords.\nThis opens the rima glottidis.\nThis is important in breathing and speech.\nTheir action opposes the lateral cricoarytenoid muscles.\nClinical significance\nParalysis of the posterior cricoarytenoid muscles may lead to asphyxia, as they are the only laryngeal muscles to open the vocal cords (allowing breathing).\nDenervation leads to a slow fibrosis that worsens over many months",
+  "url": null
+ },
+ {
+  "slug": "straight-part-of-cricothyroid-muscle",
+  "name": "Straight part of cricothyroid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Laryngeal muscles",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ]
+ },
+ {
+  "slug": "thyro-epiglottic-part-of-thyro-arytenoid-muscle",
+  "name": "Thyro-epiglottic part of thyro-arytenoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Laryngeal muscles",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "THYRO-EPIGLOTTIC PART OF THYRO-ARYTENOID MUSCLE\nOrigin: In front, on the internal surface of the thyroid cartilage.\nInsertion: epiglottis and quadrangular membrane.\nInnervation: recurrent laryngeal nerve.",
+  "url": null
+ },
+ {
+  "slug": "transverse-arytenoid-muscle",
+  "name": "Transverse arytenoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Laryngeal muscles",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "TRANSVERSE ARYTENOID MUSCLE\nThe arytenoid muscle /ærɪˈtiːnɔɪd/ is a single muscle of the larynx. \nIt passes from one arytenoid cartilage to the opposite arytenoid cartilage. \nIt has oblique and transverse fibres. \nIt is supplied by the recurrent laryngeal nerve. \nIt approximates the arytenoid cartilages. \nContinuous electromyography may be used during neck surgeries such as thyroidectomy. \nStructure\nThe arytenoid muscle fills the posterior concave surface of the arytenoid cartilage. \nIt arises from the posterior surface and lateral border of one arytenoid cartilage. \nIt is inserted into the corresponding parts of the opposite arytenoid cartilage.\nIt consists of oblique and transverse fibres.\nNerve supply\nThe arytenoid muscle is supplied by the recurrent laryngeal nerve, a branch of the vagus nerve (CN X).\nThis is a bilateral supply.\nFunction\nThe arytenoid muscle approximates the arytenoid cartilages.\nThis closes the aperture of the glottis, especially at its back part to eliminate the posterior commissure of the vocal cords.\nClinical significance.\nElectromyography.\nFunction of the arytenoid muscle is a good method to determine function of the recurrent laryngeal nerve.\nContinuous electromyography of the arytenoid muscle can provide confidence to surgeons that the recurrent laryngeal nerve is not damaged during neck surgeries, such as thyroidectomy.\nOther animals\nThe arytenoid muscle is found in many animals, including dogs.",
+  "url": null
+ },
+ {
+  "slug": "inferior-pharyngeal-constrictor",
+  "name": "Inferior pharyngeal constrictor",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Pharyngeal muscles",
+  "region": null,
+  "sexes": [
+   "male"
+  ],
+  "reference": "INFERIOR PHARYNGEAL CONSTRICTOR (MUSCLE)\nThe Inferior pharyngeal constrictor, the thickest of the three constrictors, arises from the sides of the cricoid and thyroid cartilage. \nSimilarly to the superior and middle pharyngeal constrictor muscles, it is innervated by the vagus nerve (cranial nerve X), specifically, by branches from the pharyngeal plexus and by neuronal branches from the recurrent laryngeal nerve.\n== Origin and insertion ==\nThe muscle is composed of two parts. \nThe first (and more superior) arising from the thyroid cartilage (thyropharyngeal part) and the second arising from the cricoid cartilage (cricopharyngeal part).\nOn the thyroid cartilage it arises from the oblique line on the side of the lamina, from the surface behind this nearly as far as the posterior border and from the inferior cornu.\nFrom the cricoid cartilage it arises in the interval between the Cricothyreoideus in front, and the articular facet for the inferior cornu of the thyroid cartilage behind.\nFrom these origins the fibers spread backward and medialward to be inserted with the muscle of the opposite side into the fibrous pharyngeal raphe in the posterior median line of the pharynx.\nThe inferior fibers are horizontal and continuous with the circular fibers of the esophagus; the rest ascend, increasing in obliquity, and overlap the Constrictor medius. \nThe cricopharyngeal muscle is synonymous with the upper esophageal sphincter (UES), which controls the opening of the cervical esophagus, and is sometimes referred to as the cricopharyngeal inlet.\n== Action ==\nAs soon as the bolus of food is received in the pharynx, the elevator muscles relax, the pharynx descends, and the constrictors contract upon the bolus, and convey it downward into the esophagus. \nDuring deglutition, they contract and cause peristaltic movement in the pharynx.\n== Role in human disease ==\nUncoordinated contraction, and/or Cricopharyngeal Spasm and/or impaired relaxation of this muscle are currently considered the main factors in development of a Zenker's diverticulum. \nZenker's diverticulum develops between the two bellies of the inferior constrictor (Thyropharyngeal and Cricopharyngeal) in a small gap call",
+  "url": "https://en.wikipedia.org/wiki/Inferior_pharyngeal_constrictor_muscle"
+ },
+ {
+  "slug": "middle-pharyngeal-constrictor",
+  "name": "Middle pharyngeal constrictor",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Pharyngeal muscles",
+  "region": null,
+  "sexes": [
+   "male"
+  ],
+  "reference": "MIDDLE PHARYNGEAL CONSTRICTOR (MUSCLE)\nThe middle pharyngeal constrictor is a fan-shaped muscle located in the neck. \nIt is one of three pharyngeal constrictors. \nSimilarly to the superior and inferior pharyngeal constrictor muscles, the middle pharyngeal constrictor is innervated by a branch of the vagus nerve through the pharyngeal plexus. \nThe middle pharyngeal constrictor is smaller than the inferior pharyngeal constrictor muscle.\n== Structure ==\nThe middle pharyngeal constrictor arises from the whole length of the upper border of the greater cornu of the hyoid bone, from the lesser cornu, and from the stylohyoid ligament.\nThe fibers diverge from their origin: the lower ones descend beneath the constrictor inferior, the middle fibers pass transversely, and the upper fibers ascend and overlap the constrictor superior.\nIt is inserted into the posterior median fibrous raphe, blending in the middle line with the muscle of the opposite side.\n== Function ==\nAs soon as the bolus of food is received in the pharynx, the elevator muscles relax, the pharynx descends, and the constrictors contract upon the bolus, and convey it downward into the esophagus. \nThey also have respiratory mechanical effects.\nhttps://en.wikipedia.org/wiki/Middle_pharyngeal_constrictor_muscle",
+  "url": "https://en.wikipedia.org/wiki/Middle_pharyngeal_constrictor_muscle"
+ },
+ {
+  "slug": "palatopharyngeus-muscle",
+  "name": "Palatopharyngeus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Pharyngeal muscles",
+  "region": null,
+  "sexes": [
+   "male"
+  ],
+  "reference": "PALATOPHARYNGEUS MUSCLE\nThe palatopharyngeus (palatopharyngeal or pharyngopalatinus) muscle is a small muscle in the roof of the mouth.\nIt is a long, fleshy fasciculus, narrower in the middle than at either end, forming, with the mucous membrane covering its surface, the palatopharyngeal arch.\n== Structure ==\nIt is separated from the palatoglossus muscle by an angular interval, in which the palatine tonsil is lodged. \nIt arises from the soft palate, where it is divided into two fasciculi by the levator veli palatini and musculus uvulae.\nThe posterior fasciculus lies in contact with the mucous membrane, and joins with that of the opposite muscle in the middle line.\nThe anterior fasciculus, the thicker, lies in the soft palate between the levator and tensor veli palatini muscles, and joins in the middle line the corresponding part of the opposite muscle.\nPassing laterally and downward behind the palatine tonsil, the palatopharyngeus joins the stylopharyngeus and is inserted with that muscle into the posterior border of the thyroid cartilage, some of its fibers being lost on the side of the pharynx and others passing across the middle line posteriorly to decussate with the muscle of the opposite side.\n=== Innervation ===\nMotor innervation of this muscle is provided through the pharyngeal plexus of the CN X (vagal nerve), SVE (special visceral efferent) fibers.\n== Function ==\nThe palatine velum is slightly raised by the levator veli palatini and made tense by the tensor veli palatini; the palatopharyngeus muscles, by their contraction, pull the pharynx upward over the bolus of food and nearly come together, the uvula filling up the slight interval between them.\nBy these means the bolus is prevented from passing into the nasopharynx; at the same time, the palatopharyngeus muscles form an inclined plane, directed obliquely downward and backward, along the under surface of which the bolus descends into the lower part of the pharynx.\nhttps://en.wikipedia.org/wiki/Palatopharyngeus_muscle",
+  "url": "https://en.wikipedia.org/wiki/Palatopharyngeus_muscle"
+ },
+ {
+  "slug": "stylopharyngeus-muscle",
+  "name": "Stylopharyngeus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Pharyngeal muscles",
+  "region": "Neck",
+  "sexes": [
+   "male"
+  ],
+  "reference": "STYLOPHARYNGEUS MUSCLE\nThe stylopharyngeus is a muscle in the head that stretches between the temporal styloid process and the pharynx.\n== Structure ==\nThe stylopharyngeus is a long, slender muscle, cylindrical above, flattened below. \nIt arises from the medial side of the base of the temporal styloid process, passes downward along the side of the pharynx between the superior pharyngeal constrictor and the middle pharyngeal constrictor, and spreads out beneath the mucous membrane.\nSome of its fibers are lost in the constrictor muscles while others, joining the palatopharyngeus muscle, are inserted into the posterior border of the thyroid cartilage.\nThe glossopharyngeal nerve runs on the lateral side of this muscle, and crosses over it to reach the tongue.\n=== Nerve supply ===\nThe stylopharyngeus is the only muscle in the pharynx innervated by the glossopharyngeal nerve (CN IX) via branchial motor neurons with their cell bodies in the rostral part of the nucleus ambiguus.\n=== Development ===\nEmbryological origin is the third pharyngeal arch.\n== Function ==\nThe stylopharyngeus:\nelevates the larynx\nelevates the pharynx\ndilates the pharynx to permit the passage of a large food bolus, thereby facilitating swallowing\nhttps://en.wikipedia.org/wiki/Stylopharyngeus_muscle",
+  "url": "https://en.wikipedia.org/wiki/Stylopharyngeus_muscle"
+ },
+ {
+  "slug": "superior-pharyngeal-constrictor",
+  "name": "Superior pharyngeal constrictor",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cervical part of muscular system > Muscles of neck > Pharyngeal muscles",
+  "region": null,
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUPERIOR PHARYNGEAL CONSTRICTOR (MUSCLE)\nThe superior pharyngeal constrictor muscle is a muscle in the pharynx. \nIt is the highest located muscle of the three pharyngeal constrictors. \nThe muscle is a quadrilateral muscle, thinner and paler than the inferior pharyngeal constrictor muscle and middle pharyngeal constrictor muscle.\nThe muscle is divided into four parts: A pterygopharyngeal, buccopharyngeal, mylopharyngeal and a glossopharyngeal part.\n== Origin and insertion ==\nThe four parts of this muscle arise from:\n- the lower third of the posterior margin of the medial pterygoid plate and its hamulus (Pterygopharyngeal part)\n- from the pterygomandibular raphe (Buccopharyngeal part)\n- from the alveolar process of the mandible above the posterior end of the mylohyoid line (Mylopharyngeal part)\n- and by a few fibers from the side of the tongue (Glossopharyngeal part)\nThe fibers curve backward to be inserted into the median raphe, being also prolonged by means of an aponeurosis to the pharyngeal spine on the basilar part of the occipital bone.\nThe superior fibers arch beneath the levator veli palatini muscle and the Eustachian tube.\n== Relations ==\nThe interval between the upper border of the muscle and the base of the skull is closed by the pharyngeal aponeurosis, and is known as the sinus of Morgagni.\nThere is an interval between superior pharyngeal constrictor and middle pharyngeal constrictor, this space contains glossopharyngeal nerve and styloglossus muscle.\n== Action ==\nAs soon as the bolus of food is received in the pharynx, the elevator muscles relax, the pharynx descends, and the constrictors contract upon the bolus, and convey it downward into the esophagus.\n== Innervation ==\nThe superior pharyngeal constrictor muscle is innervated by the pharyngeal branch of the vagus nerve via the pharyngeal plexus.\nhttps://en.wikipedia.org/wiki/Superior_pharyngeal_constrictor_muscle",
+  "url": "https://en.wikipedia.org/wiki/Superior_pharyngeal_constrictor_muscle"
+ },
+ {
+  "slug": "common-tendinous-ring",
+  "name": "Common tendinous ring",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "COMMON TENDINOUS RING\nThe common tendinous ring, also known as the annulus of Zinn, or annular tendon, is a ring of fibrous tissue surrounding the optic nerve at its entrance at the apex of the orbit. \nIt is the common origin of the four recti muscles of the group of extraocular muscles.\nIt can be used to divide the regions of the superior orbital fissure.\nThe arteries surrounding the optic nerve form a vascular structure known as the circle of Zinn-Haller, or sometimes as the circle of Zinn.\nThe following structures pass through the tendinous ring (superior to inferior):\n    -Superior division of the oculomotor nerve (CNIII)\n    -Nasociliary nerve (branch of ophthalmic nerve)\n    -Inferior division of the oculomotor nerve (CNIII)\n    -Abducens nerve (CNVI)\n    -Optic nerve\n== Parts ==\nThe common tendinous ring spans the superior orbital fissure and can be described as having two parts – an inferior tendon which gives origin to the inferior rectus muscle, and to part of the lateral rectus muscle; and a superior tendon which gives origin to the superior rectus muscle, and to part of the medial and lateral recti muscles.\n== Eponym ==\nIt is named for Johann Gottfried Zinn. \nIt should not be confused with the zonule of Zinn, though it is named after the same person.\nhttps://en.wikipedia.org/wiki/Common_tendinous_ring",
+  "url": "https://en.wikipedia.org/wiki/Common_tendinous_ring"
+ },
+ {
+  "slug": "deep-part-of-masseter",
+  "name": "Deep part of masseter",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "DEEP PART OF MASSETER MUSCLE\nIn human anatomy, the masseter is one of the muscles of mastication. \nFound only in mammals, it is particularly powerful in herbivores to facilitate chewing of plant matter. \nThe most obvious muscle of mastication is the masseter muscle, since it is the most superficial and one of the strongest.\n== Structure ==\nThe masseter is a thick, somewhat quadrilateral muscle, consisting of two heads, superficial and deep. \nThe fibers of the two heads are continuous at their insertion.\n=== Deep head ===\nThe deep head is much smaller, and more muscular in texture. It arises from the posterior third of the lower border and from the whole of the medial surface of the zygomatic arch. \nIts fibers pass downward and forward, to be inserted into the upper half of the ramus as high as the coronoid process of the mandible. \nThe deep head of the muscle is partly concealed, anteriorly, by the superficial portion. Posteriorly, it is covered by the parotid gland.\n=== Innervation ===\nAlong with the other three muscles of mastication (temporalis, medial pterygoid, and lateral pterygoid), the masseter is innervated by the anterior division of the mandibular division (V3) of the trigeminal nerve. \nThe innervation pathway is:\ngyrus precentralis  > genu capsula interna > nucleus motorius nervi trigemini > nervus trigeminus > nervus mandibularis > musculus masseter.\n== Function ==\nThe action of the muscle during bilateral contraction of the entire muscle is to elevate the mandible, raising the lower jaw. \nElevation of the mandible occurs during the closing of the jaws. \nThe masseter parallels the medial pterygoid muscle, but it is stronger and superficial fibres can cause protrusion.\n== Clinical significance ==\n=== Examination ===\nTo perform an extraoral examination, stand near the patient and visually inspect and bilaterally palpate the muscle. \nPlace the fingers of each hand over the muscle and ask the patient to clench his or her teeth several times.\n=== Pathology ===\nThe masseter muscle can become enlarged in patients who habitually clench or grind (with bruxism) their teeth and even in those who constantly chew gum. \nThis masseteric hypertrophy is asymptomatic",
+  "url": "https://en.wikipedia.org/wiki/Masseter_muscle"
+ },
+ {
+  "slug": "epicranial-aponeurosis",
+  "name": "Epicranial aponeurosis",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "EPICRANIAL APONEUROSIS\nThe epicranial aponeurosis (aponeurosis epicranialis, galea aponeurotica) is an aponeurosis (a tough layer of dense fibrous tissue). \nIt covers the upper part of the skull in humans and many other animals.\n== Structure ==\nIn humans, the epicranial aponeurosis originates from the external occipital protuberance and highest nuchal lines of the occipital bone. \nIt merges with the occipitofrontalis muscle. \nIn front, it forms a short and narrow prolongation between its union with the frontalis muscle (the frontal part of the occipitofrontalis muscle).\nOn either side, the epicranial aponeurosis attaches to the anterior auricular muscles and the superior auricular muscles. \nHere it is less aponeurotic, and is continued over the temporal fascia to the zygomatic arch as a layer of laminated areolar tissue.\nIt is closely connected to the integument by the firm, dense, fibro-fatty layer which forms the superficial fascia of the scalp. \nIt is attached to the pericranium by loose cellular tissue, which allows the aponeurosis, carrying with it the integument, to move through a considerable distance.\n== Clinical significance ==\nSubgaleal haemorrhage is defined as bleeding between the epicranial aponeurosis and the skull. \nConservative management is usually appropriate for these, as there is little risk of further damage to surrounding structures.\n== History ==\nThe epicranial aponeurosis is also known as the aponeurosis epicranialis (from Latin), and the galea aponeurotica.\nhttps://en.wikipedia.org/wiki/Epicranial_aponeurosis",
+  "url": "https://en.wikipedia.org/wiki/Epicranial_aponeurosis"
+ },
+ {
+  "slug": "frontalis-muscle",
+  "name": "Frontalis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "FRONTALIS MUSCLE\nThe frontalis muscle (from Latin 'frontal muscle') is a muscle which covers parts of the forehead of the skull. \nSome sources consider the frontalis muscle to be a distinct muscle. \nHowever, Terminologia Anatomica currently classifies it as part of the occipitofrontalis muscle along with the occipitalis muscle.\nIn humans, the frontalis muscle only serves for facial expressions.\nThe frontalis muscle is supplied by the facial nerve and receives blood from the supraorbital and supratrochlear arteries.\n== Structure ==\nThe frontalis muscle is thin, of a quadrilateral form, and intimately adherent to the superficial fascia. \nIt is broader than the occipitalis and its fibers are longer and paler in color. \nIt is located on the front of the head.\nThe muscle has no bony attachments. \nIts medial fibers are continuous with those of the procerus; its intermediate fibers blend with the corrugator and orbicularis oculi muscles, thus attached to the skin of the eyebrows; and its lateral fibers are also blended with the latter muscle over the zygomatic process of the frontal bone.\nFrom these attachments the fibers are directed upward, and join the galea aponeurotica below the coronal suture.\nThe medial margins of the frontalis muscles are joined together for some distance above the root of the nose; but between the occipitales there is a considerable, though variable, interval, occupied by the galea aponeurotica.\n== Function ==\nIn humans, the frontalis muscle only serves for facial expressions.\nIn the eyebrows, its primary function is to lift them (thus opposing the orbital portion of the orbicularis), especially when looking up. \nIt also acts when a view is too distant or dim.\nhttps://en.wikipedia.org/wiki/Frontalis_muscle",
+  "url": "https://en.wikipedia.org/wiki/Frontalis_muscle"
+ },
+ {
+  "slug": "genioglossus-muscle",
+  "name": "Genioglossus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "GENIOGLOSSUS MUSCLE\nThe genioglossus is one of the paired extrinsic muscles of the tongue. The genioglossus is the major muscle responsible for protruding (or sticking out) the tongue.\n== Structure ==\nGenioglossus is the fan-shaped extrinsic tongue muscle that forms the majority of the body of the tongue. \nIt arises from the mental spine of the mandible and its insertions are the hyoid bone and the bottom of the tongue.\nThe genioglossus is innervated by the hypoglossal nerve, as are all muscles of the tongue except for the palatoglossus. \nBlood is supplied to the sublingual branch of the lingual artery, a branch of the external carotid artery.\nThe canine genioglossus muscle has been divided into horizontal and oblique compartments.\n== Function ==\nThe left and right genioglossus muscles protrude the tongue and deviate it towards the opposite side. \nWhen acting together, the muscles depress the center of the tongue at its back.\n== Clinical significance ==\nContraction of the genioglossus stabilizes and enlarges the portion of the upper airway that is most vulnerable to collapse. \nRelaxation of the genioglossus and geniohyoideus muscles, especially during REM sleep, is implicated in obstructive sleep apnea. \nGiven this connection, the mandible can be pulled forward to maximise the airway space, and prevent the tongue from sinking backwards under anaesthesia and obstructing the airway.\nThe genioglossus is often used as a proxy to test the function of the hypoglossal nerve, by asking a patient to stick out their tongue. \nPeripheral damage to the hypoglossal nerve can result in deviation of the tongue to the damaged side.\nhttps://en.wikipedia.org/wiki/Genioglossus",
+  "url": "https://en.wikipedia.org/wiki/Genioglossus"
+ },
+ {
+  "slug": "hyoglossus-muscle",
+  "name": "Hyoglossus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "HYOGLOSSUS (MUSCLE)\nThe hyoglossus, thin and quadrilateral, arises from the side of the body and from the whole length of the greater cornu of the hyoid bone, and passes almost vertically upward to enter the side of the tongue, between the styloglossus and the inferior longitudinal muscle of the tongue. \nIt forms a part of the floor of submandibular triangle.\n== Structure ==\nThe fibers arising from the body of the hyoid bone overlap those from the greater cornu.\nStructures that are medial/deep to the hyoglossus are the glossopharyngeal nerve (cranial nerve 9), the stylohyoid ligament and the lingual artery and lingual vein.\nThe lingual vein passes medial to the hyoglossus, and the lingual artery passes deep to the hyoglossus. \nLaterally, in between the hyoglossus muscle and the mylohyoid muscle lay several important structures (from upper to lower): sublingual gland, submandibular duct, lingual nerve, vena comitans of hypoglossal nerve, and the hypoglossal nerve. \nNote, posteriorly, the lingual nerve is superior to the submandibular duct and a portion of the submandibular salivary gland protrudes into the space between the hyoglossus and mylohyoid muscles.\n== Function ==\nThe hyoglossus depresses and retracts the tongue and makes the dorsum more convex.\nhttps://en.wikipedia.org/wiki/Hyoglossus",
+  "url": "https://en.wikipedia.org/wiki/Hyoglossus"
+ },
+ {
+  "slug": "inferior-head-of-lateral-pterygoid-muscle",
+  "name": "Inferior head of lateral pterygoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "INFERIOR HEAD OF LATERAL PTERYGOID MUSCLE\nThe lateral pterygoid or external pterygoid is a muscle of mastication with two heads. \nIt lies superiorly to the medial pterygoid.\n== Origin and insertion ==\nThe upper/superior head originates on the infratemporal surface and infratemporal crest of the greater wing of the sphenoid bone and inserts onto the articular disc and fibrous capsule of the temporomandibular joint.\nThe lower/inferior head originates on the lateral surface of the lateral pterygoid plate and inserts onto the neck of condyloid process of the mandible; upper/superior head\n== Innervation ==\nThe mandibular branch of the fifth cranial nerve, trigeminal nerve, specifically the lateral pterygoid nerve, innervates the lateral pterygoid muscle.\n== Function ==\nThe primary function of the lateral pterygoid muscle is to pull the head of the condyle out of the mandibular fossa along the articular eminence to protrude the mandible. \nA concerted effort of the lateral pterygoid muscles helps in lowering the mandible and opening the jaw, whereas unilateral action of a lateral pterygoid produces contralateral excursion (a form of mastication), usually performed in concert with the medial pterygoids.\nUnlike the other three muscles of mastication, the lateral pterygoid is the only muscle of mastication that assists in depressing the mandible (opening the jaw). \nAt the beginning of this action it is assisted by the digastric, mylohyoid and geniohyoid muscles.\nhttps://en.wikipedia.org/wiki/Lateral_pterygoid_muscle",
+  "url": "https://en.wikipedia.org/wiki/Lateral_pterygoid_muscle"
+ },
+ {
+  "slug": "inferior-oblique-muscle",
+  "name": "Inferior oblique muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "INFERIOR OBLIQUE MUSCLE\nThe inferior oblique muscle or obliquus oculi inferior is a thin, narrow muscle placed near the anterior margin of the floor of the orbit. \nThe inferior oblique is one of the extraocular muscles, and is attached to the maxillary bone (origin) and the posterior, inferior, lateral surface of the eye (insertion). \nThe inferior oblique is innervated by the inferior branch of the oculomotor nerve.\n== Structure ==\nThe inferior oblique arises from the orbital surface of the maxilla, lateral to the lacrimal groove. \nUnlike the other extraocular muscles (recti and superior oblique), the inferior oblique muscle does not originate from the common tendinous ring (annulus of Zinn).\nPassing lateralward, backward, and upward, between the inferior rectus and the floor of the orbit, and just underneath the lateral rectus muscle, the inferior oblique inserts onto the scleral surface between the inferior rectus and lateral rectus.\nIn humans, the muscle is about 35 mm long.\n=== Innervation ===\nThe inferior oblique is innervated by the inferior division of the oculomotor nerve (cranial nerve III).\n== Function ==\nIts actions are extorsion, elevation and abduction of the eye.\nPrimary action is extorsion (external rotation); secondary action is elevation; tertiary action is abduction (i.e. it extorts the eye and moves it upward and outwards).  \nThe field of maximal inferior oblique elevation is in the adducted position.\nThe inferior oblique muscle is the only muscle that is capable of elevating the eye when it is in a fully adducted position.\n== Clinical significance ==\nWhile commonly affected by palsies of the inferior division of the oculomotor nerve, isolated palsies of the inferior oblique (without affecting other functions of the oculomotor nerve) are quite rare.\n\"Overaction\" of the inferior oblique muscle is a commonly observed component of childhood strabismus, particularly infantile esotropia and exotropia. \nBecause true hyperinnervation is not usually present, this phenomenon is better termed \"elevation in adduction\".\nSurgical procedures of the inferior oblique include: loosening (also known as recession see Strabismus surgery), myectomy, marginal myoto",
+  "url": "https://en.wikipedia.org/wiki/Inferior_oblique_muscle"
+ },
+ {
+  "slug": "inferior-rectus-muscle",
+  "name": "Inferior rectus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "INFERIOR RECTUS MUSCLE\nThe inferior rectus muscle is a muscle in the orbit near the eye. \nIt is one of the four recti muscles in the group of extraocular muscles. \nIt originates from the common tendinous ring, and inserts into the anteroinferior surface of the eye. \nIt depresses the eye (downwards).\n== Structure ==\nThe inferior rectus muscle originates from the common tendinous ring (annulus of Zinn). \nIt inserts into the anteroinferior surface of the eye. \nThis insertion has a width of around 10.5 mm. \nIt is around 7 mm from the corneal limbus.\n=== Blood supply ===\nThe inferior rectus muscle is supplied by an inferior muscular branch of the ophthalmic artery. \nIt may also be supplied by a branch of the infraorbital artery. \nIt is drained by the corresponding veins: the inferior muscular branch of the ophthalmic vein, and sometimes a branch of the infraorbital vein.\n=== Nerve supply ===\nThe inferior rectus muscle is supplied by the inferior division of the oculomotor nerve (III).\n=== Development ===\nThe inferior rectus muscle develops from the embryonic mesoderm in the orbit of the skull. \nThis is similar to the other extraocular muscles.\n=== Relations ===\nThe insertion of the inferior rectus muscle is around 6 mm from the insertion of the medial rectus muscle, and around 8 mm from the insertion of the lateral rectus muscle. \nA parasympathetic branch that supplies the ciliary muscles of the pupil passes close to the inferior rectus muscle.\n=== Variation ===\nVery rarely, the inferior rectus muscle may be congenitally absent. \nThis may cause inferior rectus palsy, where the eye cannot be depressed.\n== Function ==\nThe inferior rectus muscle depresses, adducts, and helps extort the eye. \nIt is the only muscle that is capable of depressing the pupil when it is in a fully abducted position.\n== Clinical significance ==\n=== Strabismus ===\nIf the inferior rectus muscle is damaged, weak, or paralysed, this can cause strabismus. \nThis can lead to elevation of the eye, as the superior rectus muscle remains stronger. \nFor minor cases, prism glasses can be used to gradually realign the eye. \nAlternatively for serious cases, it may be surgically corrected by slightly weakening",
+  "url": "https://en.wikipedia.org/wiki/Inferior_rectus_muscle"
+ },
+ {
+  "slug": "inferior-tarsus",
+  "name": "Inferior tarsus",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "TARSUS (EYELIDS)\nThe tarsi (tarsal plates) are two comparatively thick, elongated plates of dense connective tissue, about 10 mm (0.39 in) in length for the upper eyelid and 5 mm for the lower eyelid; one is found in each eyelid, and contributes to its form and support. \nThey are located directly above the lid margins. \nThe tarsus has a lower and upper part making up the palpebrae.\n== Inferior ==\nThe inferior tarsus (tarsus inferior; inferior tarsal plate) is smaller, is thin, is elliptical in form, and has a vertical diameter of about 5 mm (0.2 in). \nThe free or ciliary margins of these plates are thick and straight.\n== Relations ==\nThe attached or orbital margins are connected to the circumference of the orbit by the orbital septum.\nThe lateral angles are attached to the zygomatic bone by the lateral palpebral raphe.\nThe medial angles of the two plates end at the lacrimal lake, and are attached to the frontal process of the maxilla by the medial palpebral ligament).\nThe sulcus subtarsalis is a groove in the inner surface of each eyelid.\nAlong the inner margin of the tarsus are modified sebaceous glands known as tarsal glands (or meibomian glands), aligned vertically within the tarsi: 30 to 40 glands in the upper lid, and 20 to 30 in the lower lid, which secrete a lipid-rich product which helps keep the lacrimal secretions or tears from evaporating too quickly, thus keeping the eye moist.\nhttps://en.wikipedia.org/wiki/Tarsus_(eyelids)",
+  "url": "https://en.wikipedia.org/wiki/Tarsus_(eyelids)"
+ },
+ {
+  "slug": "lateral-rectus-muscle",
+  "name": "Lateral rectus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "LATERAL RECTUS MUSCLE\nThe lateral rectus muscle is a muscle on the lateral side of the eye in the orbit. \nIt is one of six extraocular muscles that control the movements of the eye. \nThe lateral rectus muscle is responsible for lateral movement of the eyeball, specifically abduction. \nAbduction describes the movement of the eye away from the midline (i.a. nose), allowing the eyeball to move horizontally in the lateral direction, bringing the pupil away from the midline of the body.\n== Structure ==\nThe lateral rectus muscle originates at the lateral part of the common tendinous ring, also known as the annular tendon. \nThe common tendinous ring is a tendinous ring that surrounds the optic nerve and serves as the origin for five of the seven extraocular muscles, excluding the inferior oblique muscle.\nThe lateral rectus muscle inserts into the temporal side of the eyeball. \nThis insertion is around 7 mm from the corneal limbus. \nIt has a width of around 10 mm.\n=== Nerve supply ===\nThe lateral rectus is the only muscle supplied by the abducens nerve (CN VI). \nThe neuron cell bodies are located in the abducens nucleus in the pons. \nThese neurons project axons as the abducens nerve which exit from the pontomedullary junction of the brainstem, travels through the cavernous sinus and enter the orbit through the superior orbital fissure. \nIt then enters the medial surface of the lateral rectus to innervate it.\n=== Relations ===\nThe insertion of the lateral rectus muscle is around 8 mm from the insertion of the inferior rectus muscle, around 7 mm from the insertion of the superior rectus muscle, and around 10 mm from the corneal limbus.\n== Function ==\nThe lateral rectus muscle abducts the eye, turning the eye laterally in the orbit. \n== Clinical significance ==\nA sixth nerve palsy, also known as abducens nerve palsy, is a neurological defect that results from a damaged or impaired abducens nerve. \nThis damage can stem from stroke, trauma, tumor, inflammation, and infection. \nDamage to the abducens nerve by trauma can be caused by any type of trauma that causes elevated intracranial pressure; including hydrocephalus, traumatic brain injury with intracranial bleeding, tumors",
+  "url": "https://en.wikipedia.org/wiki/Lateral_rectus_muscle"
+ },
+ {
+  "slug": "levator-palpebrae-superioris",
+  "name": "Levator palpebrae superioris",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "LEVATOR PALPEBRAE SUPERIORIS\nThe levator palpebrae superioris (Latin: elevating muscle of upper eyelid) is the muscle in the orbit that elevates the upper eyelid.\n== Structure ==\nThe levator palpebrae superioris originates from inferior surface of the lesser wing of the sphenoid bone, just above the optic foramen. \nIt broadens and decreases in thickness (becomes thinner) and becomes the levator aponeurosis. \nThis portion inserts on the skin of the upper eyelid, as well as the superior tarsal plate. \nIt is a skeletal muscle. \nThe superior tarsal muscle, a smooth muscle, is attached to the levator palpebrae superioris, and inserts on the superior tarsal plate as well.\n=== Blood supply ===\nThe levator palebrae superioris receives its blood supply from branches of the ophthalmic artery, specifically, muscular branches and the supraorbital artery. \nBlood is drained into the superior ophthalmic vein.\n=== Nerve supply ===\nThe levator palpebrae superioris receives motor innervation from the superior division of the oculomotor nerve. \nThe smooth muscle that originates from its undersurface, called the superior tarsal muscle is innervated by postganglionic sympathetic axons from the superior cervical ganglion.\n== Function ==\nThe levator palpebrae superioris elevates the upper eyelid.\n== Clinical significance ==\nDamage to this muscle or its innervation can cause ptosis, which is drooping of the eyelid. \nLesions in CN III can cause ptosis, because without stimulation from the oculomotor nerve the levator palpebrae cannot oppose the force of gravity, and the eyelid droops.\nPtosis can also result from damage to the adjoining superior tarsal muscle or its sympathetic innervation. \nSuch damage to the sympathetic supply occurs in Horner's syndrome and presents as a partial ptosis. \nIt is important to distinguish between these two very different causes of ptosis. \nThis can usually be done clinically without issue, as each type of ptosis is accompanied by other distinct clinical findings.\nThe ptosis seen in paralysis of the levator palpebrae superioris is usually more pronounced than that seen due to paralysis of the superior tarsal muscle.\nhttps://en.wikipedia.org/wiki/Levator_pa",
+  "url": "https://en.wikipedia.org/wiki/Levator_palpebrae_superioris_muscle"
+ },
+ {
+  "slug": "medial-pterygoid-muscle",
+  "name": "Medial pterygoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "MEDIAL PTERYGOID MUSCLE\nThe medial pterygoid muscle (or internal pterygoid muscle), is a thick, quadrilateral muscle of the face. \nIt is supplied by the mandibular branch of the trigeminal nerve (V). \nIt is important in mastication (chewing).\n== Structure ==\nThe medial pterygoid muscle consists of two heads. \nThe bulk of the muscle arises as a deep head from just above the medial surface of the lateral pterygoid plate. \nThe smaller, superficial head originates from the maxillary tuberosity and the pyramidal process of the palatine bone.\nIts fibers pass downward, lateral, and posterior, and are inserted, by a strong tendinous lamina, into the lower and back part of the medial surface of the ramus and angle of the mandible, as high as the mandibular foramen. \nThe insertion joins the masseter muscle to form a common tendinous sling which allows the medial pterygoid and masseter to be powerful elevators of the jaw.\n=== Nerve supply ===\nThe medial pterygoid muscle is supplied by the medial pterygoid nerve, a branch of the mandibular nerve, itself a branch of the trigeminal nerve (V). \nThis also supplies the tensor tympani muscle and the tensor veli palatini muscle. \nThe medial pterygoid nerve is a main trunk from the mandibular nerve, before the division of the trigeminal nerve - this is unlike the lateral pterygoid muscle, and all other muscles of mastication which are supplied by the anterior division of the mandibular nerve.\n== Function ==\nThe medial pterygoid muscle has functions including elevating the mandible (closing the mouth), protruding the mandible, mastication (especially for when the maxillary teeth and the mandibular teeth are close together), and excursing the mandible (contralateral excursion occurs with unilateral contraction).\nhttps://en.wikipedia.org/wiki/Medial_pterygoid_muscle",
+  "url": "https://en.wikipedia.org/wiki/Medial_pterygoid_muscle"
+ },
+ {
+  "slug": "medial-rectus-muscle",
+  "name": "Medial rectus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "MEDIAL RECTUS MUSCLE\nThe medial rectus muscle is a muscle in the orbit near the eye. \nIt is one of the extraocular muscles. \nIt originates from the common tendinous ring, and inserts into the anteromedial surface of the eye. \nIt is supplied by the inferior division of the oculomotor nerve (III). \nIt rotates the eye medially (adduction).\n== Structure ==\nThe medial rectus muscle shares an origin with several other extrinsic eye muscles, the common tendinous ring. \nIt inserts into the anteromedial surface of the eye. \nThis insertion has a width of around 11 mm.\n=== Nerve supply ===\nThe medial rectus muscle is supplied by the inferior division of the oculomotor nerve (III). \nA branch of it enters the muscle around two fifths along its length. \nIt usually divides into 2 smaller branches, occasionally 3. \nThese further subdivide, becoming smaller down the length of the muscle until they become imperceptible to standard staining around 17 mm from the insertion of the muscle.\n=== Relations ===\nThe insertion of the medial rectus muscle is around 7.5 mm from the insertion of the superior rectus muscle, and around 6 mm from the inferior rectus muscle. \nIt is shorter but stronger than the other orbital recti muscles. \nIt rarely changes position significantly when it contracts, unlike the other extraocular muscles.\n== Function ==\nThe medial rectus muscle rotates the eye medially (adduction). \nIt works using a pulley system as it curves around the anterior surface of the eye.\n== Clinical significance ==\n=== Strabismus ===\nStrabismus (lazy eye) may be caused by a medial rectus muscle that is located too high in the orbit of the skull.\nEsotropia (convergent strabismus) may also be caused by sixth nerve palsy, which causes weakness or paralysis of the lateral rectus muscle. \nSometimes, botulinum toxin may be injected into the medial rectus muscle. \nWhilst this reduces the ability to abduct and adduct the eye for tracking, it corrects the esotropia and so generally improves vision.\n=== Compression ===\nThe medial rectus muscle lies directly adjacent to the orbit of the skull. \nThis leaves it vulnerable to being compressed (incarcerated) during skull fractures, which can prevent mo",
+  "url": "https://en.wikipedia.org/wiki/Medial_rectus_muscle"
+ },
+ {
+  "slug": "occipitalis-muscle",
+  "name": "Occipitalis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "OCCIPITALIS MUSCLE\nThe occipitalis muscle (occipital belly) is a muscle which covers parts of the skull. \nSome sources consider the occipital muscle to be a distinct muscle. \nHowever, Terminologia Anatomica currently classifies it as part of the occipitofrontalis muscle along with the frontalis muscle.\nThe occipitalis muscle is thin and quadrilateral in form. \nIt arises from tendinous fibers from the lateral two-thirds of the superior nuchal line of the occipital bone and from the mastoid process of the temporal and ends in the epicranial aponeurosis.\nThe occipitalis muscle is innervated by the facial nerve and its function is to move the scalp back. \nThe muscles receives blood from the occipital artery.\n== Additional image ==\nhttps://en.wikipedia.org/wiki/Occipitalis_muscle",
+  "url": "https://en.wikipedia.org/wiki/Occipitalis_muscle"
+ },
+ {
+  "slug": "superficial-part-of-masseter",
+  "name": "Superficial part of masseter",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUPERFICIAL PART OF MASSETER MUSCLE\nIn human anatomy, the masseter is one of the muscles of mastication. \nFound only in mammals, it is particularly powerful in herbivores to facilitate chewing of plant matter. \nThe most obvious muscle of mastication is the masseter muscle, since it is the most superficial and one of the strongest.\n== Structure ==\nThe masseter is a thick, somewhat quadrilateral muscle, consisting of two heads, superficial and deep. \nThe fibers of the two heads are continuous at their insertion.\n=== Superficial head ===\nThe superficial head, the larger, arises by a thick, tendinous aponeurosis from the temporal process of the zygomatic bone, and from the anterior two-thirds of the inferior border of the zygomatic arch. Its fibers pass inferior and posterior, to be inserted into the angle of the mandible and inferior half of the lateral surface of the ramus of the mandible.\n=== Innervation ===\nAlong with the other three muscles of mastication (temporalis, medial pterygoid, and lateral pterygoid), the masseter is innervated by the anterior division of the mandibular division (V3) of the trigeminal nerve. \nThe innervation pathway is:\ngyrus precentralis  > genu capsula interna > nucleus motorius nervi trigemini > nervus trigeminus > nervus mandibularis > musculus masseter.\n== Function ==\nThe action of the muscle during bilateral contraction of the entire muscle is to elevate the mandible, raising the lower jaw. \nElevation of the mandible occurs during the closing of the jaws. \nThe masseter parallels the medial pterygoid muscle, but it is stronger and superficial fibres can cause protrusion.\n== Clinical significance ==\n=== Examination ===\nTo perform an extraoral examination, stand near the patient and visually inspect and bilaterally palpate the muscle. \nPlace the fingers of each hand over the muscle and ask the patient to clench his or her teeth several times.\n=== Pathology ===\nThe masseter muscle can become enlarged in patients who habitually clench or grind (with bruxism) their teeth and even in those who constantly chew gum. \nThis masseteric hypertrophy is asymptomatic and soft; it is usually bilateral but can be unilateral. \nEven if the hypertroph",
+  "url": "https://en.wikipedia.org/wiki/Masseter_muscle"
+ },
+ {
+  "slug": "superior-head-of-lateral-pterygoid-muscle",
+  "name": "Superior head of lateral pterygoid muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUPERIOR HEAD OF LATERAL PTERYGOID MUSCLE\nThe lateral pterygoid or external pterygoid is a muscle of mastication with two heads. \nIt lies superiorly to the medial pterygoid.\n== Origin and insertion ==\nThe upper/superior head originates on the infratemporal surface and infratemporal crest of the greater wing of the sphenoid bone and inserts onto the articular disc and fibrous capsule of the temporomandibular joint.\nThe lower/inferior head originates on the lateral surface of the lateral pterygoid plate and inserts onto the neck of condyloid process of the mandible; upper/superior head\n== Innervation ==\nThe mandibular branch of the fifth cranial nerve, trigeminal nerve, specifically the lateral pterygoid nerve, innervates the lateral pterygoid muscle.\n== Function ==\nThe primary function of the lateral pterygoid muscle is to pull the head of the condyle out of the mandibular fossa along the articular eminence to protrude the mandible. \nA concerted effort of the lateral pterygoid muscles helps in lowering the mandible and opening the jaw, whereas unilateral action of a lateral pterygoid produces contralateral excursion (a form of mastication), usually performed in concert with the medial pterygoids.\nUnlike the other three muscles of mastication, the lateral pterygoid is the only muscle of mastication that assists in depressing the mandible (opening the jaw). \nAt the beginning of this action it is assisted by the digastric, mylohyoid and geniohyoid muscles.\nhttps://en.wikipedia.org/wiki/Lateral_pterygoid_muscle",
+  "url": "https://en.wikipedia.org/wiki/Lateral_pterygoid_muscle"
+ },
+ {
+  "slug": "superior-oblique-muscle",
+  "name": "Superior oblique muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUPERIOR OBLIQUE MUSCLE\nThe superior oblique muscle, or obliquus oculi superior, is a fusiform muscle originating in the upper, medial side of the orbit (i.e. from beside the nose) which abducts, depresses and internally rotates the eye. \nIt is the only extraocular muscle innervated by the trochlear nerve (the fourth cranial nerve).\n== Structure ==\nThe superior oblique muscle loops through a pulley-like structure (the trochlea of superior oblique) and inserts into the sclera on the posterotemporal surface of the eyeball. \nIt is the pulley system that gives superior oblique its actions, causing depression of the eyeball despite being inserted on the superior surface.\nThe superior oblique arises immediately above the margin of the optic foramen, superior and medial to the origin of the superior rectus, and, passing forward, ends in a rounded tendon, which plays in a fibrocartilaginous ring or pulley attached to the trochlear fossa of the frontal bone.\nThe contiguous surfaces of the tendon and ring are lined by a delicate mucous sheath, and enclosed in a thin fibrous investment.\nThe tendon is reflected caudally, laterally, and inferiorly beneath the superior rectus to the lateral part of the bulb of the eye, and is inserted onto the scleral surface, behind the equator of the eyeball, the insertion of the muscle lying between the superior rectus and lateral rectus.\n== Function ==\nThe primary (main) action of the superior oblique muscle is intorsion (internal rotation), the secondary action is depression (primarily in the adducted position) and the tertiary action is abduction (lateral rotation).\nThe extraocular muscles rotate the eyeball around vertical, horizontal and antero-posterior axes. \nExtraocular muscles other than the medial rectus and lateral rectus have more than one action due to the angle they make with the optical axis of the eye while inserting into the eyeball. \nThe superior and inferior oblique muscles make an angle of 51 degrees with the optical axis.The depressing action of superior oblique (making the eye look down towards the mouth) is most effective when the eye is in an adducted position. \nThis is because as the eye is abducted (looks laterall",
+  "url": "https://en.wikipedia.org/wiki/Superior_oblique_muscle"
+ },
+ {
+  "slug": "superior-rectus-muscle",
+  "name": "Superior rectus muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "SUPERIOR RECTUS MUSCLE\nThe superior rectus muscle is a muscle in the orbit. \nIt is one of the extraocular muscles. \nIt is innervated by the superior division of the oculomotor nerve (III). \nIn the primary position (looking straight ahead), its primary function is elevation, although it also contributes to intorsion and adduction. \nIt is associated with a number of medical conditions, and may be weak, paralysed, overreactive, or even congenitally absent in some people.\n== Structure ==\nThe superior rectus muscle originates from the annulus of Zinn. \nIt inserts into the anterosuperior surface of the eye. \nThis insertion has a width of around 11 mm. \nIt is around 8 mm from the corneal limbus.\n=== Nerve supply ===\nThe superior rectus muscle is supplied by the superior division of the oculomotor nerve (III).\n=== Relations ===\nThe superior rectus muscle is related to the other extraocular muscles, particularly to the medial rectus muscle and the lateral rectus muscle. \nThe insertion of the superior rectus muscle is around 7.5 mm from the insertion of the medial rectus muscle, around 7.1 mm from the insertion of the lateral rectus muscle, and around 7.9 from the corneal limbus. \nThere is an intermuscular septum between it and the lateral rectus muscle.\n=== Variation ===\nVariations of the superior rectus muscle is rare. \nIt may rarely have two muscle bellies parallel to each other. \nMore rarely, it may be congenitally absent.\n== Function ==\nThe superior rectus muscle elevates, adducts, and helps intort (rotate medially) the eye.\n== Clinical significance ==\n=== Testing ===\nThe superior rectus muscle is the only muscle that is capable of elevating the eye when it is in a fully abducted position.\n=== Exophthalmos ===\nMuch of the venous drainage of the orbit and the extraocular muscles passes close to the superior rectus muscle. \nObstruction to this venous drainage can cause venous congestion in the eye, which may cause exophthalmos (bulging eye ball). \nThis may be shown with CT scans.\n=== Weakness and paralysis ===\nThe superior rectus muscle may be weakened or paralysed by problems with nerve conduction of the oculomotor nerve (III). \nThis may be congenital, often with a fa",
+  "url": "https://en.wikipedia.org/wiki/Superior_rectus_muscle"
+ },
+ {
+  "slug": "superior-tarsus",
+  "name": "Superior tarsus",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "TARSUS (EYELIDS)\nThe tarsi (tarsal plates) are two comparatively thick, elongated plates of dense connective tissue, about 10 mm (0.39 in) in length for the upper eyelid and 5 mm for the lower eyelid; one is found in each eyelid, and contributes to its form and support. \nThey are located directly above the lid margins. \nThe tarsus has a lower and upper part making up the palpebrae.\n== Superior ==\nThe superior tarsus (tarsus superior; superior tarsal plate), the larger, is of a semilunar form, about 10 mm (0.4 in) in breadth at the center, and gradually narrowing toward its extremities. \nIt is adjoined by the superior tarsal muscle.\nTo the anterior surface of this plate the aponeurosis of the levator palpebræ superioris is attached.\n== Relations ==\nThe attached or orbital margins are connected to the circumference of the orbit by the orbital septum.\nThe lateral angles are attached to the zygomatic bone by the lateral palpebral raphe.\nThe medial angles of the two plates end at the lacrimal lake, and are attached to the frontal process of the maxilla by the medial palpebral ligament).\nThe sulcus subtarsalis is a groove in the inner surface of each eyelid.\nAlong the inner margin of the tarsus are modified sebaceous glands known as tarsal glands (or meibomian glands), aligned vertically within the tarsi: 30 to 40 glands in the upper lid, and 20 to 30 in the lower lid, which secrete a lipid-rich product which helps keep the lacrimal secretions or tears from evaporating too quickly, thus keeping the eye moist.\nhttps://en.wikipedia.org/wiki/Tarsus_(eyelids)",
+  "url": "https://en.wikipedia.org/wiki/Tarsus_(eyelids)"
+ },
+ {
+  "slug": "temporalis-muscle",
+  "name": "Temporalis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "TEMPORAL/TEMPORALIS MUSCLE\nIn anatomy, the temporal muscle, also known as the temporalis, is one of the muscles of mastication. \nIt is a broad, fan-shaped convergent muscle on each side of the head that fills the temporal fossa, superior to the zygomatic arch so it covers much of the temporal bone.Temporal refers to the head's temples.\n== Structure ==\nIn humans, it arises from the temporal fossa and the deep part of temporal fascia. \nIt passes medial to the zygomatic arch and forms a tendon which inserts onto the coronoid process of the mandible, with its insertion extending into the retromolar fossa posterior to the most distal mandibular molar.  \nIn other mammals, the muscle usually spans the dorsal part of the skull all the way up to the medial line. \nThere, it may be attached to a sagittal crest, as can be seen in early hominins such as Paranthropus aethiopicus.\nThe temporal muscle is covered by the temporal fascia, also known as the temporal aponeurosis. \nThis fascia is commonly used in tympanoplasty, or surgical reconstruction of the eardrum.\nThe muscle is accessible on the temples, and can be seen and felt contracting while the jaw is clenching and unclenching.\n=== Development ===\nThe temporalis is derived from the first pharyngeal arch in development.\n=== Innervation ===\nAs with the other muscles of mastication, control of the temporal muscle comes from the third (mandibular) branch of the trigeminal nerve.  \nSpecifically, the muscle is innervated by the deep temporal nerves.\n=== Blood supply ===\nThe muscle receives its blood supply from the deep temporal arteries which anastomose with the middle temporal artery.\n== Function ==\nThe temporal muscle is the most powerful muscle of the temporomandibular joint. \nThe temporal muscle can be divided into two functional parts; anterior and posterior. \nThe anterior portion runs vertically and its contraction results in elevation of the mandible (closing the mouth). \nThe posterior portion has fibers which run horizontally and contraction of this portion results in retrusion of the mandible. \nThe middle portion which fibers run in an oblique direction towards inferior and anterior are used for both elevation and ret",
+  "url": "https://en.wikipedia.org/wiki/Temporal_muscle"
+ },
+ {
+  "slug": "temporoparietalis-muscle",
+  "name": "Temporoparietalis muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "TEMPOROPARIETALIS MUSCLE\nThe temporoparietalis muscle is a distinct muscle of the head. \nIt lies above the auricularis superior muscle. \nIt lies just inferior to the epicranial aponeurosis of the occipitofrontalis muscle. \nThe temporoparietalis muscle may be used in reconstructive ear surgery.\nhttps://en.wikipedia.org/wiki/Temporoparietalis_muscle",
+  "url": "https://en.wikipedia.org/wiki/Temporoparietalis_muscle"
+ },
+ {
+  "slug": "trochlea-of-superior-oblique-muscle",
+  "name": "Trochlea of superior oblique muscle",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "TROCHLEA OF SUPERIOR OBLIQUE MUSCLE\nThe superior oblique muscle loops through a pulley-like structure (the trochlea of superior oblique) and inserts into the sclera on the posterotemporal surface of the eyeball. \nIt is the pulley system that gives superior oblique its actions, causing depression of the eyeball despite being inserted on the superior surface. \nhttps://en.wikipedia.org/wiki/Superior_oblique_muscle",
+  "url": "https://en.wikipedia.org/wiki/Superior_oblique_muscle"
+ },
+ {
+  "slug": "buccinator",
+  "name": "Buccinator",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head > Superficial muscles of head > Facial muscles",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "BUCCINATOR MUSCLE\nThe buccinator () is a thin quadrilateral muscle occupying the interval between the maxilla and the mandible at the side of the face. \nIt forms the anterior part of the cheek or the lateral wall of the oral cavity.\n== Structure ==\nIt arises from the outer surfaces of the alveolar processes of the maxilla and mandible, corresponding to the three pairs of molar teeth and in the mandible, it is attached upon the buccinator crest posterior to the third molar; and behind, from the anterior border of the pterygomandibular raphe which separates it from the constrictor pharyngis superior.\nThe fibers converge toward the angle of the mouth, where the central fibers intersect each other, those from below being continuous with the upper segment of the orbicularis oris, and those from above with the lower segment; the upper and lower fibers are continued forward into the corresponding lip without decussation.\n=== Innervation ===\nMotor innervation is from the buccal branch of the facial nerve (cranial nerve VII). \nSensory innervation is supplied by the buccal branch (one of the muscular branches) of the mandibular part of the trigeminal (cranial nerve V).\n== Function ==\nIts purpose is to pull back the angle of the mouth and to flatten the cheek area, which aids in holding the cheek to the teeth during chewing. \nThis action causes the muscle to keep food pushed back on the occlusal surface of the posterior teeth, as when a person chews. \nBy keeping the food in the correct position when chewing, the buccinator assists the muscles of mastication.It aids whistling and smiling, and in neonates it is used to suckle.\n== Structures piercing the buccinator ==\nParotid duct (Stenson's duct)\nMolar glands of cheeks\nBuccal branch of mandibular nerve\n== Etymology ==\nIn the past the buccinator muscle was also written as bucinator muscle. \nA bucinator in classical Latin is a trumpeter, or more precisely, the person who blows the bucina. \nThe name bucina could refer in Roman antiquity to a crooked horn or trumpet, a shepherd's horn or a war-trumpet. \nDespite its similarity to the classical Latin name for cheek, i.e. bucca, the words bucinator, bucina, and bucinere (to blow th",
+  "url": "https://en.wikipedia.org/wiki/Buccinator_muscle"
+ },
+ {
+  "slug": "corrugator-supercilii",
+  "name": "Corrugator supercilii",
+  "system": "muscular",
+  "layer": "muscles",
+  "group": "Muscular system > Cranial part of muscular system > Muscles of head > Superficial muscles of head > Facial muscles",
+  "region": "Head",
+  "sexes": [
+   "male"
+  ],
+  "reference": "CORRUGATOR SUPERCILII (MUSCLE)\nThe corrugator supercilii muscle is a small, narrow, pyramidal muscle close to the eye. \nIt arises from the medial end of the superciliary arch, and inserts into the deep surface of the skin of the eyebrow. \nIt draws the eyebrow downward and medially, producing the vertical wrinkles of the forehead.\n== Structure ==\nThe corrugator supercilii muscle is located at the medial end of the eyebrow, beneath the frontalis muscle and just above the orbicularis oculi muscle.\nIt arises from the medial end of the superciliary arch. \nIts fibers pass upward and laterally, between the palpebral and orbital portions of the orbicularis oculi muscle. \nIt inserts into the deep surface of the skin of the eyebrow, above the middle of the orbital arch.\n=== Relations ===\nThe supratrochlear nerve passes by the corrugator supercilii muscle between it and the frontalis muscle.\n== Function ==\nThe corrugator supercilii muscle draws the eyebrow downward and medially, producing the vertical wrinkles of the forehead. \nIt is the \"frowning\" muscle, and may be regarded as the principal muscle in the expression of suffering. \nIt also contracts to prevent high sun glare, pulling the eyebrows toward the bridge of the nose, making a roof over the area above the middle corner of the eye and typical forehead furrows.\n== Clinical significance ==\nThe muscle is sometimes surgically severed or paralysed with botulinum toxin as a preventive treatment for some types of migraine or for aesthetic reasons.\n== Etymology ==\nThe name corrugator supercilii comes from Latin, and means wrinkler of the eyebrows.\nhttps://en.wikipedia.org/wiki/Corrugator_supercilii_muscle",
+  "url": "https://en.wikipedia.org/wiki/Corrugator_supercilii_muscle"
+ }
+]

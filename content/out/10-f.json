@@ -1,0 +1,325 @@
+{
+  "deep-external-pudendal-artery": {
+    "summary": "A branch of the femoral artery that passes medially deep in the upper thigh to supply the skin of the scrotum in males or the labia majora in females.",
+    "location": "It arises from the medial side of the femoral artery in the femoral triangle and passes medially across pectineus and adductor longus.",
+    "structure": "It runs medially deep to the fascia lata and pierces it on the medial side of the thigh. It then divides into branches that supply the scrotal skin and perineum in the male or the labia majora in the female, anastomosing with the perineal artery.",
+    "function": "It supplies the skin and superficial tissues of the external genitalia and adjacent upper medial thigh, and contributes to the collateral supply of the perineum.",
+    "details": [
+      ["Origin", "Femoral artery in the femoral triangle"],
+      ["Course", "Medially across pectineus and adductor longus, piercing the fascia lata on the medial thigh"],
+      ["Branches", "Scrotal or labial branches and perineal branches"],
+      ["Supplies", "Scrotal skin and perineum in males, labia majora in females"]
+    ],
+    "clinical": "It is at risk during groin dissections and surgery for varicocele or inguinal pathology, and it can bleed significantly if cut in perineal or scrotal surgery."
+  },
+  "deep-femoral-artery": {
+    "summary": "The largest branch of the femoral artery, also called the profunda femoris, supplying the thigh muscles and femur and giving the circumflex femoral and perforating arteries.",
+    "location": "It arises from the posterolateral femoral artery in the femoral triangle and descends deep in the thigh close to the femur, ending near the adductor magnus.",
+    "structure": "It passes posteriorly and medially between pectineus and adductor longus, then between adductor longus and the other adductors. It gives the lateral and medial circumflex femoral arteries and three or four perforating arteries that pierce adductor magnus.",
+    "function": "It is the main blood supply to the muscles of the thigh and the shaft of the femur, and it participates in the collateral circulation around the hip and through the perforating arteries to the back of the thigh.",
+    "details": [
+      ["Origin", "Femoral artery in the femoral triangle"],
+      ["Course", "Down the thigh deep to the femoral vessels, behind adductor longus, toward adductor magnus"],
+      ["Branches", "Lateral and medial circumflex femoral arteries, three or four perforating arteries"],
+      ["Supplies", "Thigh muscles, femur and hip joint"]
+    ],
+    "clinical": "When the superficial femoral artery is blocked, the deep femoral artery enlarges to carry blood to the lower limb through its perforating branches, and it is used as an inflow vessel in femoral bypass surgery."
+  },
+  "deep-palmar-arch": {
+    "summary": "The arterial arch in the deep palm formed mainly by the terminal part of the radial artery with a contribution from the deep branch of the ulnar artery.",
+    "location": "It lies across the palm on the bases of the metacarpal bones and interossei, deep to the flexor tendons and the oblique head of adductor pollicis, about a finger width proximal to the superficial palmar arch.",
+    "structure": "It is formed mainly by the radial artery after it enters the palm through the first interosseous space and joins the deep branch of the ulnar artery. It gives off palmar metacarpal arteries and branches that join the common palmar digital arteries of the superficial arch.",
+    "function": "It supplies the thumb, the lateral side of the index finger and the deep structures of the palm, and connects the radial and ulnar arterial systems in the hand.",
+    "details": [
+      ["Origin", "Termination of the radial artery with the deep branch of the ulnar artery"],
+      ["Course", "Across the deep palm on the bases of the metacarpals and interossei"],
+      ["Branches", "Palmar metacarpal arteries and anastomoses with common palmar digital arteries"],
+      ["Supplies", "Thumb, lateral index finger, deep palm and interossei"]
+    ],
+    "clinical": "The deep and superficial palmar arches communicate through perforating branches, so the hand may remain perfused if one inflow is occluded, which is why the Allen test checks both radial and ulnar supply before radial artery procedures."
+  },
+  "deep-plantar-artery": {
+    "summary": "The branch of the dorsalis pedis artery that plunges into the sole between the heads of the first dorsal interosseous and unites with the lateral plantar artery to complete the plantar arch.",
+    "location": "It begins on the dorsum of the foot at the first intermetatarsal space and passes down between the two heads of the first dorsal interosseous muscle into the sole.",
+    "structure": "It descends through the first intermetatarsal space and joins the lateral plantar artery to form the deep plantar arch. It sends a branch along the medial side of the great toe and continues as the first plantar metatarsal artery.",
+    "function": "It connects the dorsal and plantar arterial systems of the foot and supplies the first toe and the deep structures of the first intermetatarsal region.",
+    "details": [
+      ["Origin", "Dorsalis pedis artery"],
+      ["Course", "Between the heads of the first dorsal interosseous into the sole"],
+      ["Branches", "First plantar metatarsal artery and a branch to the medial side of the great toe"],
+      ["Supplies", "First toe, first intermetatarsal region and deep sole via the plantar arch"]
+    ],
+    "clinical": "It is the key communicating channel between the dorsalis pedis and the plantar arch, and its patency matters when planning forefoot surgery or assessing perfusion of the first toe."
+  },
+  "descending-branch-of-lateral-circumflex-femoral-artery": {
+    "summary": "The long descending branch of the lateral circumflex femoral artery that runs down behind rectus femoris on vastus lateralis toward the knee.",
+    "location": "It arises from the lateral circumflex femoral artery in the upper thigh and descends along the anterior border of vastus lateralis, behind rectus femoris.",
+    "structure": "It runs downward behind rectus femoris on the surface of vastus lateralis, giving branches to the muscle, and is accompanied by the nerve branch to vastus lateralis. It sends a long branch toward the knee that anastomoses with the superior lateral genicular artery.",
+    "function": "It supplies the vastus lateralis and rectus femoris and contributes to the collateral circulation around the knee, and its upper part gives branches to the hip region.",
+    "details": [
+      ["Origin", "Lateral circumflex femoral artery"],
+      ["Course", "Downward behind rectus femoris on vastus lateralis toward the knee"],
+      ["Branches", "Muscular branches to vastus lateralis and a long branch to the knee"],
+      ["Supplies", "Vastus lateralis, rectus femoris and knee region"]
+    ],
+    "clinical": "It is the pedicle of the anterolateral thigh flap and an important landmark in anterior approaches to the femur, and it can enlarge as a collateral route to the knee in peripheral arterial disease."
+  },
+  "dorsal-carpal-anastomosis": {
+    "summary": "The network of arteries on the back of the wrist formed by the dorsal carpal branches of the radial and ulnar arteries together with branches from the interosseous arteries.",
+    "location": "It lies on the dorsal aspect of the carpal bones deep to the extensor tendons at the level of the wrist joint.",
+    "structure": "It is formed by the dorsal carpal branch of the radial artery, the dorsal carpal branch of the ulnar artery and branches from the anterior and posterior interosseous and recurrent arteries. From it arise the dorsal metacarpal arteries that pass to the interdigital clefts.",
+    "function": "It supplies the carpal bones and wrist joints, the dorsal ligaments and the extensor tendons, and feeds the dorsal metacarpal arteries.",
+    "details": [
+      ["Origin", "Dorsal carpal branches of radial and ulnar arteries, interosseous branches"],
+      ["Course", "Across the dorsal carpal bones deep to the extensor tendons"],
+      ["Branches", "Dorsal metacarpal arteries and articular branches"],
+      ["Supplies", "Carpal bones, wrist joint and dorsal hand structures"]
+    ],
+    "clinical": "Its connections provide collateral flow to the wrist and hand when the radial or ulnar artery is narrowed, and it is disturbed in dorsal wrist surgery or severe carpal fractures."
+  },
+  "dorsal-carpal-branch-of-ulnar-artery": {
+    "summary": "A small branch of the ulnar artery that passes dorsally over the ulnar side of the wrist to join the dorsal carpal arch.",
+    "location": "It arises from the ulnar artery near the pisiform and passes posteriorly deep to the tendon of flexor carpi ulnaris.",
+    "structure": "It runs dorsalward between the ulna and the flexor carpi ulnaris tendon and joins the dorsal carpal branch of the radial artery and branches of the interosseous arteries to form the dorsal carpal arch. It gives branches to the ulnar side of the carpus and dorsal metacarpal region.",
+    "function": "It contributes the ulnar component of the dorsal carpal anastomosis and supplies the ulnar side of the wrist and adjacent carpal bones.",
+    "details": [
+      ["Origin", "Ulnar artery near the wrist"],
+      ["Course", "Dorsally deep to the flexor carpi ulnaris tendon to the back of the wrist"],
+      ["Branches", "Articular and carpal branches joining the dorsal carpal arch"],
+      ["Supplies", "Ulnar side of the wrist and carpal joints"]
+    ],
+    "clinical": "It is at risk during dorsal approaches to the ulnar side of the wrist, and its contribution to the dorsal arch is part of the collateral network supporting the carpus."
+  },
+  "dorsal-digital-arteries-of-foot": {
+    "summary": "The small arteries on the backs of the toes that arise from the dorsal metatarsal arteries and supply the dorsal skin and nail beds of the toes.",
+    "location": "They run along the dorsal sides of the toes from the interdigital clefts to the distal tips.",
+    "structure": "Each dorsal metatarsal artery divides at the web into two dorsal digital branches for adjacent toes, with a branch for the lateral side of the fifth toe coming from the fourth dorsal metatarsal artery. They communicate with the plantar digital arteries through perforating branches.",
+    "function": "They supply the dorsal skin, subcutaneous tissue, nail beds and extensor tendons of the toes, and connect the dorsal and plantar arterial systems of the digits.",
+    "details": [
+      ["Origin", "Dorsal metatarsal arteries"],
+      ["Course", "Along the dorsal sides of the toes"],
+      ["Supplies", "Dorsal skin, nail beds and extensor tendons of the toes"]
+    ],
+    "clinical": "They are small and easily damaged in toe fractures and lacerations, and their perfusion is relevant when raising toe flaps or performing web-space surgery."
+  },
+  "dorsal-digital-arteries-of-hand": {
+    "summary": "The small arteries on the backs of the fingers that arise from the dorsal metacarpal arteries and supply the dorsal skin and nail beds of the middle, ring and little fingers.",
+    "location": "They run along the dorsal sides of the fingers of the ulnar three digits from the webs to the fingertips.",
+    "structure": "They arise from the bifurcation of the dorsal metacarpal arteries and run along the sides and dorsal aspects of the phalanges of the middle, ring and little fingers. They communicate with the proper palmar digital arteries and are accompanied by dorsal digital branches of the radial and ulnar nerves.",
+    "function": "They supply the dorsal skin, nail beds and extensor structures of the fingers and form anastomoses with the palmar digital arteries.",
+    "details": [
+      ["Origin", "Dorsal metacarpal arteries"],
+      ["Course", "Along the dorsal sides of the middle, ring and little fingers"],
+      ["Supplies", "Dorsal skin, nail beds and extensor structures of the fingers"]
+    ],
+    "clinical": "They are small and can be divided in dorsal finger flaps, and their nail-bed branches make fingertip injuries prone to bleeding and infection."
+  },
+  "dorsal-metacarpal-arteries": {
+    "summary": "The arteries of the back of the hand that arise from the dorsal carpal arch and the radial artery and run on the dorsal interossei before dividing into dorsal digital arteries.",
+    "location": "They run along the second, third and fourth dorsal interosseous muscles from the back of the wrist toward the finger webs.",
+    "structure": "The second, third and fourth dorsal metacarpal arteries arise from the dorsal carpal arch, while the first dorsal metacarpal artery usually arises directly from the radial artery before it passes through the first dorsal interosseous muscle. They anastomose with the deep palmar arch and common palmar digital arteries through perforating branches.",
+    "function": "They supply the dorsal interossei, skin of the back of the hand and contiguous sides of the digits, and they connect the dorsal and palmar arterial systems.",
+    "details": [
+      ["Origin", "Dorsal carpal arch for the second to fourth; radial artery for the first"],
+      ["Course", "Down the dorsal interosseous spaces toward the webs"],
+      ["Branches", "Dorsal digital arteries"],
+      ["Supplies", "Dorsal interossei, dorsal hand skin and adjacent sides of digits"]
+    ],
+    "clinical": "The first dorsal metacarpal artery is the basis of kite and dorsal hand flaps for thumb reconstruction, and the arteries are at risk in dorsal hand lacerations."
+  },
+  "dorsal-metatarsal-arteries": {
+    "summary": "The arteries on the dorsum of the foot that arise from the arcuate artery and the dorsalis pedis and run forward on the dorsal interossei to divide into dorsal digital branches.",
+    "location": "They run forward in the intermetatarsal spaces of the dorsum of the foot from the arcuate artery toward the toe clefts.",
+    "structure": "The second, third and fourth dorsal metatarsal arteries arise from the arcuate artery, while the first usually comes from the dorsalis pedis artery. They run on the dorsal interossei and receive perforating branches from the plantar arch and plantar metatarsal arteries, and each divides into two dorsal digital branches for adjoining toes.",
+    "function": "They supply the dorsal interossei, the dorsal skin of the forefoot and the adjacent sides of the toes, and connect the dorsal and plantar arterial systems.",
+    "details": [
+      ["Origin", "Arcuate artery for the second to fourth; dorsalis pedis for the first"],
+      ["Course", "Along the dorsal interossei toward the toe clefts"],
+      ["Branches", "Dorsal digital arteries"],
+      ["Supplies", "Dorsal interossei, dorsum of forefoot and toes"]
+    ],
+    "clinical": "The first dorsal metatarsal artery is important in toe-to-thumb transfer surgery, and the dorsal metatarsal arteries are at risk in Lisfranc injuries and dorsal foot incisions."
+  },
+  "dorsalis-pedis-artery": {
+    "summary": "The continuation of the anterior tibial artery on the dorsum of the foot, ending at the first intermetatarsal space by dividing into the first dorsal metatarsal and deep plantar arteries.",
+    "location": "It begins at the anterior aspect of the ankle joint and runs forward on the dorsum of the foot to the proximal first intermetatarsal space.",
+    "structure": "It is covered by skin and fascia and lies on the talus, navicular and cuneiform bones, accompanied by the deep fibular nerve laterally and the dorsalis pedis vein. It gives off medial tarsal, lateral tarsal and arcuate branches before its terminal division.",
+    "function": "It supplies the dorsal aspect of the foot and the extensor muscles, and through the deep plantar branch it anastomoses with the plantar arch to support the sole.",
+    "details": [
+      ["Origin", "Anterior tibial artery at the ankle joint"],
+      ["Course", "Forward on the dorsum of the foot to the first intermetatarsal space"],
+      ["Branches", "Medial tarsal, lateral tarsal, arcuate, first dorsal metatarsal and deep plantar arteries"],
+      ["Supplies", "Dorsum of the foot and joins the plantar arch"]
+    ],
+    "clinical": "Its pulse is felt lateral to the extensor hallucis longus tendon on the dorsum of the foot and is checked in peripheral vascular disease; the artery is absent in a small percentage of healthy people and is at risk during deep fibular nerve blocks."
+  },
+  "femoral-artery": {
+    "summary": "The main artery of the lower limb, continuing from the external iliac artery behind the inguinal ligament and passing through the adductor canal to become the popliteal artery.",
+    "location": "It enters the thigh at the midinguinal point, runs through the femoral triangle and adductor canal, and reaches the adductor hiatus in the lower thigh.",
+    "structure": "It begins as the continuation of the external iliac artery behind the inguinal ligament and is enclosed with the femoral vein in the femoral sheath for its first few centimetres. It gives superficial epigastric, superficial circumflex iliac, superficial and deep external pudendal, deep femoral and descending genicular branches, and emerges behind sartorius before becoming the popliteal artery at the adductor hiatus.",
+    "function": "It supplies the thigh and, through its continuation, the leg and foot, and its branches supply the skin of the lower abdomen, groin and external genitalia.",
+    "details": [
+      ["Origin", "External iliac artery behind the inguinal ligament"],
+      ["Course", "Through the femoral triangle and adductor canal to the adductor hiatus, then popliteal artery"],
+      ["Branches", "Superficial epigastric, superficial circumflex iliac, superficial and deep external pudendal, deep femoral, descending genicular arteries"],
+      ["Supplies", "Thigh, leg and foot"]
+    ],
+    "clinical": "The femoral pulse is palpated at the midinguinal point and is the standard access route for coronary and peripheral angiography; the artery is also at risk in penetrating groin injuries and displaced femoral fractures."
+  },
+  "fibular-artery": {
+    "summary": "The artery of the lateral side of the leg, also called the peroneal artery, arising from the tibiofibular trunk and running down deep to the fibula to supply the lateral compartment and heel.",
+    "location": "It arises from the bifurcation of the tibiofibular trunk below the knee and descends in the deep posterior compartment along the medial side of the fibula.",
+    "structure": "It arises from the tibiofibular trunk, the continuation of the popliteal bifurcation into the fibular and posterior tibial arteries, and runs down close to the medial crest of the fibula between tibialis posterior and flexor hallucis longus. It gives a perforating branch to the lateral and anterior compartments, a nutrient artery to the fibula, calcaneal branches and muscular and communicating branches.",
+    "function": "It supplies the lateral compartment and the deep posterior muscles of the leg, the fibula and the lateral heel, and contributes to the arterial network around the ankle.",
+    "details": [
+      ["Origin", "Tibiofibular trunk below the knee"],
+      ["Course", "Down the deep posterior compartment of the leg, beside the fibula"],
+      ["Branches", "Perforating branch, nutrient artery to the fibula, calcaneal, muscular and communicating branches"],
+      ["Supplies", "Lateral compartment of the leg, fibula, lateral heel and ankle region"]
+    ],
+    "clinical": "The fibular artery is the main vessel left when the other leg arteries are blocked, keeping the foot perfused, and its nutrient branch is the pedicle used for a vascularised fibular graft or free fibula flap."
+  },
+  "first-posterior-intercostal-artery": {
+    "summary": "The artery supplying the first intercostal space, which usually arises from the supreme intercostal artery of the costocervical trunk rather than from the descending aorta.",
+    "location": "It runs in the first intercostal space along the lower border of the first rib, between the parietal pleura and the internal intercostal membrane.",
+    "structure": "Unlike the lower posterior intercostal arteries, it usually comes from the supreme intercostal artery, a branch of the costocervical trunk. It runs forward in the first intercostal space with the first posterior intercostal vein above and the first thoracic nerve below, and gives a collateral branch and branches to the intercostal muscles and skin.",
+    "function": "It supplies the intercostal muscles, the first rib, the parietal pleura and the skin of the upper chest, and sends a spinal branch through the intervertebral foramen.",
+    "details": [
+      ["Origin", "Supreme intercostal artery of the costocervical trunk"],
+      ["Course", "Forward in the first intercostal space along the lower border of the first rib"],
+      ["Branches", "Collateral, muscular, cutaneous and spinal branches"],
+      ["Supplies", "First intercostal space muscles, pleura, first rib and overlying skin"]
+    ],
+    "clinical": "It is close to the subclavian vessels and brachial plexus at the thoracic outlet and can be injured in penetrating upper chest trauma or during first rib resection for thoracic outlet syndrome."
+  },
+  "inferior-lateral-genicular-artery": {
+    "summary": "A branch of the popliteal artery that winds around the lateral side of the knee joint below the lateral condyle of the tibia and supplies the joint and lateral structures.",
+    "location": "It arises from the popliteal artery below the knee and passes laterally around the lateral condyle of the tibia, deep to the lateral head of gastrocnemius and the fibular collateral ligament.",
+    "structure": "It crosses the popliteus muscle and passes laterally around the tibia below the fibular head, lying deep to the fibular collateral ligament. It gives branches to the knee joint, the lateral meniscus and the adjacent muscles and anastomoses with the superior lateral genicular, inferior medial genicular and anterior tibial recurrent arteries.",
+    "function": "It supplies the lateral part of the knee joint, the lateral meniscus and the popliteus and adjacent lateral structures, and contributes to the periarticular knee anastomosis.",
+    "details": [
+      ["Origin", "Popliteal artery"],
+      ["Course", "Laterally around the lateral condyle of the tibia deep to the fibular collateral ligament"],
+      ["Branches", "Articular, muscular and cutaneous branches"],
+      ["Supplies", "Lateral knee joint, lateral meniscus, popliteus and lateral heel skin"]
+    ],
+    "clinical": "It is at risk during lateral meniscal surgery, high tibial osteotomy and lateral approaches to the knee, and it contributes to the genicular collateral network in popliteal artery disease."
+  },
+  "inferior-medial-genicular-artery": {
+    "summary": "A branch of the popliteal artery that runs along the upper border of popliteus and passes below the medial condyle of the tibia beneath the tibial collateral ligament to supply the knee joint.",
+    "location": "It arises from the popliteal artery and passes medially and forward below the medial condyle of the tibia, deep to the tibial collateral ligament.",
+    "structure": "It descends along the upper margin of popliteus and then passes below the medial tibial condyle beneath the tibial collateral ligament. At the anterior border of the ligament it ascends to the front and medial side of the knee joint, anastomosing with the superior medial genicular and inferior lateral genicular arteries.",
+    "function": "It supplies the popliteus, the upper end of the tibia and the medial knee joint and capsule, and contributes to the periarticular knee anastomosis.",
+    "details": [
+      ["Origin", "Popliteal artery"],
+      ["Course", "Along the upper popliteus and below the medial tibial condyle beneath the tibial collateral ligament"],
+      ["Branches", "Muscular, tibial and articular branches"],
+      ["Supplies", "Popliteus, proximal tibia and medial knee joint"]
+    ],
+    "clinical": "Its branches supply the medial knee and are sometimes embolised to treat pain from knee osteoarthritis; the artery is at risk in medial meniscal and ligament surgery."
+  },
+  "inferior-thyroid-artery": {
+    "summary": "An artery of the neck arising from the thyrocervical trunk that passes behind the carotid sheath to supply the lower poles of the thyroid gland and gives branches to the larynx, trachea, oesophagus and parathyroids.",
+    "location": "It arises from the thyrocervical trunk at the root of the neck, ascends in front of the vertebral artery and longus colli, then turns medially behind the carotid sheath and sympathetic trunk to the lower border of the thyroid gland.",
+    "structure": "It ascends in front of the vertebral artery and longus colli muscle, then turns medially behind the carotid sheath, sympathetic trunk and middle cervical ganglion. At the lower pole of the thyroid gland it divides into superior and inferior glandular branches and gives the inferior laryngeal, oesophageal, tracheal, ascending cervical and pharyngeal branches.",
+    "function": "It supplies the posteroinferior part of the thyroid gland, the parathyroid glands, the larynx, trachea, oesophagus and deep neck muscles, and contributes spinal branches to the spinal cord.",
+    "details": [
+      ["Origin", "Thyrocervical trunk of the subclavian artery"],
+      ["Course", "Medially behind the carotid sheath to the lower pole of the thyroid gland"],
+      ["Branches", "Inferior laryngeal, oesophageal, tracheal, ascending cervical, pharyngeal and glandular branches"],
+      ["Supplies", "Thyroid and parathyroid glands, larynx, trachea, oesophagus and deep neck muscles"]
+    ],
+    "clinical": "The inferior thyroid artery is closely related to the recurrent laryngeal nerve near the lower thyroid pole, so it must be ligated carefully during thyroidectomy to avoid nerve injury and to preserve the parathyroid blood supply."
+  },
+  "inferior-ulnar-collateral-artery": {
+    "summary": "A branch of the brachial artery that arises above the medial epicondyle, passes behind the humerus and joins the collateral circulation around the elbow.",
+    "location": "It arises from the brachial artery about 5 cm above the elbow, passes medially over brachialis and pierces the medial intermuscular septum to wind around the back of the humerus.",
+    "structure": "It arises from the brachial artery on its medial side above the elbow and passes medialward upon brachialis before piercing the medial intermuscular septum. It winds around the humerus behind the medial epicondyle between the triceps and the bone, forming an arch with the deep brachial artery above the olecranon fossa.",
+    "function": "It supplies brachialis and the medial part of the elbow, and its anastomoses with the superior ulnar collateral and anterior and posterior ulnar recurrent arteries maintain forearm perfusion during elbow flexion.",
+    "details": [
+      ["Origin", "Brachial artery about 5 cm above the elbow"],
+      ["Course", "Medially over brachialis, piercing the medial intermuscular septum and winding behind the humerus"],
+      ["Branches", "Muscular branches, superior ulnar collateral anastomosis, and branches to the elbow joint"],
+      ["Supplies", "Brachialis, medial elbow and collateral network around the elbow"]
+    ],
+    "clinical": "Its collateral connections become important when the brachial artery is narrowed or ligated above the elbow, and it lies in the surgical approach to the distal humerus and medial elbow."
+  },
+  "internal-thoracic-artery": {
+    "summary": "A paired artery from the subclavian artery that descends inside the chest wall beside the sternum, supplying the chest wall and breast and ending as the superior epigastric and musculophrenic arteries.",
+    "location": "It arises from the first part of the subclavian artery near its origin and descends about a centimetre from the lateral border of the sternum behind the upper costal cartilages.",
+    "structure": "It passes downward behind the clavicle and first costal cartilage and runs on the inner chest wall in front of transversus thoracis, accompanied by the internal thoracic vein. It gives mediastinal, thymic, pericardiophrenic, sternal, perforating and anterior intercostal branches, usually two in each of the upper six spaces, before dividing after the sixth space into the musculophrenic and superior epigastric arteries.",
+    "function": "It supplies the anterior chest wall, sternum, breasts, pericardium, phrenic nerve, diaphragm and the upper abdominal wall through its terminal branches.",
+    "details": [
+      ["Origin", "Subclavian artery near its origin"],
+      ["Course", "Downward inside the chest wall about 1 cm from the lateral border of the sternum"],
+      ["Branches", "Mediastinal, thymic, pericardiophrenic, sternal, perforating, anterior intercostal; ends as musculophrenic and superior epigastric arteries"],
+      ["Supplies", "Anterior chest wall, breast, pericardium, diaphragm and upper anterior abdominal wall"]
+    ],
+    "clinical": "The left internal thoracic (mammary) artery is the preferred conduit for coronary artery bypass grafting because it stays patent for many years, and the artery is at risk during sternotomy and anterior chest wall surgery."
+  },
+  "lateral-circumflex-femoral-artery": {
+    "summary": "The largest branch of the deep femoral artery, which passes laterally across the upper thigh between the divisions of the femoral nerve and divides into ascending, transverse and descending branches.",
+    "location": "It arises from the deep femoral artery in the upper thigh and passes laterally behind sartorius and rectus femoris toward the greater trochanter.",
+    "structure": "It usually arises from the lateral side of the deep femoral artery, though occasionally directly from the femoral artery, and passes horizontally between the branches of the femoral nerve. It divides into an ascending branch to the hip, a transverse branch around the femur and a descending branch down to the knee, and their branches supply the thigh muscles and femoral neck.",
+    "function": "It supplies the muscles of the upper thigh, the hip joint, the femoral neck and head, and contributes to the trochanteric and knee anastomoses.",
+    "details": [
+      ["Origin", "Deep femoral artery (occasionally femoral artery directly)"],
+      ["Course", "Laterally between divisions of the femoral nerve behind sartorius and rectus femoris"],
+      ["Branches", "Ascending, transverse and descending branches"],
+      ["Supplies", "Upper thigh muscles, hip joint and proximal femur"]
+    ],
+    "clinical": "The descending branch supplies the anterolateral thigh flap used in reconstructive surgery, and the artery participates in the collateral circulation of the hip and in blood supply to the femoral head."
+  },
+  "lateral-plantar-artery": {
+    "summary": "The larger terminal branch of the posterior tibial artery in the sole, which passes obliquely forward and laterally and then curves medially to form the deep plantar arch with the deep plantar artery.",
+    "location": "It runs from the tarsal tunnel obliquely across the sole toward the base of the fifth metatarsal, then turns medially to the interval between the bases of the first and second metatarsals.",
+    "structure": "It passes between the calcaneus and abductor hallucis and then between flexor digitorum brevis and quadratus plantae. It continues to the base of the fifth metatarsal and forms the plantar arch by joining the deep plantar branch of the dorsalis pedis artery, giving off plantar metatarsal arteries and branches to the lateral toes.",
+    "function": "It supplies the lateral sole and most of the plantar arch, the plantar metatarsal arteries and the toes, and connects the posterior tibial system with the dorsalis pedis system.",
+    "details": [
+      ["Origin", "Posterior tibial artery in the sole"],
+      ["Course", "Obliquely laterally across the sole to the fifth metatarsal base, then medially to form the plantar arch"],
+      ["Branches", "Plantar metatarsal arteries, branches to the lateral toes, and muscular branches"],
+      ["Supplies", "Lateral sole, deep sole and plantar arch to the toes"]
+    ],
+    "clinical": "The lateral plantar artery and its arch are the main supply to the lateral sole and toes, and its patency is relevant in diabetic foot ischaemia and in plantar surgery; its run can be assessed on angiography."
+  },
+  "lateral-tarsal-artery": {
+    "summary": "A branch of the dorsalis pedis artery that passes laterally across the tarsal bones deep to the short extensor muscles to supply them and the tarsal joints.",
+    "location": "It arises from the dorsalis pedis artery as that vessel crosses the navicular bone and runs laterally in an arched direction on the tarsal bones.",
+    "structure": "It passes laterally over the tarsal bones deep to extensor digitorum brevis and extensor hallucis brevis, which it supplies. It anastomoses with the anterior lateral malleolar artery and the perforating branch of the fibular artery, and receives a connection from the arcuate artery over the base of the fifth metatarsal.",
+    "function": "It supplies the extensor digitorum brevis and extensor hallucis brevis, the tarsal joints and the bones and ligaments of the midfoot.",
+    "details": [
+      ["Origin", "Dorsalis pedis artery"],
+      ["Course", "Laterally across the tarsal bones deep to the short extensor muscles"],
+      ["Branches", "Muscular and articular branches"],
+      ["Supplies", "Extensor digitorum brevis, extensor hallucis brevis and tarsal joints"]
+    ],
+    "clinical": "It lies in the surgical field of dorsal midfoot approaches and contributes to the dorsal foot anastomoses, so it helps keep the dorsum perfused when the dorsalis pedis is compromised."
+  },
+  "lateral-thoracic-artery": {
+    "summary": "A branch of the axillary artery that follows the lower border of pectoralis minor to the side of the chest and supplies the serratus anterior, chest wall muscles and breast.",
+    "location": "It arises from the axillary artery behind or below pectoralis minor and runs along the lateral chest wall toward the serratus anterior, giving lateral mammary branches.",
+    "structure": "It usually arises from the second part of the axillary artery, though its origin varies and it may come from the thoracoacromial, subscapular or third part. It follows the lower border of pectoralis minor and sends branches to serratus anterior, pectoralis major and minor, subscapularis and axillary lymph nodes, with an external mammary branch in females.",
+    "function": "It supplies the serratus anterior and pectoral muscles, the lateral thorax and breast, and contributes to the anastomoses around the shoulder and chest wall.",
+    "details": [
+      ["Origin", "Second part of the axillary artery (variable)"],
+      ["Course", "Along the lower border of pectoralis minor to the lateral chest wall"],
+      ["Branches", "Serratus anterior, pectoral, axillary nodal and lateral mammary branches"],
+      ["Supplies", "Serratus anterior, pectoralis major and minor, lateral chest skin and breast"]
+    ],
+    "clinical": "It is encountered during axillary lymph node dissection and mastectomy, and its lateral mammary branches contribute to breast blood supply, which is relevant in breast reduction and reconstruction."
+  },
+  "left-subclavian-artery": {
+    "summary": "The major artery that arises directly from the arch of the aorta and supplies the left upper limb, the left side of the brain through the vertebral artery and part of the neck and chest wall.",
+    "location": "It arises from the arch of the aorta in the superior mediastinum, arches over the left lung apex and first rib, and becomes the axillary artery at the lateral border of the first rib.",
+    "structure": "It ascends in the superior mediastinum and passes between the anterior and middle scalene muscles over the first rib, arching behind the scalenus anterior. Its branches are the vertebral artery, internal thoracic artery, thyrocervical trunk, costocervical trunk and often the dorsal scapular artery.",
+    "function": "It supplies the left arm through its continuation as the axillary and brachial arteries, the brain through the vertebral artery, and the chest wall and neck through its other branches.",
+    "details": [
+      ["Origin", "Arch of the aorta in the superior mediastinum"],
+      ["Course", "Through the superior mediastinum and root of the neck, between scalenus anterior and medius, to the lateral border of the first rib"],
+      ["Branches", "Vertebral, internal thoracic, thyrocervical trunk, costocervical trunk, dorsal scapular artery"],
+      ["Supplies", "Left upper limb, brain, neck and upper chest wall"]
+    ],
+    "clinical": "The left subclavian artery is longer than the right and can be compressed at the thoracic outlet, and stenosis proximally causes subclavian steal with exercise-related dizziness; it is also involved in aortic arch aneurysm surgery."
+  }
+}

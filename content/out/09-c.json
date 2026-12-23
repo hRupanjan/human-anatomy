@@ -1,0 +1,162 @@
+{
+"ureter": {
+"summary": "A muscular tube that carries urine from the renal pelvis to the bladder in peristaltic waves.",
+"location": "It descends over the psoas major, crosses the pelvic brim in front of the common iliac vessels and enters the bladder from behind on its upper outer angle.",
+"structure": "Its wall has urothelium and smooth muscle layers, and it narrows at three points along its course, at the junction with the renal pelvis, at the pelvic brim and within the bladder wall.",
+"function": "Peristalsis moves urine downward even against a pressure gradient, and its oblique passage through the bladder wall stops urine flowing back up.",
+"details": [["Blood supply", "Renal, gonadal and vesical arteries along its course"], ["Nerve supply", "Renal plexus above and the pelvic plexus below"], ["Lymph drainage", "Lumbar and internal iliac nodes"]],
+"clinical": "Stones typically jam at one of the narrowings and cause colicky loin pain that radiates toward the groin."
+},
+"urethra": {
+"summary": "The tube that drains urine from the bladder to the outside, and in males also carries semen at ejaculation.",
+"location": "In females it runs from the bladder neck to the vestibule in front of the vagina; in males it passes through the prostate, the urogenital diaphragm and the penis.",
+"structure": "In males it is divided into prostatic, membranous and spongy parts and is lined by urothelium proximally and stratified squamous epithelium distally; in females it is short and straight.",
+"function": "The internal sphincter at the bladder neck and the voluntary external sphincter control the release of urine.",
+"details": [["Type", "Fibromuscular tube lined by transitional epithelium proximally and stratified squamous epithelium distally"], ["Sphincters", "Internal urethral sphincter at the bladder neck and external urethral sphincter in the urogenital diaphragm"]],
+"clinical": "Its length and curve in males make catheterisation harder than in females, and infection of its lining, urethritis, is common in both sexes."
+},
+"urinary-bladder": {
+"summary": "A distensible muscular organ in the pelvis that stores urine until it is emptied through the urethra.",
+"location": "It sits behind the pubic symphysis on the pelvic floor, in front of the rectum in males and in front of the vagina and uterus in females.",
+"structure": "Its wall of detrusor smooth muscle is lined by urothelium and folded into rugae when empty, and the smooth triangular area between the two ureteric orifices and the internal urethral orifice is the trigone.",
+"function": "It stores urine at low pressure as it fills, then contracts as one unit at micturition while the sphincters relax.",
+"details": [["Blood supply", "Superior and inferior vesical arteries"], ["Nerve supply", "Pelvic plexus, with parasympathetic motor fibres from the pelvic splanchnic nerves"], ["Lymph drainage", "External and internal iliac nodes"]],
+"clinical": "Outflow obstruction from prostatic enlargement makes the detrusor thicken and leaves urine behind after voiding, and cystitis is a common infection of the lining."
+},
+"capsule-of-kidney": {
+"summary": "The fibrous sheath that encloses each kidney and gives it a smooth, firm outer surface.",
+"location": "It lies between the renal parenchyma and the perirenal fat, which itself sits inside the renal fascia.",
+"structure": "It is a thin but tough layer of dense connective tissue, firmly attached to the kidney surface yet easily stripped away from a healthy gland.",
+"function": "It protects the kidney, helps hold its shape and limits swelling when the organ becomes congested.",
+"details": [["Type", "Fibrous connective tissue capsule"], ["Attachments", "Continuous with the fibrous sheath around the renal vessels and the ureter"]],
+"clinical": "It tears in blunt renal injury and lets blood collect around the kidney, and a renal tumour may breach it as it grows."
+},
+"major-calyces": {
+"summary": "The two or three large collecting chambers of the kidney that gather urine from the minor calyces and funnel it into the renal pelvis.",
+"location": "They lie within the renal sinus around the hilum, where the pelvis narrows into the ureter.",
+"structure": "Each major calyx is a short funnel formed by the union of several minor calyces and is lined by urothelium over a thin muscle coat.",
+"function": "They collect urine draining from the papillae and pass it in small boluses toward the renal pelvis and ureter.",
+"details": [["Type", "Urothelial collecting chamber of the renal sinus"], ["Joins", "Minor calyces proximally and the renal pelvis distally"]],
+"clinical": "Stones lodge in the calyces and can grow into staghorn calculi that fill the whole collecting system."
+},
+"minor-calyces": {
+"summary": "Small cup-shaped chambers that cap the renal papillae and collect urine as it leaves the collecting ducts.",
+"location": "Several lie in each kidney within the renal sinus, each fitting over the tip of a medullary pyramid.",
+"structure": "Each is a blind cup whose walls embrace one papilla, with a fornix at its rim where the papilla projects into it.",
+"function": "They receive urine from the papillary openings and channel it onward into the major calyces.",
+"details": [["Type", "Urothelial collecting cup of the renal sinus"], ["Receives", "Urine from a renal papilla"]],
+"clinical": "Scarring or early obstruction at a minor calyx causes localised dilation behind it, and small stones often lodge here first."
+},
+"renal-columns": {
+"summary": "Cortical tissue that dips down between the medullary pyramids, carrying the kidney's larger blood vessels and ducts.",
+"location": "They extend inward from the renal cortex between adjacent pyramids toward the renal sinus.",
+"structure": "They are extensions of cortical tissue rather than separate structures, and they contain interlobar vessels and cortical collecting ducts passing to the medulla.",
+"function": "They keep cortical tissue continuous through the medulla and give vessels a route to reach the cortex and pyramids.",
+"details": [["Type", "Extensions of renal cortex between the pyramids"], ["Contains", "Interlobar arteries and veins and cortical collecting ducts"]],
+"clinical": "Scarring from chronic infection draws the columns inward and gives the kidney an irregular outline on imaging."
+},
+"renal-cortex": {
+"summary": "The outer layer of the kidney, where blood is filtered and most of the tubular work of urine formation takes place.",
+"location": "It lies between the renal capsule and the medulla, with inward extensions forming the renal columns between the pyramids.",
+"structure": "It contains the renal corpuscles with their glomeruli, the proximal and distal convoluted tubules and cortical collecting ducts, all set in a fine network of capillaries.",
+"function": "Ultrafiltration of plasma begins in its glomeruli, and its tubules reabsorb water, glucose and ions and produce erythropoietin.",
+"details": [["Blood supply", "Cortical radiate arteries arising from the arcuate arteries"], ["Nerve supply", "Renal (aortic) plexus, mainly sympathetic"], ["Lymph drainage", "Lumbar (para-aortic) nodes"]],
+"clinical": "The cortex is preferentially damaged by ischaemia and by drugs such as anti-inflammatory painkillers, and its thinning is a sign of chronic kidney disease."
+},
+"renal-papillae": {
+"summary": "The blunt tips of the medullary pyramids, where urine leaves the collecting ducts to enter the minor calyces.",
+"location": "Each projects into a minor calyx at the inner border of the medulla within the renal sinus.",
+"structure": "Their surfaces are perforated by the openings of the collecting ducts and are covered by a thin layer of urothelium overlying the papillary tissue.",
+"function": "They release the final urine in drops through the papillary openings into the calyx.",
+"details": [["Type", "Apex of a renal pyramid"], ["Drains into", "Minor calyx"]],
+"clinical": "Papillary necrosis, from diabetes, analgesic abuse or obstruction, sheds tissue that can block the ureter."
+},
+"renal-pelvis": {
+"summary": "The funnel-shaped upper end of the ureter that gathers urine from the major calyces inside the kidney.",
+"location": "It lies in the renal sinus at the hilum and usually narrows just beyond the kidney to become the ureter.",
+"structure": "It is a hollow chamber lined by urothelium with an underlying muscle coat, and it may lie mainly inside the kidney or project outside it.",
+"function": "It funnels urine from the calyces into the ureter and drives it onward with peristaltic contractions.",
+"details": [["Type", "Dilated upper end of the ureter"], ["Receives urine from", "The major calyces"]],
+"clinical": "Tumours can arise in its urothelium, infection here forms part of pyelonephritis, and a staghorn stone may fill the whole pelvis."
+},
+"renal-pyramids": {
+"summary": "Cone-shaped masses of medullary tissue in the kidney whose bases face outward and whose tips form the papillae.",
+"location": "They lie between the cortex and the renal sinus, side by side, with renal columns of cortex between them.",
+"structure": "Each pyramid is built of parallel loops of Henle and collecting ducts running from the cortex to the papilla, with straight vasa recta between them.",
+"function": "Their countercurrent arrangement concentrates urine as it passes toward the papilla.",
+"details": [["Type", "Medullary tissue of the kidney"], ["Base and apex", "The base faces the cortex and the apex forms a renal papilla"]],
+"clinical": "In obstruction the pyramids are compressed and the papillae flattened, and medullary scarring follows repeated pyelonephritis."
+},
+"eyelashes": {
+"summary": "Short curved hairs along the eyelid margins that shield the eyes from dust and trigger a blink when touched.",
+"location": "They grow from the edges of the upper and lower eyelids in one or two rows, curving away from the surface of the eye.",
+"structure": "Each lash is thicker and more heavily pigmented than scalp hair, and its follicle is associated with the glands of Zeis and the glands of Moll.",
+"function": "They deflect particles and sweat away from the eye, and touch on a lash closes the lids reflexly when an object approaches.",
+"details": [["Type", "Modified hairs of the eyelid margin"], ["Associated glands", "Sebaceous glands of Zeis and apocrine glands of Moll"]],
+"clinical": "Lashes that turn inward, trichiasis, scratch the cornea, and infection of a lash follicle produces a stye."
+},
+"hairs-of-head": {
+"summary": "The dense hair covering the scalp, growing from follicles deep in the dermis and renewing itself throughout life.",
+"location": "It covers the top and back of the head from the forehead line above to the nape of the neck over the trapezius.",
+"structure": "Scalp hairs are among the thickest on the body, each growing from a follicle with an arrector pili muscle and sebaceous gland, and they grow in cycles of growth, regression and rest.",
+"function": "They insulate the scalp, protect it from ultraviolet light and friction, and have an important role in appearance and social signalling.",
+"details": [["Type", "Terminal hairs of the scalp"], ["Growth cycle", "Anagen, catagen and telogen phases"]],
+"clinical": "Pattern hair loss follows the action of androgens on scalp follicles, and traction from tight hairstyles can permanently damage the follicles."
+},
+"pubic-hairs": {
+"summary": "Coarse terminal hairs that appear over the pubic region at puberty under the influence of androgens.",
+"location": "They cover the mons pubis and the skin over the pubic symphysis, extending toward the groins and the upper inner thighs.",
+"structure": "These are thick curly terminal hairs with large follicles and associated apocrine glands, replacing the fine vellus hair of childhood.",
+"function": "They cushion the skin against friction and disperse apocrine secretions, and their appearance marks the onset of puberty.",
+"details": [["Type", "Terminal hair of the pubic region"], ["Hormonal control", "Androgens from the adrenal glands and gonads at puberty"]],
+"clinical": "Folliculitis and ingrowing hairs after shaving are the commonest problems of this region."
+},
+"perionyx": {
+"summary": "The thin layer of dead skin that extends from the eponychium onto the surface of the nail plate of a finger.",
+"location": "It lies at the proximal end of the nail plate, where the skin of the nail fold meets the nail surface.",
+"structure": "It is a translucent layer of stratum corneum, the remnant of the cuticle, that seals the gap between the nail plate and the proximal nail fold.",
+"function": "It helps seal the nail fold against water and microbes entering the space beneath it.",
+"details": [["Type", "Horny layer of skin over the nail plate"], ["Part of", "Proximal nail fold of the finger"]],
+"clinical": "Damage during manicure lets infection track under the nail fold and cause paronychia."
+},
+"perionyx-foot": {
+"summary": "The thin layer of dead skin extending from the cuticle onto the nail plate of a toe.",
+"location": "It sits at the proximal edge of a toenail where the skin of the nail fold overlaps the nail plate.",
+"structure": "Like its counterpart on the fingers it is a translucent band of stratum corneum, often thicker and less distinct on the toes.",
+"function": "It seals the proximal nail fold of the toe against water and microbes, which matters in the warm moist conditions inside footwear.",
+"details": [["Type", "Horny layer of skin over the toenail"], ["Part of", "Proximal nail fold of the toe"]],
+"clinical": "Repeated pressure from tight shoes and damage during nail care can lead to ingrowing toenails and paronychia."
+},
+"nail-plate": {
+"summary": "The hard keratin plate that forms the visible part of a fingernail, protecting the sensitive fingertip beneath it.",
+"location": "It covers the dorsal surface of the distal phalanx of each finger, lying on the nail bed and rooted under the proximal nail fold.",
+"structure": "It is layers of hard keratin made by the nail matrix, translucent pink from the vessels beneath, with a pale lunula often visible at its base.",
+"function": "It protects the fingertip and improves fine touch and picking up small objects by giving the finger pulp a firm backing.",
+"details": [["Type", "Keratin plate of the nail organ"], ["Grows from", "The nail matrix under the proximal nail fold"]],
+"clinical": "Clubbing of the nails can signal lung or heart disease, and the nail bed is a useful place to check capillary refill and oxygenation."
+},
+"nail-plate-foot": {
+"summary": "The hard keratin plate covering the tip of each toe, thicker and flatter than its counterpart on the fingers.",
+"location": "It lies on the dorsal surface of the distal phalanx of the toe, bordered by the nail folds and the hyponychium at its tip.",
+"structure": "It is broader and denser than a fingernail and grows more slowly, with its matrix hidden under the proximal nail fold.",
+"function": "It shields the tip of the toe and helps it grip inside footwear during walking and running.",
+"details": [["Type", "Keratin plate of the toenail"], ["Grows from", "The nail matrix of the toe"]],
+"clinical": "Fungal infection commonly thickens and discolours the toenail, and an ingrowing edge can produce a painful granuloma."
+},
+"hip-region": {
+"summary": "The surface area around the hip joint, where the iliac crest, greater trochanter and gluteal mass can be felt through the skin.",
+"location": "It lies between the lower back and buttock above and the thigh below, centred on the side of the pelvis over the hip joint.",
+"structure": "It is covered by thick skin and fat over the gluteal muscles, with the iliac crest forming its upper border and the greater trochanter its lateral landmark.",
+"function": "As a landmark region it marks the hip joint and the greater trochanter, used to assess leg length, joint movement and fractures.",
+"details": [["Bony landmarks", "Iliac crest, anterior superior iliac spine and greater trochanter"], ["Beneath", "Hip joint, gluteal muscles and the proximal femur"]],
+"clinical": "Greater trochanteric pain is felt in this region, and a shortened externally rotated leg after a fall suggests a fracture of the femoral neck beneath it."
+},
+"deltoid-region": {
+"summary": "The rounded area over the shoulder formed by the deltoid muscle, the standard site for intramuscular injections.",
+"location": "It covers the outer aspect of the shoulder between the clavicle and acromion above and the deltoid insertion on the humerus below.",
+"structure": "The three parts of the deltoid give the region its rounded contour, and the axillary nerve and posterior circumflex humeral vessels wind around the surgical neck of the humerus beneath it.",
+"function": "Its prominence marks the deltoid muscle and the underlying shoulder joint, and its central part is the landmark for injections.",
+"details": [["Bony landmarks", "Acromion, spine of the scapula and the greater tubercle of the humerus"], ["Beneath", "Deltoid muscle, shoulder joint and the surgical neck of the humerus"]],
+"clinical": "Injections are given in the central part to avoid the axillary nerve and the joint, and fractures of the surgical neck can damage that nerve."
+}
+}

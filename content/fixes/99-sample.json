@@ -1,0 +1,68 @@
+{
+  "temporal-plane": {
+    "summary": "The planum temporale, a roughly triangular area of cortex on the upper surface of the superior temporal gyrus, just behind the transverse temporal gyrus of Heschl. It is part of the auditory association cortex.",
+    "location": "It lies hidden within the lateral sulcus, forming the floor of its posterior part, behind the transverse temporal gyri and beneath the parietal operculum.",
+    "structure": "It is a relatively flat triangular region of auditory association cortex, corresponding mainly to part of Brodmann area 22. Its size varies between people and between the two hemispheres.",
+    "function": "It processes complex sounds, including speech, and receives input from the primary auditory cortex in the transverse temporal gyri in front of it.",
+    "details": [
+      ["Part of", "Superior surface of the superior temporal gyrus"],
+      ["Relations", "Transverse temporal gyri in front, parietal operculum above"],
+      ["Connections", "Primary auditory cortex and temporal, parietal and frontal association areas"],
+      ["Role", "Association processing of sound and speech"]
+    ]
+  },
+  "zonular-fibres": {
+    "summary": "The fine fibres that suspend the lens of the eye from the ciliary body. Their tension flattens the lens for distance vision and falls during accommodation.",
+    "location": "They run from the ciliary body to the equator of the lens, forming a ring around the lens behind the iris.",
+    "function": "They hold the lens in position and control its shape. When the ciliary muscle relaxes, the fibres are taut and flatten the lens for distance vision; when it contracts, they slacken and the elastic lens becomes rounder for near vision.",
+    "details": [
+      ["Type", "Suspensory fibres of the lens"],
+      ["Connects", "Ciliary body and its processes to the capsule at the equator of the lens"],
+      ["Resists", "Displacement of the lens"]
+    ]
+  },
+  "apical-vein-of-right-lung": {
+    "structure": "It collects blood from the apical segment of the right upper lobe. Its larger tributaries run in the planes between segments rather than alongside the segmental bronchus and artery. It is the uppermost tributary of the right superior pulmonary vein."
+  },
+  "extensor-hallucis-brevis": {
+    "location": "It lies on the dorsum of the foot, passing forwards and medially from the calcaneus towards the great toe. It is lateral to the extensor hallucis longus tendon and deep to the tendons of extensor digitorum longus."
+  },
+  "ulnolunate-ligament": {
+    "structure": "It arises mainly from the palmar radio-ulnar ligament at the front of the triangular fibrocartilage, through which it is anchored to the ulna, and attaches to the front of the lunate. It lies deep to the ulnocapitate ligament and on the radial side of the ulnotriquetral ligament, and is blended with the palmar capsule.",
+    "clinical": "Injuries of the triangular fibrocartilage complex can extend into this ligament, causing pain and instability on the ulnar side of the wrist."
+  },
+  "obliquus-superior-capitis-muscle": {
+    "clinical": "In posterior approaches to the upper cervical spine, it helps identify the suboccipital triangle, where the vertebral artery lies in a groove on the posterior arch of the atlas before passing deep to the posterior atlanto-occipital membrane."
+  },
+  "calcaneofibular-ligament": {
+    "clinical": "It is commonly injured in more severe ankle sprains, usually together with the anterior talofibular ligament, which tends to tear first. Isolated injury is uncommon."
+  },
+  "meso-appendix": {
+    "location": "It lies in the right iliac fossa, extending from the lower end of the mesentery of the ileum, behind the terminal ileum, to the vermiform appendix."
+  },
+  "muscular-branches-of-median-nerve": {
+    "function": "They produce pronation, wrist flexion, flexion of the thumb and fingers, and thumb abduction and opposition. Through the first two lumbricals they flex the metacarpophalangeal joints and extend the interphalangeal joints of the index and middle fingers."
+  },
+  "nerve-to-piriformis-muscle": {
+    "clinical": "Because it is short and stays within the pelvis, isolated injury is uncommon. It can be affected with the rest of the sacral plexus by pelvic tumours, sacral fractures or pelvic surgery, and any loss of lateral rotation is limited because other muscles share this action."
+  },
+  "nucleus-pulposus-t11-t12": {
+    "location": "It lies within the disc between the bodies of T11 and T12, at the level of the floating ribs near the base of the thoracic spine, in front of the lower thoracic spinal canal."
+  },
+  "palatine-tonsil": {
+    "clinical": "Tonsillitis causes sore throat, fever and exudate, and may be complicated by a peritonsillar abscess. Tonsillectomy risks injury to the glossopharyngeal nerve and bleeding from the paratonsillar vein or branches of the facial and lingual arteries."
+  },
+  "plantar-cuneocuboid-ligament": {
+    "summary": "A fibrous band connecting the plantar surfaces of the cuboid and the lateral cuneiform.",
+    "structure": "It is a fibrous band that runs between the plantar surfaces of the cuboid and the lateral cuneiform. Its fibres blend with the joint capsule and neighbouring plantar tarsal ligaments."
+  },
+  "superior-salivatory-nucleus": {
+    "location": "It lies in the tegmentum of the lower pons, near the facial motor nucleus and just above the junction with the medulla."
+  },
+  "suprapatellar-bursa": {
+    "structure": "It develops as a space separate from the knee joint cavity. The septum between them usually breaks down before birth, leaving the bursa in wide communication with the joint. A remnant of the septum may persist as the suprapatellar plica."
+  },
+  "sympathetic-nerves": {
+    "function": "Sympathetic nerves increase heart rate and contractility, dilate the bronchi and pupils, redirect blood flow to skeletal muscle, inhibit digestion and stimulate glycogenolysis and renin release, supporting the fight-or-flight response."
+  }
+}

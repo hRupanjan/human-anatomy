@@ -1,0 +1,594 @@
+{
+  "superior-mesenteric-artery": {
+    "summary": "Large branch of the abdominal aorta that supplies the midgut, from the distal duodenum to the proximal two thirds of the transverse colon.",
+    "location": "It arises from the front of the abdominal aorta just below the coeliac trunk, near the first lumbar vertebra. Its root crosses in front of the third part of the duodenum and the left renal vein.",
+    "details": [
+      [
+        "Origin",
+        "Anterior surface of the abdominal aorta, just below the coeliac trunk"
+      ],
+      [
+        "Course",
+        "Passes behind the neck of the pancreas and the splenic vein, then descends between the layers of the mesentery"
+      ],
+      [
+        "Branches",
+        "Inferior pancreaticoduodenal, jejunal and ileal, ileocolic, right colic and middle colic arteries"
+      ],
+      [
+        "Supplies",
+        "Distal duodenum, jejunum, ileum, caecum, appendix, ascending colon, proximal two thirds of the transverse colon and part of the pancreatic head"
+      ]
+    ]
+  },
+  "superior-phrenic-arteries": {
+    "details": [
+      [
+        "Origin",
+        "Lower part of the thoracic aorta"
+      ],
+      [
+        "Course",
+        "Run a short distance to the upper surface of the diaphragm"
+      ],
+      [
+        "Supplies",
+        "Posterior part of the diaphragm"
+      ]
+    ]
+  },
+  "supratrochlear-artery": {
+    "structure": "It passes forwards through the superomedial part of the orbit and ascends on the forehead beside the supratrochlear nerve. It anastomoses with the supraorbital artery and with its fellow on the opposite side."
+  },
+  "temporal-branches-of-middle-cerebral-artery": {
+    "function": "They supply the lateral temporal cortex in both hemispheres, including areas involved in hearing and, on the language-dominant side, speech comprehension."
+  },
+  "thoracic-aorta": {
+    "summary": "The descending part of the aorta in the chest. Its branches supply the chest wall, bronchi, oesophagus, spinal cord and diaphragm.",
+    "details": [
+      [
+        "Origin",
+        "Continuation of the aortic arch at about the lower border of the fourth thoracic vertebra"
+      ],
+      [
+        "Course",
+        "Descends through the posterior mediastinum to the aortic hiatus of the diaphragm"
+      ],
+      [
+        "Branches",
+        "Posterior intercostal, subcostal, bronchial, oesophageal and superior phrenic arteries, with small mediastinal and pericardial branches"
+      ],
+      [
+        "Supplies",
+        "Chest wall, spinal cord, bronchi and supporting tissues of the lungs, oesophagus and posterior diaphragm"
+      ]
+    ]
+  },
+  "anterior-inferior-cerebellar-artery": {
+    "location": "It usually arises from the lower part of the basilar artery and runs laterally towards the cerebellopontine angle.",
+    "details": [
+      [
+        "Origin",
+        "Usually the lower part of the basilar artery"
+      ],
+      [
+        "Course",
+        "Runs laterally towards the internal auditory meatus and the front of the cerebellum"
+      ],
+      [
+        "Branches",
+        "Pontine and cerebellar branches and, usually, the labyrinthine artery"
+      ],
+      [
+        "Supplies",
+        "Anteroinferior cerebellum, flocculus, middle cerebellar peduncle and lower lateral pons"
+      ]
+    ]
+  },
+  "posterior-inferior-cerebellar-artery": {
+    "summary": "Usually the largest branch of the vertebral artery, it supplies the lower cerebellum and part of the lateral medulla."
+  },
+  "vertebral-artery": {
+    "location": "It usually arises from the first part of the subclavian artery, medial to scalenus anterior. It typically enters the transverse foramen at C6 and ascends through the higher cervical transverse foramina before entering the skull through the foramen magnum."
+  },
+  "accessory-hemi-azygos-vein": {
+    "location": "It descends along the left side of the thoracic vertebral column. When it crosses to the azygos vein, it passes behind the aorta and oesophagus."
+  },
+  "angular-vein": {
+    "structure": "The supratrochlear and supraorbital veins unite to form it near the medial corner of the eye. It communicates with the superior ophthalmic vein, receives palpebral and lateral nasal tributaries and continues below as the facial vein.",
+    "clinical": "Infection near the nose can spread through its connections with the ophthalmic veins to the cavernous sinus and cause cavernous sinus thrombosis."
+  },
+  "anterior-tibial-veins": {
+    "structure": "They begin near the ankle and accompany the anterior tibial artery as paired deep veins. Near the knee they join the posterior tibial veins to form the popliteal vein.",
+    "details": [
+      [
+        "Drains",
+        "Anterior compartment of the leg and the ankle region, with connections to the deep veins of the foot"
+      ],
+      [
+        "Drains into",
+        "Popliteal vein, through union with the posterior tibial veins"
+      ]
+    ]
+  },
+  "circumflex-scapular-vein": {
+    "clinical": "It provides venous drainage for scapular flaps used in reconstructive surgery."
+  },
+  "deep-dorsal-vein-of-penis": {
+    "details": [
+      [
+        "Drains",
+        "Glans penis and erectile tissues through circumflex and emissary veins"
+      ],
+      [
+        "Drains into",
+        "Prostatic venous plexus, with communications to other pelvic veins"
+      ]
+    ]
+  },
+  "deep-femoral-vein": {
+    "summary": "Deep vein of the thigh that accompanies the deep femoral artery and drains into the femoral vein.",
+    "structure": "It receives perforating veins from the deep thigh, including the posterior compartment, and joins the femoral vein in the upper thigh.",
+    "function": "It drains the deep tissues of the thigh.",
+    "details": [
+      [
+        "Drains",
+        "Deep thigh through perforating and circumflex femoral tributaries"
+      ],
+      [
+        "Drains into",
+        "Femoral vein in the upper thigh"
+      ]
+    ]
+  },
+  "dorsal-digital-veins-of-foot": {
+    "structure": "Veins from adjacent sides of the toes usually join near their bases to form dorsal metatarsal veins, which carry blood back towards the dorsal venous arch. They communicate with plantar digital veins.",
+    "function": "They drain the skin and superficial tissues of the toes.",
+    "details": [
+      [
+        "Drains",
+        "Superficial tissues of the toes"
+      ],
+      [
+        "Drains into",
+        "Dorsal venous arch, chiefly through the dorsal metatarsal veins"
+      ]
+    ],
+    "clinical": ""
+  },
+  "dorsal-digital-veins-of-hand": {
+    "summary": "Superficial veins along the backs of the digits that carry blood towards the dorsal venous network of the hand.",
+    "location": "They lie under the skin along the sides of the dorsal surfaces of the fingers and thumb.",
+    "structure": "Veins from adjacent sides of the digits generally unite near the bases of the proximal phalanges to form dorsal metacarpal veins. Some digital veins join the dorsal network directly, and small connecting veins link them with veins on the palmar side.",
+    "function": "They drain the superficial tissues on the backs of the digits.",
+    "details": [
+      [
+        "Drains",
+        "Skin and superficial tissues on the dorsal side of the digits"
+      ],
+      [
+        "Drains into",
+        "Dorsal venous network of the hand, usually through dorsal metacarpal veins"
+      ]
+    ],
+    "clinical": ""
+  },
+  "external-iliac-vein": {
+    "structure": "It continues from the femoral vein and ascends along the pelvic brim to join the internal iliac vein. Its main tributaries are the inferior epigastric and deep circumflex iliac veins."
+  },
+  "femoral-vein": {
+    "structure": "It lies lateral to the femoral artery distally, passes behind it farther up the thigh and lies medial to it in the femoral sheath near the groin. It receives the deep femoral vein and the great saphenous vein as it ascends."
+  },
+  "fibular-veins": {
+    "location": "They run in the deep posterior compartment of the leg, close to the fibula and beside the fibular artery."
+  },
+  "hepatic-portal-vein": {
+    "location": "It forms behind the neck of the pancreas and ascends in the hepatoduodenal ligament to the porta hepatis, where it usually divides into right and left branches.",
+    "structure": "It usually forms where the superior mesenteric and splenic veins unite. The inferior mesenteric vein commonly enters the splenic vein before this junction, although its drainage varies. The portal vein ends in the liver sinusoids through its branches."
+  },
+  "inferior-epigastric-vein": {
+    "location": "It accompanies the inferior epigastric artery from the rectus region towards the groin, running behind the rectus abdominis for part of that course.",
+    "structure": "Venous channels behind rectus abdominis communicate with the superior epigastric veins. They accompany the inferior epigastric artery towards the groin and drain into the external iliac vein above the inguinal ligament."
+  },
+  "inferior-mesenteric-vein": {
+    "summary": "Vein that returns blood from the distal transverse colon, descending and sigmoid colon and upper rectum to the portal system.",
+    "details": [
+      [
+        "Drains",
+        "Distal transverse colon, descending colon, sigmoid colon and upper rectum through the left colic, sigmoid and superior rectal veins"
+      ],
+      [
+        "Drains into",
+        "Usually the splenic vein, with variants draining into the superior mesenteric vein or the junction of the two"
+      ]
+    ]
+  },
+  "inferior-ophthalmic-vein": {
+    "structure": "It receives tributaries from the lower orbital muscles, lacrimal sac and conjunctiva. Its drainage varies. It may reach the cavernous sinus directly through the superior orbital fissure or join the superior ophthalmic vein, and it can communicate with the pterygoid plexus through the inferior orbital fissure.",
+    "details": [
+      [
+        "Drains",
+        "Lower orbit, including orbital muscles, lacrimal sac and conjunctiva"
+      ],
+      [
+        "Drains into",
+        "Cavernous sinus directly or through the superior ophthalmic vein, with a connection to the pterygoid venous plexus"
+      ]
+    ]
+  },
+  "inferior-sagittal-sinus": {
+    "structure": "It runs backwards in the lower margin of the falx cerebri and joins the great cerebral vein to form the straight sinus. It receives veins from parts of the medial cerebral surfaces and the falx.",
+    "function": "It drains parts of the medial surfaces of the cerebral hemispheres and the falx cerebri.",
+    "details": [
+      [
+        "Drains",
+        "Falx cerebri and parts of the medial cerebral surfaces"
+      ],
+      [
+        "Drains into",
+        "Straight sinus, where the falx cerebri meets the tentorium"
+      ]
+    ]
+  },
+  "inferior-vena-cava-thoracic-part": {
+    "location": "It begins at the caval opening in the central tendon of the diaphragm at about the eighth thoracic vertebral level and passes into the pericardium to reach the right atrium.",
+    "structure": "This very short segment continues from the abdominal inferior vena cava after it passes through the diaphragm. The major hepatic veins usually enter the inferior vena cava just below the diaphragm.",
+    "details": [
+      [
+        "Drains",
+        "Blood carried by the abdominal inferior vena cava"
+      ],
+      [
+        "Drains into",
+        "Right atrium of the heart"
+      ]
+    ],
+    "clinical": "This short segment lies close to the junction of the right atrium and diaphragm, where it can be injured during surgery or severe blunt trauma."
+  },
+  "intercapitular-veins-of-foot": {
+    "location": "They pass between the metatarsal heads, connecting the plantar and dorsal veins near the bases of the toes.",
+    "structure": "They link veins on the plantar side of the toes and forefoot with superficial veins on the dorsum of the foot.",
+    "details": [
+      [
+        "Drains",
+        "Plantar side of the toes and forefoot through local venous connections"
+      ],
+      [
+        "Connects to",
+        "Superficial veins on the dorsum of the foot"
+      ]
+    ],
+    "clinical": ""
+  },
+  "lateral-thoracic-vein": {
+    "structure": "It is a tributary of the axillary vein and drains the lateral chest wall and breast. Below, it communicates with the thoracoepigastric vein on the flank."
+  },
+  "temporo-occipital-branch": {
+    "summary": "Cortical branch of the middle cerebral artery that supplies the lateral junction of the temporal and occipital lobes.",
+    "location": "It reaches the outer surface of the brain where the back of the temporal lobe meets the occipital lobe.",
+    "structure": "It arises from the middle cerebral artery, usually from its inferior division, and runs backwards over the lateral temporal cortex. Its smaller branches spread over the temporo-occipital junction.",
+    "function": "It supplies the posterior lateral temporal cortex and adjacent lateral occipital cortex.",
+    "details": [
+      [
+        "Origin",
+        "Middle cerebral artery, usually its inferior division"
+      ],
+      [
+        "Course",
+        "Runs backwards over the lateral temporal lobe towards the occipital lobe"
+      ],
+      [
+        "Supplies",
+        "Lateral cortex at the temporo-occipital junction"
+      ]
+    ]
+  },
+  "left-subclavian-vein": {
+    "function": "It returns blood from the left upper limb and receives lymph near the left venous angle.",
+    "details": [
+      [
+        "Drains",
+        "Left upper limb, with tributaries from the superficial neck"
+      ],
+      [
+        "Lymphatic connection",
+        "Thoracic duct, usually at or near the left venous angle"
+      ],
+      [
+        "Drains into",
+        "Left brachiocephalic vein, joining the left internal jugular vein behind the sternoclavicular joint"
+      ]
+    ]
+  },
+  "left-superior-intercostal-vein": {
+    "location": "It runs forwards from the upper left posterior intercostal spaces and crosses the left side of the aortic arch to reach the left brachiocephalic vein."
+  },
+  "lingual-vein": {
+    "location": "Its tributaries run back from the tongue and floor of the mouth towards the hyoid bone and the internal jugular vein.",
+    "structure": "Dorsal lingual veins accompany the lingual artery deep to hyoglossus. Other tributaries, including veins from the underside of the tongue, may run superficial to hyoglossus before reaching the internal jugular vein, either directly or through a common trunk."
+  },
+  "lumbar-veins": {
+    "structure": "They run alongside the lumbar arteries and communicate vertically through the ascending lumbar veins. The lower lumbar veins usually drain into the inferior vena cava, while drainage of the upper veins is more variable."
+  },
+  "medial-circumflex-femoral-veins": {
+    "clinical": "They can bleed when injured during operations on the proximal femur and hip joint."
+  },
+  "medial-plantar-veins": {
+    "summary": "Companion veins of the medial plantar artery that drain the inner side of the sole into the posterior tibial veins.",
+    "structure": "They accompany the medial plantar artery and communicate with other veins of the sole. They unite with the lateral plantar veins near the medial ankle to form the posterior tibial veins.",
+    "details": [
+      [
+        "Drains",
+        "Medial side of the sole"
+      ],
+      [
+        "Drains into",
+        "Posterior tibial veins, through union with the lateral plantar veins"
+      ]
+    ]
+  },
+  "lateral-plantar-veins": {
+    "summary": "Companion veins of the lateral plantar artery that carry blood from the sole towards the posterior tibial veins.",
+    "structure": "They receive blood from the deep plantar venous arch and run back towards the heel beside the lateral plantar artery. They join the medial plantar veins near the medial ankle to form the posterior tibial veins.",
+    "details": [
+      [
+        "Drains",
+        "Lateral sole and deep plantar venous arch"
+      ],
+      [
+        "Drains into",
+        "Posterior tibial veins, through union with the medial plantar veins"
+      ]
+    ]
+  },
+  "median-cubital-vein": {
+    "structure": "It commonly carries blood obliquely from the cephalic vein to the basilic vein. The arrangement varies, and a tourniquet placed above the elbow makes the vein more prominent.",
+    "details": [
+      [
+        "Drains",
+        "Superficial veins near the front of the elbow, with a connection to the cephalic vein"
+      ],
+      [
+        "Drains into",
+        "Usually the basilic vein"
+      ]
+    ]
+  },
+  "middle-colic-vein": {
+    "structure": "It usually opens into the superior mesenteric vein near the lower border of the pancreas. Its drainage varies, and it can join a common venous trunk before reaching the superior mesenteric vein.",
+    "details": [
+      [
+        "Drains",
+        "Transverse colon"
+      ],
+      [
+        "Drains into",
+        "Usually the superior mesenteric vein, directly or through a common trunk"
+      ]
+    ]
+  },
+  "musculophrenic-veins": {
+    "structure": "They accompany the musculophrenic artery along the costal margin, receive lower anterior intercostal tributaries and drain into the internal thoracic veins."
+  },
+  "occipital-sinus": {
+    "location": "It runs in the attached posterior margin of the falx cerebelli, along the internal occipital crest between the confluence of sinuses and the foramen magnum.",
+    "structure": "It connects the confluence of sinuses with venous channels around the foramen magnum. Through those channels it can communicate with the sigmoid sinuses and vertebral venous plexus.",
+    "details": [
+      [
+        "Drains",
+        "Falx cerebelli and adjacent dura"
+      ],
+      [
+        "Connections",
+        "Confluence of sinuses, marginal sinus and vertebral venous plexus"
+      ]
+    ]
+  },
+  "palmar-digital-veins": {
+    "summary": "Small veins along the palmar sides of the digits that carry blood towards the palm and the dorsal veins of the hand.",
+    "structure": "They collect blood from small venous networks in the digits. They communicate with the dorsal digital veins through oblique connecting veins near the finger webs and also drain towards the superficial venous palmar arch.",
+    "function": "They drain the palmar surfaces of the digits.",
+    "details": [
+      [
+        "Drains",
+        "Palmar surfaces of the digits"
+      ],
+      [
+        "Drains into",
+        "Superficial venous palmar arch and, through connecting veins, the dorsal digital veins"
+      ]
+    ],
+    "clinical": ""
+  },
+  "perforating-veins": {
+    "structure": "They pierce the deep fascia to connect superficial and deep veins. Most perforating veins of the leg have valves that favour flow towards the deep veins, and the direction of flow depends on the site and the pressure in each system."
+  },
+  "plantar-digital-veins": {
+    "summary": "Small veins on the underside of the toes that drain into the plantar metatarsal veins.",
+    "function": "They drain the tissues on the underside of the toes.",
+    "clinical": ""
+  },
+  "plantar-metatarsal-veins": {
+    "clinical": ""
+  },
+  "plantar-venous-arch": {
+    "structure": "It receives the plantar metatarsal veins beside the plantar arterial arch. Blood flows from the arch chiefly into the lateral plantar veins, which join the medial plantar veins to form the posterior tibial veins.",
+    "details": [
+      [
+        "Drains",
+        "Deep tissues of the sole and toes through the plantar metatarsal veins"
+      ],
+      [
+        "Drains into",
+        "Chiefly the lateral plantar veins, which contribute to the posterior tibial veins"
+      ]
+    ]
+  },
+  "popliteal-vein": {
+    "structure": "It begins near the lower border of popliteus where the anterior and posterior tibial veins join. It receives genicular tributaries and usually the small saphenous vein, then passes through the adductor hiatus to become the femoral vein. It is sometimes doubled.",
+    "details": [
+      [
+        "Drains",
+        "Deep veins of the leg, genicular veins and usually the small saphenous vein"
+      ],
+      [
+        "Drains into",
+        "Continues as the femoral vein at the adductor hiatus"
+      ]
+    ]
+  },
+  "posterior-division-of-retromandibular-vein": {
+    "function": "It carries blood from the temporal scalp and deeper face to the external jugular vein.",
+    "details": [
+      [
+        "Drains",
+        "Temporal scalp and deep face through the retromandibular vein"
+      ],
+      [
+        "Drains into",
+        "External jugular vein, which it forms with the posterior auricular vein"
+      ]
+    ]
+  },
+  "retromandibular-vein": {
+    "structure": "It lies deep to the facial nerve within the gland and divides at its lower end. The anterior division joins the facial vein to form the common facial vein, and the posterior division joins the posterior auricular vein to form the external jugular vein.",
+    "details": [
+      [
+        "Drains",
+        "Scalp, ear region and deep face through the superficial temporal and maxillary veins"
+      ],
+      [
+        "Drains into",
+        "Common facial vein through its anterior division and external jugular vein through its posterior division"
+      ]
+    ]
+  },
+  "right-gastro-omental-vein": {
+    "structure": "It receives branches from the stomach and greater omentum and usually joins other veins to form the gastrocolic trunk near the lower border of the pancreatic head. The trunk drains into the superior mesenteric vein. Its connections with veins along the greater curvature vary.",
+    "details": [
+      [
+        "Drains",
+        "Greater curvature of the stomach and the greater omentum"
+      ],
+      [
+        "Drains into",
+        "Superior mesenteric vein, usually through the gastrocolic trunk"
+      ]
+    ]
+  },
+  "right-subclavian-vein": {
+    "function": "It returns blood from the right upper limb and receives lymph near the right venous angle.",
+    "details": [
+      [
+        "Drains",
+        "Right upper limb, with tributaries from the superficial neck"
+      ],
+      [
+        "Lymphatic connection",
+        "Right lymphatic duct or separate lymphatic trunks near the venous angle"
+      ],
+      [
+        "Drains into",
+        "Right brachiocephalic vein, joining the right internal jugular vein behind the sternoclavicular joint"
+      ]
+    ]
+  },
+  "right-subcostal-vein": {
+    "location": "It runs along the lower border of the right twelfth rib, behind the kidney and in front of quadratus lumborum."
+  },
+  "right-superior-intercostal-vein": {
+    "structure": "It is formed by the second, third and sometimes the fourth right posterior intercostal veins. It usually drains into the azygos arch above the root of the right lung.",
+    "details": [
+      [
+        "Drains",
+        "Right posterior intercostal veins of the upper thorax, usually the second to fourth spaces"
+      ],
+      [
+        "Drains into",
+        "Azygos arch above the root of the right lung"
+      ]
+    ]
+  },
+  "right-testicular-vein": {
+    "clinical": "Varicoceles are less common on the right. A new, large or non-reducible right-sided varicocele can prompt evaluation for obstruction of venous drainage."
+  },
+  "sigmoid-sinus": {
+    "structure": "Each begins as the continuation of the transverse sinus, curves downwards in an S shape and continues into the superior bulb of the internal jugular vein at the jugular foramen. The inferior petrosal sinus drains separately into the jugular bulb or nearby internal jugular vein."
+  },
+  "subscapular-vein": {
+    "clinical": "It can bleed during axillary lymph node surgery or after shoulder trauma. Its tributaries provide venous drainage for scapular and latissimus dorsi flaps."
+  },
+  "superficial-epigastric-vein": {
+    "location": "It lies in the superficial fascia of the lower abdominal wall, between the region below the navel and the groin."
+  },
+  "superficial-venous-palmar-arch": {
+    "location": "It accompanies the superficial palmar arterial arch, deep to the palmar aponeurosis and in front of the flexor tendons.",
+    "structure": "It accompanies the superficial palmar arterial arch and receives palmar digital veins. It communicates with the dorsal venous network through veins between the metacarpals.",
+    "function": "It collects blood from the palmar side of the hand and digits and carries much of it towards the dorsal venous network.",
+    "details": [
+      [
+        "Drains",
+        "Palmar tissues and palmar digital veins"
+      ],
+      [
+        "Drains into",
+        "Dorsal venous network through intermetacarpal connections, with some drainage to the median antebrachial vein"
+      ]
+    ],
+    "clinical": ""
+  },
+  "superior-gluteal-veins": {
+    "location": "They pass from the buttock into the pelvis through the greater sciatic foramen above piriformis, alongside the superior gluteal artery and nerve."
+  },
+  "superior-mesenteric-vein": {
+    "location": "It ascends to the right of the superior mesenteric artery, crossing in front of the third part of the duodenum before passing behind the neck of the pancreas.",
+    "details": [
+      [
+        "Drains",
+        "Midgut, including the small intestine, caecum, ascending colon and proximal transverse colon, as well as pancreaticoduodenal and right gastro-omental tributaries"
+      ],
+      [
+        "Drains into",
+        "Hepatic portal vein, joining the splenic vein behind the neck of the pancreas"
+      ]
+    ]
+  },
+  "superior-ophthalmic-vein": {
+    "structure": "It runs backwards through the orbit, usually passing from the medial to the lateral side of the optic nerve below the superior rectus. It enters the cavernous sinus through the superior orbital fissure and receives tributaries from the orbital muscles and other orbital tissues.",
+    "details": [
+      [
+        "Drains",
+        "Superior orbit, with tributaries including lacrimal, ethmoidal and muscular veins and connections with veins of the upper face"
+      ],
+      [
+        "Drains into",
+        "Cavernous sinus through the superior orbital fissure"
+      ]
+    ]
+  },
+  "superior-sagittal-sinus": {
+    "details": [
+      [
+        "Drains",
+        "Superior cerebral veins, veins of the diploe and dura and, when a venous channel at the foramen caecum is patent, veins from the nasal cavity"
+      ],
+      [
+        "Drains into",
+        "Confluence of sinuses, often with preferential drainage to the right transverse sinus"
+      ]
+    ]
+  },
+  "superior-thyroid-vein": {
+    "location": "It runs from the upper pole of the thyroid gland towards the internal jugular vein in the upper neck, near the superior thyroid artery.",
+    "structure": "It collects blood from veins over the upper thyroid gland and crosses to the internal jugular vein. It can drain directly or through a common trunk with other veins."
+  },
+  "suprascapular-vein": {
+    "location": "It passes near the suprascapular notch at the upper border of the scapula. Its relationship to the superior transverse scapular ligament varies."
+  },
+  "thoracodorsal-vein": {
+    "clinical": "It provides venous drainage for latissimus dorsi flaps used in reconstructive surgery."
+  },
+  "ulnar-veins": {
+    "structure": "They accompany the ulnar artery from the deep veins of the palm through the medial forearm. They join the radial veins near the front of the elbow to form the brachial veins."
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "rubrospinal-tract": {
+    "summary": "A small motor tract from the red nucleus of the midbrain that helps control the flexor muscles of the upper limb.",
+    "location": "It descends through the lateral funiculus of the spinal cord, just in front of the lateral corticospinal tract.",
+    "structure": "It begins in the magnocellular part of the red nucleus, crosses to the opposite side within the midbrain and descends through the brainstem to end mainly in the cervical and upper thoracic cord.",
+    "function": "It facilitates flexor muscle tone, inhibits extensors and assists in the control of large movements of the arm, although in humans it is small compared with the corticospinal tract.",
+    "details": [
+      ["Connections", "Red nucleus of the midbrain to the motor neurons and interneurons of the cervical and upper thoracic spinal cord"],
+      ["Role", "Regulation of flexor tone and control of movement of the upper limb"]
+    ],
+    "clinical": "In humans the tract is rudimentary, so damage to it alone causes little lasting disability, in contrast to damage of the neighbouring lateral corticospinal tract."
+  },
+  "sclera": {
+    "summary": "The tough white outer coat of the eyeball that maintains its shape and protects the structures inside it.",
+    "location": "It forms the back five sixths of the eyeball, continuous in front with the clear cornea and behind with the sheath of the optic nerve.",
+    "structure": "It is a dense collagenous layer pierced at the optic disc, where its outer two thirds continue with the dura mater and its inner third forms the lamina cribrosa. It is thickest at the back of the eye and thinnest just behind the insertions of the eye muscles.",
+    "function": "It resists the pressure inside the eye and forces from outside, keeps the globe shaped for clear vision and gives attachment to the extraocular muscles.",
+    "details": [
+      ["Type", "Dense fibrous outer coat of the eye"],
+      ["Connects", "Continuous with the cornea at the limbus and with the dural sheath of the optic nerve behind"],
+      ["Blood supply", "Vessels on its outer surface, with the deeper layers nourished by diffusion"]
+    ],
+    "clinical": "The thin sclera just behind the muscle insertions can be perforated in eye injuries, and a blue or yellow tint to the sclera is a sign of conditions such as osteogenesis imperfecta or jaundice."
+  },
+  "spinal-ganglion": {
+    "summary": "The swelling on the back root of each spinal nerve that holds the cell bodies of the sensory nerve cells.",
+    "location": "It lies in the intervertebral foramen just before the two roots of the spinal nerve join.",
+    "structure": "It contains the cell bodies of pseudo-unipolar sensory neurons, each of which gives a distal process to the tissues and a proximal process into the spinal cord that together act as a single axon. Its cells develop from neural crest rather than the neural tube.",
+    "function": "It houses the first sensory neurons that carry touch, pain, temperature and position signals from the body into the spinal cord.",
+    "details": [
+      ["Connections", "Its distal processes run in the peripheral nerves and its proximal processes enter the spinal cord through the dorsal root"],
+      ["Role", "Site of the cell bodies of the first sensory neurons of the body"]
+    ],
+    "clinical": "Shingles affects the ganglion and produces a painful rash in the band of skin supplied by that nerve, and swelling of the ganglion can compress a nerve root within the intervertebral foramen."
+  },
+  "spinotectal-tract": {
+    "summary": "A tract from the spinal cord to the colliculi of the midbrain that helps turn the head and eyes towards painful or touch stimuli.",
+    "location": "It lies in the front and side of the white matter of the spinal cord, mixed with the fibres of the spinothalamic tract.",
+    "structure": "It arises from cells near the spinothalamic pathway and ascends to the superior and inferior colliculi of the midbrain, running in the medial part of the lateral lemniscus within the brainstem.",
+    "function": "It links sensation from the trunk and limbs with the reflexes that orient the head and eyes towards a stimulus.",
+    "details": [
+      ["Connections", "Spinal grey matter to the superior and inferior colliculi of the midbrain"],
+      ["Role", "Orients head and eye movements towards sensory stimuli"]
+    ],
+    "clinical": "Because its fibres travel with the spinothalamic tract, lesions of the front and side of the cord affect both, and loss of reflex orientation towards stimuli accompanies loss of pain sensation."
+  },
+  "tectospinal-tract": {
+    "summary": "A tract from the roof of the midbrain to the neck muscles that turns the head towards sights and sounds.",
+    "location": "It descends from the midbrain through the front of the brainstem and runs in the front of the white matter of the cervical spinal cord.",
+    "structure": "It begins in the superior colliculus, crosses near its origin and descends to the upper cervical segments, ending on motor neurons and interneurons in the grey matter of the cord.",
+    "function": "It produces reflex turning of the head and eyes towards visual and auditory stimuli and helps coordinate head and eye movements.",
+    "details": [
+      ["Connections", "Superior colliculus to the motor neurons of the upper cervical spinal cord"],
+      ["Role", "Reflex postural movements of the head in response to sights and sounds"]
+    ],
+    "clinical": "Damage to the upper brainstem affecting these pathways disturbs the reflex turning of the head towards a stimulus and contributes to disorders of gaze."
+  },
+  "vitreous-body": {
+    "summary": "The clear gel that fills the eyeball behind the lens and keeps the retina pressed smoothly in place.",
+    "location": "It occupies the space between the lens and the retina and makes up most of the volume of the eye.",
+    "structure": "It is a transparent colourless gel, more liquid towards its centre and firmer near its surface, enclosed by a collagen membrane. It is attached at the optic disc, the ora serrata and the back of the lens.",
+    "function": "It holds the shape of the eyeball, keeps the retina against its supporting layers and lets light pass unobstructed to the retina.",
+    "details": [
+      ["Type", "Transparent gel filling the vitreous chamber"],
+      ["Contents", "Water, collagen fibrils and hyaluronic acid within the hyaloid membrane"],
+      ["Connects", "Attached at the optic disc, the ora serrata and the region behind the lens"]
+    ],
+    "clinical": "With age the gel shrinks and can pull away from the retina in a posterior vitreous detachment, producing flashes and floaters, and traction on the retina can cause a tear."
+  },
+  "white-matter-of-spinal-cord": {
+    "summary": "The outer part of the spinal cord, made of the ascending and descending nerve fibres that link the brain with the body.",
+    "location": "It surrounds the butterfly-shaped grey matter in the outer part of the spinal cord at every level.",
+    "structure": "It is divided into the anterior, lateral and posterior funiculi by the anterior median fissure and the posterior median sulcus, and contains the sensory and motor tracts together with short fibres linking one segment with another.",
+    "function": "It carries sensory signals up to the brain and motor commands down to the muscles, and links neighbouring segments of the cord with one another.",
+    "details": [
+      ["Connections", "Links the brain and brainstem with the spinal segments, and links segments with one another through the propriospinal fibres"],
+      ["Role", "Conduction of sensory and motor signals to and from the brain"]
+    ],
+    "clinical": "In multiple sclerosis, patches of demyelination in the white matter slow or block conduction and produce weakness, numbness and disturbed vision depending on where the plaques fall."
+  },
+  "zonular-fibres": {
+    "summary": "The fine fibres that suspend the lens of the eye from the ciliary body and pull on it during accommodation.",
+    "location": "They run from the ciliary body to the equator of the lens, forming a ring around the margin of the iris.",
+    "structure": "They are straight transparent fibres arising from the ciliary processes that insert into the capsule of the lens at its equator, blending in front with the membrane of the vitreous.",
+    "function": "They hold the lens in position and transmit the pull of the ciliary muscle, so that the lens rounds for near vision when the pull relaxes and flattens for distance when it is taut.",
+    "details": [
+      ["Type", "Suspensory fibres of the lens"],
+      ["Connects", "Ciliary body and its processes to the capsule at the equator of the lens"],
+      ["Resists", "Displacement of the lens and maintains its tension during accommodation"]
+    ],
+    "clinical": "Breaks in the fibres after eye injury or in Marfan syndrome allow the lens to sit off centre, and division of the fibres is part of cataract surgery."
+  },
+  "fourth-ventricle": {
+    "summary": "The tent-shaped cavity of cerebrospinal fluid between the brainstem and the cerebellum.",
+    "location": "It lies behind the pons and upper medulla and in front of the cerebellum, extending from the cerebral aqueduct above to the obex below.",
+    "structure": "Its floor is the rhomboid fossa of the pons and medulla and its roof is formed by the medullary vela and the cerebellum. Fluid enters from the cerebral aqueduct and leaves through the median aperture and the two lateral apertures into the subarachnoid space.",
+    "function": "It allows cerebrospinal fluid to pass from the ventricles of the brain into the subarachnoid space around the brain and spinal cord.",
+    "details": [
+      ["Connections", "Continuous above with the cerebral aqueduct and below with the central canal, and opens through the foramina of Magendie and Luschka into the subarachnoid space"],
+      ["Role", "Circulation and distribution of cerebrospinal fluid"]
+    ],
+    "clinical": "Blockage of its outflow, for example by a tumour of the cerebellum, causes obstructive hydrocephalus, and the nuclei of several cranial nerves lie in its floor and are affected in brainstem lesions."
+  },
+  "medulla-oblongata": {
+    "summary": "The lowest part of the brainstem, containing the centres that control breathing, heart rate and blood pressure.",
+    "location": "It lies between the pons above and the spinal cord below, in front of the cerebellum, and ends at the level of the foramen magnum.",
+    "structure": "Its upper part is open behind and forms the lower half of the fourth ventricle, while its lower part is closed around the central canal. On its front are the pyramids with their crossing and the olives, and its tracts connect the brain with the spinal cord.",
+    "function": "It houses the cardiac, respiratory and vasomotor centres, contains the nuclei of the lower cranial nerves and carries the pathways between the brain and the body.",
+    "details": [
+      ["Connections", "Carries all the ascending and descending tracts between the brain and spinal cord and contains the nuclei of cranial nerves IX to XII"],
+      ["Role", "Control of breathing, heart rate and blood pressure, and relay of signals to and from the body"]
+    ],
+    "clinical": "Damage to the medulla from stroke or compression at the foramen magnum can stop breathing and blood pressure control, and causes bulbar palsy with difficulty swallowing and speaking."
+  },
+  "olive": {
+    "summary": "The oval bulge on the front of the medulla that contains the inferior olivary nucleus, a major relay to the cerebellum.",
+    "location": "It lies on the front of the upper medulla lateral to the pyramid, separated from it by the groove in which the hypoglossal nerve emerges.",
+    "structure": "It is formed by the inferior olivary nucleus, a folded lamina of grey matter with accessory nuclei, whose fibres pass to the cerebellum of the opposite side through the inferior cerebellar peduncle. Above it lies the vestibulocochlear nerve and between it and the pons runs the root of the facial nerve.",
+    "function": "It relays signals from the motor cortex, red nucleus and spinal cord to the cerebellum and helps the cerebellum learn and fine-tune movement.",
+    "details": [
+      ["Connections", "Receives fibres from the motor cortex, red nucleus and spinal cord and sends climbing fibres to the cerebellum of the opposite side"],
+      ["Role", "Relay for cerebellar motor learning and coordination"]
+    ],
+    "clinical": "Tremor and poor coordination follow lesions of the olivocerebellar pathway, and hypertrophy of the olive after a brainstem stroke causes a characteristic palatal tremor."
+  },
+  "pyramid-of-medulla-oblongata": {
+    "summary": "The paired ridges on the front of the medulla that carry the motor fibres from the brain to the spinal cord.",
+    "location": "They lie on either side of the anterior median fissure on the front of the medulla, with the olive lateral to each of them.",
+    "structure": "Each pyramid contains the corticospinal and corticobulbar fibres descending from the motor cortex, and at its lower end most of the corticospinal fibres cross in the decussation of the pyramids to form the lateral corticospinal tract.",
+    "function": "They carry voluntary motor commands from the cortex to the spinal cord and the cranial nerve nuclei, and their crossing explains why one side of the brain controls the other side of the body.",
+    "details": [
+      ["Connections", "Motor cortex through the internal capsule to the spinal cord and the motor nuclei of the cranial nerves"],
+      ["Role", "Carries the pyramidal motor fibres and is the site of the pyramidal decussation"]
+    ],
+    "clinical": "Destruction of a pyramid causes upper motor neuron weakness of the opposite side of the body, while disease affecting the crossing fibres at their lower end weakens both legs."
+  },
+  "anterior-cochlear-nucleus": {
+    "summary": "The unlayered part of the cochlear nucleus complex that first receives sound signals from the cochlea.",
+    "location": "It lies on the front and side of the brainstem at the junction of the pons and medulla, in front of the inferior cerebellar peduncle.",
+    "structure": "It is the ventral of the two cochlear nuclei and is divided by the entering cochlear nerve root into anterior and posterior parts. It receives fibres from the spiral ganglion cells of the cochlea arranged according to the pitch of the sound they carry.",
+    "function": "It is the first relay for hearing and begins the processing of sound signals before passing them to the higher auditory centres.",
+    "details": [
+      ["Connections", "Receives fibres of the cochlear nerve from the cochlea and projects to the superior olivary complex, the nuclei of the lateral lemniscus and the inferior colliculus"],
+      ["Role", "First central relay and processing station for hearing"]
+    ],
+    "clinical": "Tumours at the cerebellopontine angle press on the cochlear nerve and this nucleus, producing progressive hearing loss and unsteadiness on the affected side."
+  },
+  "interpeduncular-fossa": {
+    "summary": "The hollow between the two cerebral peduncles at the base of the brain, from which the oculomotor nerves emerge.",
+    "location": "It lies at the front of the midbrain between the diverging cerebral peduncles, behind the optic chiasm and in front of the pons.",
+    "structure": "Its floor is formed from behind forwards by the posterior perforated substance, the mammillary bodies, the tuber cinereum and the pituitary stalk, and it contains the oculomotor nerves and the vessels of the circle of Willis.",
+    "function": "It is a landmark at the base of the brain and a route by which the oculomotor nerves and the vessels of the circle of Willis pass to and from the brainstem.",
+    "details": [
+      ["Type", "Depression at the base of the brain"],
+      ["Connects", "Bounded in front by the optic chiasm, behind by the pons and on the sides by the cerebral peduncles"],
+      ["Contents", "Oculomotor nerves and the circle of Willis"]
+    ],
+    "clinical": "An aneurysm of the posterior cerebral artery in this fossa can compress the oculomotor nerve, and uncal herniation squeezes the nerve here and produces a dilated pupil."
+  },
+  "midbrain": {
+    "summary": "The top part of the brainstem, connecting the forebrain with the hindbrain and containing the centres for hearing, sight and eye movement.",
+    "location": "It lies between the pons below and the diencephalon above, in front of the cerebellum.",
+    "structure": "It is divided into the tectum behind, bearing the four colliculi, the tegmentum in the middle with the red nucleus and substantia nigra, the cerebral aqueduct running through it, and the cerebral peduncles in front. The nuclei of the third and fourth cranial nerves lie within it.",
+    "function": "It carries the major pathways between the brain and the body and coordinates eye movements, hearing and reflexes to visual and auditory stimuli, as well as aspects of arousal and muscle tone.",
+    "details": [
+      ["Connections", "Carries the corticospinal and sensory tracts between the forebrain and hindbrain and connects the colliculi with the eyes, neck and auditory pathways"],
+      ["Role", "Coordination of eye movement, hearing and reflex orientation, and relay of motor and sensory signals"]
+    ],
+    "clinical": "Lesions of the midbrain cause characteristic syndromes such as a third nerve palsy with weakness of the opposite limbs from damage to the adjacent cerebral peduncle, and blockage of the aqueduct causes hydrocephalus."
+  },
+  "aqueduct-of-midbrain": {
+    "summary": "The narrow channel through the midbrain that carries cerebrospinal fluid from the third ventricle to the fourth.",
+    "location": "It runs through the midbrain behind the tegmentum and in front of the tectum, from the third ventricle above to the fourth ventricle below.",
+    "structure": "It is a slender canal lined by ependyma and surrounded by grey matter called the periaqueductal grey, which is involved in the control of pain.",
+    "function": "It connects the third and fourth ventricles and allows cerebrospinal fluid to flow from the forebrain to the hindbrain and spinal cord.",
+    "details": [
+      ["Connections", "Connects the third ventricle above with the fourth ventricle below"],
+      ["Role", "Passage of cerebrospinal fluid through the midbrain"]
+    ],
+    "clinical": "It is the narrowest part of the ventricular system and is easily blocked by tumours or narrowing, causing obstructive hydrocephalus with headache and raised pressure within the skull."
+  },
+  "red-nucleus": {
+    "summary": "A pink motor nucleus in the midbrain that helps control the muscles of the shoulder and upper arm.",
+    "location": "It lies in the tegmentum of the midbrain in front of the cerebral aqueduct, next to the substantia nigra.",
+    "structure": "It has a caudal magnocellular part and a rostral parvocellular part and is pink in fresh tissue because of its iron content. Its magnocellular part gives rise to the rubrospinal tract and its parvocellular part relays to the inferior olive.",
+    "function": "It helps regulate the tone and movement of the proximal muscles of the upper limb and, through the inferior olive, contributes to cerebellar motor learning.",
+    "details": [
+      ["Connections", "Receives fibres from the motor cortex and the cerebellum, and sends the rubrospinal tract to the spinal cord and projections to the inferior olive"],
+      ["Role", "Control of upper limb muscle tone and relay in cerebellar motor learning"]
+    ],
+    "clinical": "Tremor and involuntary movements follow disease of the red nucleus and its connections, while isolated damage causes little weakness because its tract is small in humans."
+  },
+  "accessory-nucleus-of-oculomotor-nerve": {
+    "summary": "The parasympathetic accessory nucleus of the oculomotor complex, which constricts the pupil and adjusts the lens for near vision.",
+    "location": "It lies in the midbrain in front of the cerebral aqueduct, just behind the main oculomotor nucleus at the level of the superior colliculi.",
+    "structure": "It is a small group of preganglionic parasympathetic neurons whose fibres run with the oculomotor nerve to the ciliary ganglion, where they synapse before reaching the sphincter muscle of the pupil and the ciliary muscle.",
+    "function": "It constricts the pupil in bright light and rounds the lens for near vision, producing the near response of the eye.",
+    "details": [
+      ["Connections", "Receives input from the pretectal area and the visual pathways and sends preganglionic fibres in the oculomotor nerve to the ciliary ganglion"],
+      ["Role", "Parasympathetic control of the pupil and of lens accommodation"]
+    ],
+    "clinical": "Damage to the oculomotor nerve or this nucleus leaves a fixed dilated pupil that does not react to light, a sign used to detect uncal herniation after head injury."
+  },
+  "nucleus-of-oculomotor-nerve": {
+    "summary": "The motor nucleus in the midbrain that supplies most of the muscles that move the eye and the muscle that lifts the eyelid.",
+    "location": "It lies in the grey matter beneath the floor of the cerebral aqueduct at the level of the superior colliculi, extending a short way into the floor of the third ventricle.",
+    "structure": "It is a column of motor neurons broken into subnuclei, each supplying a particular eye muscle, and its axons pass forwards through the tegmentum and red nucleus to emerge on the inner side of the cerebral peduncle.",
+    "function": "It controls the superior, inferior and medial recti, the inferior oblique and levator palpebrae superioris, moving the eye and raising the eyelid.",
+    "details": [
+      ["Connections", "Receives corticobulbar fibres and connections from the vestibular nuclei and superior colliculus, and sends motor axons in the oculomotor nerve to the eye muscles"],
+      ["Role", "Movement of the eye and elevation of the eyelid"]
+    ],
+    "clinical": "A third nerve palsy leaves the eye turned downwards and outwards with a drooping eyelid, and because its parasympathetic fibres run on the outside of the nerve, compression such as an aneurysm also dilates the pupil."
+  },
+  "inferior-colliculus": {
+    "summary": "The main midbrain centre of the hearing pathway, where sound information from both ears is brought together.",
+    "location": "It lies on the back of the midbrain below the superior colliculus, forming the lower pair of the four colliculi.",
+    "structure": "It has a central nucleus surrounded by a dorsal cortex and an outer cortex, the central nucleus being the main relay. It receives fibres from the cochlear nuclei and the nuclei of the lateral lemniscus and projects to the medial geniculate body of the thalamus.",
+    "function": "It integrates information about the location and quality of sound and passes it to the auditory cortex, and it helps coordinate reflex responses to sound.",
+    "details": [
+      ["Connections", "Receives fibres from the cochlear nuclei and the lateral lemniscus and projects to the medial geniculate body of the thalamus"],
+      ["Role", "Integration and relay of auditory information"]
+    ],
+    "clinical": "A stroke or tumour of the midbrain affecting the inferior colliculi disturbs hearing and the reflex turning towards sound, and surgery for acoustic neuroma nearby risks the auditory pathway."
+  },
+  "superior-colliculus": {
+    "summary": "A layered centre on the roof of the midbrain that directs the eyes and head towards things seen or heard.",
+    "location": "It lies on the back of the midbrain above the inferior colliculus, forming the upper pair of the four colliculi.",
+    "structure": "It is a paired layered structure whose superficial layers receive fibres from the retina and whose deeper layers respond to sound and touch and contain motor neurons, each layer holding a map of the space around the body.",
+    "function": "It generates saccadic eye movements and turns of the head towards visual targets and helps shift attention to points in space.",
+    "details": [
+      ["Connections", "Receives fibres from the retina, the visual cortex and the auditory pathways, and projects to the eye muscle nuclei through the tectospinal and related pathways"],
+      ["Role", "Directs eye and head movements towards visual targets"]
+    ],
+    "clinical": "Pressure on the tectum of the midbrain, for instance from a pineal tumour, impairs upward gaze and the reaction of the pupils to light, a picture known as Parinaud syndrome."
+  },
+  "pons": {
+    "summary": "The middle part of the brainstem, a bridge of nerve fibres linking the midbrain, medulla and cerebellum.",
+    "location": "It lies between the midbrain above and the medulla below, in front of the cerebellum, forming the broad bulge on the front of the brainstem.",
+    "structure": "It has a front basilar part crossed by pontine fibres that pass to the cerebellum, and a back tegmentum containing the nuclei of cranial nerves five to eight and the ascending and descending tracts. The basilar artery runs in a groove along its front.",
+    "function": "It relays signals between the cortex and the cerebellum, carries the sensory and motor pathways between the brain and body and contains centres concerned with breathing and sleep.",
+    "details": [
+      ["Connections", "Links the cerebral cortex with the cerebellum through the pontine nuclei and the middle cerebellar peduncle, and carries the tracts between the midbrain and medulla"],
+      ["Role", "Relay to the cerebellum and conduction of motor and sensory signals"]
+    ],
+    "clinical": "A stroke in the basilar part of the pons can paralyse all four limbs while leaving the patient conscious but unable to move or speak, a state called locked-in syndrome."
+  },
+  "motor-nucleus-of-facial-nerve": {
+    "summary": "The motor nucleus in the pons that supplies the muscles of facial expression and the stapedius.",
+    "location": "It lies deep in the lower part of the pontine tegmentum, beneath the fourth ventricle near the abducens nucleus.",
+    "structure": "Its axons loop backwards around the abducens nucleus, forming the internal genu of the facial nerve, before passing forwards to leave the brainstem near its lower border. Its dorsal part supplies the muscles of the upper face and its ventral part those of the lower face.",
+    "function": "It controls the muscles of facial expression and the stapedius, allowing facial movement and expression and protection of the middle ear.",
+    "details": [
+      ["Connections", "Receives corticobulbar fibres from both sides for the upper face and from the opposite side for the lower face, and sends motor axons in the facial nerve"],
+      ["Role", "Motor control of the muscles of facial expression"]
+    ],
+    "clinical": "Bell's palsy paralyses the whole of one side of the face including the forehead, while a stroke affecting the corticobulbar fibres spares the forehead because that part of the nucleus receives input from both sides."
+  },
+  "nucleus-of-abducens-nerve": {
+    "summary": "The motor nucleus in the pons that turns the eye outwards and coordinates the two eyes to move together.",
+    "location": "It lies beneath the floor of the fourth ventricle in the lower pons and, with the loop of the facial nerve, forms the facial colliculus.",
+    "structure": "It contains motor neurons that drive the lateral rectus through the abducens nerve and interneurons that cross to the opposite oculomotor nucleus to activate the medial rectus of the other eye.",
+    "function": "It produces coordinated sideways gaze, turning both eyes to the same side, and receives connections that align eye movement with signals from the ears and head.",
+    "details": [
+      ["Connections", "Receives input from the frontal eye fields and the vestibular pathways, and sends motor fibres in the abducens nerve and interneurons through the medial longitudinal fasciculus to the opposite oculomotor nucleus"],
+      ["Role", "Conjugate horizontal eye movement"]
+    ],
+    "clinical": "A sixth nerve palsy leaves the eye unable to turn outwards and causes double vision on looking to that side, and raised pressure within the skull often stretches this long nerve first."
+  },
+  "superior-salivatory-nucleus": {
+    "summary": "A small nucleus in the pons that supplies the submandibular and sublingual salivary glands and the tear glands through the facial nerve.",
+    "location": "It lies in the pontine tegmentum near the facial motor nucleus, in the upper part of the brainstem.",
+    "structure": "It is a group of preganglionic parasympathetic neurons whose fibres run in the facial nerve, some passing through the chorda tympani and lingual nerve to the submandibular ganglion and others through the greater petrosal nerve to the pterygopalatine ganglion.",
+    "function": "It controls the secretion of the submandibular and sublingual glands and, through the pterygopalatine ganglion, the lacrimal gland and the mucous glands of the nose and palate.",
+    "details": [
+      ["Connections", "Sends preganglionic fibres in the facial nerve to the submandibular and pterygopalatine ganglia"],
+      ["Role", "Parasympathetic control of salivation and lacrimation"]
+    ],
+    "clinical": "Damage to the facial nerve or its greater petrosal branch causes a dry mouth on that side and reduced tearing, which can leave the eye dry and irritated."
+  },
+  "vestibular-nuclei": {
+    "summary": "The brainstem nuclei that receive balance information from the inner ear and coordinate posture, eye movement and head position.",
+    "location": "They lie in the pons and medulla beneath the floor of the fourth ventricle at its upper end.",
+    "structure": "They are four nuclei at the junction of the pons and medulla that receive the fibres of the vestibular nerve and project to the spinal cord through the vestibulospinal tracts, to the eye muscle nuclei through the medial longitudinal fasciculus and to the cerebellum.",
+    "function": "They process information about head position and movement and coordinate the reflexes that keep the eyes steady, the head balanced and the body upright.",
+    "details": [
+      ["Connections", "Receive the vestibular nerve and input from the cerebellum, and project to the eye muscle nuclei, the spinal cord and the cerebellum"],
+      ["Role", "Coordination of balance, posture and eye movement"]
+    ],
+    "clinical": "Disease of the vestibular system or its nuclei causes vertigo, nystagmus and unsteadiness, and vestibular neuritis disturbs the input to these nuclei and produces sudden severe vertigo."
+  },
+  "anterior-quadrangular-lobule": {
+    "summary": "A lobule on the upper surface of the cerebellum that helps control movement and tone of the arm and leg on the same side.",
+    "location": "It lies on the upper surface of the cerebellar hemisphere in the anterior lobe, just in front of the primary fissure.",
+    "structure": "It is a flat lobule on the superior surface of the hemisphere, continuous towards the midline with the culmen of the vermis, and its cortex sends fibres to the deep cerebellar nuclei.",
+    "function": "Like the rest of the anterior lobe it regulates muscle tone and the coordination of the limbs on the same side of the body, using information that reaches it from the spinal cord.",
+    "details": [
+      ["Connections", "Receives spinocerebellar input and projects to the deep cerebellar nuclei"],
+      ["Role", "Coordination and regulation of muscle tone in the limbs of the same side"]
+    ],
+    "clinical": "Disease of the anterior lobe of the cerebellum, as in the degeneration caused by long-term heavy drinking, causes an unsteady wide-based gait with poor coordination of the legs."
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "vertebra-t3": {
+    "summary": "The third thoracic vertebra, part of the upper thoracic column, supports the thorax and articulates with the third pair of ribs.",
+    "location": "It lies below T2 and above T4 in the upper thoracic spine, at about the level of the root of the scapular spine.",
+    "structure": "It has a heart-shaped body, a rounded vertebral foramen and a long, downward-sloping spinous process. Its body bears costal demifacets for the third rib, and its transverse processes carry facets for the rib tubercle.",
+    "function": "It forms part of the thoracic cage, protects the spinal cord and transmits load along the vertebral column. Its facet joints and rib articulations allow only limited movement.",
+    "details": [
+      ["Type", "Typical thoracic vertebra"],
+      ["Articulates with", "T2 and T4 bodies, third rib and adjacent facet joints"],
+      ["Key landmarks", "Costal demifacets, transverse costal facet, long sloping spinous process"]
+    ],
+    "clinical": "The T3 vertebra is supported by the rib cage, so fractures here are less common than at the thoracolumbar junction, but compression fractures can occur with osteoporosis or trauma."
+  },
+  "vertebra-t4": {
+    "summary": "The fourth thoracic vertebra, whose lower border marks the plane of the sternal angle and the T4 to T5 intervertebral disc.",
+    "location": "It sits below T3 and above T5 in the upper thorax, with its lower border at the level of the sternal angle.",
+    "structure": "It has a heart-shaped body, a small vertebral foramen and a steeply sloping spinous process. Its body bears demifacets for the fourth rib and its transverse processes articulate with the fourth rib.",
+    "function": "It contributes to the thoracic cage, supports the trunk and protects the thoracic spinal cord. Its position at the sternal angle makes it an important surface and radiographic landmark.",
+    "details": [
+      ["Type", "Typical thoracic vertebra"],
+      ["Articulates with", "T3 and T5 bodies, fourth rib and facet joints"],
+      ["Key landmarks", "Sternal angle level, costal demifacets, downward-pointing spinous process"]
+    ],
+    "clinical": "The T4 to T5 level is used to count ribs and locate the sternal angle, the plane that also marks the tracheal bifurcation and the boundary between superior and inferior mediastinum."
+  },
+  "vertebra-t5": {
+    "summary": "The fifth thoracic vertebra, in the mid-thoracic spine, at the level of the sternal angle and close to the tracheal bifurcation.",
+    "location": "It lies below T4 and above T6 in the thorax, roughly level with the carina where the trachea divides.",
+    "structure": "It has a heart-shaped body with demifacets for the fifth rib, a circular vertebral foramen and a long spinous process that slopes downward. Its transverse processes bear facets for the tubercle of the fifth rib.",
+    "function": "It helps support the thoracic cage, protect the spinal cord and transmit forces along the spine. Its level corresponds closely to the division of the trachea and the sternal angle.",
+    "details": [
+      ["Type", "Typical thoracic vertebra"],
+      ["Articulates with", "T4 and T6 bodies, fifth rib and facet joints"],
+      ["Key landmarks", "Carina level, costal demifacets, transverse costal facets"]
+    ],
+    "clinical": "The trachea typically divides at or near the T5 level, although this can shift higher or lower with breathing, making T5 a useful landmark in thoracic imaging."
+  },
+  "vertebra-t6": {
+    "summary": "The sixth thoracic vertebra, part of the mid-thoracic column, supporting the chest wall and protecting the thoracic spinal cord.",
+    "location": "It lies below T5 and above T7 in the mid-thorax, behind the heart and oesophagus.",
+    "structure": "It has a heart-shaped body, a small rounded vertebral foramen and a long spinous process inclined downward. Demifacets on its body and facets on its transverse processes articulate with the sixth rib.",
+    "function": "It contributes to thoracic stability and protection of the spinal cord, while its facet joints allow limited rotation and flexion of the trunk.",
+    "details": [
+      ["Type", "Typical thoracic vertebra"],
+      ["Articulates with", "T5 and T7 bodies, sixth rib and facet joints"],
+      ["Key landmarks", "Heart-shaped body, costal demifacets, sloping spinous process"]
+    ],
+    "clinical": "Isolated T6 fractures are uncommon because of the splinting effect of the rib cage, but it can be injured in high-energy thoracic trauma or osteoporotic collapse."
+  },
+  "vertebra-t7": {
+    "summary": "The seventh thoracic vertebra, in the lower half of the thoracic spine, forming part of the rib cage and vertebral canal.",
+    "location": "It lies below T6 and above T8, near the level of the inferior angle of the scapula in the upright position.",
+    "structure": "It has a heart-shaped body with demifacets for the seventh rib, a rounded vertebral foramen and a long, downward-pointing spinous process. Its transverse processes have costal facets for the seventh rib.",
+    "function": "It supports the thorax, protects the thoracic spinal cord and provides attachment for muscles and ligaments of the back. Its articular facets limit trunk movement.",
+    "details": [
+      ["Type", "Typical thoracic vertebra"],
+      ["Articulates with", "T6 and T8 bodies, seventh rib and facet joints"],
+      ["Key landmarks", "Inferior angle of scapula level, costal demifacets"]
+    ],
+    "clinical": "In the upright posture T7 roughly corresponds to the inferior angle of the scapula, a surface landmark used when counting vertebral levels."
+  },
+  "vertebra-t8": {
+    "summary": "The eighth thoracic vertebra, in the lower thoracic spine, level with the xiphisternum together with T9.",
+    "location": "It lies below T7 and above T9, behind the lower part of the heart and the oesophagus.",
+    "structure": "It has a heart-shaped body with demifacets for the eighth rib, a small vertebral foramen and a long spinous process that slopes steeply downward. Costal facets on its transverse processes meet the tubercle of the eighth rib.",
+    "function": "It supports the rib cage, protects the lower thoracic spinal cord and transmits load through the vertebral column. Its level approximates the xiphisternum.",
+    "details": [
+      ["Type", "Typical thoracic vertebra"],
+      ["Articulates with", "T7 and T9 bodies, eighth rib and facet joints"],
+      ["Key landmarks", "Xiphisternal level, costal demifacets"]
+    ],
+    "clinical": "The xiphisternum lies at about the T8 to T9 level, so T8 is a useful reference when interpreting chest radiographs and surface markings."
+  },
+  "vertebra-t9": {
+    "summary": "The ninth thoracic vertebra, in the lower thoracic spine, whose body may lack an inferior demifacet for the ninth rib.",
+    "location": "It lies below T8 and above T10, near the level of the xiphisternum.",
+    "structure": "It has a heart-shaped body, a small vertebral foramen and a long spinous process. The ninth thoracic vertebra may have no inferior demifacet, and in some people it has two demifacets on each side with a corresponding change in T10.",
+    "function": "It supports the lower thorax, protects the spinal cord and transmits axial loads. Its articular processes and rib joints permit only limited movement.",
+    "details": [
+      ["Type", "Typical thoracic vertebra"],
+      ["Articulates with", "T8 and T10 bodies, ninth rib and facet joints"],
+      ["Key landmarks", "Xiphisternal level, variable costal facets"]
+    ],
+    "clinical": "Its costal facets vary between people; occasionally an inferior demifacet is absent, with the tenth vertebra taking a different facet pattern."
+  },
+  "interosseous-membrane-of-forearm": {
+    "summary": "A fibrous sheet joining the radius and ulna that divides the forearm into compartments and transfers load between the two bones.",
+    "location": "It spans the interval between the interosseous borders of the radius and ulna, deep to the flexor and extensor muscles of the forearm.",
+    "structure": "It is the main part of the radioulnar syndesmosis and consists of a central band with accessory bands and oblique cords. Its fibres mostly run obliquely downwards and medially from the radius to the ulna.",
+    "function": "It gives origin to deep forearm muscles, separates the anterior and posterior compartments and shifts compressive loads from the radius to the ulna. Its fibres also change tension during pronation and supination.",
+    "details": [
+      ["Type", "Syndesmosis (fibrous joint)"],
+      ["Connects", "Interosseous borders of radius and ulna"],
+      ["Resists", "Separation of the radius and ulna and proximal migration of the radius"],
+      ["Relations", "Anterior and posterior forearm compartments"]
+    ],
+    "clinical": "Severe forearm injuries can rupture the membrane, allowing the radius to migrate proximally and causing an apparent lengthening of the ulna at the wrist."
+  },
+  "interosseous-membrane-of-leg": {
+    "summary": "A fibrous sheet between the tibia and fibula that stabilises the leg bones, separates muscle compartments and transmits vessels.",
+    "location": "It stretches between the interosseous borders of the tibia and fibula, deep to the anterior and lateral muscles of the leg.",
+    "structure": "It is a thin aponeurotic membrane whose fibres mostly run downwards and laterally, broader above than below. Its upper free border leaves an oval gap for the anterior tibial vessels, and its lower part has an opening for the perforating branch of the fibular artery.",
+    "function": "It separates the anterior muscles from the posterior muscles of the leg, provides attachment for the tibialis posterior and deep extensors, and helps stabilise the tibiofibular relationship.",
+    "details": [
+      ["Type", "Syndesmosis (fibrous joint)"],
+      ["Connects", "Interosseous borders of tibia and fibula"],
+      ["Resists", "Separation of the tibia and fibula"],
+      ["Openings", "Superior aperture for anterior tibial vessels and lower opening for perforating fibular vessels"]
+    ],
+    "clinical": "High-energy injuries that split the tibia and fibula can tear the membrane, as part of a Maisonneuve fracture pattern."
+  },
+  "anterior-tibiofibular-ligament": {
+    "summary": "The flat trapezoidal ligament at the front of the distal tibiofibular joint, resisting separation of the tibia and fibula.",
+    "location": "It runs obliquely between the anterior margin of the distal tibia and the anterior surface of the lateral malleolus.",
+    "structure": "It is a flat, trapezoidal band, broader below than above, passing downwards and laterally across the front of the syndesmosis. It lies behind the extensor tendons and in front of the interosseous ligament.",
+    "function": "It holds the distal tibia and fibula together and resists widening of the ankle mortise during weight-bearing and ankle movement.",
+    "details": [
+      ["Type", "Syndesmotic ligament"],
+      ["Connects", "Anterior distal tibia and anterior lateral malleolus"],
+      ["Resists", "Anterolateral separation of the distal tibiofibular joint"]
+    ],
+    "clinical": "It is part of the distal tibiofibular syndesmosis and can be torn in a high ankle sprain, especially with forced external rotation of the foot."
+  },
+  "posterior-tibiofibular-ligament": {
+    "summary": "A ligament at the back of the distal tibiofibular syndesmosis that joins the tibia to the lateral malleolus.",
+    "location": "It passes obliquely between the posterior aspect of the distal tibia and the posterior part of the lateral malleolus.",
+    "structure": "It is smaller than the anterior tibiofibular ligament and runs in a similar oblique direction across the posterior surface of the syndesmosis. Its deeper fibres are continuous with the transverse tibiofibular ligament.",
+    "function": "It restrains posterior separation of the fibula from the tibia and contributes to the stability of the ankle mortise.",
+    "details": [
+      ["Type", "Syndesmotic ligament"],
+      ["Connects", "Posterior distal tibia and lateral malleolus"],
+      ["Resists", "Posterior displacement of the fibula"]
+    ],
+    "clinical": "It may be injured together with the anterior tibiofibular ligament in syndesmotic ankle injuries."
+  },
+  "transverse-tibiofibular-ligament": {
+    "summary": "A thick band running transversely behind the ankle joint between the tibia and lateral malleolus, deepening the surface for the talus.",
+    "location": "It lies at the back of the ankle, deep to the posterior tibiofibular ligament and below the tibial plafond.",
+    "structure": "It is a strong, thick, yellowish band that passes transversely from the lateral malleolus to the posterior border of the tibial articular surface. It projects below the bone margins and forms part of the articular surface for the talus.",
+    "function": "It deepens the posterior aspect of the ankle mortise and helps hold the talus in place while resisting posterior fibular displacement.",
+    "details": [
+      ["Type", "Syndesmotic ligament"],
+      ["Connects", "Lateral malleolus and posterior margin of the distal tibia"],
+      ["Resists", "Posterior displacement of the fibula and talar escape"]
+    ],
+    "clinical": "It forms the posterior lip of the ankle mortise and may be injured in ankle fractures involving the posterior malleolus."
+  },
+  "anterior-talofibular-ligament": {
+    "summary": "The most anterior of the lateral ankle ligaments, running from the lateral malleolus to the talus and limiting ankle movement.",
+    "location": "It passes from the anterior edge of the lateral malleolus to the neck of the talus, in front of the lateral articular facet.",
+    "structure": "It is a flat band that runs anteriorly and medially from the fibular malleolus to the talus. It lies within the joint capsule and is separate from the calcaneofibular ligament below.",
+    "function": "It prevents the foot from sliding forwards on the tibia and resists inversion of the ankle, particularly in plantarflexion.",
+    "details": [
+      ["Type", "Lateral collateral ligament of ankle"],
+      ["Connects", "Anterior lateral malleolus and talus"],
+      ["Resists", "Anterior talar displacement and inversion"]
+    ],
+    "clinical": "It is the most commonly injured ligament in an ankle sprain after an inversion injury, and a completely torn ligament allows a positive anterior drawer test."
+  },
+  "calcaneofibular-ligament": {
+    "summary": "A cord-like lateral ankle ligament running from the lateral malleolus to the calcaneus, resisting inversion of the subtalar joint.",
+    "location": "It passes downwards and slightly backwards from the tip of the lateral malleolus to the lateral surface of the calcaneus.",
+    "structure": "It is a narrow, rounded cord that runs deep to the tendons of fibularis longus and brevis. It lies posterior and inferior to the anterior talofibular ligament.",
+    "function": "It resists inversion of the subtalar joint and stabilises the ankle during weight-bearing.",
+    "details": [
+      ["Type", "Lateral collateral ligament of ankle"],
+      ["Connects", "Tip of lateral malleolus and lateral calcaneus"],
+      ["Resists", "Inversion of the subtalar joint"]
+    ],
+    "clinical": "It is commonly injured in ankle sprains, either alone or with the anterior and posterior talofibular ligaments."
+  },
+  "posterior-talofibular-ligament": {
+    "summary": "The deepest and most posterior lateral ankle ligament, connecting the lateral malleolus to the posterior talus.",
+    "location": "It runs almost horizontally from the malleolar fossa of the lateral malleolus to the lateral tubercle on the posterior talus.",
+    "structure": "It is a strong band that passes medially from the lateral malleolus to the talus, inserting just lateral to the groove for flexor hallucis longus. It is the deepest of the lateral ankle ligaments.",
+    "function": "It resists posterior displacement of the talus and limits inversion and dorsiflexion of the ankle.",
+    "details": [
+      ["Type", "Lateral collateral ligament of ankle"],
+      ["Connects", "Malleolar fossa of lateral malleolus and lateral tubercle of talus"],
+      ["Resists", "Posterior talar displacement and excessive inversion"]
+    ],
+    "clinical": "It is less often torn than the anterior talofibular ligament but can be injured in severe ankle sprains or dislocations."
+  },
+  "posterior-tibiotalar-ligament": {
+    "summary": "The posterior deep part of the medial collateral ligament of the ankle, joining the medial malleolus to the talus.",
+    "location": "It lies on the medial side of the ankle, deep to the deltoid ligament fibres and behind the talus.",
+    "structure": "It is the deep posterior component of the deltoid ligament, passing from the medial malleolus to the medial surface and tubercle of the talus. Its fibres are short and strong and lie deep to the tibionavicular and tibiocalcaneal fibres.",
+    "function": "It resists eversion of the ankle and lateral displacement of the talus, helping to stabilise the medial side of the joint.",
+    "details": [
+      ["Type", "Medial collateral (deltoid) ligament of ankle"],
+      ["Connects", "Medial malleolus and medial talus"],
+      ["Resists", "Eversion and lateral talar displacement"]
+    ],
+    "clinical": "Deep deltoid injuries are less common than lateral ankle sprains and usually follow significant trauma, including ankle fractures."
+  },
+  "tibiocalcaneal-ligament": {
+    "summary": "A superficial band of the medial collateral ligament of the ankle, passing from the medial malleolus to the sustentaculum tali.",
+    "location": "It descends almost vertically on the medial side of the ankle from the medial malleolus to the calcaneus.",
+    "structure": "It is part of the superficial layer of the deltoid ligament and inserts along the sustentaculum tali of the calcaneus. Its fibres are closely related to the tibionavicular and posterior tibiotalar components.",
+    "function": "It resists eversion of the ankle and calcaneal valgus, supporting the medial side of the joint.",
+    "details": [
+      ["Type", "Medial collateral (deltoid) ligament of ankle"],
+      ["Connects", "Medial malleolus and sustentaculum tali of calcaneus"],
+      ["Resists", "Eversion of the ankle and hindfoot"]
+    ],
+    "clinical": "It can be injured in eversion sprains of the ankle, which are less common than inversion sprains but usually involve more force."
+  },
+  "tibionavicular-ligament": {
+    "summary": "The anterior superficial band of the medial ankle ligament, connecting the medial malleolus to the navicular bone.",
+    "location": "It passes forwards from the medial malleolus to the medial side of the navicular, near the spring ligament.",
+    "structure": "It is a superficial component of the deltoid ligament that inserts into the navicular tuberosity. Its fibres blend behind the insertion with the medial margin of the plantar calcaneonavicular ligament.",
+    "function": "It resists eversion and external rotation of the foot and helps support the medial longitudinal arch.",
+    "details": [
+      ["Type", "Medial collateral (deltoid) ligament of ankle"],
+      ["Connects", "Medial malleolus and navicular tuberosity"],
+      ["Resists", "Eversion and external rotation of the foot"]
+    ],
+    "clinical": "It may be injured in eversion injuries of the ankle and can be associated with spring ligament injury and flatfoot deformity."
+  },
+  "acetabular-labrum": {
+    "summary": "A fibrocartilaginous ring around the acetabulum that deepens the hip socket and contains the femoral head.",
+    "location": "It is attached to the bony rim of the acetabulum on the lateral side of the hip bone, around the femoral head.",
+    "structure": "It is a triangular ring of cartilage attached to the acetabular margin and continuous inferiorly with the transverse acetabular ligament. Its free edge projects beyond the bony equator of the femoral head and its base blends with the capsule.",
+    "function": "It deepens the acetabulum, grips the femoral head and helps maintain a seal for the hip joint. It contributes to stability during movement and load-bearing.",
+    "details": [
+      ["Type", "Fibrocartilaginous labrum"],
+      ["Connects", "Acetabular rim and transverse acetabular ligament"],
+      ["Function", "Deepens the acetabulum and stabilises the femoral head"]
+    ],
+    "clinical": "The anterior part is most often torn. Labral tears may follow trauma, hip dysplasia or repetitive pivoting and present with groin pain and clicking."
+  },
+  "articular-capsule-of-hip-joint": {
+    "summary": "The fibrous envelope enclosing the hip joint, attached to the acetabular rim and the proximal femur.",
+    "location": "It surrounds the femoral head and neck, attaching proximally to the acetabular rim and distally to the intertrochanteric line in front and the femoral neck behind.",
+    "structure": "It is strong and thick and is reinforced by the iliofemoral, pubofemoral and ischiofemoral ligaments, whose longitudinal fibres run in its wall. It is thinner posteriorly and inferiorly, where the circular fibres of the zona orbicularis form a collar.",
+    "function": "It encloses synovial fluid, stabilises the femoral head and resists extreme hip movements through its capsular ligaments.",
+    "details": [
+      ["Type", "Fibrous synovial joint capsule"],
+      ["Connects", "Acetabular rim and proximal femur"],
+      ["Resists", "Dislocation and extreme ranges of hip movement"],
+      ["Relations", "Reinforced by iliofemoral, pubofemoral and ischiofemoral ligaments"]
+    ],
+    "clinical": "In hip dislocation the capsule is torn, and in developmental dysplasia of the hip it may be stretched and lax."
+  },
+  "frenula-capsulae": {
+    "summary": "Small synovial folds inside the hip capsule that carry retinacular blood vessels towards the femoral head and neck.",
+    "location": "They lie within the hip joint capsule around the femoral neck, deep to the circular fibres of the zona orbicularis.",
+    "structure": "They are folds of synovial membrane containing fibrous bands and branches of the circumflex femoral arteries, mainly the medial circumflex femoral artery. They pass from the capsule along the femoral neck towards the head.",
+    "function": "They conduct retinacular vessels to the femoral neck and head and help anchor the synovium to the capsule.",
+    "details": [
+      ["Type", "Synovial folds of hip joint capsule"],
+      ["Connects", "Joint capsule and femoral neck"],
+      ["Function", "Carry retinacular blood vessels to the femoral neck"],
+      ["Blood supply", "Branches of medial and lateral circumflex femoral arteries"]
+    ],
+    "clinical": "Damage to these folds and their vessels during intracapsular femoral neck fracture or hip dislocation risks avascular necrosis of the femoral head."
+  },
+  "ischiofemoral-ligament": {
+    "summary": "A triangular ligament at the back of the hip joint that reinforces the capsule and limits internal rotation.",
+    "location": "It lies on the posterior aspect of the hip joint, passing from the ischium to the femur.",
+    "structure": "Its fibres arise from the ischium below and behind the acetabulum and spiral upwards and laterally to blend with the circular fibres of the capsule and attach near the intertrochanteric line. It is the weakest of the main capsular ligaments.",
+    "function": "It resists internal rotation of the hip in flexion, extension or neutral and assists the capsule in stabilising the femoral head.",
+    "details": [
+      ["Type", "Capsular ligament of hip joint"],
+      ["Connects", "Ischium behind and below the acetabulum and proximal femur"],
+      ["Resists", "Internal rotation of the hip"]
+    ],
+    "clinical": "Posterior hip dislocation can tear the ischiofemoral ligament and joint capsule, and the ligament is assessed with the other capsular restraints in hip instability."
+  },
+  "ligament-of-head-of-femur": {
+    "summary": "A band inside the hip joint connecting the femoral head to the acetabulum and carrying a small blood supply.",
+    "location": "It lies within the hip joint capsule, running from the fovea of the femoral head to the acetabular notch.",
+    "structure": "It is a triangular, flattened band with its apex attached to the fovea capitis femoris and its base attached on either side of the acetabular notch, blending with the transverse acetabular ligament. It is ensheathed in synovium and varies greatly in strength.",
+    "function": "It becomes taut in semiflexion with adduction or external rotation and may contribute to hip stability. It carries the acetabular branch of the obturator artery to the femoral head, especially in children.",
+    "details": [
+      ["Type", "Intra-articular ligament of hip joint"],
+      ["Connects", "Fovea of femoral head and acetabular notch"],
+      ["Resists", "Extreme adduction and external rotation"],
+      ["Blood supply", "Acetabular branch of obturator artery"]
+    ],
+    "clinical": "It contributes little to stability in adults, but its artery is important in childhood; in adults the femoral head depends mainly on retinacular vessels, so intracapsular fractures risk avascular necrosis."
+  },
+  "pubofemoral-ligament": {
+    "summary": "A ligament on the inferior aspect of the hip joint that reinforces the capsule and limits excessive abduction.",
+    "location": "It lies on the lower front part of the hip capsule, running from the pubis towards the femur.",
+    "structure": "It attaches to the obturator crest and superior ramus of the pubis and passes laterally to blend with the capsule and the deep surface of the vertical band of the iliofemoral ligament.",
+    "function": "It limits hyperabduction and extension of the hip and helps to prevent inferior displacement of the femoral head.",
+    "details": [
+      ["Type", "Capsular ligament of hip joint"],
+      ["Connects", "Pubis near the obturator crest and the lower femoral neck"],
+      ["Resists", "Excessive hip abduction and extension"]
+    ],
+    "clinical": "It forms part of the inferior capsule and is stressed in forced abduction, contributing to stability in the standing position."
+  },
+  "transverse-acetabular-ligament": {
+    "summary": "A strong band bridging the acetabular notch, completing the ring of the acetabular labrum.",
+    "location": "It crosses the inferior gap in the acetabular rim, between the two ends of the horseshoe-shaped lunate surface.",
+    "structure": "It consists of flattened fibrous bundles that cross the acetabular notch and convert it into a foramen. Unlike the labrum it contains no cartilage cells and is continuous with the labrum at each end.",
+    "function": "It completes the rim of the acetabulum, prevents inferior displacement of the femoral head and allows nutrient vessels to enter the joint through the foramen beneath it.",
+    "details": [
+      ["Type", "Fibrous band and part of the acetabular labrum"],
+      ["Connects", "Two ends of the acetabular notch"],
+      ["Resists", "Inferior displacement of the femoral head"]
+    ],
+    "clinical": "The foramen beneath it transmits the acetabular branch of the obturator artery, and the ligament is a landmark during hip arthroscopy."
+  }
+}

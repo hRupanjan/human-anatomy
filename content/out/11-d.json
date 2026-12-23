@@ -1,0 +1,335 @@
+{
+  "external-iliac-artery": {
+    "summary": "Pair of large arteries from the common iliac bifurcation that pass along the pelvic brim to become the femoral arteries under the inguinal ligament.",
+    "location": "Pelvic brim and iliac fossa, running along the medial border of psoas major anterior to the sacroiliac joint and passing deep to the inguinal ligament.",
+    "structure": "Arises from the bifurcation of the common iliac artery anterior to the sacroiliac joint and runs anteriorly and inferiorly along the medial border of psoas major. It passes under the inguinal ligament and continues as the femoral artery, giving off the inferior epigastric and deep circumflex iliac arteries just before passing.",
+    "function": "Provides the main blood supply to the lower limb and supplies the anterior abdominal wall and iliac region through its branches.",
+    "details": [
+      ["Origin", "Common iliac artery"],
+      ["Course", "Runs along the medial border of psoas major and passes deep to the inguinal ligament"],
+      ["Branches", "Inferior epigastric and deep circumflex iliac arteries"],
+      ["Supplies", "Lower limb, iliac fossa and anterior abdominal wall"]
+    ],
+    "clinical": "It is exposed during renal transplantation to create an arterial anastomosis with the donor kidney, and it can be injured in pelvic fractures or compressed by a retroperitoneal haematoma."
+  },
+  "facial-artery": {
+    "summary": "Branch of the external carotid artery that winds over the mandible and supplies the superficial face, lips and nose.",
+    "location": "Carotid triangle, submandibular gland, mandible and face, ascending from the neck to the medial angle of the orbit as the angular artery.",
+    "structure": "Arises from the external carotid artery in the carotid triangle above the lingual artery and passes deep to the digastric and stylohyoid muscles. It grooves the posterior surface of the submandibular gland, curves over the inferior border of the mandible at the anterior edge of masseter and runs forward and upward across the cheek to the side of the nose.",
+    "function": "Supplies the submandibular gland, muscles of facial expression, cheek, lips, side of the nose and lower eyelid.",
+    "details": [
+      ["Origin", "External carotid artery in the carotid triangle"],
+      ["Course", "Passes deep to the submandibular gland and over the body of the mandible at the anterior border of masseter"],
+      ["Branches", "Inferior labial, superior labial, lateral nasal and angular arteries, with tonsillar and glandular branches"],
+      ["Anastomoses", "Angular artery joins the dorsal nasal branch of the ophthalmic artery, and other branches join mental, infraorbital and transverse facial arteries"],
+      ["Supplies", "Submandibular gland, facial muscles, lips, nose and lower eyelid"]
+    ],
+    "clinical": "Its pulse can be felt where it crosses the lower border of the mandible at the anterior border of masseter, and severe bleeding from facial lacerations may require pressure, ligation or embolisation because of its anastomoses."
+  },
+  "frontal-branch-of-superficial-temporal-artery": {
+    "summary": "Terminal branch of the superficial temporal artery that runs across the temple and forehead to supply the scalp and forehead muscles.",
+    "location": "Temporal region and forehead, arising from the superficial temporal artery in front of the ear and passing upward and forward over the temple.",
+    "structure": "Arises from the superficial temporal artery within or just above the parotid gland and passes forward across the zygomatic arch toward the forehead. It runs in the temporoparietal fascia and divides into branches over the frontal bone.",
+    "function": "Supplies the scalp, frontal belly of occipitofrontalis, orbicularis oculi and pericranium of the forehead and temple.",
+    "details": [
+      ["Origin", "Superficial temporal artery"],
+      ["Course", "Passes forward across the temple to the forehead"],
+      ["Branches", "Cutaneous and muscular branches to the forehead and temporal region"],
+      ["Anastomoses", "Supraorbital and supratrochlear arteries and the opposite frontal branch"],
+      ["Supplies", "Scalp, frontalis and orbicularis oculi of the forehead region"]
+    ],
+    "clinical": "It is part of the superficial temporal artery examined and biopsied in suspected giant cell arteritis, and it is at risk during temporal artery biopsy, temporal lifts and coronal scalp incisions."
+  },
+  "frontal-branches-of-callosomarginal-artery": {
+    "summary": "Cortical branches of the callosomarginal artery that supply the medial surface of the frontal lobe.",
+    "location": "Medial surface of the frontal lobe, arising from the callosomarginal artery in the cingulate sulcus and passing to the medial frontal gyri.",
+    "structure": "Arise from the callosomarginal artery as it courses in the cingulate sulcus and pass upward and outward over the medial surface of the frontal lobe. They supply the superior frontal gyrus and reach toward the paracentral lobule.",
+    "function": "Supply the medial frontal cortex, including the superior frontal gyrus and parts of the cingulate gyrus and paracentral lobule.",
+    "details": [
+      ["Origin", "Callosomarginal artery"],
+      ["Course", "Pass over the medial surface of the frontal lobe from the cingulate sulcus"],
+      ["Supplies", "Medial frontal cortex and cingulate region"]
+    ],
+    "clinical": "They lie in the territory of the anterior cerebral artery, so occlusion can contribute to contralateral lower limb weakness and abulia."
+  },
+  "gastroduodenal-artery": {
+    "summary": "Branch of the common hepatic artery that descends behind the first part of the duodenum and supplies the pylorus, duodenum and pancreatic head.",
+    "location": "Upper abdomen, descending behind the superior part of the duodenum and anterior to the head of the pancreas.",
+    "structure": "Arises from the common hepatic artery, commonly near its division into the proper hepatic artery, and descends behind the first part of the duodenum. It gives off the supraduodenal and anterior and posterior superior pancreaticoduodenal arteries and continues as the right gastroepiploic artery.",
+    "function": "Supplies the pylorus, proximal duodenum, pancreatic head and greater curvature of the stomach through its branches.",
+    "details": [
+      ["Origin", "Common hepatic artery, though the origin varies"],
+      ["Course", "Descends behind the first part of the duodenum"],
+      ["Branches", "Supraduodenal, posterior superior pancreaticoduodenal, anterior superior pancreaticoduodenal and right gastroepiploic arteries"],
+      ["Anastomoses", "Superior mesenteric artery branches via the pancreaticoduodenal arcade"],
+      ["Supplies", "Pylorus, duodenum, pancreatic head and greater curvature of stomach"]
+    ],
+    "clinical": "It lies close to the posterior duodenal wall and is at risk in penetrating duodenal ulcers, which can cause severe upper gastrointestinal haemorrhage requiring endoscopic or transcatheter embolisation."
+  },
+  "greater-palatine-artery": {
+    "summary": "Branch of the descending palatine artery that emerges onto the hard palate and runs forward to the incisive canal.",
+    "location": "Hard palate, exiting the greater palatine foramen and running forward in a groove along the medial side of the alveolar border.",
+    "structure": "Continues from the descending palatine artery after it leaves the greater palatine canal. It emerges through the greater palatine foramen and runs forward in the mucous membrane and periosteum of the hard palate, then passes through the incisive canal to anastomose with the sphenopalatine artery.",
+    "function": "Supplies the hard palate mucosa, palatine glands, gums and palatal bone and connects with the sphenopalatine circulation.",
+    "details": [
+      ["Origin", "Descending palatine artery"],
+      ["Course", "Emerges from the greater palatine foramen and runs forward to the incisive canal"],
+      ["Anastomoses", "Sphenopalatine artery in the incisive canal"],
+      ["Supplies", "Hard palate mucosa, glands, gums and bone"]
+    ],
+    "clinical": "It is blocked during greater palatine nerve blocks for palatal surgery and dental procedures, and it can bleed during palatoplasty or harvesting of palatal grafts."
+  },
+  "ileal-branch-of-ileocolic-artery": {
+    "summary": "Branch of the ileocolic artery that runs toward the terminal ileum and supplies it.",
+    "location": "Right iliac fossa, arising from the ileocolic artery and passing to the left along the terminal ileum.",
+    "structure": "Arises from the ileocolic artery and runs medially along the terminal ileum. It divides into branches that form arcades and join the ileal branches of the superior mesenteric artery.",
+    "function": "Supplies the terminal ileum and anastomoses with the superior mesenteric arterial branches.",
+    "details": [
+      ["Origin", "Ileocolic artery"],
+      ["Course", "Passes medially along the terminal ileum"],
+      ["Anastomoses", "Ileal branches of the superior mesenteric artery"],
+      ["Supplies", "Terminal ileum"]
+    ],
+    "clinical": "It is divided during right hemicolectomy, and its terminal branches mark the ileocolic vascular pedicle used in oncological resection."
+  },
+  "ileocolic-artery": {
+    "summary": "Branch of the superior mesenteric artery that supplies the terminal ileum, caecum, appendix and proximal ascending colon.",
+    "location": "Right lower abdomen, arising from the right side of the superior mesenteric artery and passing toward the ileocaecal junction.",
+    "structure": "Arises from the superior mesenteric artery and runs downward and to the right toward the right iliac fossa. Near the ileocaecal junction it divides into the ascending colic, anterior and posterior caecal, appendicular and ileal branches.",
+    "function": "Supplies the terminal ileum, caecum, appendix and proximal ascending colon and anastomoses with the right colic artery.",
+    "details": [
+      ["Origin", "Superior mesenteric artery"],
+      ["Course", "Passes downward and rightward toward the ileocaecal junction"],
+      ["Branches", "Ascending colic, anterior and posterior caecal, appendicular and ileal branches"],
+      ["Anastomoses", "Right colic artery and terminal ileal branches of the superior mesenteric artery"],
+      ["Supplies", "Terminal ileum, caecum, appendix and proximal ascending colon"]
+    ],
+    "clinical": "It is the main vascular pedicle divided during right hemicolectomy, and high ligation at its origin from the superior mesenteric artery is performed for complete mesocolic excision."
+  },
+  "iliacus-branch-of-iliolumbar-artery": {
+    "summary": "Branch of the iliolumbar artery that descends to supply the iliacus muscle and the iliac bone.",
+    "location": "Iliac fossa, descending from the iliolumbar artery between psoas major and the ilium.",
+    "structure": "Arises from the iliolumbar artery and descends into the iliac fossa deep to psoas major. It divides into branches to iliacus and the ilium, some running in an oblique canal in the bone and others along the iliac crest.",
+    "function": "Supplies iliacus muscle and the ilium and anastomoses with the obturator, superior gluteal and circumflex iliac arteries around the anterior superior iliac spine.",
+    "details": [
+      ["Origin", "Iliolumbar artery"],
+      ["Course", "Descends into the iliac fossa between psoas major and the ilium"],
+      ["Anastomoses", "Obturator, superior gluteal and circumflex iliac arteries"],
+      ["Supplies", "Iliacus muscle and iliac bone"]
+    ],
+    "clinical": "It contributes to the rich anastomosis around the iliac crest and can bleed during bone graft harvest from the anterior or posterior iliac crest."
+  },
+  "iliolumbar-artery": {
+    "summary": "First branch of the posterior division of the internal iliac artery that supplies the psoas, iliacus and lower lumbar region.",
+    "location": "Pelvis and iliac fossa, arising from the posterior trunk of the internal iliac artery and passing upward and laterally behind psoas major.",
+    "structure": "Arises from the posterior trunk of the internal iliac artery and turns upward behind the obturator nerve and external iliac vessels. It reaches the medial border of psoas major and divides into the lumbar branch and iliac branch.",
+    "function": "Supplies psoas major, iliacus, quadratus lumborum and the lumbosacral region and anastomoses with lumbar and gluteal arteries.",
+    "details": [
+      ["Origin", "Posterior division of the internal iliac artery"],
+      ["Course", "Ascends behind psoas major toward the iliac fossa"],
+      ["Branches", "Lumbar and iliac branches"],
+      ["Anastomoses", "Last lumbar, lateral sacral, superior gluteal and circumflex iliac arteries"],
+      ["Supplies", "Psoas major, iliacus, quadratus lumborum and ilium"]
+    ],
+    "clinical": "It may be injured during posterior iliac crest bone graft harvesting or sacroiliac screw placement, and it is encountered in embolisation for pelvic trauma."
+  },
+  "inferior-alveolar-artery": {
+    "summary": "Branch of the first part of the maxillary artery that enters the mandibular canal and supplies the lower teeth and chin.",
+    "location": "Infratemporal fossa and mandible, descending from the maxillary artery to the mandibular foramen and then running inside the mandibular canal.",
+    "structure": "Arises from the maxillary artery in the infratemporal fossa and descends with the inferior alveolar nerve to the mandibular foramen. It runs forward in the mandibular canal beneath the roots of the teeth and divides near the premolars into incisor and mental branches.",
+    "function": "Supplies the lower teeth, gingiva, mandibular bone and, through its mental branch, the chin and lower lip.",
+    "details": [
+      ["Origin", "First part of the maxillary artery"],
+      ["Course", "Descends to the mandibular foramen and runs in the mandibular canal"],
+      ["Branches", "Dental, incisor and mental branches, with a mylohyoid branch"],
+      ["Supplies", "Mandibular teeth, gingiva, lower jaw and chin"]
+    ],
+    "clinical": "It is at risk during mandibular osteotomy, third molar surgery and dental implant placement, and the inferior alveolar nerve block is given near its entry to the mandibular canal."
+  },
+  "inferior-epigastric-artery": {
+    "summary": "Branch of the external iliac artery that ascends in the anterior abdominal wall and anastomoses with the superior epigastric artery.",
+    "location": "Lower anterior abdominal wall, arising from the external iliac artery just above the inguinal ligament and ascending in the extraperitoneal tissue toward the umbilicus.",
+    "structure": "Arises from the external iliac artery immediately above the inguinal ligament and curves forward in the subperitoneal tissue behind the anterior abdominal wall. It ascends obliquely along the medial margin of the deep inguinal ring, pierces the transversalis fascia and enters the rectus sheath behind rectus abdominis.",
+    "function": "Supplies the lower rectus abdominis, lower anterior abdominal wall and cremaster muscle and anastomoses with the superior epigastric artery.",
+    "details": [
+      ["Origin", "External iliac artery"],
+      ["Course", "Ascends in the extraperitoneal tissue and enters the rectus sheath behind rectus abdominis"],
+      ["Branches", "Cremasteric and muscular branches"],
+      ["Anastomoses", "Superior epigastric artery near the umbilicus"],
+      ["Supplies", "Rectus abdominis, lower anterior abdominal wall and cremaster"]
+    ],
+    "clinical": "It forms the lateral border of Hesselbach's triangle and is at risk during laparoscopic trocar insertion and inguinal hernia repair, where injury can cause a rectus sheath haematoma."
+  },
+  "inferior-gluteal-artery": {
+    "summary": "Branch of the anterior division of the internal iliac artery that leaves the pelvis below piriformis and supplies the buttock and posterior thigh.",
+    "location": "Pelvis and gluteal region, passing through the greater sciatic foramen below piriformis and descending between the greater trochanter and ischial tuberosity.",
+    "structure": "Arises from the anterior trunk of the internal iliac artery and passes down on the sacral plexus and piriformis. It leaves the pelvis through the lower part of the greater sciatic foramen below piriformis, medial to the sciatic nerve, and descends deep to gluteus maximus.",
+    "function": "Supplies gluteus maximus, the muscles of the posterior thigh, the sciatic nerve and the buttock and hip joint, and anastomoses in the trochanteric and cruciate networks.",
+    "details": [
+      ["Origin", "Anterior division of the internal iliac artery"],
+      ["Course", "Leaves the pelvis below piriformis and descends deep to gluteus maximus"],
+      ["Branches", "Muscular branches to gluteus maximus, piriformis and obturator internus, the artery to the sciatic nerve and inferior gluteal cutaneous branches"],
+      ["Anastomoses", "Medial circumflex femoral and first perforating arteries in the cruciate anastomosis"],
+      ["Supplies", "Gluteus maximus, posterior thigh muscles, sciatic nerve and gluteal skin"]
+    ],
+    "clinical": "It is at risk in posterior approaches to the hip and during deep gluteal injections, and it forms the main collateral connection between the internal iliac and femoral systems through the cruciate anastomosis."
+  },
+  "inferior-labial-artery": {
+    "summary": "Branch of the facial artery that supplies the lower lip, its mucous membrane and labial glands.",
+    "location": "Lower lip, arising from the facial artery near the angle of the mouth and running medially within the lip.",
+    "structure": "Arises from the facial artery near the corner of the mouth and passes forward beneath the triangularis and through orbicularis oris. It runs a tortuous course along the margin of the lower lip between the muscle and mucous membrane.",
+    "function": "Supplies the labial glands, mucous membrane and muscles of the lower lip and anastomoses with its fellow and the mental branch of the inferior alveolar artery.",
+    "details": [
+      ["Origin", "Facial artery"],
+      ["Course", "Runs medially in the lower lip between orbicularis oris and the mucosa"],
+      ["Anastomoses", "Opposite inferior labial artery and mental branch of the inferior alveolar artery"],
+      ["Supplies", "Labial glands, mucosa and muscles of the lower lip"]
+    ],
+    "clinical": "It can bleed briskly in lower lip lacerations or surgery, and it is ligated or compressed when reconstructing lip defects because of the rich anastomosis across the midline."
+  },
+  "inferior-mesenteric-artery": {
+    "summary": "Third main branch of the abdominal aorta that supplies the hindgut from the distal transverse colon to the upper anal canal.",
+    "location": "Lower posterior abdomen, arising from the anterior aspect of the abdominal aorta above its bifurcation and descending to the left.",
+    "structure": "Arises from the anterior aspect of the abdominal aorta at the level of the third lumbar vertebra and runs downward and to the left. It gives off the left colic, sigmoid and superior rectal arteries, which supply the hindgut.",
+    "function": "Supplies the distal transverse colon, descending colon, sigmoid colon and upper rectum and anastomoses with the superior mesenteric artery through the marginal artery.",
+    "details": [
+      ["Origin", "Abdominal aorta"],
+      ["Course", "Descends to the left from the anterior aorta at the level of the third lumbar vertebra"],
+      ["Branches", "Left colic, sigmoid and superior rectal arteries"],
+      ["Anastomoses", "Superior mesenteric artery through the marginal artery and Riolan's arcade"],
+      ["Supplies", "Hindgut from the distal transverse colon to the upper anal canal"]
+    ],
+    "clinical": "It is a key landmark in abdominal aortic aneurysm repair and rectal cancer surgery, and its territory is vulnerable to ischaemia at the splenic flexure and rectosigmoid junction, the watershed zones with the superior mesenteric and internal iliac circulations."
+  },
+  "inferior-pancreaticoduodenal-artery": {
+    "summary": "Branch of the superior mesenteric artery that supplies the head of the pancreas and the distal duodenum.",
+    "location": "Upper abdomen, arising from the superior mesenteric artery and passing to the right between the pancreas and the duodenum.",
+    "structure": "Arises from the superior mesenteric artery opposite the upper border of the inferior part of the duodenum and divides into anterior and posterior branches. These run between the pancreatic head and the duodenum and join the anterior and posterior superior pancreaticoduodenal arteries.",
+    "function": "Supplies the head of the pancreas, the inferior and ascending parts of the duodenum and anastomoses with the gastroduodenal circulation.",
+    "details": [
+      ["Origin", "Superior mesenteric artery"],
+      ["Course", "Passes to the right between the head of the pancreas and the duodenum"],
+      ["Branches", "Anterior and posterior branches"],
+      ["Anastomoses", "Anterior and posterior superior pancreaticoduodenal arteries"],
+      ["Supplies", "Pancreatic head and distal duodenum"]
+    ],
+    "clinical": "The pancreaticoduodenal arcade connects the coeliac trunk and superior mesenteric artery and provides collateral flow in coeliac stenosis, and its branches can bleed in pancreatic trauma or surgery."
+  },
+  "inferior-phrenic-artery": {
+    "summary": "Paired small arteries that supply the diaphragm and arise from the upper abdominal aorta or coeliac trunk.",
+    "location": "Upper posterior abdomen and diaphragm, arising from the aorta or coeliac trunk and diverging across the crura of the diaphragm.",
+    "structure": "The two arteries arise separately from the anterior aorta or coeliac trunk, or share a common trunk, and their origin varies considerably. They pass laterally across the crura of the diaphragm and divide into diaphragmatic branches and superior suprarenal arteries.",
+    "function": "Supplies the abdominal surface of the diaphragm and gives superior suprarenal branches to the adrenal glands.",
+    "details": [
+      ["Origin", "Abdominal aorta or coeliac trunk, with frequent variation"],
+      ["Course", "Pass laterally across the crura of the diaphragm"],
+      ["Branches", "Superior suprarenal arteries and diaphragmatic branches"],
+      ["Supplies", "Diaphragm and adrenal glands"]
+    ],
+    "clinical": "The right inferior phrenic artery often provides collateral blood supply to hepatocellular carcinoma, and it is a frequent target during transcatheter embolisation for liver tumours or haemorrhage."
+  },
+  "inferior-suprarenal-artery": {
+    "summary": "Small paired artery that arises from the renal artery and supplies the adrenal gland.",
+    "location": "Upper abdomen and retroperitoneum, arising from the renal artery near the hilum and ascending to the inferior surface of the adrenal gland.",
+    "structure": "Usually arises from the superior surface of the renal artery before its terminal division and passes upward to the adrenal gland. Its origin varies, and it enters the adrenal parenchyma and supplies adjacent connective tissue and ureter.",
+    "function": "Supplies the adrenal gland, adjoining ureter and surrounding tissues and joins the superior and middle suprarenal arteries in the gland.",
+    "details": [
+      ["Origin", "Renal artery, usually before its branches"],
+      ["Course", "Ascends from the renal artery to the adrenal gland"],
+      ["Anastomoses", "Superior and middle suprarenal arteries"],
+      ["Supplies", "Adrenal gland, ureter and adjacent tissue"]
+    ],
+    "clinical": "It is divided during live donor or radical nephrectomy and adrenalectomy, and the adrenal gland's triple arterial supply means it may remain perfused from superior and middle suprarenal branches even when this artery is small."
+  },
+  "infra-orbital-artery": {
+    "summary": "Branch of the maxillary artery that runs through the infraorbital groove and canal to supply the upper jaw, cheek and lower eyelid.",
+    "location": "Orbit floor and face, passing forward from the pterygopalatine fossa through the infraorbital canal and emerging at the infraorbital foramen below the orbit.",
+    "structure": "Arises from the maxillary artery in the pterygopalatine fossa and enters the orbit through the inferior orbital fissure. It runs along the infraorbital groove and canal with the infraorbital nerve and emerges on the face through the infraorbital foramen beneath levator labii superioris.",
+    "function": "Supplies the orbital floor, maxillary sinus and upper teeth and gums through its branches and the skin and muscles of the lower eyelid, cheek and upper lip on the face.",
+    "details": [
+      ["Origin", "Maxillary artery"],
+      ["Course", "Passes along the infraorbital groove and canal with the infraorbital nerve"],
+      ["Branches", "Orbital, anterior superior alveolar and facial branches"],
+      ["Supplies", "Orbital floor, maxillary sinus, upper anterior teeth, lower eyelid, cheek and upper lip"]
+    ],
+    "clinical": "It can be injured in orbital floor blowout fractures, causing cheek numbness and bleeding, and it is at risk during zygomaticomaxillary surgery and Caldwell-Luc procedures."
+  },
+  "insular-branches-of-middle-cerebral-artery-m2-segment": {
+    "summary": "Branches of the M2 segment of the middle cerebral artery that travel over the insula and supply the insular cortex.",
+    "location": "Lateral sulcus, lying on the surface of the insula after the middle cerebral artery turns around the limen insulae.",
+    "structure": "Arises from the M2 segment of the middle cerebral artery within the insular cistern and passes over the insular surface. These branches loop on the insula before continuing as opercular and cortical branches to the lateral surface of the hemisphere.",
+    "function": "Supplies the insular cortex and the extreme capsule and contributes branches that continue to the opercular cortex.",
+    "details": [
+      ["Origin", "M2 segment of the middle cerebral artery"],
+      ["Course", "Runs over the surface of the insula in the lateral sulcus"],
+      ["Branches", "Opercular and cortical continuation branches"],
+      ["Supplies", "Insular cortex, extreme capsule and adjacent opercular regions"]
+    ],
+    "clinical": "The M2 segment and its branches are a common site of middle cerebral artery occlusion, which can produce a large territory infarct with contralateral hemiparesis and aphasia when the dominant hemisphere is affected."
+  },
+  "internal-carotid-artery": {
+    "summary": "Major paired artery that supplies the brain, eyes and orbits and arises from the common carotid bifurcation in the neck.",
+    "location": "Neck, skull base and cranial cavity, ascending from the common carotid bifurcation to the carotid canal and running through the cavernous and supraclinoid regions.",
+    "structure": "Arises from the common carotid artery at the upper border of the thyroid cartilage and ascends in the carotid sheath without branches in the neck. It enters the carotid canal, passes through the cavernous sinus and divides into the anterior and middle cerebral arteries and gives off the ophthalmic, posterior communicating and anterior choroidal arteries.",
+    "function": "Supplies the ipsilateral eye and orbit and most of the cerebral hemisphere, including the cortical branches and deep perforating territories.",
+    "details": [
+      ["Origin", "Common carotid artery"],
+      ["Course", "Ascends in the neck, enters the carotid canal and passes through the cavernous sinus"],
+      ["Branches", "Ophthalmic, posterior communicating, anterior choroidal, anterior and middle cerebral arteries"],
+      ["Supplies", "Eye, orbit and most of the cerebral hemisphere"]
+    ],
+    "clinical": "Atherosclerotic stenosis at the carotid bifurcation can cause transient ischaemic attacks or stroke and is treated by carotid endarterectomy or stenting, while dissection of the cervical internal carotid artery can cause Horner syndrome and cerebral ischaemia."
+  },
+  "internal-iliac-artery": {
+    "summary": "Main artery of the pelvis that arises from the common iliac bifurcation and supplies pelvic walls, viscera, perineum and gluteal region.",
+    "location": "Pelvis, arising from the common iliac artery opposite the sacroiliac joint and descending to the upper margin of the greater sciatic foramen.",
+    "structure": "A short thick vessel from the common iliac artery that descends into the pelvis and divides into anterior and posterior divisions near the greater sciatic foramen. Its branches supply the pelvic viscera and walls and continue into the buttock and thigh.",
+    "function": "Supplies the pelvic organs, pelvic walls, perineum, external genitalia and gluteal region and forms collateral circulations with lumbar and femoral arteries.",
+    "details": [
+      ["Origin", "Common iliac artery"],
+      ["Course", "Descends into the pelvis and divides into anterior and posterior trunks at the greater sciatic foramen"],
+      ["Branches", "Anterior division branches such as obturator, internal pudendal, inferior gluteal and visceral arteries, and posterior division branches including iliolumbar, lateral sacral and superior gluteal arteries"],
+      ["Supplies", "Pelvic viscera and walls, perineum, gluteal region and medial thigh"]
+    ],
+    "clinical": "Its anterior division can be embolised to control pelvic haemorrhage, and injury during pelvic fracture or gynaecological surgery can cause severe retroperitoneal bleeding."
+  },
+  "internal-pudendal-artery": {
+    "summary": "Terminal branch of the anterior division of the internal iliac artery that supplies the perineum and external genitalia.",
+    "location": "Pelvis, gluteal region and perineum, leaving the pelvis through the greater sciatic foramen below piriformis and curving around the sacrospinous ligament into the lesser sciatic foramen.",
+    "structure": "Arises from the anterior trunk of the internal iliac artery and runs on the lateral pelvic wall. It exits through the greater sciatic foramen below piriformis, curves around the ischial spine and enters the perineum through the lesser sciatic foramen, where it runs in the pudendal canal.",
+    "function": "Supplies the muscles and skin of the perineum, the external anal and urethral sphincters and the erectile tissues of the external genitalia.",
+    "details": [
+      ["Origin", "Anterior division of the internal iliac artery"],
+      ["Course", "Passes through the greater sciatic foramen, around the ischial spine and through the lesser sciatic foramen into the pudendal canal"],
+      ["Branches", "Inferior rectal, perineal, deep artery of the penis or clitoris and dorsal artery of the penis or clitoris, plus posterior scrotal or labial branches"],
+      ["Supplies", "Perineum, anal and urethral sphincters and external genitalia"]
+    ],
+    "clinical": "It is blocked in the pudendal nerve block at the ischial spine, and it is at risk during pelvic and perineal surgery and is identified during embolisation for severe perineal bleeding."
+  },
+  "lacrimal-artery": {
+    "summary": "Branch of the ophthalmic artery that runs to the lacrimal gland and supplies the eyelids and conjunctiva.",
+    "location": "Orbit, arising from the ophthalmic artery near the optic canal and running forward along the upper border of lateral rectus with the lacrimal nerve.",
+    "structure": "Arises from the ophthalmic artery soon after it enters the orbit and accompanies the lacrimal nerve along the lateral rectus muscle to the lacrimal gland. It ends in branches to the eyelids and conjunctiva and anastomoses with the middle meningeal and deep temporal arteries.",
+    "function": "Supplies the lacrimal gland, lateral rectus and neighbouring muscles, eyelids and conjunctiva.",
+    "details": [
+      ["Origin", "Ophthalmic artery"],
+      ["Course", "Passes forward along the upper border of lateral rectus with the lacrimal nerve"],
+      ["Branches", "Branches to the lacrimal gland, lateral rectus, superior rectus and levator palpebrae superioris, and palpebral branches"],
+      ["Anastomoses", "Middle meningeal and deep temporal arteries"],
+      ["Supplies", "Lacrimal gland, lateral orbital muscles, eyelids and conjunctiva"]
+    ],
+    "clinical": "It can be injured during lateral orbitotomy or lacrimal gland biopsy, and its anastomosis with the middle meningeal artery is a route for collateral flow between the external and internal carotid systems."
+  },
+  "lateral-frontobasal-artery": {
+    "summary": "Branch of the middle cerebral artery that supplies the lateral part of the orbital surface of the frontal lobe.",
+    "location": "Base of the frontal lobe, arising from the middle cerebral artery in the lateral sulcus and passing forward over the orbital surface.",
+    "structure": "Arises from the middle cerebral artery and runs forward to the orbital surface of the frontal lobe. It divides into branches that supply the lateral orbital gyri and the anterior perforated region.",
+    "function": "Supplies the lateral orbital gyri of the frontal lobe, including parts of the orbitofrontal cortex.",
+    "details": [
+      ["Origin", "Middle cerebral artery"],
+      ["Course", "Passes forward from the lateral sulcus to the orbital surface of the frontal lobe"],
+      ["Supplies", "Lateral orbital gyri and orbitofrontal cortex"]
+    ],
+    "clinical": "It is a cortical branch of the middle cerebral artery and may be involved in middle cerebral artery territory infarcts; damage to the orbitofrontal region can alter social behaviour and decision making."
+  }
+}

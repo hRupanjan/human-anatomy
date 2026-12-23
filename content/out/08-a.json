@@ -1,0 +1,330 @@
+{
+  "musculocutaneous-nerve": {
+    "summary": "Mixed nerve of the anterior arm that supplies the elbow flexors and supinators and continues as the lateral cutaneous nerve of the forearm.",
+    "location": "Arises from the lateral cord of the brachial plexus in the axilla, pierces coracobrachialis, and runs down the arm between biceps brachii and brachialis to emerge lateral to the biceps tendon just above the elbow.",
+    "structure": "It carries fibres from C5 to C7, pierces coracobrachialis, gives branches to the anterior arm muscles, and ends as the lateral cutaneous nerve of the forearm. It frequently communicates with the median nerve, and its course through coracobrachialis is variable.",
+    "function": "It produces flexion of the elbow, supination of the forearm and weak shoulder flexion, and gives sensation to the lateral aspect of the forearm as far as the wrist.",
+    "details": [
+      ["Origin", "Lateral cord of the brachial plexus, root values C5 to C7"],
+      ["Course", "Pierces coracobrachialis and passes between biceps brachii and brachialis"],
+      ["Motor", "Coracobrachialis, biceps brachii and the greater part of brachialis"],
+      ["Sensory", "Lateral cutaneous nerve of the forearm supplies the skin of the lateral forearm to the wrist"],
+      ["Articular", "Small branches to the elbow joint and humerus"]
+    ],
+    "clinical": "Injury after shoulder trauma or shoulder surgery weakens elbow flexion and supination and causes numbness over the lateral forearm, with loss of the biceps reflex."
+  },
+  "medial-brachial-cutaneous-nerve": {
+    "summary": "Small purely sensory branch of the medial cord that supplies the skin on the medial side of the arm.",
+    "location": "It arises from the medial cord in the axilla, lies medial to the axillary and brachial veins, and pierces the deep fascia at about the middle of the arm to reach the skin above the elbow.",
+    "structure": "It is the smallest branch of the brachial plexus and carries fibres from C8 and T1. It communicates with the intercostobrachial nerve in the axilla and with the medial antebrachial cutaneous nerve near the elbow.",
+    "function": "It carries sensation from the skin of the medial arm down to the medial epicondyle and olecranon.",
+    "details": [
+      ["Origin", "Medial cord of the brachial plexus, root values C8 and T1"],
+      ["Course", "Passes through the axilla medial to the axillary vein and pierces the deep fascia at the middle of the arm"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the medial side of the arm down to the medial epicondyle and olecranon"],
+      ["Communicates with", "Intercostobrachial nerve and medial antebrachial cutaneous nerve"]
+    ],
+    "clinical": "It may be injured during axillary lymph node dissection, producing numbness along the medial arm."
+  },
+  "anterior-branch-of-medial-antebrachial-cutaneous-nerve": {
+    "summary": "Volar branch of the medial antebrachial cutaneous nerve that supplies skin on the ulnar side of the front of the forearm.",
+    "location": "It arises at about the middle of the arm where the medial antebrachial cutaneous nerve pierces the deep fascia, passes near the median cubital vein, and descends on the anterior ulnar side of the forearm to the wrist.",
+    "structure": "It is the larger of the two terminal branches of the medial antebrachial cutaneous nerve. It usually passes in front of the median cubital vein and communicates with the palmar cutaneous branch of the ulnar nerve.",
+    "function": "It carries sensation from the skin on the front and ulnar side of the forearm as far as the wrist.",
+    "details": [
+      ["Origin", "Medial antebrachial cutaneous nerve, root values C8 and T1"],
+      ["Course", "Often passes in front of the median cubital vein and descends on the anterior ulnar side of the forearm"],
+      ["Motor", "None"],
+      ["Sensory", "Skin on the anterior and ulnar side of the forearm as far as the wrist"]
+    ],
+    "clinical": "It is at risk during venepuncture or cutdown of the median cubital or basilic vein, and injury causes numbness or shooting pain along the ulnar side of the forearm."
+  },
+  "medial-antebrachial-cutaneous-nerve": {
+    "summary": "Sensory branch of the medial cord that supplies the skin of the medial forearm through anterior and posterior terminal branches.",
+    "location": "It arises from the medial cord in the axilla, descends medial to the brachial artery, and pierces the deep fascia with the basilic vein at about the middle of the arm.",
+    "structure": "It contains fibres from C8 and T1 and gives a small branch near the axilla to the skin over biceps brachii. At the middle of the arm it divides into an anterior (volar) branch and a posterior (ulnar) branch.",
+    "function": "It carries sensation from the skin over the medial forearm and the region of the medial epicondyle.",
+    "details": [
+      ["Origin", "Medial cord of the brachial plexus, root values C8 and T1"],
+      ["Course", "Descends medial to the brachial artery and pierces the deep fascia with the basilic vein at the middle of the arm"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the medial side of the forearm through its anterior and posterior branches"]
+    ],
+    "clinical": "Injury during brachial artery puncture, basilic vein cannulation or medial arm surgery causes sensory loss over the medial forearm."
+  },
+  "posterior-branch-of-medial-antebrachial-cutaneous-nerve": {
+    "summary": "Ulnar branch of the medial antebrachial cutaneous nerve that supplies skin on the ulnar side of the back of the forearm.",
+    "location": "It arises at the middle of the arm, passes obliquely along the medial side of the basilic vein in front of the medial epicondyle, and descends on the ulnar side of the back of the forearm to the wrist.",
+    "structure": "Also called the ulnar branch, it is one of the two terminal branches of the medial antebrachial cutaneous nerve. It communicates with the medial brachial cutaneous, dorsal antebrachial cutaneous and dorsal branch of the ulnar nerves.",
+    "function": "It carries sensation from the skin along the ulnar side of the posterior forearm as far as the wrist.",
+    "details": [
+      ["Origin", "Medial antebrachial cutaneous nerve, root values C8 and T1"],
+      ["Course", "Passes obliquely along the medial side of the basilic vein in front of the medial epicondyle to the back of the forearm"],
+      ["Motor", "None"],
+      ["Sensory", "Skin along the ulnar side of the posterior forearm as far as the wrist"]
+    ],
+    "clinical": "The posterior branch is at risk during surgical exposure of the medial elbow or cubital tunnel, and injury produces numbness on the ulnar side of the back of the forearm."
+  },
+  "deep-branch-of-ulnar-nerve": {
+    "summary": "Terminal motor branch of the ulnar nerve that crosses the deep palm with the deep palmar arch to supply most intrinsic hand muscles.",
+    "location": "It begins at the wrist within the fibrous tunnel between the pisiform and the hook of the hamate, passes between abductor digiti minimi and flexor digiti minimi brevis, perforates opponens digiti minimi, and crosses the deep palm beneath the flexor tendons.",
+    "structure": "It is accompanied by the deep palmar branch of the ulnar artery and lies within the tunnel of Guyon at the wrist. It supplies the hypothenar muscles at its origin and ends in branches to the deep intrinsic muscles and the wrist joint.",
+    "function": "It moves the hypothenar muscles, all the interossei, the third and fourth lumbricals, adductor pollicis and usually the deep head of flexor pollicis brevis, and gives articular filaments to the wrist.",
+    "details": [
+      ["Origin", "Terminal branch of the ulnar nerve at the wrist, root values C8 and T1"],
+      ["Course", "Passes between the pisiform and hook of hamate and crosses the deep palm with the deep palmar arch"],
+      ["Motor", "Hypothenar muscles, all palmar and dorsal interossei, third and fourth lumbricals, adductor pollicis and usually the deep head of flexor pollicis brevis"],
+      ["Sensory", "None; articular filaments to the wrist joint"]
+    ],
+    "clinical": "Compression in Guyon canal, for example from a hook of hamate fracture or repeated handlebar pressure, causes weakness and wasting of the intrinsic hand muscles without sensory loss."
+  },
+  "muscular-branches-of-ulnar-nerve": {
+    "summary": "Branches of the ulnar nerve arising near the elbow that move flexor carpi ulnaris and the ulnar half of flexor digitorum profundus.",
+    "location": "They arise from the ulnar nerve at the elbow and in the proximal forearm, close to where the nerve passes between the two heads of flexor carpi ulnaris.",
+    "structure": "Multiple small branches may supply each muscle, and their branching pattern varies considerably between individuals. They are the only motor branches the ulnar nerve gives in the forearm.",
+    "function": "They produce flexion and ulnar deviation of the wrist through flexor carpi ulnaris and flexion of the distal interphalangeal joints of the ring and little fingers through the ulnar half of flexor digitorum profundus.",
+    "details": [
+      ["Origin", "Ulnar nerve near the elbow, root values C8 and T1"],
+      ["Course", "Short branches entering flexor carpi ulnaris and the ulnar half of flexor digitorum profundus in the proximal forearm"],
+      ["Motor", "Flexor carpi ulnaris and the ulnar half of flexor digitorum profundus"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "They are affected in ulnar nerve lesions at or above the elbow, causing weakness of ulnar wrist flexion and of flexion at the distal joints of the ring and little fingers."
+  },
+  "palmar-branch-of-ulnar-nerve": {
+    "summary": "Small sensory branch of the ulnar nerve that supplies the skin over the medial wrist and hypothenar region.",
+    "location": "It arises about 5 cm proximal to the wrist from the ulnar nerve and passes across the flexor retinaculum on the lateral side of the pisiform, lying medial to and a little behind the ulnar artery.",
+    "structure": "It represents the continuation of the ulnar nerve as it crosses the flexor retinaculum on the lateral side of the pisiform. Some descriptions divide it into superficial and deep branches, while others regard those as branches of the main nerve.",
+    "function": "It carries sensation from a small area of skin on the medial side of the wrist and the palm over the hypothenar eminence.",
+    "details": [
+      ["Origin", "Ulnar nerve about 5 cm proximal to the wrist, root values C8 and T1"],
+      ["Course", "Crosses the flexor retinaculum on the lateral side of the pisiform, medial to and a little behind the ulnar artery"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of a small area on the medial side of the palmar wrist and hypothenar eminence"]
+    ],
+    "clinical": "Because it arises proximal to Guyon canal, sensation over the hypothenar eminence may be spared in compression of the ulnar nerve at the wrist."
+  },
+  "ulnar-nerve": {
+    "summary": "Major nerve of the medial upper limb that supplies the ulnar flexors of the forearm, most intrinsic hand muscles and sensation from the ulnar hand and digits.",
+    "location": "It arises from the medial cord in the axilla, descends medial to the brachial artery, passes behind the medial epicondyle in the cubital tunnel, runs down the ulnar side of the forearm with the ulnar artery, and enters the hand through Guyon canal.",
+    "structure": "It carries fibres from C8 and T1, occasionally with C7 fibres. In the arm it pierces the medial intermuscular septum to enter the posterior compartment with the superior ulnar collateral vessels, then passes behind the medial epicondyle. In the forearm it lies between flexor digitorum profundus and flexor digitorum superficialis, and at the wrist divides into superficial and deep branches.",
+    "function": "It moves flexor carpi ulnaris, the ulnar half of flexor digitorum profundus, the hypothenar muscles, all interossei, the medial two lumbricals and adductor pollicis. It supplies sensation to the medial palm and dorsum of the hand and the little finger and medial half of the ring finger.",
+    "details": [
+      ["Origin", "Medial cord of the brachial plexus, root values C8 and T1 (occasionally C7)"],
+      ["Course", "Passes behind the medial epicondyle in the cubital tunnel and descends along the ulnar side of the forearm with the ulnar artery"],
+      ["Motor", "Flexor carpi ulnaris, ulnar half of flexor digitorum profundus, hypothenar muscles, all interossei, third and fourth lumbricals and adductor pollicis"],
+      ["Sensory", "Skin of the medial palm and dorsum of the hand, the little finger and the medial half of the ring finger"]
+    ],
+    "clinical": "Compression behind the medial epicondyle (cubital tunnel syndrome) or at the wrist in Guyon canal causes numbness of the little finger and medial ring finger, weakness of the intrinsic hand muscles and, in severe cases, clawing of the ring and little fingers."
+  },
+  "dorsal-branch-of-ulnar-nerve": {
+    "summary": "Sensory branch of the ulnar nerve arising above the wrist that supplies the dorsum of the ulnar hand and ulnar digits.",
+    "location": "It arises about 5 cm proximal to the wrist, passes backwards beneath flexor carpi ulnaris, perforates the deep fascia, and runs along the ulnar side of the back of the wrist and hand.",
+    "structure": "It divides into two dorsal digital branches, one supplying the ulnar side of the little finger and the other the adjacent sides of the little and ring fingers. It sends a twig to join the superficial branch of the radial nerve and supplies the metacarpal region of the hand.",
+    "function": "It carries sensation from the skin of the ulnar side of the dorsum of the hand, the ulnar side of the little finger and the adjacent sides of the little and ring fingers.",
+    "details": [
+      ["Origin", "Ulnar nerve about 5 cm proximal to the wrist, root values C8 and T1"],
+      ["Course", "Passes backwards beneath flexor carpi ulnaris and pierces the deep fascia to run along the ulnar side of the back of the wrist"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the ulnar side of the dorsum of the hand and the dorsal aspects of the little finger and medial half of the ring finger"]
+    ],
+    "clinical": "Because it branches proximal to the wrist, dorsal sensation over the ulnar hand is usually spared in compression within Guyon canal, which helps localise an ulnar nerve lesion."
+  },
+  "dorsal-digital-branches-of-ulnar-nerve": {
+    "summary": "Terminal sensory branches of the dorsal branch of the ulnar nerve supplying the dorsal skin of the ulnar digits.",
+    "location": "They lie on the dorsum of the hand and digits and run with the dorsal digital arteries after arising from the dorsal branch of the ulnar nerve at the wrist.",
+    "structure": "There are two branches: one supplies the ulnar side of the little finger and the other the adjacent sides of the little and ring fingers. One sends a twig to join the superficial branch of the radial nerve for the adjoining sides of the middle and ring fingers.",
+    "function": "They carry sensation from the dorsal skin of the ulnar side of the little finger and the adjacent sides of the little and ring fingers.",
+    "details": [
+      ["Origin", "Dorsal branch of the ulnar nerve, root values C8 and T1"],
+      ["Course", "Run along the dorsum of the hand and digits with the dorsal digital arteries"],
+      ["Motor", "None"],
+      ["Sensory", "Skin over the ulnar side of the little finger and the adjacent sides of the little and ring fingers"]
+    ],
+    "clinical": "Their territory loses sensation in ulnar nerve lesions at or above the elbow, while the dorsum of the hand is often spared in wrist-level compression."
+  },
+  "common-palmar-digital-branches-of-ulnar-nerve": {
+    "summary": "Branch of the superficial ulnar nerve that runs toward the cleft between the ring and little fingers and divides into proper palmar digital branches.",
+    "location": "It arises in the palm from the superficial branch of the ulnar nerve and runs toward the cleft between the ring and little fingers.",
+    "structure": "It is a branch of the superficial branch of the ulnar nerve and divides into proper palmar digital nerves for the adjoining sides of the fourth and fifth digits.",
+    "function": "It carries sensation from the adjoining sides of the ring and little fingers.",
+    "details": [
+      ["Origin", "Superficial branch of the ulnar nerve, root values C8 and T1"],
+      ["Course", "Runs toward the cleft between the ring and little fingers"],
+      ["Motor", "None"],
+      ["Sensory", "Adjoining sides of the ring and little fingers through its proper palmar digital branches"]
+    ],
+    "clinical": "It is the palmar digital nerve at risk in lacerations between the ring and little fingers, which produce numbness on their adjoining sides."
+  },
+  "superficial-branch-of-ulnar-nerve": {
+    "summary": "Terminal branch of the ulnar nerve that moves palmaris brevis and supplies sensation to the ulnar hand and ulnar one and a half digits.",
+    "location": "It arises at the wrist inside Guyon canal and passes across the palm deep to the palmar aponeurosis, dividing into a proper palmar digital nerve and a common palmar digital nerve.",
+    "structure": "It is one of the two terminal branches of the ulnar nerve at the wrist. It supplies palmaris brevis and then divides into a common palmar digital nerve and a proper palmar digital nerve distributed like those of the median nerve.",
+    "function": "It moves palmaris brevis and carries sensation from the skin of the ulnar side of the palm, the little finger and the medial half of the ring finger.",
+    "details": [
+      ["Origin", "Ulnar nerve at the wrist, root values C8 and T1"],
+      ["Course", "Passes through Guyon canal and across the palm deep to the palmar aponeurosis"],
+      ["Motor", "Palmaris brevis"],
+      ["Sensory", "Skin of the ulnar side of the palm, the little finger and the medial half of the ring finger"]
+    ],
+    "clinical": "Compression of the superficial branch in Guyon canal causes numbness of the little finger and ulnar palm with preserved intrinsic muscle power."
+  },
+  "proper-palmar-digital-branches-of-ulnar-nerve": {
+    "summary": "Sensory branches of the superficial ulnar nerve that supply the palmar sides of the little finger and adjoining sides of the ring and little fingers.",
+    "location": "They arise in the palm from the superficial branch of the ulnar nerve and run along the sides of the fourth and fifth digits.",
+    "structure": "One proper palmar digital nerve supplies the medial side of the fifth digit, and the common palmar digital branch divides into two proper palmar digital nerves for the adjacent sides of the fourth and fifth digits.",
+    "function": "They carry sensation from the palmar skin of the little finger and the adjoining sides of the ring and little fingers, including the nail region.",
+    "details": [
+      ["Origin", "Superficial branch of the ulnar nerve, root values C8 and T1"],
+      ["Course", "Run along the sides of the fourth and fifth digits"],
+      ["Motor", "None"],
+      ["Sensory", "Palmar skin of the little finger and the adjoining sides of the ring and little fingers, including the nail region"]
+    ],
+    "clinical": "Lacerations or compression along the ulnar digits can numb the adjacent sides of the ring and little fingers, helping to localise the lesion distal to the wrist."
+  },
+  "axillary-nerve": {
+    "summary": "Branch of the posterior cord that winds around the surgical neck of the humerus to move the deltoid and teres minor and supply skin over the lateral shoulder.",
+    "location": "It arises from the posterior cord in the axilla, passes through the quadrangular space with the posterior circumflex humeral vessels, and winds around the surgical neck of the humerus deep to deltoid.",
+    "structure": "It carries fibres from C5 and C6. The quadrangular space is bounded by teres minor above, teres major below, the long head of triceps medially and the surgical neck laterally. It divides into an anterior branch that winds with the posterior circumflex humeral vessels beneath deltoid and a posterior branch that supplies teres minor and continues as the superior lateral brachial cutaneous nerve.",
+    "function": "It moves the deltoid and teres minor and supplies sensation to the skin over the lower two-thirds of the posterior deltoid region, with an articular branch to the shoulder joint.",
+    "details": [
+      ["Origin", "Posterior cord of the brachial plexus, root values C5 and C6"],
+      ["Course", "Passes through the quadrangular space and winds around the surgical neck of the humerus with the posterior circumflex humeral vessels"],
+      ["Motor", "Deltoid and teres minor"],
+      ["Sensory", "Superior lateral brachial cutaneous nerve supplies skin over the lower two-thirds of the posterior deltoid region"],
+      ["Articular", "Branch to the shoulder joint"]
+    ],
+    "clinical": "It is injured in surgical neck fractures of the humerus, anterior shoulder dislocation and misplaced deep intramuscular injections, causing deltoid weakness and numbness over the lateral shoulder."
+  },
+  "muscular-branches-of-axillary-nerve": {
+    "summary": "Short motor branches of the axillary nerve that supply the deltoid and teres minor muscles.",
+    "location": "They arise from the axillary nerve in the quadrangular space and as its anterior and posterior branches wind around the surgical neck of the humerus deep to the deltoid.",
+    "structure": "The anterior branch gives branches to the anterior and middle parts of deltoid, while the posterior branch supplies teres minor and the posterior part of deltoid.",
+    "function": "They produce abduction and flexion and extension of the shoulder through the deltoid and external rotation through teres minor.",
+    "details": [
+      ["Origin", "Axillary nerve, root values C5 and C6"],
+      ["Course", "Arise as the axillary nerve passes through the quadrangular space and winds around the surgical neck of the humerus"],
+      ["Motor", "Deltoid and teres minor"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "They are affected together in axillary nerve injury after shoulder dislocation or proximal humeral fracture, producing weakness of shoulder abduction and external rotation and later deltoid wasting."
+  },
+  "superior-lateral-brachial-cutaneous-nerve": {
+    "summary": "Cutaneous continuation of the posterior branch of the axillary nerve that supplies skin over the lower posterior deltoid and upper lateral arm.",
+    "location": "It arises from the posterior branch of the axillary nerve, pierces the deep fascia and sweeps around the posterior border of the deltoid to reach the skin of the lower posterior deltoid and long head of triceps.",
+    "structure": "It carries fibres from C5 and C6 and is the terminal continuation of the posterior branch of the axillary nerve.",
+    "function": "It carries sensation from the skin over the lower two-thirds of the posterior part of deltoid and the skin covering the long head of triceps.",
+    "details": [
+      ["Origin", "Posterior branch of the axillary nerve, root values C5 and C6"],
+      ["Course", "Pierces the deep fascia and sweeps around the posterior border of the deltoid"],
+      ["Motor", "None"],
+      ["Sensory", "Skin over the lower two-thirds of the posterior deltoid and the upper long head of triceps"]
+    ],
+    "clinical": "Numbness in its territory over the lateral shoulder is a reliable sign of axillary nerve injury after shoulder dislocation or surgical neck fracture."
+  },
+  "inferior-lateral-brachial-cutaneous-nerve": {
+    "summary": "Sensory branch of the radial nerve that supplies the skin on the lower lateral aspect of the arm.",
+    "location": "It arises from the radial nerve in the posterior compartment of the arm, pierces the deep fascia on the lateral side and passes over the lower lateral aspect of the arm above the elbow.",
+    "structure": "It is a small branch of the radial nerve carrying fibres from C5 and C6. It becomes superficial below the deltoid insertion and supplies the lower lateral and posterolateral arm.",
+    "function": "It carries sensation from the skin over the lower lateral and posterolateral arm.",
+    "details": [
+      ["Origin", "Radial nerve in the arm, root values C5 and C6"],
+      ["Course", "Pierces the deep fascia on the lateral side of the arm and passes over the lower lateral aspect"],
+      ["Motor", "None"],
+      ["Sensory", "Skin over the lower lateral and posterolateral arm"]
+    ],
+    "clinical": "It is affected by radial nerve compression or fracture in the spiral groove, giving numbness over the lower lateral arm."
+  },
+  "muscular-branches-of-radial-nerve": {
+    "summary": "Branches of the radial nerve that supply the triceps brachii, anconeus, brachioradialis, extensor carpi radialis longus and part of brachialis.",
+    "location": "They arise from the radial nerve in the axilla and posterior compartment of the arm, grouped as medial, posterior and lateral branches, with the lateral group arising near the elbow.",
+    "structure": "The medial group supplies the medial head of triceps and runs close to the ulnar nerve. The posterior group supplies the medial and lateral heads of triceps and anconeus, and the lateral group supplies brachioradialis, extensor carpi radialis longus and the lateral part of brachialis.",
+    "function": "They produce extension of the elbow through triceps brachii and anconeus, flexion of the forearm in the mid-prone position through brachioradialis and brachialis, and extension and radial deviation of the wrist through extensor carpi radialis longus.",
+    "details": [
+      ["Origin", "Radial nerve in the axilla and posterior compartment of the arm, root values C5 to C8"],
+      ["Course", "Grouped as medial, posterior and lateral branches given off before the radial nerve reaches the elbow"],
+      ["Motor", "Triceps brachii, anconeus, brachioradialis, extensor carpi radialis longus and part of brachialis"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "Branches to the long and lateral heads arise high in the axilla, so triceps power is often preserved in fractures of the humeral shaft but is weak in axillary compression from crutches."
+  },
+  "posterior-antebrachial-cutaneous-nerve": {
+    "summary": "Cutaneous branch of the radial nerve in the posterior arm that supplies the skin of the back of the forearm.",
+    "location": "It arises from the radial nerve in the posterior compartment of the arm, perforates the lateral head of triceps, and descends along the lateral side of the arm and elbow to the back of the forearm and wrist.",
+    "structure": "It often arises together with the posterior cutaneous nerve of the arm. A smaller upper branch passes in front of the elbow near the cephalic vein, and the lower branch pierces the deep fascia below the deltoid insertion and joins the lateral antebrachial cutaneous nerve near its end.",
+    "function": "It carries sensation from the skin of the posterior and lateral aspects of the forearm down to the wrist.",
+    "details": [
+      ["Origin", "Radial nerve in the posterior compartment of the arm, root values C5 to C8"],
+      ["Course", "Pierces the lateral head of triceps and descends along the lateral side of the arm and back of the forearm"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the posterior and lateral aspects of the forearm down to the wrist"]
+    ],
+    "clinical": "It may be injured in trauma or surgery of the posterior arm, producing numbness over the back of the forearm."
+  },
+  "radial-nerve": {
+    "summary": "Largest branch of the posterior cord that supplies the extensor muscles of the arm and forearm and sensation from the back of the arm, forearm and lateral hand.",
+    "location": "It arises from the posterior cord in the axilla, passes behind the axillary and brachial arteries into the radial groove of the humerus, pierces the lateral intermuscular septum, and divides into superficial and deep branches near the lateral epicondyle.",
+    "structure": "It carries fibres from C5 to C8 and T1. In the arm it runs with the profunda brachii artery between the lateral and medial heads of triceps, then crosses the lateral epicondyle anteriorly. Its superficial branch is sensory and its deep branch is motor and continues as the posterior interosseous nerve.",
+    "function": "It moves triceps brachii, anconeus, brachioradialis and extensor carpi radialis longus, and through its deep branch the remaining extensors of the forearm. It supplies sensation to the posterior arm and forearm and the lateral dorsum of the hand and lateral three and a half digits.",
+    "details": [
+      ["Origin", "Posterior cord of the brachial plexus, root values C5 to C8 and T1"],
+      ["Course", "Runs in the radial groove of the humerus with the profunda brachii artery and pierces the lateral intermuscular septum to enter the anterior compartment"],
+      ["Motor", "Triceps brachii, anconeus, brachioradialis, extensor carpi radialis longus and the remaining forearm extensors through its deep branch"],
+      ["Sensory", "Posterior arm and forearm, and the lateral dorsum of the hand and lateral three and a half digits"]
+    ],
+    "clinical": "Midshaft fracture of the humerus or prolonged external compression in the spiral groove damages the nerve, causing wrist drop with weakness of wrist and finger extension while triceps power is often preserved."
+  },
+  "deep-branch-of-radial-nerve": {
+    "summary": "Motor terminal branch of the radial nerve that winds round the radius through the supinator to supply the extensor muscles of the forearm.",
+    "location": "It arises from the radial nerve near the lateral epicondyle, winds around the lateral side of the radius between the two layers of supinator, and enters the posterior compartment to continue as the posterior interosseous nerve.",
+    "structure": "It carries fibres from C7 and C8 and passes through the supinator, where it is related to the fibrous arcade of Frohse. It is mainly motor, supplying the extensor muscles, and gives articular filaments to the carpal and metacarpal joints.",
+    "function": "It moves supinator, extensor carpi radialis brevis, extensor digitorum, extensor digiti minimi, extensor carpi ulnaris and the long thumb and index extensors, producing extension of the wrist and digits and supination.",
+    "details": [
+      ["Origin", "Radial nerve at the level of the lateral epicondyle, root values C7 and C8"],
+      ["Course", "Winds around the lateral side of the radius between the two layers of supinator and continues as the posterior interosseous nerve"],
+      ["Motor", "Supinator, extensor carpi radialis brevis and most other extensors of the forearm"],
+      ["Sensory", "None to skin; articular filaments to carpal and metacarpal joints"]
+    ],
+    "clinical": "Compression at the arcade of Frohse or injury from a radial head dislocation or Monteggia fracture weakens finger and thumb extension and causes radial deviation on wrist extension, with no sensory loss."
+  },
+  "posterior-interosseous-nerve-of-forearm": {
+    "summary": "Motor continuation of the deep branch of the radial nerve that supplies the extensor muscles of the forearm and ends on the back of the carpus.",
+    "location": "It begins as the deep branch of the radial nerve crosses the supinator by the arcade of Frohse, then descends along the interosseous membrane deep to extensor pollicis longus to the back of the carpus.",
+    "structure": "It carries fibres from C7 and C8 and is smaller than the deep branch from which it continues. It ends in a small gangliform enlargement that gives filaments to the ligaments and joints of the carpus and sends proprioceptive fibres to the distal radioulnar joint.",
+    "function": "It moves extensor carpi radialis brevis, supinator, extensor digitorum, extensor digiti minimi, extensor carpi ulnaris and the muscles that abduct and extend the thumb and index finger.",
+    "details": [
+      ["Origin", "Continuation of the deep branch of the radial nerve after it crosses the supinator, root values C7 and C8"],
+      ["Course", "Descends along the interosseous membrane and ends on the back of the carpus in a small gangliform enlargement"],
+      ["Motor", "Extensor carpi radialis brevis, supinator, extensor digitorum, extensor digiti minimi, extensor carpi ulnaris, abductor pollicis longus, extensor pollicis brevis, extensor pollicis longus and extensor indicis"],
+      ["Sensory", "No cutaneous supply; proprioceptive fibres to the distal radioulnar joint and articular filaments to the carpus"]
+    ],
+    "clinical": "Entrapment at the arcade of Frohse or injury in a Monteggia fracture produces finger drop and weakness of thumb extension with radial deviation on wrist extension, without sensory loss."
+  },
+  "dorsal-digital-branches-of-radial-nerve": {
+    "summary": "Terminal sensory branches of the superficial radial nerve that supply the dorsal skin of the lateral digits.",
+    "location": "They lie on the dorsum of the hand and digits and run with the dorsal digital arteries after arising from the superficial branch of the radial nerve at the wrist.",
+    "structure": "They are the digital terminals of the medial and lateral branches of the superficial radial nerve and communicate with the dorsal branch of the ulnar nerve and the lateral antebrachial cutaneous nerve.",
+    "function": "They carry sensation from the skin over the dorsolateral aspect of the lateral three and a half digits.",
+    "details": [
+      ["Origin", "Superficial branch of the radial nerve, root values C5 to C8 and T1"],
+      ["Course", "Run along the dorsum of the digits with the dorsal digital arteries"],
+      ["Motor", "None"],
+      ["Sensory", "Skin over the dorsolateral aspect of the lateral three and a half digits"]
+    ],
+    "clinical": "They are at risk in dorsal hand lacerations and surgery around the anatomical snuffbox, causing numbness over the dorsolateral digits."
+  },
+  "superficial-branch-of-radial-nerve": {
+    "summary": "Purely sensory terminal branch of the radial nerve that supplies the dorsolateral hand and the lateral three and a half digits.",
+    "location": "It arises in the cubital fossa, passes down the radial side of the forearm deep to brachioradialis and lateral to the radial artery, and becomes subcutaneous about 7 cm above the wrist by piercing the deep fascia beneath the brachioradialis tendon.",
+    "structure": "It lies lateral to the radial artery at first, then behind brachioradialis, and quits the artery about 7 cm above the wrist. It divides into a smaller lateral branch to the radial side of the thumb and a medial branch that divides into four dorsal digital nerves.",
+    "function": "It carries sensation from the radial side of the dorsum of the hand, the thumb and the dorsolateral parts of the lateral three and a half digits.",
+    "details": [
+      ["Origin", "Radial nerve in the cubital fossa, root values C5 to C8 and T1"],
+      ["Course", "Descends along the radial side of the forearm under brachioradialis and becomes subcutaneous about 7 cm above the wrist"],
+      ["Motor", "None"],
+      ["Sensory", "Skin of the radial side of the dorsum of the hand and the dorsolateral aspects of the lateral three and a half digits"]
+    ],
+    "clinical": "Compression at the wrist by a tight watch strap, bracelet or handcuff causes pain and numbness over the dorsoradial hand, known as Wartenberg syndrome."
+  }
+}

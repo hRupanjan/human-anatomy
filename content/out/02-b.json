@@ -1,0 +1,303 @@
+{
+  "zona-orbicularis": {
+    "summary": "A collar of circular capsular fibres around the femoral neck that acts as a locking ring for the hip joint.",
+    "location": "It lies within the fibrous capsule of the hip joint, encircling the femoral neck just deep to the longitudinal capsular ligaments.",
+    "structure": "It is formed by the circular fibres of the articular capsule, most abundant at the lower and posterior parts of the capsule. Anteriorly it blends with the deep surface of the iliofemoral ligament.",
+    "function": "It narrows around the femoral neck and helps hold the head in the acetabulum, especially under distraction. It also tightens when the iliopsoas contracts.",
+    "details": [
+      ["Type", "Circular capsular fibres of hip joint"],
+      ["Connects", "Encircles the femoral neck"],
+      ["Resists", "Distraction of the hip joint"]
+    ],
+    "clinical": "It is an important landmark in hip arthroscopy and contributes to stability after hip dislocation or capsular injury."
+  },
+  "descending-part-of-iliofemoral-ligament": {
+    "summary": "The vertical band of the iliofemoral ligament, the strongest ligament of the hip, running from the ilium to the intertrochanteric line.",
+    "location": "It lies on the front of the hip joint, descending from the anterior inferior iliac spine to the lower intertrochanteric line.",
+    "structure": "It forms the medial, descending limb of the Y-shaped iliofemoral ligament and is attached above to the anterior inferior iliac spine. Below it fans out to the intertrochanteric line of the femur.",
+    "function": "It becomes taut in hip extension and resists extension and external rotation, helping the body stay upright with minimal muscle effort.",
+    "details": [
+      ["Type", "Capsular ligament of hip joint"],
+      ["Connects", "Anterior inferior iliac spine and intertrochanteric line"],
+      ["Resists", "Hip extension and external rotation"]
+    ],
+    "clinical": "It is a major restraint to hip extension and tightness of the iliofemoral complex is assessed in hip flexion contracture, including during the Thomas test."
+  },
+  "transverse-part-of-iliofemoral-ligament": {
+    "summary": "The horizontal band of the iliofemoral ligament, passing from the ilium to the greater trochanter and limiting hip rotation.",
+    "location": "It lies on the upper lateral part of the front of the hip capsule, running from the ilium to the greater trochanter.",
+    "structure": "It is the transverse limb of the Y-shaped iliofemoral ligament and attaches above to the ilium near the anterior inferior iliac spine and below to the tubercle at the upper end of the intertrochanteric line near the greater trochanter.",
+    "function": "It resists external rotation and adduction of the hip and reinforces the anterior capsule.",
+    "details": [
+      ["Type", "Capsular ligament of hip joint"],
+      ["Connects", "Ilium near the anterior inferior iliac spine and greater trochanter"],
+      ["Resists", "External rotation and adduction of the hip"]
+    ],
+    "clinical": "It tightens in hip extension and aids standing balance; tears are uncommon but can accompany hip dislocation."
+  },
+  "dorsal-metatarsal-ligaments": {
+    "summary": "Short fibrous bands connecting the bases of adjacent metatarsals on the dorsal surface of the foot.",
+    "location": "They lie on the dorsum of the foot between the bases of the second to fifth metatarsals.",
+    "structure": "They are transverse bands that connect the dorsal surfaces of adjacent metatarsal bases and blend with the joint capsules of the intermetatarsal joints. They are thinner than their plantar counterparts.",
+    "function": "They stabilise the intermetatarsal joints, limit movement between the metatarsal bases and help maintain the transverse arch.",
+    "details": [
+      ["Type", "Intermetatarsal ligaments (fibrous)"],
+      ["Connects", "Bases of adjacent metatarsals"],
+      ["Resists", "Separation and excessive movement between metatarsal bases"]
+    ],
+    "clinical": "They may be injured in Lisfranc-type injuries at the tarsometatarsal and intermetatarsal joints, though the main Lisfranc ligament runs from the medial cuneiform to the second metatarsal."
+  },
+  "intersesamoid-ligament": {
+    "summary": "A thick fibrous band joining the two sesamoid bones beneath the head of the first metatarsal.",
+    "location": "It lies on the plantar aspect of the first metatarsophalangeal joint, between the medial and lateral sesamoid bones.",
+    "structure": "It is a strong transverse band connecting the sesamoids and blending with the plantar plate of the first metatarsophalangeal joint. It forms a groove through which the tendon of flexor hallucis longus passes.",
+    "function": "It stabilises the sesamoids, protects the flexor hallucis longus tendon and distributes load beneath the first metatarsal head.",
+    "details": [
+      ["Type", "Sesamoid ligament of the foot"],
+      ["Connects", "Medial and lateral sesamoid bones of the first metatarsophalangeal joint"],
+      ["Resists", "Separation of the sesamoids and displacement of the flexor hallucis longus tendon"]
+    ],
+    "clinical": "It can rupture or become injured in turf toe injuries, allowing the sesamoids to separate."
+  },
+  "metatarsal-interosseous-ligaments": {
+    "summary": "Strong fibrous bands between the bases of adjacent metatarsals that fill the distal parts of the intermetatarsal joint spaces.",
+    "location": "They lie between the bases of the metatarsals, deep to the dorsal and plantar metatarsal ligaments.",
+    "structure": "They are short, strong bands connecting the non-articular contiguous surfaces of adjacent metatarsal bases just distal to their articular facets. They are part of the intermetatarsal joints and are strongest in the lateral metatarsals.",
+    "function": "They bind the metatarsal bases together and restrict independent movement between them, contributing to stability of the transverse arch.",
+    "details": [
+      ["Type", "Interosseous intermetatarsal ligaments"],
+      ["Connects", "Adjacent metatarsal bases"],
+      ["Resists", "Separation and gliding between metatarsal bases"]
+    ],
+    "clinical": "Along with the other intermetatarsal ligaments they can be injured in high-energy midfoot sprains or Lisfranc fracture-dislocations."
+  },
+  "plantar-metatarsal-ligaments": {
+    "summary": "Fibrous bands connecting the bases of adjacent metatarsals on the plantar surface of the foot.",
+    "location": "They lie on the sole of the foot between the bases of the second to fifth metatarsals.",
+    "structure": "They are short bands that connect the plantar surfaces of adjacent metatarsal bases and blend with the joint capsules and the deep transverse structures of the sole. They are stronger than the dorsal metatarsal ligaments.",
+    "function": "They stabilise the intermetatarsal joints and resist separation of the metatarsal bases during weight-bearing.",
+    "details": [
+      ["Type", "Plantar intermetatarsal ligaments"],
+      ["Connects", "Plantar surfaces of adjacent metatarsal bases"],
+      ["Resists", "Separation and excessive movement of metatarsal bases"]
+    ],
+    "clinical": "They are part of the ligamentous support of the midfoot and can be torn in midfoot sprains."
+  },
+  "articular-capsule-of-interphalangeal-joint-of-great-toe": {
+    "summary": "The fibrous envelope around the interphalangeal joint of the great toe, attached to the phalanges and lined by synovium.",
+    "location": "It surrounds the joint between the proximal and distal phalanges of the great toe.",
+    "structure": "It attaches to the margins of the articular surfaces of the proximal and distal phalanges and is thickened on each side by collateral ligaments. Its plantar aspect is reinforced by a thick fibrocartilaginous plantar ligament.",
+    "function": "It encloses synovial fluid and stabilises the joint while allowing flexion and extension of the great toe during gait.",
+    "details": [
+      ["Type", "Synovial joint capsule"],
+      ["Connects", "Proximal and distal phalanges of the great toe"],
+      ["Resists", "Lateral, medial and hyperextension movement"],
+      ["Relations", "Reinforced by collateral and plantar ligaments"]
+    ],
+    "clinical": "It can be damaged in stubbed-toe injuries, and the joint may develop osteoarthritis or gout."
+  },
+  "articular-capsules-of-distal-interphalangeal-joints-of-foot": {
+    "summary": "The fibrous capsules enclosing the distal interphalangeal joints of the lesser toes.",
+    "location": "They surround the joints between the middle and distal phalanges of the second to fifth toes.",
+    "structure": "Each capsule attaches to the margins of the articular surfaces of the middle and distal phalanges and is strengthened by collateral ligaments laterally and a plantar ligament underneath.",
+    "function": "Each capsule encloses the synovial cavity and stabilises the joint during toe flexion and extension.",
+    "details": [
+      ["Type", "Synovial joint capsules"],
+      ["Connects", "Middle and distal phalanges of toes 2 to 5"],
+      ["Resists", "Lateral deviation and hyperextension"]
+    ],
+    "clinical": "They are small joints that can be affected by osteoarthritis, deformity or injury, though less commonly than the metatarsophalangeal joints."
+  },
+  "articular-capsules-of-proximal-interphalangeal-joints-of-foot": {
+    "summary": "The fibrous capsules enclosing the proximal interphalangeal joints of the lesser toes.",
+    "location": "They surround the joints between the proximal and middle phalanges of the second to fifth toes.",
+    "structure": "Each capsule attaches to the margins of the proximal and middle phalanges and is reinforced by collateral ligaments and a plantar fibrocartilaginous plate.",
+    "function": "They enclose the joint cavities and provide stability while permitting flexion and extension of the lesser toes.",
+    "details": [
+      ["Type", "Synovial joint capsules"],
+      ["Connects", "Proximal and middle phalanges of toes 2 to 5"],
+      ["Resists", "Lateral deviation and hyperextension"]
+    ],
+    "clinical": "Contraction of the capsule and plantar plate at these joints contributes to hammer toe and claw toe deformities."
+  },
+  "collateral-interphalangeal-ligaments-of-foot": {
+    "summary": "Fibrous bands on each side of the interphalangeal joints of the toes that stabilise them against sideways movement.",
+    "location": "They lie on the medial and lateral sides of the interphalangeal joints of the toes, deep to the extensor and flexor tendons.",
+    "structure": "They are strong bands attached to the sides of the head of the more proximal phalanx and to the base of the more distal phalanx. They blend with the joint capsule.",
+    "function": "They resist varus and valgus stress and prevent sideways deviation of the toes.",
+    "details": [
+      ["Type", "Collateral ligaments of the interphalangeal joints"],
+      ["Connects", "Adjacent phalanges of the toes"],
+      ["Resists", "Medial and lateral deviation of the interphalangeal joints"]
+    ],
+    "clinical": "They may be sprained or torn when a toe is stubbed or forcibly bent sideways."
+  },
+  "plantar-interphalangeal-ligaments": {
+    "summary": "Thick fibrocartilaginous plates on the plantar aspect of the interphalangeal joints of the toes.",
+    "location": "They lie on the sole aspect of the interphalangeal joints of the toes, between the flexor tendons and the joint capsule.",
+    "structure": "Each is a dense fibrocartilaginous plate attached distally to the base of the distal phalanx and proximally to the neck of the more proximal phalanx. Its central part is thin and flexible and its fibres run longitudinally.",
+    "function": "They support the interphalangeal joints during weight-bearing, resist hyperextension and form a gliding surface for the flexor tendons.",
+    "details": [
+      ["Type", "Plantar ligaments (plantar plates)"],
+      ["Connects", "Adjacent phalanges at the interphalangeal joints"],
+      ["Resists", "Hyperextension of the interphalangeal joints"]
+    ],
+    "clinical": "They can be injured by forced hyperextension of a toe, though they are less commonly affected than the plantar plates of the metatarsophalangeal joints."
+  },
+  "dorsal-cuboideonavicular-ligament": {
+    "summary": "A small fibrous bundle joining the dorsal surfaces of the cuboid and navicular bones.",
+    "location": "It lies on the dorsum of the midfoot, between the cuboid and the navicular.",
+    "structure": "It consists of transverse fibres connecting the dorsal surfaces of the cuboid and navicular bones across the cuboideonavicular joint. It is a flat band lying deep to the tendons of the dorsal compartment.",
+    "function": "It stabilises the cuboideonavicular joint and resists separation of the two bones on the dorsal side.",
+    "details": [
+      ["Type", "Intertarsal ligament (dorsal)"],
+      ["Connects", "Dorsal surfaces of cuboid and navicular"],
+      ["Resists", "Separation and dorsal displacement at the cuboideonavicular joint"]
+    ],
+    "clinical": "It is a minor stabiliser of the midfoot and is rarely injured in isolation; cuboideonavicular sprains are uncommon."
+  },
+  "plantar-cuboideonavicular-ligament": {
+    "summary": "A fibrous band connecting the plantar surfaces of the cuboid and navicular bones.",
+    "location": "It lies on the plantar aspect of the midfoot between the cuboid and navicular.",
+    "structure": "It is a flat band of transverse fibres joining the plantar surfaces of the cuboid and navicular bones, deep to the long plantar ligament. It reinforces the cuboideonavicular joint from below.",
+    "function": "It stabilises the cuboideonavicular joint and resists plantar separation of the cuboid and navicular.",
+    "details": [
+      ["Type", "Intertarsal ligament (plantar)"],
+      ["Connects", "Plantar surfaces of cuboid and navicular"],
+      ["Resists", "Separation of the cuboid and navicular"]
+    ],
+    "clinical": "It forms a small part of the midfoot support and is rarely injured alone."
+  },
+  "cuneocuboid-interosseous-ligament": {
+    "summary": "Strong short fibres between the lateral cuneiform and the cuboid, deep to the dorsal and plantar cuneocuboid ligaments.",
+    "location": "It lies between the lateral cuneiform and the cuboid, in the deep part of the cuneocuboid joint.",
+    "structure": "It consists of short, strong interosseous fibres connecting the lateral cuneiform to the cuboid. It is surrounded by the joint capsule and is the strongest of the cuneocuboid ligaments.",
+    "function": "It binds the lateral cuneiform and cuboid together and resists separation and shearing during midfoot loading.",
+    "details": [
+      ["Type", "Interosseous intertarsal ligament"],
+      ["Connects", "Lateral cuneiform and cuboid"],
+      ["Resists", "Separation and gliding between the lateral cuneiform and cuboid"]
+    ],
+    "clinical": "It contributes to midfoot stability and may be injured in severe midfoot sprains or fracture-dislocations."
+  },
+  "dorsal-cuneocuboid-ligament": {
+    "summary": "Fibrous bands connecting the dorsal surface of the cuboid to the lateral surface of the cuneiform bones.",
+    "location": "It lies on the dorsum of the midfoot, between the cuboid and the lateral cuneiform.",
+    "structure": "It consists of flat fibrous bands that pass from the dorsal surface of the cuboid to the lateral aspects of the cuneiform bones. Its fibres blend with the dorsal capsule of the cuneocuboid joint.",
+    "function": "It stabilises the cuneocuboid joint on the dorsal side and resists separation of the bones.",
+    "details": [
+      ["Type", "Dorsal intertarsal ligament"],
+      ["Connects", "Dorsal cuboid and lateral cuneiform"],
+      ["Resists", "Dorsal separation at the cuneocuboid joint"]
+    ],
+    "clinical": "It is a minor midfoot ligament and is rarely injured in isolation."
+  },
+  "plantar-cuneocuboid-ligament": {
+    "summary": "A fibrous band connecting the plantar surface of the cuboid to the lateral surface of the cuneiform bones.",
+    "location": "It lies on the sole of the midfoot between the cuboid and the lateral cuneiform.",
+    "structure": "It is a fibrous band that runs between the plantar surfaces of the cuboid and the lateral cuneiform bones. Its fibres blend with the joint capsule and neighbouring plantar tarsal ligaments.",
+    "function": "It supports the cuneocuboid joint from below and resists plantar separation of the two bones.",
+    "details": [
+      ["Type", "Plantar intertarsal ligament"],
+      ["Connects", "Plantar cuboid and lateral cuneiform"],
+      ["Resists", "Plantar separation at the cuneocuboid joint"]
+    ],
+    "clinical": "It is a small stabiliser of the lateral midfoot and is uncommonly injured alone."
+  },
+  "dorsal-cuneonavicular-ligaments": {
+    "summary": "Fibrous bands joining the dorsal surface of the navicular to the dorsal surfaces of the three cuneiform bones.",
+    "location": "They lie on the dorsum of the midfoot, between the navicular and the medial, intermediate and lateral cuneiforms.",
+    "structure": "They are flat transverse and oblique bands that pass from the navicular to each of the three cuneiform bones. They blend with the fibrous capsule of the cuneonavicular joint.",
+    "function": "They stabilise the cuneonavicular joint on the dorsal side and maintain the alignment of the navicular with the cuneiforms.",
+    "details": [
+      ["Type", "Dorsal intertarsal ligaments"],
+      ["Connects", "Dorsal navicular and the three cuneiforms"],
+      ["Resists", "Dorsal separation at the cuneonavicular joint"]
+    ],
+    "clinical": "They form part of the dorsal midfoot capsule and may be sprained in midfoot injuries."
+  },
+  "plantar-cuneonavicular-ligaments": {
+    "summary": "Fibrous bands connecting the plantar surface of the navicular to the adjacent surfaces of the three cuneiform bones.",
+    "location": "They lie on the plantar aspect of the midfoot, deep to the long plantar ligament and tendons.",
+    "structure": "They are strong bands that pass from the plantar surface of the navicular to the plantar surfaces of the three cuneiforms. They blend with the joint capsule and adjacent plantar midfoot ligaments.",
+    "function": "They support the cuneonavicular joint from below and resist plantar separation, helping to maintain the medial longitudinal arch.",
+    "details": [
+      ["Type", "Plantar intertarsal ligaments"],
+      ["Connects", "Plantar navicular and the three cuneiforms"],
+      ["Resists", "Plantar separation at the cuneonavicular joint"]
+    ],
+    "clinical": "They contribute to the plantar support of the midfoot and may be injured in midfoot sprains or fractures."
+  },
+  "dorsal-intercuneiform-ligaments": {
+    "summary": "Fibrous bands connecting the dorsal surfaces of the three cuneiform bones.",
+    "location": "They lie on the dorsum of the midfoot between the medial, intermediate and lateral cuneiforms.",
+    "structure": "They are transverse bands joining the dorsal surfaces of the adjacent cuneiform bones and blending with the capsule of the intercuneiform joints. They are thinner than the plantar and interosseous components.",
+    "function": "They stabilise the intercuneiform joints on the dorsal side and resist separation of the cuneiforms.",
+    "details": [
+      ["Type", "Dorsal intertarsal ligaments"],
+      ["Connects", "Dorsal surfaces of the three cuneiform bones"],
+      ["Resists", "Dorsal separation of the cuneiforms"]
+    ],
+    "clinical": "They are part of the dorsal midfoot stabilising complex and are rarely injured in isolation."
+  },
+  "intercuneiform-interosseous-ligaments": {
+    "summary": "Short strong fibres connecting the contiguous surfaces of the cuneiform bones within the intercuneiform joints.",
+    "location": "They lie between the medial, intermediate and lateral cuneiform bones, deep to the dorsal and plantar intercuneiform ligaments.",
+    "structure": "They are short, strong interosseous bands that connect the adjacent surfaces of the cuneiform bones. They are the strongest of the intercuneiform ligaments.",
+    "function": "They bind the cuneiforms together and resist separation and shear during weight-bearing.",
+    "details": [
+      ["Type", "Interosseous intertarsal ligaments"],
+      ["Connects", "Adjacent cuneiform bones"],
+      ["Resists", "Separation and gliding between the cuneiforms"]
+    ],
+    "clinical": "They are part of the midfoot stabilising complex and may be injured in high-energy midfoot trauma."
+  },
+  "plantar-intercuneiform-ligaments": {
+    "summary": "Fibrous bands connecting the plantar surfaces of adjacent cuneiform bones.",
+    "location": "They lie on the sole of the midfoot between the medial, intermediate and lateral cuneiforms.",
+    "structure": "They are strong transverse bands that connect the plantar surfaces of adjacent cuneiform bones and blend with the joint capsule. They are stronger than the dorsal intercuneiform ligaments.",
+    "function": "They support the intercuneiform joints from below and resist separation of the cuneiforms during weight-bearing.",
+    "details": [
+      ["Type", "Plantar intertarsal ligaments"],
+      ["Connects", "Plantar surfaces of adjacent cuneiforms"],
+      ["Resists", "Plantar separation of the cuneiforms"]
+    ],
+    "clinical": "They contribute to stability of the medial midfoot and may be injured in midfoot sprains."
+  },
+  "anterior-talocalcaneal-ligament": {
+    "summary": "A ligament from the neck of the talus to the sinus tarsi of the calcaneus, at the back of the talocalcaneonavicular joint.",
+    "location": "It lies in the anterior part of the subtalar region, between the neck of the talus and the sinus tarsi of the calcaneus.",
+    "structure": "It extends from the front and lateral surface of the neck of the talus to the sinus tarsi of the calcaneus. It forms the posterior boundary of the talocalcaneonavicular joint.",
+    "function": "It stabilises the subtalar and talocalcaneonavicular joints and resists excessive movement between the talus and calcaneus.",
+    "details": [
+      ["Type", "Talocalcaneal ligament"],
+      ["Connects", "Neck of talus and sinus tarsi of calcaneus"],
+      ["Resists", "Excessive talocalcaneal movement"]
+    ],
+    "clinical": "It lies in the region of the sinus tarsi and may be injured in subtalar sprains or with sinus tarsi syndrome."
+  },
+  "lateral-talocalcaneal-ligament": {
+    "summary": "A short ligament on the lateral side of the subtalar joint, passing from the talus to the calcaneus.",
+    "location": "It lies on the lateral aspect of the hindfoot, deep to the calcaneofibular ligament.",
+    "structure": "It is a short, strong band that passes from the lateral surface of the talus just below the fibular facet to the lateral surface of the calcaneus. It lies in front of the calcaneofibular ligament and parallel to it.",
+    "function": "It stabilises the subtalar joint and helps limit inversion of the hindfoot.",
+    "details": [
+      ["Type", "Talocalcaneal ligament"],
+      ["Connects", "Lateral talus and lateral calcaneus"],
+      ["Resists", "Inversion of the subtalar joint"]
+    ],
+    "clinical": "It is deep to the calcaneofibular ligament and is usually injured only in more severe hindfoot sprains."
+  },
+  "medial-talocalcaneal-ligament": {
+    "summary": "A ligament connecting the medial tubercle of the talus to the sustentaculum tali of the calcaneus.",
+    "location": "It lies on the medial side of the hindfoot, deep to the deltoid ligament.",
+    "structure": "It connects the medial tubercle of the posterior talus with the back of the sustentaculum tali. Its fibres blend with the plantar calcaneonavicular ligament.",
+    "function": "It stabilises the medial side of the subtalar joint and resists separation of the talus and calcaneus.",
+    "details": [
+      ["Type", "Talocalcaneal ligament"],
+      ["Connects", "Medial talar tubercle and sustentaculum tali"],
+      ["Resists", "Separation of the talus and calcaneus medially"]
+    ],
+    "clinical": "It is a deep medial hindfoot stabiliser and is rarely injured in isolation."
+  }
+}

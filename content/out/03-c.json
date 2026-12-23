@@ -1,0 +1,302 @@
+{
+  "nucleus-pulposus-c4-c5": {
+    "summary": "The gel centre of the disc between the fourth and fifth cervical vertebrae, spreading load across the joint as the neck bends and turns.",
+    "location": "It lies in the middle of the disc behind the body of C4 and in front of the spinal cord, at the mid-cervical level.",
+    "structure": "It is a water-rich proteoglycan gel containing sparse collagen fibres and cells, the remnant of the embryonic notochord. The anulus fibrosus and the cartilaginous endplates contain it, and it loses water as people age.",
+    "function": "It absorbs compression and spreads pressure evenly across the disc during movement of the neck.",
+    "details": [
+      ["Position", "Centre of the disc between C4 and C5"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "When the anulus fibrosus tears this nucleus can herniate posterolaterally and press on the C5 nerve root, giving shoulder pain and weakness of abduction at the shoulder."
+  },
+  "nucleus-pulposus-c5-c6": {
+    "summary": "The gel core of the disc at the most mobile level of the neck, between the fifth and sixth cervical vertebrae.",
+    "location": "It sits in the centre of the disc between C5 and C6, behind the vertebral bodies and in front of the spinal cord in the lower neck.",
+    "structure": "The nucleus is a soft proteoglycan gel contained by the anulus fibrosus and the cartilaginous endplates. At this freely moving level it shifts within the disc in the direction of the movement imposed on the neck.",
+    "function": "It cushions the frequent flexion and rotation at C5-C6 and keeps the vertebral bodies apart under load.",
+    "details": [
+      ["Position", "Centre of the disc between C5 and C6"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation of this nucleus is the commonest in the neck; it usually presses on the C6 nerve root and causes numbness of the thumb and weak wrist extension."
+  },
+  "nucleus-pulposus-c6-c7": {
+    "summary": "The gel centre of the disc between the sixth and seventh cervical vertebrae, at a level that moves constantly with head and arm use.",
+    "location": "It lies within the disc between C6 and C7 at the base of the neck, in front of the spinal cord and behind the trachea and oesophagus.",
+    "structure": "It is a water-rich gel of proteoglycans and collagen held within the anulus fibrosus. Like the other cervical nuclei it is a remnant of the notochord and dries out gradually with age.",
+    "function": "It absorbs load and allows the smooth flexion, extension and rotation of the lower cervical spine.",
+    "details": [
+      ["Position", "Centre of the disc between C6 and C7"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation here is very common and typically compresses the C7 nerve root, weakening extension of the elbow and fingers and reducing the triceps reflex."
+  },
+  "nucleus-pulposus-c7-t1": {
+    "summary": "The gel core of the disc between the seventh cervical and first thoracic vertebrae, at the cervicothoracic junction.",
+    "location": "It lies within the disc behind the top of the sternum and the first rib, in front of the spinal cord at the base of the neck.",
+    "structure": "This nucleus sits within a relatively flat disc whose movements are restrained by the first rib. It is smaller than the nuclei of the cervical discs immediately above it.",
+    "function": "It spreads load across the cervicothoracic junction and absorbs shock as force passes from the neck into the trunk.",
+    "details": [
+      ["Position", "Centre of the disc between C7 and T1"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation at this level is uncommon; when the nucleus escapes posterolaterally it can compress the C8 nerve root and weaken grip and the small muscles of the hand."
+  },
+  "nucleus-pulposus-l1-l2": {
+    "summary": "The gel centre of the disc at the top of the lumbar spine, between the first and second lumbar vertebrae, just below the end of the spinal cord.",
+    "location": "It lies within the disc between L1 and L2 just below the rib cage, at the level where the spinal cord usually ends in the conus medullaris.",
+    "structure": "The lumbar nucleus is larger and carries more load than those of the thoracic discs. It is a proteoglycan gel contained by the anulus fibrosus and endplates, and it loses height as it dries with age.",
+    "function": "It absorbs compression and shear at the top of the lumbar spine during bending and lifting.",
+    "details": [
+      ["Position", "Centre of the disc between L1 and L2"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "If this nucleus herniates centrally it can press on the cauda equina below the conus, which is an emergency; a posterolateral herniation usually affects the L2 nerve root."
+  },
+  "nucleus-pulposus-l2-l3": {
+    "summary": "The gel core of the disc between the second and third lumbar vertebrae, a large nucleus suited to the loads of the upper lumbar spine.",
+    "location": "It sits in the middle of the thick disc between L2 and L3, in front of the cauda equina within the spinal canal.",
+    "structure": "It is a water-rich proteoglycan gel enclosed by a thick laminated anulus fibrosus. It is the remnant of the notochord and gradually becomes denser and less hydrated with age.",
+    "function": "It distributes the weight borne by the upper lumbar spine and permits the bending and twisting of the trunk.",
+    "details": [
+      ["Position", "Centre of the disc between L2 and L3"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation of this nucleus usually affects the L3 nerve root, giving pain into the front of the thigh and weakness of knee extension."
+  },
+  "nucleus-pulposus-l3-l4": {
+    "summary": "The gel centre of the disc between the third and fourth lumbar vertebrae, where herniation classically presses on the L4 nerve root.",
+    "location": "It lies in the middle of the disc between L3 and L4, behind the abdominal great vessels and in front of the cauda equina.",
+    "structure": "The nucleus is a large gel mass contained by the anulus fibrosus and endplates, and it is thicker than those of the thoracic discs. The L4 nerve root passes just below the disc on its way to the intervertebral foramen.",
+    "function": "It absorbs compression and allows the flexion, extension and rotation of the mid-lumbar spine.",
+    "details": [
+      ["Position", "Centre of the disc between L3 and L4"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "A posterolateral herniation of this nucleus typically compresses the L4 nerve root, weakening knee extension and reducing the knee jerk."
+  },
+  "nucleus-pulposus-l4-l5": {
+    "summary": "The gel core of the disc at the most frequently herniated level of the lower back, between the fourth and fifth lumbar vertebrae.",
+    "location": "It lies in the centre of the thick disc between L4 and L5 at the base of the mobile lumbar spine, in front of the cauda equina.",
+    "structure": "It is a large water-rich gel contained by a broad anulus fibrosus, and when the lumbar lordosis is upright it sits slightly towards the front of the disc.",
+    "function": "It carries heavy compressive load and allows the bending and rotation of the lower lumbar spine.",
+    "details": [
+      ["Position", "Centre of the disc between L4 and L5"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation of this nucleus is the most common in the lumbar spine and usually presses on the L5 nerve root, weakening dorsiflexion of the big toe and ankle."
+  },
+  "nucleus-pulposus-l5-s1": {
+    "summary": "The gel core of the lowest disc in the spine, between the fifth lumbar vertebra and the sacrum, bearing the loads of the lumbosacral junction.",
+    "location": "It lies within the wedge-shaped disc at the lumbosacral junction, in front of the cauda equina and above the pelvic cavity.",
+    "structure": "The nucleus is large and sloped to match the angle of the sacral base, enclosed by a thick anulus fibrosus. It is the remnant of the notochord and dehydrates with age like the other nuclei.",
+    "function": "It transfers the weight of the trunk onto the pelvis and absorbs the shear generated by the lumbosacral angle.",
+    "details": [
+      ["Position", "Centre of the disc between L5 and S1"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression and shear at the lumbosacral junction"]
+    ],
+    "clinical": "Herniation here commonly compresses the S1 nerve root, causing pain down the back of the leg, numbness of the sole of the foot and a weak ankle jerk."
+  },
+  "nucleus-pulposus-t1-t2": {
+    "summary": "The gel centre of the disc between the first and second thoracic vertebrae, at the top of the rib-bound spine.",
+    "location": "It lies within the disc behind the manubrium at the top of the thoracic spine, in front of the spinal cord.",
+    "structure": "The thoracic nucleus is small and its disc thin compared with those of the neck and lower back. It is contained by the anulus fibrosus and vertebral endplates and moves little because the rib cage limits the segment.",
+    "function": "It absorbs load at the cervicothoracic transition and cushions the small movements the rib cage allows.",
+    "details": [
+      ["Position", "Centre of the disc between T1 and T2"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation of a thoracic nucleus is rare, but one at this level can press on the spinal cord or the T1 nerve root and cause pain along the medial side of the arm."
+  },
+  "nucleus-pulposus-t10-t11": {
+    "summary": "The gel centre of the disc between the tenth and eleventh thoracic vertebrae, in the lower thoracic spine where herniation carries the greatest risk.",
+    "location": "It lies within the disc behind the lower ribs, in front of the thoracic spinal cord.",
+    "structure": "It is a small nucleus within a thin disc whose movement is limited by the rib cage. Like the other nuclei it is a remnant of the notochord and becomes drier with age.",
+    "function": "It cushions the limited flexion and rotation of the lower thoracic spine.",
+    "details": [
+      ["Position", "Centre of the disc between T10 and T11"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "If this nucleus herniates backwards it can compress the thoracic spinal cord, and because thoracic herniations cluster in the lower thoracic spine this level is watched closely."
+  },
+  "nucleus-pulposus-t11-t12": {
+    "summary": "The gel core of the disc between the eleventh and twelfth thoracic vertebrae, just above the thoracolumbar junction.",
+    "location": "It lies within the disc behind the floating ribs at the base of the thoracic spine, in front of the lower thoracic cord.",
+    "structure": "This nucleus sits in a disc that is more mobile than those above because the last two ribs do not bind it firmly. It is contained by the anulus fibrosus and the vertebral endplates.",
+    "function": "It absorbs load and allows the greater flexion and rotation available at the bottom of the thoracic spine.",
+    "details": [
+      ["Position", "Centre of the disc between T11 and T12"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation here can press on the lower thoracic cord or the conus medullaris, and leg weakness or altered bladder control after back pain at this level needs urgent imaging."
+  },
+  "nucleus-pulposus-t12-l1": {
+    "summary": "The gel centre of the disc at the thoracolumbar junction, where the trunk bends most and injuries concentrate.",
+    "location": "It lies within the disc between the twelfth thoracic and first lumbar vertebrae, behind the last ribs and in front of the lower end of the thoracic spinal canal.",
+    "structure": "The nucleus is larger than those of the thoracic discs above and suits the heavy loads of the lumbar spine below. It is held within a laminated anulus fibrosus between the endplates.",
+    "function": "It absorbs the bending and twisting forces that focus where the rigid thoracic spine joins the mobile lumbar spine.",
+    "details": [
+      ["Position", "Centre of the disc between T12 and L1"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression and shear at the thoracolumbar junction"]
+    ],
+    "clinical": "Fracture dislocations of the thoracolumbar junction can disrupt this disc and its nucleus, and a herniation here can compress the conus medullaris, which is a surgical emergency."
+  },
+  "nucleus-pulposus-t2-t3": {
+    "summary": "The gel core of the disc between the second and third thoracic vertebrae, a small nucleus in the upper thoracic spine.",
+    "location": "It lies within the disc behind the second rib, in front of the thoracic spinal cord in the upper back.",
+    "structure": "It is a small gel mass within a thin disc, contained by the anulus fibrosus and endplates. The rib cage squeezes it little because it limits movement at this level.",
+    "function": "It cushions the small flexion and rotational movements of the upper thoracic spine and spreads load across the disc.",
+    "details": [
+      ["Position", "Centre of the disc between T2 and T3"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation of a thoracic nucleus is rare; if one occurs at this level it can compress the thoracic cord and cause unsteadiness or weakness in the legs."
+  },
+  "nucleus-pulposus-t3-t4": {
+    "summary": "The gel centre of the disc between the third and fourth thoracic vertebrae, deep in the upper thoracic spine.",
+    "location": "It sits within the disc behind the third rib in the upper back, in front of the thoracic spinal cord.",
+    "structure": "The nucleus is small and its disc thin, and both are protected by the rib cage and the thick thoracic ligaments. It remains a remnant of the notochord throughout life.",
+    "function": "It spreads pressure across the disc and allows the limited movement of the upper thoracic spine.",
+    "details": [
+      ["Position", "Centre of the disc between T3 and T4"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "A posterolateral herniation at this level may press on a thoracic nerve root and produce a band of pain around the upper chest wall."
+  },
+  "nucleus-pulposus-t4-t5": {
+    "summary": "The gel core of the disc at the level of the sternal angle, between the fourth and fifth thoracic vertebrae.",
+    "location": "It lies within the disc behind the body of the sternum at the sternal angle, in front of the mid-thoracic spinal cord.",
+    "structure": "It is a small nucleus within a thin disc whose movement is checked by the ribs and their ligaments. It dehydrates slowly with age like the other nuclei.",
+    "function": "It absorbs load and cushions the small flexion and rotation of the mid-thoracic spine.",
+    "details": [
+      ["Position", "Centre of the disc between T4 and T5"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation here is uncommon, but the spinal canal is shallow behind this disc, so an escaping nucleus can compress the thoracic cord and cause leg weakness."
+  },
+  "nucleus-pulposus-t5-t6": {
+    "summary": "The gel centre of the disc between the fifth and sixth thoracic vertebrae, in the middle of the rib-bearing spine.",
+    "location": "It lies within the disc behind the mid-sternum, in front of the thoracic spinal cord between the fifth and sixth ribs.",
+    "structure": "The nucleus is small and jelly-like within the anulus fibrosus and endplates of a thin thoracic disc. The costotransverse joints at this level keep the movement it endures modest.",
+    "function": "It distributes compressive load and cushions the small movements of the mid-thoracic spine.",
+    "details": [
+      ["Position", "Centre of the disc between T5 and T6"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "A herniated nucleus at this level can compress the thoracic spinal cord and is often diagnosed only after spastic signs appear in the legs."
+  },
+  "nucleus-pulposus-t6-t7": {
+    "summary": "The gel core of the disc between the sixth and seventh thoracic vertebrae, near the middle of the thoracic spine.",
+    "location": "It sits within the disc behind the lower sternum, in front of the thoracic spinal cord.",
+    "structure": "It is a small nucleus held within a thin laminated anulus, and it lies shallower relative to the spinal canal than the nuclei of the lumbar spine.",
+    "function": "It absorbs compression and allows the small flexion and rotational movements permitted by the rib cage.",
+    "details": [
+      ["Position", "Centre of the disc between T6 and T7"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "If this nucleus herniates posterolaterally it may compress a thoracic nerve root and give a band of pain around the chest or upper abdomen that mimics pain from the internal organs."
+  },
+  "nucleus-pulposus-t7-t8": {
+    "summary": "The gel centre of the disc between the seventh and eighth thoracic vertebrae, in the region where thoracic herniations most often gather.",
+    "location": "It lies within the disc in the lower half of the thoracic spine, behind the lower ribs and in front of the thoracic cord.",
+    "structure": "The nucleus is small and sits within a thin anulus between the endplates. The rib cage limits the compression it must withstand compared with the lumbar nuclei.",
+    "function": "It cushions the limited movement of the lower thoracic spine and spreads load across the disc.",
+    "details": [
+      ["Position", "Centre of the disc between T7 and T8"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Most thoracic disc herniations occur in the lower thoracic spine, and one at this level can press on the cord and produce spastic weakness of the legs."
+  },
+  "nucleus-pulposus-t8-t9": {
+    "summary": "The gel core of the disc between the eighth and ninth thoracic vertebrae, just above the level where the spinal cord ends.",
+    "location": "It lies within the disc behind the costal margin, in front of the thoracic spinal cord as it approaches the conus medullaris.",
+    "structure": "It is a small nucleus within a thin thoracic disc, contained by the anulus fibrosus and endplates. It is a remnant of the notochord and loses water with age.",
+    "function": "It absorbs load and cushions the small movements of the lower thoracic spine.",
+    "details": [
+      ["Position", "Centre of the disc between T8 and T9"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Herniation at this level is rare but can compress the lower thoracic cord, and surgeons treat such lesions cautiously because the cord tolerates pressure badly."
+  },
+  "nucleus-pulposus-t9-t10": {
+    "summary": "The gel centre of the disc between the ninth and tenth thoracic vertebrae, near the lower end of the thoracic spine.",
+    "location": "It lies within the disc behind the ninth and tenth ribs, in front of the lower thoracic spinal cord.",
+    "structure": "The nucleus is small within a thin disc, but this segment moves slightly more than the mid-thoracic levels because the rib cage binds it less tightly.",
+    "function": "It cushions the flexion and rotation of the lower thoracic spine and distributes load across the disc.",
+    "details": [
+      ["Position", "Centre of the disc between T9 and T10"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "A herniated nucleus at this level can compress the lower thoracic cord and produce a sensory level on the trunk or weakness of the legs, which needs urgent imaging."
+  },
+  "sacrococcygeal-symphysis": {
+    "summary": "The cartilaginous joint joining the tip of the sacrum to the coccyx, the lowest joint in the vertebral column.",
+    "location": "It lies between the apex of the sacrum and the first segment of the coccyx at the base of the spine, just above the sacral hiatus.",
+    "structure": "A thin fibrocartilaginous disc connects the two bones and is reinforced by the sacrococcygeal ligaments around it. It permits slight movement between the sacrum and coccyx.",
+    "function": "It joins the coccyx to the sacrum while allowing the small tilting movements of the coccyx that help widen the pelvic outlet during delivery.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Apex of the sacrum to the first coccygeal segment"],
+      ["Resists", "Shear and compression at the base of the spine"]
+    ],
+    "clinical": "A fall onto the buttocks can injure or dislocate this joint and leave persistent pain over the coccyx, and difficult deliveries can strain it."
+  },
+  "anterior-longitudinal-ligament": {
+    "summary": "A strong band covering the whole front of the vertebral bodies and discs, restraining hyperextension of the spine.",
+    "location": "It runs along the anterior surfaces of the vertebral bodies and intervertebral discs from the sacrum up to the base of the skull.",
+    "structure": "It is thick and slightly narrower over the vertebral bodies and thinner and wider over the discs, and it has been described as having superficial, intermediate and deep layers. It is narrower and thicker in the thoracic region and broader in the neck and lower back.",
+    "function": "It limits hyperextension of the vertebral column and helps bind the vertebral bodies and discs together from the front.",
+    "details": [
+      ["Type", "Fibrous joint (continuous) reinforcement of the vertebral column"],
+      ["Connects", "Anterior surfaces of the vertebral bodies and intervertebral discs along the spine"],
+      ["Resists", "Hyperextension of the vertebral column"]
+    ],
+    "clinical": "In hyperextension injuries of the neck the ligament may be torn from a vertebral body with a small chip fracture, and it is deliberately released in operations that correct spinal curvatures."
+  },
+  "intercornual-ligament": {
+    "summary": "A small band described as linking the sacral horn to the coccygeal horn on each side of the sacrococcygeal joint, though its definition is not settled.",
+    "location": "It lies at the back of the sacrococcygeal joint on each side, between the cornu of the sacrum and the cornu of the coccyx, beside the sacral hiatus.",
+    "structure": "It is described as a fibrous connection between the sacral and coccygeal cornua across the side of the sacrococcygeal joint. Published descriptions of it are few and its boundaries remain uncertain.",
+    "function": "It is thought to reinforce the sacrococcygeal joint from behind and to steady the coccyx against the sacrum.",
+    "details": [
+      ["Type", "Small fibrous band at the sacrococcygeal joint"],
+      ["Connects", "Sacral cornu to the coccygeal cornu on each side"],
+      ["Resists", "Separation of the sacral and coccygeal cornua"]
+    ],
+    "clinical": "The cornua on each side of it are the palpable landmarks for the sacral hiatus, through which caudal epidural anaesthesia is given."
+  },
+  "interspinous-ligaments": {
+    "summary": "Thin sheets between adjoining spinous processes that resist forward bending of the spine.",
+    "location": "They lie between the spinous processes of adjacent vertebrae along the back of the vertebral column, in front of the supraspinous ligament.",
+    "structure": "These membranous bands run from the root to the tip of each spinous process, meeting the ligamenta flava in front and blending with the supraspinous ligament behind. They are thin in the neck, long and narrow in the thoracic region and broad and quadrilateral in the lower back.",
+    "function": "They resist flexion of the vertebral column and share this work with the supraspinous ligament and the ligamenta flava.",
+    "details": [
+      ["Type", "Fibrous joint (continuous) between spinous processes"],
+      ["Connects", "Adjoining spinous processes from root to apex"],
+      ["Resists", "Flexion of the vertebral column"]
+    ],
+    "clinical": "These ligaments and their neighbours are strained in acute low back pain, and tenderness over the midline spinous processes after trauma suggests damage to them or to the underlying bone."
+  }
+}

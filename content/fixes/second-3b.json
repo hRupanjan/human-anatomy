@@ -1,0 +1,35 @@
+{
+ "posterior-cord-of-brachial-plexus": {
+  "location": "It lies posterior to the second part of the axillary artery on the anterior surface of subscapularis within the axilla, and ends near the lower border of subscapularis by dividing into the axillary and radial nerves.",
+  "details": [
+   [
+    "Origin",
+    "Posterior divisions of the superior, middle and inferior trunks of the brachial plexus, root values C5 to C8 and T1"
+   ],
+   [
+    "Course",
+    "Runs behind the second part of the axillary artery on subscapularis and ends near the lower border of subscapularis"
+   ],
+   [
+    "Branches",
+    "Superior and inferior subscapular nerves, thoracodorsal nerve, axillary nerve and radial nerve"
+   ],
+   [
+    "Supplies",
+    "Subscapularis, teres major, latissimus dorsi, deltoid, teres minor and the extensor muscles of the upper limb"
+   ]
+  ]
+ },
+ "seminal-gland": {
+  "location": "Each lies between the bladder and the rectum, lateral to the ampulla of the ductus deferens, with its blunt tip pointing upwards and laterally and its narrow lower end directed toward the base of the prostate."
+ },
+ "anterior-basal-segmental-bronchus-of-left-lung-bviii": {
+  "function": "It ventilates the anterior basal segment, the front part of the base of the left inferior lobe, which lies behind the oblique fissure and the lingula."
+ },
+ "anterior-basal-segmental-bronchus-of-right-lung-bviii": {
+  "summary": "A third-order bronchus of the right lower lobe that ventilates the anterior basal segment, the front part of the base of that lobe.",
+  "location": "It springs from the front of the basal stem of the right inferior lobar bronchus and passes forward and downward toward the front of the base of the inferior lobe.",
+  "function": "It ventilates the anterior basal segment, which lies behind the lower part of the oblique fissure and the middle lobe.",
+  "clinical": "Its segment can collapse when the bronchus is obstructed by secretions after surgery. In an upright person, inhaled material tends to enter the basal segments of the right inferior lobe, most often the posterior basal segment."
+ }
+}

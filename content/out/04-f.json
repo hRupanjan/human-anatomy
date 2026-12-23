@@ -1,0 +1,202 @@
+{
+ "middle-pharyngeal-constrictor": {
+  "summary": "The fan-shaped middle constrictor of the pharynx, arising from the hyoid bone and stylohyoid ligament and inserting into the posterior pharyngeal raphe.",
+  "location": "It lies in the lateral and posterior wall of the oropharynx, deep to the angle of the mandible and hyoid bone, overlapping the superior constrictor above and the inferior constrictor below.",
+  "structure": "It arises from the upper border of the greater cornu and the lesser cornu of the hyoid bone and from the stylohyoid ligament, and its fibres fan out to insert into the median pharyngeal raphe.",
+  "function": "It contracts during swallowing to narrow the pharynx and drive the bolus downward toward the oesophagus.",
+  "details": [["Origin", "Greater and lesser cornua of the hyoid bone and the stylohyoid ligament"], ["Insertion", "Median pharyngeal raphe"], ["Nerve supply", "Pharyngeal plexus (vagus nerve, CN X)"], ["Blood supply", "Ascending pharyngeal and lingual arteries"], ["Action", "Constricts the pharynx during swallowing"]],
+  "clinical": "It is pierced by the stylopharyngeus and glossopharyngeal nerve and lies near the greater cornu of the hyoid, a landmark for the superior laryngeal nerve and pharyngeal surgery."
+ },
+ "palatopharyngeus-muscle": {
+  "summary": "A longitudinal muscle of the soft palate and pharynx that elevates the pharynx and larynx and closes the oropharyngeal isthmus during swallowing.",
+  "location": "It lies in the palatopharyngeal arch, running from the soft palate down the side of the pharynx toward the thyroid cartilage.",
+  "structure": "It arises from the palatine aponeurosis and posterior border of the hard palate and passes downward within the palatopharyngeal fold to insert on the posterior border of the thyroid cartilage and adjacent pharyngeal wall.",
+  "function": "It elevates the larynx and pharynx during swallowing and approximates the palatopharyngeal arches to close the oropharyngeal isthmus.",
+  "details": [["Origin", "Palatine aponeurosis and posterior border of the hard palate"], ["Insertion", "Posterior border of the thyroid cartilage and pharyngeal wall"], ["Nerve supply", "Pharyngeal plexus (vagus nerve, CN X)"], ["Blood supply", "Ascending pharyngeal, facial and dorsal lingual arteries"], ["Action", "Elevates the pharynx and larynx and closes the oropharyngeal isthmus"]],
+  "clinical": "It forms the posterior pillar of the tonsillar fossa, so it is a key landmark in tonsillectomy and in assessment of palatal movement."
+ },
+ "stylopharyngeus-muscle": {
+  "summary": "A long slender muscle from the styloid process to the pharynx and thyroid cartilage that elevates the pharynx and larynx and dilates the pharynx during swallowing.",
+  "location": "It lies in the side of the pharynx, passing between the superior and middle constrictors, with the glossopharyngeal nerve crossing its lateral surface.",
+  "structure": "It arises from the medial side of the base of the styloid process and descends to spread beneath the pharyngeal mucosa, some fibres joining palatopharyngeus and inserting on the posterior border of the thyroid cartilage.",
+  "function": "It elevates and widens the pharynx and larynx, allowing a large bolus to pass during swallowing.",
+  "details": [["Origin", "Medial side of the base of the styloid process"], ["Insertion", "Posterior border of the thyroid cartilage and pharyngeal wall"], ["Nerve supply", "Glossopharyngeal nerve (CN IX)"], ["Blood supply", "Ascending pharyngeal and facial arteries"], ["Action", "Elevates the pharynx and larynx and dilates the pharynx during swallowing"]],
+  "clinical": "It is the only pharyngeal muscle supplied by the glossopharyngeal nerve and derives from the third pharyngeal arch, making it a clinical clue to glossopharyngeal nerve function."
+ },
+ "superior-pharyngeal-constrictor": {
+  "summary": "The uppermost pharyngeal constrictor, arising from the pterygoid hamulus, pterygomandibular raphe and mandible and inserting into the pharyngeal tubercle.",
+  "location": "It lies in the upper posterior and lateral wall of the nasopharynx and oropharynx, behind the nasal cavity and soft palate and medial to the medial pterygoid plate.",
+  "structure": "It arises from the medial pterygoid plate, pterygoid hamulus, pterygomandibular raphe, the posterior end of the mylohyoid line of the mandible and the side of the tongue, and inserts into the pharyngeal tubercle and median raphe.",
+  "function": "It constricts the upper pharynx during swallowing and, with palatopharyngeus, forms Passavant's ridge that closes the nasopharyngeal isthmus.",
+  "details": [["Origin", "Medial pterygoid plate, pterygoid hamulus, pterygomandibular raphe, mylohyoid line of mandible and side of tongue"], ["Insertion", "Pharyngeal tubercle of the occipital bone and median pharyngeal raphe"], ["Nerve supply", "Pharyngeal plexus (vagus nerve, CN X)"], ["Blood supply", "Ascending pharyngeal and ascending palatine arteries"], ["Action", "Constricts the pharynx during swallowing and helps close the nasopharyngeal isthmus"]],
+  "clinical": "The gap above its upper border (sinus of Morgagni) transmits the auditory tube, levator veli palatini and ascending palatine artery, and is a route between the nasopharynx and skull base."
+ },
+ "common-tendinous-ring": {
+  "summary": "A fibrous ring at the apex of the orbit around the optic canal and superior orbital fissure, giving origin to the four rectus muscles.",
+  "location": "It lies at the orbital apex, attached around the optic canal and the medial part of the superior orbital fissure, bridging the sphenoid bone.",
+  "structure": "It has superior and inferior parts that give origin to the superior, inferior, medial and lateral rectus muscles, and it separates the structures passing through the superior orbital fissure inside the ring from those passing outside it.",
+  "function": "It anchors the four rectus muscles at the orbital apex and provides a fixed origin for their action on the globe.",
+  "details": [["Type", "Fibrous tendinous ring at the orbital apex"], ["Gives origin to", "Superior, inferior, medial and lateral rectus muscles"], ["Transmits", "Optic nerve, ophthalmic artery, superior and inferior divisions of oculomotor nerve, nasociliary nerve and abducens nerve"], ["Relations", "Surrounds the optic canal and part of the superior orbital fissure"]],
+  "clinical": "It is a landmark in orbital apex surgery and in retrobulbar anaesthesia, where structures inside and outside the ring must be considered."
+ },
+ "deep-part-of-masseter": {
+  "summary": "The deep part of the masseter muscle, running vertically from the zygomatic arch to the upper ramus of the mandible to elevate and retract the jaw.",
+  "location": "It lies deep to the superficial part of masseter on the lateral aspect of the mandibular ramus, below the zygomatic arch.",
+  "structure": "It arises from the posterior third of the lower border and the whole medial surface of the zygomatic arch and inserts into the upper half of the lateral surface of the ramus and the coronoid process.",
+  "function": "It elevates the mandible and, because of its vertical fibres, helps retract the mandible during closing.",
+  "details": [["Origin", "Posterior third of the lower border and medial surface of the zygomatic arch"], ["Insertion", "Upper half of the lateral surface of the ramus and the coronoid process of the mandible"], ["Nerve supply", "Masseteric nerve (mandibular division of the trigeminal nerve)"], ["Blood supply", "Masseteric artery"], ["Action", "Elevates and retracts the mandible"]],
+  "clinical": "It is one of the muscles of mastication examined in temporomandibular joint disorders and is targeted in masseter botulinum toxin injections for bruxism."
+ },
+ "epicranial-aponeurosis": {
+  "summary": "The tough aponeurosis covering the upper skull that links the frontalis and occipitalis bellies of occipitofrontalis and moves the scalp.",
+  "location": "It covers the vertex and sides of the skull over the pericranium, from the superior nuchal line behind to the forehead in front and to the temporal fascia laterally.",
+  "structure": "Also called galea aponeurotica, it is a dense fibrous sheet attached to the frontal and occipital bellies of occipitofrontalis, to the skin by dense subcutaneous tissue and to the pericranium by loose areolar tissue.",
+  "function": "It transmits the pull of the occipitalis and frontalis to move the scalp and raise the eyebrows, and it forms the third layer of the scalp.",
+  "details": [["Type", "Dense fibrous aponeurosis"], ["Attachments", "Occipitalis and frontalis muscles, superior nuchal line, auricular muscles and temporal fascia"], ["Function", "Moves the scalp and couples the frontal and occipital bellies"]],
+  "clinical": "Bleeding between it and the pericranium produces a subgaleal haematoma that can spread across the skull, and scalp lacerations through it gape because of its tension."
+ },
+ "frontalis-muscle": {
+  "summary": "The frontal belly of occipitofrontalis, a scalp muscle that raises the eyebrows and wrinkles the forehead.",
+  "location": "It lies over the forehead superficial to the frontal bone, blending with the orbicularis oculi and corrugator supercilii near the eyebrow.",
+  "structure": "It arises from the epicranial aponeurosis anteriorly and inserts into the skin of the eyebrows and root of the nose, with no bony attachment.",
+  "function": "It elevates the eyebrows and produces transverse wrinkles of the forehead, expressing surprise or attention.",
+  "details": [["Origin", "Epicranial aponeurosis"], ["Insertion", "Skin of the eyebrows and root of the nose"], ["Nerve supply", "Temporal branches of the facial nerve (CN VII)"], ["Blood supply", "Supraorbital and supratrochlear branches of the ophthalmic artery"], ["Action", "Elevates the eyebrows and wrinkles the forehead"]],
+  "clinical": "It is spared in lower motor neurone facial nerve lesions only if the lesion lies below its temporal branches; forehead sparing suggests an upper motor neurone lesion."
+ },
+ "genioglossus-muscle": {
+  "summary": "The largest intrinsic muscle of the tongue, a fan-shaped muscle from the mandible that protrudes and depresses the tongue.",
+  "location": "It lies in the midline of the tongue, arising from the back of the mandibular symphysis and radiating upward and backward into the tongue.",
+  "structure": "It arises from the superior mental spine of the mandible, and its fan-shaped fibres insert into the dorsum of the tongue from root to tip and into the body of the hyoid bone.",
+  "function": "It protrudes the tongue by pushing the tip forward; its posterior fibres depress the central tongue, and bilateral tone keeps the tongue from falling back into the pharynx.",
+  "details": [["Origin", "Superior mental spine of the mandible"], ["Insertion", "Dorsum of the tongue and body of the hyoid bone"], ["Nerve supply", "Hypoglossal nerve (CN XII)"], ["Blood supply", "Lingual artery"], ["Action", "Protrudes and depresses the tongue"]],
+  "clinical": "In obstructive sleep apnoea, loss of genioglossus tone lets the tongue fall back and occlude the airway; bilateral hypoglossal weakness causes the tongue to lie back, and genioglossus advancement is used in surgery."
+ },
+ "hyoglossus-muscle": {
+  "summary": "A thin quadrilateral tongue muscle from the hyoid bone that depresses and retracts the tongue.",
+  "location": "It lies in the floor of the mouth at the side of the tongue, deep to mylohyoid and the lingual nerve, between the hyoid bone and the side of the tongue.",
+  "structure": "It arises from the whole length of the greater cornu and the body of the hyoid bone and passes upward to insert into the side of the tongue between styloglossus and genioglossus.",
+  "function": "It depresses the tongue and draws its sides downward and backward, assisting in retraction of the tongue.",
+  "details": [["Origin", "Greater cornu and body of the hyoid bone"], ["Insertion", "Side of the tongue"], ["Nerve supply", "Hypoglossal nerve (CN XII)"], ["Blood supply", "Lingual artery"], ["Action", "Depresses and retracts the tongue"]],
+  "clinical": "The hypoglossal nerve and lingual nerve cross its superficial surface, while the lingual artery passes deep to it, making it a key landmark in tongue and submandibular surgery."
+ },
+ "inferior-head-of-lateral-pterygoid-muscle": {
+  "summary": "The larger inferior head of the lateral pterygoid muscle, which protrudes the mandible and depresses the chin during mouth opening.",
+  "location": "It lies in the infratemporal fossa deep to the temporalis tendon and masseter, running from the lateral pterygoid plate to the condylar neck of the mandible.",
+  "structure": "It arises from the lateral surface of the lateral pterygoid plate of the sphenoid and inserts into the pterygoid fovea on the neck of the mandibular condyle.",
+  "function": "It pulls the mandibular condyle and disc forward to protrude the mandible and, with the suprahyoid muscles, depresses the mandible; it also produces contralateral excursion.",
+  "details": [["Origin", "Lateral surface of the lateral pterygoid plate"], ["Insertion", "Pterygoid fovea on the neck of the mandibular condyle"], ["Nerve supply", "Nerve to lateral pterygoid from the mandibular division of the trigeminal nerve"], ["Blood supply", "Pterygoid branches of the maxillary artery"], ["Action", "Protrudes and depresses the mandible and moves it to the opposite side"]],
+  "clinical": "It is a muscle of mastication tested in temporomandibular joint dysfunction, and its pull on the condyle contributes to anterior disc displacement."
+ },
+ "inferior-oblique-muscle": {
+  "summary": "The only extraocular muscle arising from the anterior orbit, it raises, abducts and externally rotates the eyeball.",
+  "location": "It lies in the floor of the orbit, passing posterolaterally beneath the inferior rectus to the back of the globe.",
+  "structure": "It arises from the orbital surface of the maxilla lateral to the nasolacrimal groove and inserts into the posterolateral aspect of the sclera behind the equator of the eyeball.",
+  "function": "It elevates, abducts and externally rotates the eyeball, acting as the main elevator when the eye is adducted.",
+  "details": [["Origin", "Orbital surface of the maxilla lateral to the nasolacrimal groove"], ["Insertion", "Posterolateral sclera behind the equator"], ["Nerve supply", "Inferior division of the oculomotor nerve (CN III)"], ["Blood supply", "Branches of the ophthalmic artery"], ["Action", "Elevates, abducts and externally rotates the eyeball"]],
+  "clinical": "It is tested by asking the patient to look upward and inward; blow-out fractures of the orbital floor can trap it and limit elevation of the eye."
+ },
+ "inferior-rectus-muscle": {
+  "summary": "An extraocular muscle from the common tendinous ring to the inferior sclera that depresses the eyeball.",
+  "location": "It lies in the inferior orbit, running forward along the orbital floor below the optic nerve and eyeball.",
+  "structure": "It arises from the inferior part of the common tendinous ring and inserts into the inferior surface of the sclera about six millimetres behind the corneal limbus.",
+  "function": "It depresses the eyeball and also adducts and externally rotates it.",
+  "details": [["Origin", "Common tendinous ring at the orbital apex"], ["Insertion", "Inferior sclera behind the corneal limbus"], ["Nerve supply", "Inferior division of the oculomotor nerve (CN III)"], ["Blood supply", "Branches of the ophthalmic artery"], ["Action", "Depresses, adducts and externally rotates the eyeball"]],
+  "clinical": "It is tested by looking downward, particularly in abduction; orbital floor fractures and thyroid eye disease may restrict or overactivate it."
+ },
+ "inferior-tarsus": {
+  "summary": "The smaller fibrous plate of the lower eyelid that gives it shape and houses the tarsal glands.",
+  "location": "It lies in the lower eyelid between the skin and conjunctiva, attached medially to the lacrimal apparatus and laterally to the lateral orbital margin.",
+  "structure": "It is a thin band of dense fibrous tissue about half the height of the superior tarsus, containing sebaceous tarsal (Meibomian) glands and receiving the lower lid retractors, the inferior tarsal muscle and the aponeurosis of the inferior oblique.",
+  "function": "It maintains the contour and rigidity of the lower lid, supports the tarsal glands that stabilise the tear film and provides attachment for lower lid retractors.",
+  "details": [["Type", "Dense fibrous tarsal plate"], ["Location", "Lower eyelid"], ["Function", "Maintains lower lid shape and houses tarsal glands"]],
+  "clinical": "Chalazion arises from obstruction of a tarsal gland within the plate, and weakening of the lower lid retractors contributes to ectropion in ageing."
+ },
+ "lateral-rectus-muscle": {
+  "summary": "An extraocular muscle from the common tendinous ring to the lateral sclera that abducts the eyeball.",
+  "location": "It lies on the lateral wall of the orbit, running from the orbital apex to the lateral aspect of the eyeball.",
+  "structure": "It arises from the lateral part of the common tendinous ring and inserts into the lateral sclera about seven millimetres behind the corneal limbus.",
+  "function": "It abducts the eyeball and is the sole muscle responsible for lateral gaze.",
+  "details": [["Origin", "Common tendinous ring at the orbital apex"], ["Insertion", "Lateral sclera behind the corneal limbus"], ["Nerve supply", "Abducens nerve (CN VI)"], ["Blood supply", "Branches of the ophthalmic artery"], ["Action", "Abducts the eyeball"]],
+  "clinical": "Abducens nerve palsy causes failure of abduction and horizontal diplopia, with the affected eye turned medially at rest."
+ },
+ "levator-palpebrae-superioris": {
+  "summary": "A skeletal muscle from the sphenoid to the upper eyelid that raises the lid and is supplied by the oculomotor nerve.",
+  "location": "It lies in the upper orbit above the superior rectus, running forward to the upper eyelid.",
+  "structure": "It arises from the lesser wing of the sphenoid above the optic canal and ends in a broad aponeurosis inserting into the anterior surface of the superior tarsus and the skin of the upper eyelid, with a deeper smooth muscle component (superior tarsal muscle).",
+  "function": "It elevates the upper eyelid, and its aponeurosis transmits the pull to the skin and tarsus to open the eye.",
+  "details": [["Origin", "Lesser wing of the sphenoid above the optic canal"], ["Insertion", "Superior tarsus and skin of the upper eyelid"], ["Nerve supply", "Superior division of the oculomotor nerve (CN III)"], ["Blood supply", "Branches of the ophthalmic artery"], ["Action", "Elevates the upper eyelid"]],
+  "clinical": "Oculomotor nerve palsy causes ptosis with a down-and-out pupil, while damage to the sympathetic supply to the superior tarsal muscle produces the partial ptosis of Horner's syndrome."
+ },
+ "medial-pterygoid-muscle": {
+  "summary": "A quadrilateral muscle of mastication from the pterygoid fossa and maxilla to the medial ramus of the mandible that elevates and protrudes the jaw.",
+  "location": "It lies in the infratemporal fossa medial to the mandibular ramus, forming a muscular sling with masseter around the angle of the mandible.",
+  "structure": "It has a deep head from the pterygoid fossa and a superficial head from the maxillary tuberosity and pyramidal process of the palatine bone, and inserts on the medial surface of the ramus and angle of the mandible.",
+  "function": "It elevates the mandible and assists protrusion and side-to-side grinding movements.",
+  "details": [["Origin", "Pterygoid fossa of the sphenoid and maxillary tuberosity and palatine bone"], ["Insertion", "Medial surface of the ramus and angle of the mandible"], ["Nerve supply", "Medial pterygoid nerve from the mandibular division of the trigeminal nerve"], ["Blood supply", "Pterygoid branches of the maxillary artery"], ["Action", "Elevates and protrudes the mandible and aids side-to-side movement"]],
+  "clinical": "Trismus from inflammation around the muscle is common after inferior alveolar nerve blocks or dental infection, and it is examined in temporomandibular joint disorders."
+ },
+ "medial-rectus-muscle": {
+  "summary": "An extraocular muscle from the common tendinous ring to the medial sclera that adducts the eyeball.",
+  "location": "It lies on the medial wall of the orbit, running from the orbital apex to the medial aspect of the eyeball alongside the ethmoid sinuses.",
+  "structure": "It arises from the medial part of the common tendinous ring and inserts into the medial sclera behind the corneal limbus.",
+  "function": "It adducts the eyeball and is the main muscle for convergence and medial gaze.",
+  "details": [["Origin", "Common tendinous ring at the orbital apex"], ["Insertion", "Medial sclera behind the corneal limbus"], ["Nerve supply", "Inferior division of the oculomotor nerve (CN III)"], ["Blood supply", "Branches of the ophthalmic artery"], ["Action", "Adducts the eyeball"]],
+  "clinical": "It is tested by moving the eye medially; oculomotor nerve palsy impairs adduction and causes the eye to rest laterally."
+ },
+ "occipitalis-muscle": {
+  "summary": "The occipital belly of occipitofrontalis, a thin quadrilateral muscle that retracts the scalp and stabilises the epicranial aponeurosis.",
+  "location": "It lies at the back of the head over the occipital bone, superficial to the superior nuchal line and deep to the scalp tissue.",
+  "structure": "It arises by tendinous fibres from the lateral two thirds of the superior nuchal line and the mastoid process of the temporal bone and inserts into the epicranial aponeurosis.",
+  "function": "It draws the scalp backward and fixes the epicranial aponeurosis so that frontalis can raise the eyebrows effectively.",
+  "details": [["Origin", "Lateral two thirds of the superior nuchal line and mastoid process"], ["Insertion", "Epicranial aponeurosis"], ["Nerve supply", "Posterior auricular branch of the facial nerve (CN VII)"], ["Blood supply", "Occipital artery"], ["Action", "Retracts the scalp and steadies the epicranial aponeurosis"]],
+  "clinical": "It is innervated by the facial nerve and may be involved in occipital scalp pain or tension-type headache."
+ },
+ "superficial-part-of-masseter": {
+  "summary": "The larger superficial part of the masseter muscle, running obliquely from the zygomatic arch to the angle of the mandible to elevate the jaw.",
+  "location": "It lies on the lateral surface of the mandibular ramus, superficial and anterior to the deep part of masseter, below the zygomatic arch.",
+  "structure": "It arises from the anterior two thirds of the lower border of the zygomatic arch and the maxillary process of the zygomatic bone and inserts into the angle and lower half of the lateral surface of the ramus.",
+  "function": "It elevates the mandible powerfully during biting and helps protrude the mandible because its fibres pass downward and backward.",
+  "details": [["Origin", "Anterior two thirds of the lower border of the zygomatic arch and maxillary process of the zygomatic bone"], ["Insertion", "Angle and lower half of the lateral surface of the ramus of the mandible"], ["Nerve supply", "Masseteric nerve (mandibular division of the trigeminal nerve)"], ["Blood supply", "Masseteric artery"], ["Action", "Elevates and protrudes the mandible"]],
+  "clinical": "It is the most powerful elevator of the jaw and is inspected and palpated when testing the mandibular division of the trigeminal nerve."
+ },
+ "superior-head-of-lateral-pterygoid-muscle": {
+  "summary": "The smaller superior head of the lateral pterygoid, which stabilises the temporomandibular joint disc during jaw closing.",
+  "location": "It lies in the upper infratemporal fossa, running nearly horizontally from the greater wing of the sphenoid to the temporomandibular joint.",
+  "structure": "It arises from the infratemporal surface and crest of the greater wing of the sphenoid and inserts partly into the capsule and articular disc of the temporomandibular joint and into the neck of the mandible.",
+  "function": "It is active mainly during jaw closing and clenching, steadying the articular disc against the articular tubercle and controlling condylar movement.",
+  "details": [["Origin", "Infratemporal surface and crest of the greater wing of the sphenoid"], ["Insertion", "Capsule and articular disc of the temporomandibular joint and neck of the mandible"], ["Nerve supply", "Nerve to lateral pterygoid from the mandibular division of the trigeminal nerve"], ["Blood supply", "Pterygoid branches of the maxillary artery"], ["Action", "Stabilises the articular disc during closing and clenching"]],
+  "clinical": "Abnormal pull of the superior head is implicated in anterior displacement of the temporomandibular joint disc and clicking."
+ },
+ "superior-oblique-muscle": {
+  "summary": "An extraocular muscle whose tendon passes through the trochlea to depress, intort and abduct the eyeball.",
+  "location": "It lies along the superomedial wall of the orbit, running forward from the orbital apex to the trochlea and then posterolaterally to the back of the globe.",
+  "structure": "It arises from the body of the sphenoid above the optic canal, passes forward as a slender muscle, and its tendon turns through the trochlea to insert on the posterolateral sclera behind the equator.",
+  "function": "It intorts, depresses and abducts the eyeball, and its depression is strongest when the eye is adducted.",
+  "details": [["Origin", "Body of the sphenoid bone above the optic canal"], ["Insertion", "Posterolateral sclera behind the equator after its tendon passes through the trochlea"], ["Nerve supply", "Trochlear nerve (CN IV)"], ["Blood supply", "Branches of the ophthalmic artery"], ["Action", "Intorts, depresses and abducts the eyeball"]],
+  "clinical": "Trochlear nerve palsy causes vertical diplopia that worsens on looking down, and patients compensate by tilting the head away from the affected side."
+ },
+ "superior-rectus-muscle": {
+  "summary": "An extraocular muscle from the common tendinous ring to the superior sclera that elevates the eyeball.",
+  "location": "It lies in the upper orbit beneath the levator palpebrae superioris, running forward from the orbital apex to the superior aspect of the globe.",
+  "structure": "It arises from the superior part of the common tendinous ring and inserts into the superior sclera behind the corneal limbus.",
+  "function": "It elevates the eyeball and also adducts and internally rotates it.",
+  "details": [["Origin", "Common tendinous ring at the orbital apex"], ["Insertion", "Superior sclera behind the corneal limbus"], ["Nerve supply", "Superior division of the oculomotor nerve (CN III)"], ["Blood supply", "Branches of the ophthalmic artery"], ["Action", "Elevates, adducts and internally rotates the eyeball"]],
+  "clinical": "It is tested by looking upward; oculomotor nerve palsy causes weakness of elevation with ptosis and a down-and-out eye."
+ },
+ "superior-tarsus": {
+  "summary": "The larger fibrous plate of the upper eyelid that gives it shape and contains the tarsal glands.",
+  "location": "It lies in the upper eyelid between the skin and conjunctiva, attached medially to the medial palpebral ligament and laterally to the lateral palpebral ligament and orbital margin.",
+  "structure": "It is a broad semicircular plate of dense fibrous tissue about twice the height of the inferior tarsus, containing sebaceous tarsal (Meibomian) glands and receiving the aponeurosis of levator palpebrae superioris and the superior tarsal muscle.",
+  "function": "It supports the contour of the upper eyelid, anchors the levator aponeurosis and houses glands that secrete the lipid layer of the tear film.",
+  "details": [["Type", "Dense fibrous tarsal plate"], ["Location", "Upper eyelid"], ["Function", "Maintains upper lid contour, supports levator insertion and houses tarsal glands"]],
+  "clinical": "Chalazion is a retained tarsal gland granuloma within the plate; levator aponeurosis dehiscence from the tarsus causes involutional ptosis repaired by reattachment."
+ },
+ "temporalis-muscle": {
+  "summary": "A fan-shaped muscle of mastication in the temporal fossa that elevates and retracts the mandible.",
+  "location": "It fills the temporal fossa on the side of the skull and passes deep to the zygomatic arch to the mandible.",
+  "structure": "It arises from the floor of the temporal fossa and the temporal fascia, and its fibres converge to insert into the coronoid process and anterior border of the ramus of the mandible.",
+  "function": "Its anterior vertical fibres elevate the mandible, while its posterior horizontal fibres retract the mandible; it also assists side-to-side grinding.",
+  "details": [["Origin", "Temporal fossa and temporal fascia"], ["Insertion", "Coronoid process and anterior border of the ramus of the mandible"], ["Nerve supply", "Deep temporal nerves from the mandibular division of the trigeminal nerve"], ["Blood supply", "Deep temporal branches of the maxillary artery"], ["Action", "Elevates and retracts the mandible"]],
+  "clinical": "It is tender in temporomandibular joint dysfunction and temporal arteritis, and its wasting may be seen after damage to the mandibular nerve."
+ }
+}

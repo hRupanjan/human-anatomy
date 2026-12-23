@@ -1,0 +1,339 @@
+{
+  "septum-pellucidum": {
+    "summary": "A thin double membrane separating the anterior horns of the two lateral ventricles. It stretches between the corpus callosum above and in front and the fornix below.",
+    "location": "In the midline of the brain, between the anterior horns of the left and right lateral ventricles, below the body and genu of the corpus callosum and above the fornix. It forms the medial wall of each anterior horn.",
+    "structure": "It consists of two thin laminae of grey and white matter, the lamina septi pellucidi, separated by a narrow potential space. In many people this space persists as a small cavity, the cavum septi pellucidi, and a further posterior cavity, the cavum vergae.",
+    "function": "It separates the frontal horns of the lateral ventricles while allowing them to communicate with each other around its lower border, and it carries fibres related to the septal region and hippocampus.",
+    "details": [
+      ["Type", "Midline double membrane of the telencephalon"],
+      ["Attachments", "Corpus callosum above; fornix below"],
+      ["Relations", "Medial walls of the anterior horns of the lateral ventricles"],
+      ["Variation", "Cavum septi pellucidi is a common variant"],
+      ["Role", "Partition between the lateral ventricles"]
+    ],
+    "clinical": "Absence of the septum pellucidum with optic nerve hypoplasia and pituitary dysfunction occurs in septo-optic dysplasia, and the septum is often fenestrated through the lamina terminalis during endoscopic third ventriculostomy."
+  },
+  "stria-terminalis": {
+    "summary": "A C-shaped bundle of fibres running along the junction of the thalamus and caudate nucleus, connecting the amygdala with the hypothalamus and septal region. It is part of the limbic system.",
+    "location": "In the groove between the thalamus and the caudate nucleus, the sulcus terminalis, along the floor and lateral wall of the lateral ventricle. It arches from the amygdala in the temporal lobe round the thalamus to the anterior hypothalamus and septal area.",
+    "structure": "It is a slender white matter tract that follows the curve of the caudate nucleus, accompanied by the thalamostriate vein. Its fibres arise mainly in the amygdala and terminate in the bed nucleus of the stria terminalis, hypothalamus and septal nuclei.",
+    "function": "It carries limbic information from the amygdala to the hypothalamus and basal forebrain, contributing to emotional, autonomic and neuroendocrine responses, including stress and anxiety-related behaviour.",
+    "details": [
+      ["Connections", "Amygdala to the bed nucleus of the stria terminalis, hypothalamus and septal region"],
+      ["Course", "Runs in the sulcus terminalis between the thalamus and caudate nucleus"],
+      ["Relations", "Accompanied by the thalamostriate vein; lies in the wall of the lateral ventricle"],
+      ["Role", "Limbic and autonomic signalling from the amygdala"]
+    ],
+    "clinical": "The stria terminalis and its bed nucleus are implicated in anxiety and stress-related disorders, and the tract is a landmark during surgery around the thalamus and lateral ventricle."
+  },
+  "white-matter-of-telencephalon": {
+    "summary": "The myelinated fibre systems of the cerebral hemispheres, grouped into association, commissural and projection fibres. They connect cortical areas with each other, the opposite hemisphere and lower centres.",
+    "location": "Throughout the central core of each cerebral hemisphere, deep to the cortex and around the basal ganglia, thalamus and lateral ventricles. It forms the centrum semiovale, corona radiata, internal capsule and corpus callosum.",
+    "structure": "Association fibres connect areas within one hemisphere, including short arcuate fibres and long bundles such as the superior and inferior longitudinal fasciculi and cingulum. Commissural fibres cross the midline in the corpus callosum, anterior commissure and hippocampal commissure, and projection fibres form the internal capsule and corona radiata.",
+    "function": "It carries all neural traffic between cortical regions and between the cortex and the brainstem, spinal cord and subcortical nuclei, allowing integrated sensory, motor and cognitive processing.",
+    "details": [
+      ["Types", "Association, commissural and projection fibres"],
+      ["Association bundles", "Superior and inferior longitudinal fasciculi, uncinate fasciculus, cingulum, arcuate fibres"],
+      ["Commissures", "Corpus callosum, anterior commissure, hippocampal commissure"],
+      ["Projection fibres", "Internal capsule and corona radiata"],
+      ["Role", "Cortical and subcortical connectivity"]
+    ],
+    "clinical": "Diffuse axonal injury damages white matter tracts after head trauma, and diseases such as multiple sclerosis and leukodystrophies demyelinate them. Small infarcts in the internal capsule can disconnect large cortical territories and cause dense hemiparesis."
+  },
+  "hippocampal-commissure": {
+    "summary": "A thin band of transverse fibres beneath the splenium of the corpus callosum that connects the two hippocampal formations. It is also called the commissure of the fornix.",
+    "location": "In the midline beneath the splenium of the corpus callosum, above the third ventricle and between the two crura of the fornix. It lies close to the posterior part of the tela choroidea.",
+    "structure": "It consists of fibres from the crura of the fornix that cross the midline between the hippocampi before the crura join to form the body of the fornix. Some of its fibres are continuous with the fimbria and with the hippocampal formation on each side.",
+    "function": "It provides a direct connection between the left and right hippocampal formations, contributing to the integration of memory and spatial information between the hemispheres.",
+    "details": [
+      ["Connects", "The two hippocampal formations and crura of the fornix"],
+      ["Part of", "Fornix and hippocampal commissural system"],
+      ["Location", "Beneath the splenium of the corpus callosum"],
+      ["Role", "Interhippocampal communication"]
+    ],
+    "clinical": "It is a landmark in surgery around the splenium and pineal region and may be divided during some epilepsy operations, though its interruption is usually well tolerated."
+  },
+  "anterior-commissure": {
+    "summary": "A small oval bundle of fibres crossing the midline in front of the columns of the fornix, connecting the two temporal lobes and olfactory structures. It is part of the limbic system.",
+    "location": "In the midline of the brain in the lamina terminalis, just in front of the columns of the fornix and above the optic chiasm. It lies below the rostrum of the corpus callosum and in front of the third ventricle.",
+    "structure": "It is a compact rounded bundle that crosses the midline within the lamina terminalis. Its fibres connect the middle and inferior temporal gyri, the olfactory bulbs and nuclei, and the amygdala and parahippocampal regions of the two hemispheres.",
+    "function": "It allows communication between the temporal and olfactory regions of the two hemispheres, supplementing the much larger corpus callosum for these areas.",
+    "details": [
+      ["Connects", "Temporal lobes and olfactory regions of the two hemispheres"],
+      ["Location", "Lamina terminalis, in front of the columns of the fornix"],
+      ["Relations", "Below the rostrum of the corpus callosum; above the optic chiasm"],
+      ["Role", "Interhemispheric transfer for temporal and olfactory information"]
+    ],
+    "clinical": "It is an important landmark in stereotactic neurosurgery, where its position helps define the anterior wall of the third ventricle and the plane of the anterior commissure used in brain atlases."
+  },
+  "corpus-callosum": {
+    "summary": "The largest commissure of the brain, a broad C-shaped band of fibres connecting the left and right cerebral hemispheres. It allows information to pass between corresponding cortical areas.",
+    "location": "In the midline at the bottom of the longitudinal fissure, above the lateral ventricles and below the cingulate gyri. It arches from the frontal region back to the occipital region, with the septum pellucidum and fornix beneath it.",
+    "structure": "It has a rostrum, genu, body and splenium from front to back. Its fibres connect homologous areas of the frontal, parietal, temporal and occipital lobes, and the body is the main route between the hemispheres.",
+    "function": "It transfers motor, sensory and cognitive information between the hemispheres, including visual and language-related information, and contributes to coordinated bilateral movement and unified perception.",
+    "details": [
+      ["Parts", "Rostrum, genu, body and splenium"],
+      ["Connects", "Homologous cortical areas of the left and right hemispheres"],
+      ["Arterial supply", "Pericallosal branches of the anterior cerebral artery and branches of the posterior cerebral artery for the splenium"],
+      ["Role", "Interhemispheric communication and integration"]
+    ],
+    "clinical": "Agenesis of the corpus callosum can occur in isolation or with other malformations, while surgical callosotomy is used in selected cases of drug-resistant epilepsy to prevent seizure spread. Infarction or demyelination of the corpus callosum can cause disconnection syndromes."
+  },
+  "lentiform-nucleus": {
+    "summary": "A lens-shaped mass of grey matter formed by the putamen and globus pallidus, deep in the hemisphere as part of the basal ganglia. It regulates movement through connections with the cortex, thalamus and midbrain.",
+    "location": "Deep within the cerebral hemisphere, lateral to the internal capsule and medial to the external capsule, claustrum and insula. It lies below the caudate nucleus and above the temporal horn of the lateral ventricle.",
+    "structure": "It consists of the outer putamen and the inner globus pallidus, separated by the lateral medullary lamina, with the globus pallidus further divided into internal and external segments. It is bounded medially by the internal capsule and laterally by the external capsule.",
+    "function": "It receives input from the cerebral cortex and substantia nigra through the putamen and sends output from the internal globus pallidus to the thalamus, modulating the initiation and control of movement.",
+    "details": [
+      ["Parts", "Putamen and globus pallidus (external and internal segments)"],
+      ["Location", "Deep to the insula, lateral to the internal capsule"],
+      ["Connections", "Corticostriatal and nigrostriatal afferents; pallidothalamic efferents"],
+      ["Arterial supply", "Lenticulostriate branches of the middle cerebral and anterior choroidal arteries"],
+      ["Role", "Motor control within the basal ganglia"]
+    ],
+    "clinical": "The lentiform nucleus is a common site of hypertensive haemorrhage, which causes contralateral hemiparesis and sometimes aphasia or neglect, and it is affected in Parkinson disease, Wilson disease and other movement disorders."
+  },
+  "fornix": {
+    "summary": "A C-shaped bundle of white matter fibres connecting the hippocampus with the mammillary bodies, septal nuclei and hypothalamus. It is a key tract of the limbic system and the Papez circuit.",
+    "location": "In the midline and medial parts of the hemispheres, arching from the hippocampus in each temporal lobe below the corpus callosum to the hypothalamus. Its body runs beneath the corpus callosum and above the third ventricle.",
+    "structure": "Each side begins as fimbria fibres from the hippocampus, continues as a crus behind the thalamus, joins the body beneath the corpus callosum, and separates again into columns in front of the interventricular foramen. The columns end mainly in the mammillary bodies.",
+    "function": "It carries efferent information from the hippocampus to the mammillary bodies, septal area and hypothalamus, supporting memory consolidation and spatial navigation.",
+    "details": [
+      ["Parts", "Fimbriae, crura, body and columns"],
+      ["Connects", "Hippocampus with the mammillary bodies, septal nuclei and hypothalamus"],
+      ["Relations", "Below the corpus callosum; above the third ventricle; behind the anterior commissure"],
+      ["Role", "Memory circuit and limbic connectivity"]
+    ],
+    "clinical": "The fornix can be injured during surgery on the third ventricle or transcallosal approaches, and bilateral damage causes anterograde amnesia. It is affected early in Alzheimer disease."
+  },
+  "falx-cerebri": {
+    "summary": "A sickle-shaped fold of dura mater that hangs in the longitudinal fissure between the two cerebral hemispheres. It contains the superior and inferior sagittal sinuses along its margins and helps limit brain displacement.",
+    "location": "In the midline of the cranial cavity, in the longitudinal fissure between the left and right cerebral hemispheres. It is attached in front to the crista galli of the ethmoid bone and behind to the tentorium cerebelli.",
+    "structure": "It is a taut, crescentic sheet of meningeal dura with a convex upper border attached to the skull and a concave lower border that is free. The superior sagittal sinus runs in its upper attached margin and the inferior sagittal sinus in its lower free margin.",
+    "function": "It stabilises the hemispheres within the skull and limits side-to-side movement, while its dural layers enclose the sagittal sinuses that drain venous blood and cerebrospinal fluid.",
+    "details": [
+      ["Type", "Dural reflection (meningeal dura)"],
+      ["Attachments", "Crista galli and frontal crest in front; internal occipital protuberance and tentorium cerebelli behind"],
+      ["Contains", "Superior and inferior sagittal sinuses"],
+      ["Role", "Separates the cerebral hemispheres and restricts brain displacement"]
+    ],
+    "clinical": "Subdural haematomas often form along or near the falx, and a falcine meningioma can arise from its dural cells. Raised pressure in one hemisphere can push the cingulate gyrus beneath its free lower edge as subfalcine herniation."
+  },
+  "tentorium-cerebelli": {
+    "summary": "A crescent-shaped fold of dura mater that roofs over the cerebellum and separates it from the occipital lobes above. It has a central opening, the tentorial notch, through which the midbrain passes.",
+    "location": "In the posterior part of the cranial cavity, lying between the occipital lobes above and the cerebellum below. It is attached to the petrous ridges, transverse sinuses and internal occipital protuberance, and its free anterior margin bounds the tentorial notch.",
+    "structure": "It consists of two sloping dural leaves that meet in the midline and enclose the transverse sinuses in their attached margins and the superior petrosal sinuses along the petrous attachment. The tentorial notch transmits the midbrain and blood vessels including the posterior cerebral arteries.",
+    "function": "It supports the weight of the occipital lobes and protects the cerebellum, dividing the cranial cavity into supratentorial and infratentorial compartments and helping to limit vertical brain shift.",
+    "details": [
+      ["Type", "Dural reflection"],
+      ["Attachments", "Petrous temporal bones, transverse sinuses, internal occipital protuberance"],
+      ["Contains", "Transverse and superior petrosal sinuses"],
+      ["Opening", "Tentorial notch for the midbrain"],
+      ["Role", "Separation of the cerebellum from the occipital lobes and support of the hindbrain"]
+    ],
+    "clinical": "Uncal herniation through the tentorial notch compresses the third nerve and cerebral peduncle, causing a dilated pupil and contralateral hemiparesis. Posterior cerebral artery compression can cause occipital infarction, and tentorial meningiomas arise from the dura."
+  },
+  "anterior-root-of-spinal-nerve": {
+    "summary": "The motor root of a spinal nerve, formed by rootlets leaving the anterior lateral sulcus of the spinal cord. It carries efferent fibres from the anterior horn to skeletal muscle and autonomic targets.",
+    "location": "Along the anterolateral surface of the spinal cord, where rootlets emerge from the anterior lateral sulcus and converge into a single root. It runs laterally to the intervertebral foramen, where it joins the posterior root just distal to the dorsal root ganglion to form the spinal nerve.",
+    "structure": "Each anterior root is made of several rootlets containing axons of somatic lower motor neurons in the anterior horn and, in thoracic and upper lumbar segments, preganglionic sympathetic neurons in the lateral horn. The root is a purely efferent structure.",
+    "function": "It conducts motor commands from the spinal cord to skeletal muscles and, through its autonomic fibres, to sympathetic ganglia and blood vessels and glands.",
+    "details": [
+      ["Type", "Motor (efferent) root of the spinal nerve"],
+      ["Origin", "Anterior horn and lateral horn of the spinal cord"],
+      ["Course", "Rootlets from the anterolateral sulcus join and pass to the intervertebral foramen"],
+      ["Joins", "Posterior root distal to the dorsal root ganglion to form the mixed spinal nerve"],
+      ["Role", "Somatic motor and preganglionic sympathetic output"]
+    ],
+    "clinical": "Selective damage to the anterior root or anterior horn cells causes lower motor neuron weakness, fasciculation and muscle wasting without sensory loss, as in poliomyelitis and spinal muscular atrophy."
+  },
+  "cauda-equina": {
+    "summary": "A bundle of lumbar, sacral and coccygeal nerve roots descending below the end of the spinal cord in the lumbar cistern. It supplies the lower limbs, pelvis and perineum.",
+    "location": "In the subarachnoid space of the lumbar and sacral spinal canal, below the conus medullaris, which ends near the L1 or L2 vertebra in adults. The roots descend to their corresponding intervertebral and sacral foramina, surrounding the filum terminale.",
+    "structure": "It consists of the paired anterior and posterior roots of the lower lumbar, sacral and coccygeal nerves, together with the filum terminale, floating in cerebrospinal fluid within the dural sac. The dural sac continues down to about the S2 level.",
+    "function": "These roots conduct motor, sensory and autonomic fibres between the lumbosacral spinal cord segments and the lower limbs, bladder, bowel and genital organs.",
+    "details": [
+      ["Contents", "Lumbar, sacral and coccygeal nerve roots; filum terminale"],
+      ["Location", "Lumbar cistern below the conus medullaris"],
+      ["Relations", "Cerebrospinal fluid and spinal dura surrounding the roots"],
+      ["Role", "Innervation of the lower limbs, perineum and pelvic organs"]
+    ],
+    "clinical": "Compression of the cauda equina by a large disc herniation, tumour or fracture causes cauda equina syndrome with saddle anaesthesia, bladder and bowel dysfunction and lower limb weakness, which needs urgent surgery. Lumbar puncture is performed below the conus at L3 to L4 or L4 to L5 to avoid the cord."
+  },
+  "nerve-to-quadratus-femoris-muscle": {
+    "summary": "A small branch of the sacral plexus that supplies the quadratus femoris and inferior gemellus muscles. It also gives an articular branch to the hip joint.",
+    "location": "In the gluteal region and upper posterior thigh, arising from the sacral plexus in the pelvis and passing out below the piriformis. It runs deep to the sciatic nerve and close to the posterior capsule of the hip joint.",
+    "structure": "It arises from the ventral rami of L4, L5 and S1 and descends on the ischium deep to the sciatic nerve. It gives branches to the inferior gemellus and quadratus femoris and sends a filament into the hip joint.",
+    "function": "It provides motor innervation to the quadratus femoris and inferior gemellus, which act as lateral rotators of the thigh, and carries sensory fibres from the hip joint.",
+    "details": [
+      ["Origin", "Sacral plexus, root values L4, L5 and S1"],
+      ["Motor", "Quadratus femoris and inferior gemellus muscles"],
+      ["Sensory", "Articular branch to the hip joint"],
+      ["Course", "Exits the pelvis below the piriformis and runs deep to the sciatic nerve"],
+      ["Action supplied", "Lateral rotation of the thigh at the hip"]
+    ],
+    "clinical": "It is at risk during posterior approaches to the hip and deep gluteal surgery, and its articular branch may contribute to hip pain in deep gluteal syndrome."
+  },
+  "posterior-root-of-spinal-nerve": {
+    "summary": "The sensory root of a spinal nerve, formed by rootlets entering the posterior lateral sulcus of the spinal cord. It carries afferent information from skin, muscles, joints and viscera and bears the dorsal root ganglion.",
+    "location": "Along the posterolateral surface of the spinal cord, where rootlets from the posterior lateral sulcus converge and pass laterally to the intervertebral foramen. The rounded dorsal root ganglion lies on the root within or just outside the intervertebral foramen.",
+    "structure": "It is made of central processes of pseudounipolar neurons whose cell bodies lie in the dorsal root ganglion. The root joins the anterior root distal to the ganglion to form the mixed spinal nerve.",
+    "function": "It conducts sensory information from the body, including touch, pain, temperature, vibration and proprioception, into the spinal cord and brainstem.",
+    "details": [
+      ["Type", "Sensory (afferent) root of the spinal nerve"],
+      ["Origin", "Dorsal root ganglion; central processes enter the posterolateral sulcus"],
+      ["Ganglion", "Dorsal root ganglion contains the primary sensory neuron cell bodies"],
+      ["Joins", "Anterior root to form the mixed spinal nerve"],
+      ["Role", "Somatic and visceral sensation"]
+    ],
+    "clinical": "Compression or inflammation of the posterior root causes radicular pain and sensory disturbance, and the dorsal root ganglion is the site of latency of varicella-zoster virus in shingles."
+  },
+  "spinal-dura": {
+    "summary": "The tough outer meninx of the spinal cord, forming a tubular sheath from the foramen magnum to the second sacral vertebra. It encloses the spinal cord, cauda equina and cerebrospinal fluid.",
+    "location": "In the vertebral canal, attached above to the margin of the foramen magnum and ending below as a blind sac around the S2 level. It lies outside the arachnoid and pia mater and is separated from the vertebral periosteum by the epidural space.",
+    "structure": "It is a dense fibrous tube with inner and outer layers and extends sleeves along the spinal nerve roots that blend with the epineurium at the intervertebral foramina. It is separated from the arachnoid by the thin subdural space, and the subarachnoid space lies deep to the arachnoid.",
+    "function": "It protects the spinal cord and nerve roots and contains the cerebrospinal fluid within the dural sac, while the epidural space around it contains fat and the internal vertebral venous plexus.",
+    "details": [
+      ["Type", "Meningeal layer (dura mater spinalis)"],
+      ["Extent", "Foramen magnum to the S2 vertebral level"],
+      ["Relations", "Epidural space outside; arachnoid and subarachnoid space inside"],
+      ["Role", "Protection of the spinal cord and containment of cerebrospinal fluid"]
+    ],
+    "clinical": "Lumbar puncture and spinal anaesthesia pass a needle through the dura into the subarachnoid space, while epidural anaesthesia places drugs outside it. Dural puncture can cause a post-dural puncture headache from cerebrospinal fluid leakage."
+  },
+  "choroid-plexus": {
+    "summary": "A vascular fringe of pia mater and ependyma in the ventricles that produces cerebrospinal fluid. It is present in the lateral, third and fourth ventricles.",
+    "location": "In the lateral ventricles along the choroid fissure in the body, trigone and inferior horn; in the roof of the third ventricle; and in the roof of the fourth ventricle. It is absent from the cerebral aqueduct and the posterior horn of the lateral ventricle.",
+    "structure": "Each plexus consists of a core of pia mater containing fenestrated capillaries covered by specialised ependymal cells linked by tight junctions. The blood-cerebrospinal fluid barrier is formed by these choroid plexus epithelial cells.",
+    "function": "It secretes cerebrospinal fluid by active transport and filtration, contributing most of the fluid that circulates through the ventricles and subarachnoid space to cushion and nourish the central nervous system.",
+    "details": [
+      ["Location", "Lateral, third and fourth ventricles"],
+      ["Structure", "Pia mater capillaries covered by choroid plexus epithelium"],
+      ["Arterial supply", "Anterior and posterior choroidal arteries and branches of the posterior inferior cerebellar artery"],
+      ["Role", "Production of cerebrospinal fluid and the blood-cerebrospinal fluid barrier"]
+    ],
+    "clinical": "Choroid plexus papillomas and carcinomas are rare tumours arising from the plexus, and the plexus calcifies with age, which is visible on imaging. Overproduction of fluid by a plexus papilloma can cause communicating hydrocephalus."
+  },
+  "nucleus-of-accessory-nerve": {
+    "summary": "A column of motor neurons in the anterior horn of the upper cervical spinal cord that gives rise to the spinal root of the accessory nerve. It supplies the sternocleidomastoid and trapezius muscles.",
+    "location": "In the lateral part of the anterior horn of the spinal cord from about C1 to C5 or C6, behind the denticulate ligament. Its fibres emerge from the lateral surface of the cord between the anterior and posterior roots.",
+    "structure": "It is a slender cell column continuous with the nucleus ambiguus above and with the anterior horn cells below. Its axons form the spinal root of the accessory nerve, which ascends through the foramen magnum, joins the cranial root briefly, and leaves the skull through the jugular foramen.",
+    "function": "It controls the sternocleidomastoid, which turns the head to the opposite side and flexes the neck, and the trapezius, which elevates and rotates the scapula and extends the neck.",
+    "details": [
+      ["Location", "Anterior horn of the upper cervical spinal cord (C1 to C5 or C6)"],
+      ["Motor", "Sternocleidomastoid and trapezius muscles"],
+      ["Course", "Fibres form the spinal root, ascend through the foramen magnum and exit via the jugular foramen"],
+      ["Role", "Motor control of head rotation, shoulder elevation and scapular movement"]
+    ],
+    "clinical": "Damage to the nucleus or its nerve fibres causes weakness of head turning to the opposite side and shoulder droop with difficulty abducting the arm above horizontal."
+  },
+  "ganglia-of-sympathetic-trunk": {
+    "summary": "The paravertebral ganglia of the sympathetic trunk, arranged in chains on each side of the vertebral column. They contain the cell bodies of postganglionic sympathetic neurons.",
+    "location": "Along the anterolateral aspects of the vertebral bodies, from the base of the skull to the coccyx, where the two chains fuse at the ganglion impar. They lie behind the carotid sheath in the neck and in front of the heads of the ribs in the thorax.",
+    "structure": "Each ganglion is a collection of postganglionic neuron cell bodies connected to neighbouring ganglia by interganglionic branches. They receive preganglionic fibres through white rami communicantes from T1 to L2 and send postganglionic fibres through grey rami communicantes to spinal nerves and through plexuses and nerves to viscera.",
+    "function": "They relay sympathetic outflow to blood vessels, sweat glands, arrector pili muscles and thoracic and abdominal viscera, with cervical ganglia supplying the head, neck and upper limb.",
+    "details": [
+      ["Type", "Paravertebral autonomic ganglia"],
+      ["Location", "Along the vertebral column from skull base to coccyx"],
+      ["Connections", "White and grey rami communicantes; sympathetic nerves and splanchnic nerves"],
+      ["Role", "Relay of sympathetic outflow to the body wall and viscera"]
+    ],
+    "clinical": "Damage to the cervical sympathetic ganglia, for example from a Pancoast tumour, causes Horner syndrome with ptosis, miosis and anhidrosis. Thoracic sympathetic ganglia are targeted in endoscopic thoracic sympathectomy for severe palmar hyperhidrosis."
+  },
+  "sympathetic-nerves": {
+    "summary": "The efferent nerves of the sympathetic division of the autonomic nervous system, arising from the thoracolumbar outflow and distributed to blood vessels, glands and viscera. They prepare the body for activity and stress.",
+    "location": "Preganglionic fibres arise from the lateral horn of the spinal cord from T1 to L2 and pass through ventral roots and white rami communicantes to the sympathetic trunk. Postganglionic fibres travel from paravertebral and prevertebral ganglia through plexuses and along arteries to their targets.",
+    "structure": "The system consists of preganglionic myelinated fibres, paravertebral ganglia of the sympathetic trunk, prevertebral ganglia such as the coeliac and superior mesenteric ganglia, and unmyelinated postganglionic fibres. Splanchnic nerves carry preganglionic fibres to the abdominal ganglia.",
+    "function": "Sympathetic nerves increase heart rate and contractility, dilate the bronchi and pupils, redirect blood flow to skeletal muscle, inhibit digestion and stimulate gluconeolysis and renin release, supporting the fight-or-flight response.",
+    "details": [
+      ["Origin", "Lateral horn of the spinal cord, T1 to L2"],
+      ["Pathway", "Ventral roots, white rami communicantes, sympathetic trunk and prevertebral ganglia"],
+      ["Neurotransmitters", "Acetylcholine at preganglionic synapses; noradrenaline at most postganglionic endings"],
+      ["Role", "Fight-or-flight responses and maintenance of vascular tone"]
+    ],
+    "clinical": "Selective injury of sympathetic nerves causes Horner syndrome in the head or loss of sweating in part of a limb, and excessive sympathetic activity contributes to hypertension, tachycardia and hyperhidrosis. Sympathetic blocks and sympathectomy are used in selected cases."
+  },
+  "sympathetic-trunk": {
+    "summary": "A paired chain of ganglia and connecting nerves running along each side of the vertebral column from the skull base to the coccyx. It distributes sympathetic fibres to the head, body wall and viscera.",
+    "location": "On each side of the vertebral column, lying anterolaterally to the vertebral bodies behind the carotid sheath in the neck and in the posterior mediastinum in front of the rib heads. The two chains unite at the coccyx as the ganglion impar.",
+    "structure": "It consists of cervical, thoracic, lumbar and sacral ganglia joined by interganglionic branches. The cervical part includes the superior, middle and inferior cervical ganglia, the last often fused with the first thoracic ganglion as the stellate ganglion, and the thoracic part gives off the greater, lesser and least splanchnic nerves.",
+    "function": "It is the main relay and distribution pathway of the sympathetic nervous system, carrying preganglionic fibres from T1 to L2 and sending postganglionic fibres to spinal nerves and visceral plexuses.",
+    "details": [
+      ["Type", "Paired paravertebral sympathetic chain"],
+      ["Parts", "Cervical, thoracic, lumbar and sacral ganglia; ganglion impar"],
+      ["Connections", "White and grey rami communicantes; splanchnic nerves; cardiac and other plexuses"],
+      ["Role", "Distribution of sympathetic outflow"]
+    ],
+    "clinical": "The stellate ganglion is blocked for complex regional pain syndrome of the upper limb and for some vascular conditions, and it is at risk during neck surgery, when damage causes Horner syndrome. The trunk may be divided in sympathectomy for hyperhidrosis."
+  },
+  "accessory-nerve-xi": {
+    "summary": "A cranial nerve with a spinal root that supplies the sternocleidomastoid and trapezius muscles and a cranial root that joins the vagus. It controls head turning and shoulder movement.",
+    "location": "Its spinal root arises from the upper cervical spinal cord, ascends through the foramen magnum and leaves the skull through the jugular foramen, then crosses the posterior triangle of the neck. It lies close to the internal jugular vein and the deep cervical lymph nodes.",
+    "structure": "The spinal root comes from the nucleus of the accessory nerve in the anterior horn of C1 to C5 or C6. The cranial root arises from the nucleus ambiguus and briefly joins the spinal root at the jugular foramen before leaving as part of the vagus nerve.",
+    "function": "The spinal root provides motor innervation to the sternocleidomastoid and trapezius, while the cranial root contributes to the pharyngeal and laryngeal muscles through the vagus.",
+    "details": [
+      ["Origin", "Spinal root from the nucleus of the accessory nerve (C1 to C5 or C6); cranial root from the nucleus ambiguus"],
+      ["Course", "Foramen magnum, jugular foramen, posterior triangle of the neck"],
+      ["Motor", "Sternocleidomastoid and trapezius muscles; cranial root muscles of the pharynx and larynx via the vagus"],
+      ["Sensory", "Proprioceptive fibres from the muscles it supplies"],
+      ["Role", "Head rotation, shoulder elevation and scapular control"]
+    ],
+    "clinical": "The spinal accessory nerve is vulnerable in the posterior triangle during lymph node biopsy or neck dissection, causing shoulder droop, winging of the scapula and weakness of head turning to the opposite side."
+  },
+  "facial-nerve-vii": {
+    "summary": "The motor nerve of the muscles of facial expression, also carrying taste and parasympathetic fibres. It travels through the facial canal of the temporal bone and exits below the ear.",
+    "location": "Arises at the cerebellopontine angle, enters the internal acoustic meatus, passes through the facial canal in the petrous temporal bone and exits the skull through the stylomastoid foramen. It then runs through the parotid gland and divides into its terminal branches on the face.",
+    "structure": "It has a large motor root from the facial motor nucleus in the pons and a smaller sensory and parasympathetic root, the nervus intermedius, from the superior salivatory and solitary nuclei. Its intrapetrous branches include the greater petrosal nerve, nerve to stapedius and chorda tympani.",
+    "function": "It supplies the muscles of facial expression, stapedius, stylohyoid and posterior belly of digastric, carries taste from the anterior two thirds of the tongue and parasympathetic fibres to the lacrimal, submandibular and sublingual glands.",
+    "details": [
+      ["Origin", "Facial motor nucleus in the pons; nervus intermedius from superior salivatory and solitary nuclei"],
+      ["Course", "Cerebellopontine angle, internal acoustic meatus, facial canal, stylomastoid foramen, parotid gland"],
+      ["Motor", "Muscles of facial expression, stapedius, stylohyoid, posterior digastric"],
+      ["Sensory", "Taste from the anterior two thirds of the tongue; some skin sensation around the ear"],
+      ["Branches", "Greater petrosal, stapedius, chorda tympani, and temporal, zygomatic, buccal, marginal mandibular and cervical branches"]
+    ],
+    "clinical": "Lower motor neuron facial palsy, such as Bell palsy, paralyses both upper and lower face on the same side, while a supranuclear lesion spares the forehead. The nerve is at risk during parotid surgery and in Ramsay Hunt syndrome from herpes zoster."
+  },
+  "chorda-tympani": {
+    "summary": "A branch of the facial nerve that crosses the middle ear and joins the lingual nerve, carrying taste from the anterior two thirds of the tongue and parasympathetic fibres to salivary glands.",
+    "location": "Arises from the facial nerve in the facial canal above the stylomastoid foramen, enters the middle ear through the posterior canaliculus and runs across the tympanic membrane between the malleus and incus. It leaves through the petrotympanic fissure and joins the lingual nerve in the infratemporal fossa.",
+    "structure": "It contains special sensory fibres from the solitary nucleus and parasympathetic fibres from the superior salivatory nucleus, with cell bodies in the geniculate ganglion. It lies close to the upper part of the tympanic membrane and the neck of the malleus.",
+    "function": "It carries taste from the anterior two thirds of the tongue to the nucleus of the solitary tract and parasympathetic fibres to the submandibular and sublingual salivary glands via the submandibular ganglion.",
+    "details": [
+      ["Origin", "Facial nerve (nervus intermedius fibres) in the facial canal"],
+      ["Course", "Across the middle ear and petrotympanic fissure to the lingual nerve"],
+      ["Motor", "Parasympathetic secretomotor fibres to the submandibular and sublingual glands"],
+      ["Sensory", "Taste from the anterior two thirds of the tongue"],
+      ["Relations", "Tympanic membrane, malleus and incus, lingual nerve"]
+    ],
+    "clinical": "It is at risk during middle ear surgery such as stapedectomy or tympanoplasty, and damage causes loss of taste on the anterior two thirds of the tongue and reduced salivation."
+  },
+  "glossopharyngeal-nerve-ix": {
+    "summary": "A mixed cranial nerve supplying the stylopharyngeus, the parotid gland and sensation and taste from the posterior tongue and pharynx. It carries the afferent limb of the gag reflex and input from the carotid sinus.",
+    "location": "Emerges from the medulla oblongata in the retro-olivary sulcus, leaves the skull through the jugular foramen and descends through the upper neck between the internal jugular vein and internal carotid artery to reach the tongue and pharynx.",
+    "structure": "It arises from the nucleus ambiguus, inferior salivatory nucleus, solitary nucleus and spinal trigeminal nucleus. Its branches include the tympanic nerve, which forms the tympanic plexus and gives the lesser petrosal nerve to the otic ganglion, the carotid sinus nerve, pharyngeal, tonsillar and lingual branches, and the nerve to stylopharyngeus.",
+    "function": "It supplies the stylopharyngeus, provides parasympathetic innervation to the parotid gland, carries taste and general sensation from the posterior third of the tongue, and supplies sensation to the oropharynx, tonsil, middle ear and carotid body and sinus.",
+    "details": [
+      ["Origin", "Medulla oblongata, retro-olivary sulcus; nuclei ambiguus, inferior salivatory, solitary and spinal trigeminal"],
+      ["Course", "Jugular foramen, neck between internal jugular vein and internal carotid artery, tongue and pharynx"],
+      ["Motor", "Stylopharyngeus; parasympathetic fibres to the parotid gland via the otic ganglion"],
+      ["Sensory", "Posterior third of the tongue (taste and general sensation), tonsil, pharynx and middle ear; carotid sinus and body"],
+      ["Role", "Gag reflex afferent limb, swallowing and carotid reflex control"]
+    ],
+    "clinical": "Glossopharyngeal neuralgia causes severe paroxysmal pain in the tonsillar region and ear, and the nerve can be injured during tonsillectomy or skull base surgery. Loss of its carotid sinus branch may impair blood pressure control."
+  },
+  "hypoglossal-nerve-xii": {
+    "summary": "The motor nerve of the tongue, controlling its intrinsic and extrinsic muscles. It arises from the medulla and reaches the tongue through the hypoglossal canal and the submandibular region.",
+    "location": "Emerges from the medulla oblongata in the pre-olivary sulcus between the pyramid and olive, passes through the hypoglossal canal of the occipital bone and descends in the neck. It loops forward above the hyoid bone on the surface of the hyoglossus muscle to enter the tongue.",
+    "structure": "It arises from the hypoglossal nucleus in the medulla and carries purely somatic motor fibres, with some proprioceptive fibres from the tongue. Along its course it is closely related to the internal carotid and external carotid arteries and to the lingual vessels.",
+    "function": "It supplies all intrinsic and most extrinsic muscles of the tongue, including genioglossus, hyoglossus and styloglossus, controlling tongue movement for speech, chewing and swallowing; palatoglossus is supplied by the vagus nerve.",
+    "details": [
+      ["Origin", "Hypoglossal nucleus in the medulla oblongata"],
+      ["Course", "Pre-olivary sulcus, hypoglossal canal, neck, floor of the mouth"],
+      ["Motor", "Intrinsic and extrinsic muscles of the tongue except palatoglossus"],
+      ["Sensory", "Proprioceptive fibres from tongue muscles"],
+      ["Role", "Tongue movement in speech, mastication and swallowing"]
+    ],
+    "clinical": "A lower motor neuron lesion of the hypoglossal nerve causes tongue wasting and fasciculation on the same side, with the tongue deviating towards the lesion on protrusion. A supranuclear lesion causes deviation away from the side of the lesion without significant wasting."
+  }
+}

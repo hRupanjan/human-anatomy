@@ -1,0 +1,333 @@
+{
+  "biventral-lobule": {
+    "summary": "A lobule on the inferior surface of the cerebellar hemisphere, between the gracile lobule medially and the inferior semilunar lobule laterally. It is part of the posterior lobe and helps coordinate limb movement.",
+    "location": "On the inferior surface of each cerebellar hemisphere, lateral to the uvula and tonsil and medial to the inferior semilunar lobule. It sits behind the flocculus, separated from it by the posterolateral fissure.",
+    "structure": "It is a curved ridge of cerebellar cortex with a core of white matter, formed of several folia and continuous medially with the inferior vermis near the pyramis. Its surface is crossed by transverse fissures.",
+    "function": "As part of the neocerebellar posterior lobe, it receives pontocerebellar input through the middle cerebellar peduncle and contributes to the coordination of voluntary limb movement and muscle tone.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (hemisphere)"],
+      ["Location", "Inferior surface of the hemisphere, lateral to the tonsil"],
+      ["Connections", "Mossy fibre input, mainly pontocerebellar, and climbing fibres from the inferior olivary nucleus"],
+      ["Role", "Coordination of ongoing limb movement through outputs to the deep cerebellar nuclei"]
+    ],
+    "clinical": "Infarction in the territory of the posterior inferior cerebellar artery can damage the inferior hemisphere, producing ipsilateral limb ataxia and dysmetria."
+  },
+  "central-lobule": {
+    "summary": "A small lobule of the anterior superior vermis that sits between the lingula and the culmen. It is part of the spinocerebellum and receives input from the trunk and limbs.",
+    "location": "In the anterior part of the superior vermis, in front of the culmen and behind the lingula, with which it is separated by the precentral fissure. It has wing-like lateral extensions, the alae, that reach into the hemispheres.",
+    "structure": "It is roughly square in outline, made of transverse folia, and rests on the superior medullary velum. Its alae, the wings of the central lobule, lie on the upper anterior part of each hemisphere, separated from the anterior quadrangular lobule.",
+    "function": "It forms part of the anterior lobe, which integrates proprioceptive information from the body and contributes to posture, gait and the coordination of axial and limb movement.",
+    "details": [
+      ["Part of", "Anterior lobe of the cerebellum (superior vermis)"],
+      ["Lateral extension", "Alae (wings) of the central lobule"],
+      ["Boundaries", "Lingula in front, separated by the precentral fissure; culmen behind"],
+      ["Connections", "Spinocerebellar and pontocerebellar afferents; Purkinje cell output to the fastigial and interposed nuclei"],
+      ["Role", "Sensorimotor integration for posture and gait"]
+    ],
+    "clinical": "Lesions of the anterior superior vermis, such as alcoholic cerebellar degeneration, affect the central lobule and adjacent culmen and produce a wide-based gait."
+  },
+  "culmen": {
+    "summary": "The highest part of the superior vermis of the cerebellum, forming the main portion of the anterior lobe. It coordinates axial posture and gait through spinocerebellar input.",
+    "location": "In the superior vermis, behind the central lobule and in front of the declive, at the highest point of the tentorial surface of the cerebellum. It lies above the superior medullary velum and fourth ventricle.",
+    "structure": "It is a broad prominence of the anterior vermis composed of several transverse folia. The primary fissure, which separates the anterior and posterior lobes, runs along its posterior edge. Laterally it is continuous with the anterior quadrangular lobule.",
+    "function": "It receives spinocerebellar and trigeminocerebellar information and sends Purkinje cell axons to the fastigial and interposed nuclei, adjusting muscle tone and posture, particularly of the trunk and lower limbs.",
+    "details": [
+      ["Part of", "Anterior lobe of the cerebellum (superior vermis)"],
+      ["Boundaries", "Central lobule in front; declive behind, separated by the primary fissure"],
+      ["Connections", "Dorsal and ventral spinocerebellar, cuneocerebellar and trigeminocerebellar afferents"],
+      ["Role", "Control of posture, gait and axial muscle tone"]
+    ],
+    "clinical": "The culmen lies in the territory of the superior cerebellar artery, and infarction there causes gait ataxia with relatively preserved arm coordination."
+  },
+  "declive": {
+    "summary": "A lobule of the posterior superior vermis, lying just behind the primary fissure. It belongs to the posterior lobe and contributes to the coordination of skilled movement.",
+    "location": "On the superior surface of the vermis, behind the culmen and in front of the folium of the vermis, above the fourth ventricle. It lies between the posterior quadrangular lobules of the two hemispheres.",
+    "structure": "It is a sloping plate of cortex formed of transverse folia, whose name reflects its downward inclination behind the culmen. It is continuous laterally with the simple lobule, also called the posterior quadrangular lobule.",
+    "function": "It forms part of the posterior vermis, which receives visual, auditory and pontocerebellar input and helps regulate posture, locomotion and the timing of movement.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (superior vermis)"],
+      ["Boundaries", "Culmen in front, folium of vermis behind"],
+      ["Connections", "Pontocerebellar mossy fibres and olivocerebellar climbing fibres"],
+      ["Role", "Coordination of locomotion and truncal posture"]
+    ],
+    "clinical": "Posterior vermian lesions involving the declive and adjacent lobules can cause truncal ataxia and disturbed gait, as seen in midline cerebellar tumours."
+  },
+  "flocculus": {
+    "summary": "A small paired lobule of the vestibulocerebellum at the side of the brainstem, essential for balance and for the vestibulo-ocular reflex that stabilises gaze during head movement.",
+    "location": "At the posterior border of the middle cerebellar peduncle, in front of the biventral lobule and below the inferior semilunar lobule, lying in the cerebellopontine angle. With the nodule it forms the flocculonodular lobe.",
+    "structure": "It is a tuft-like cluster of folia attached by a peduncle to the nodule and posterior medullary velum. Its cortex is divided into zones whose Purkinje cells project to the vestibular nuclei and, to a lesser extent, the interposed nuclei.",
+    "function": "It receives vestibular, visual and pontine input and sends inhibitory Purkinje cell output to the vestibular nuclei, adjusting the vestibulo-ocular reflex, smooth pursuit and gaze holding.",
+    "details": [
+      ["Part of", "Flocculonodular lobe (vestibulocerebellum)"],
+      ["Connections", "Vestibular nerve and vestibular nuclei afferents; Purkinje cell output mainly to the superior and medial vestibular nuclei"],
+      ["Role", "Vestibulo-ocular reflex, smooth pursuit and balance"],
+      ["Arterial supply", "Branches of the anterior inferior cerebellar artery"],
+      ["Adjacent structures", "Middle cerebellar peduncle, cerebellopontine angle, biventral lobule"]
+    ],
+    "clinical": "Damage to the flocculus, for example by an anterior inferior cerebellar artery infarct or a cerebellopontine angle tumour, impairs smooth pursuit and gaze holding and causes downbeat nystagmus."
+  },
+  "folium-of-vermis": {
+    "summary": "A narrow leaf-like lobule at the posterior end of the superior vermis, between the declive and the tuber of the vermis. It is part of the posterior lobe of the cerebellum.",
+    "location": "In the midline on the superior surface of the cerebellum, at the back of the vermis, just above the horizontal fissure. It lies between the two superior semilunar lobules.",
+    "structure": "It consists of a few narrow transverse folia, giving it a leaf-like appearance, and is continuous on each side with the superior semilunar lobule of the hemisphere. The horizontal fissure separates it from the tuber below.",
+    "function": "It belongs to the posterior vermis and works with the adjacent hemispheres in the control of posture and locomotion and in the processing of vestibular and visual input.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (superior vermis)"],
+      ["Boundaries", "Declive in front; tuber of vermis behind, across the horizontal fissure"],
+      ["Connections", "Pontocerebellar and olivocerebellar afferents; vestibular connections"],
+      ["Role", "Postural and locomotor coordination"]
+    ],
+    "clinical": "Midline posterior fossa tumours, such as medulloblastoma in children, may compress the posterior vermis including the folium and cause truncal unsteadiness."
+  },
+  "gracile-lobule": {
+    "summary": "A slender lobule on the inferior surface of the cerebellar hemisphere, lying between the uvula medially and the biventral lobule laterally. It belongs to the posterior lobe.",
+    "location": "On the inferior surface of the hemisphere, inside the groove between the uvula of the vermis and the biventral lobule, just above the tonsil. It lies behind the nodule and flocculus.",
+    "structure": "It is a thin strip of cortex with a narrow white matter core, formed of a few folia that run parallel to the uvula. It is continuous with the inferior vermis near the uvula and pyramid and is crossed by the secondary (postpyramidal) fissure.",
+    "function": "It forms part of the posterior lobe and takes part in the coordination of limb and axial movement through pontocerebellar and spinocerebellar circuits.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (hemisphere)"],
+      ["Location", "Inferior surface, between the uvula and the biventral lobule"],
+      ["Connections", "Mossy fibre and climbing fibre input; output to the interposed nuclei"],
+      ["Role", "Coordination of limb movement and posture"]
+    ],
+    "clinical": ""
+  },
+  "inferior-semilunar-lobule": {
+    "summary": "A large lobule forming much of the inferior surface of the cerebellar hemisphere, below the horizontal fissure. It is the posterior part of the ansiform lobule and belongs to the posterior lobe.",
+    "location": "On the inferior surface of the hemisphere, below the horizontal fissure and the superior semilunar lobule, lateral to the tuber and pyramis of the vermis. It extends forwards towards the biventral lobule.",
+    "structure": "It is made of many parallel folia and represents crus II of the ansiform lobule. Medially it is continuous with the tuber of the vermis, and anteriorly it is separated from the biventral lobule by the prebiventral fissure.",
+    "function": "As part of the neocerebellum it receives pontocerebellar input and helps coordinate skilled limb movement, timing and motor learning through the dentate nucleus.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (hemisphere); ansiform lobule, crus II"],
+      ["Boundaries", "Horizontal fissure above; tuber of vermis medially"],
+      ["Connections", "Pontocerebellar afferents via the middle cerebellar peduncle; output via the dentate nucleus"],
+      ["Role", "Coordination of skilled limb movement and motor learning"]
+    ],
+    "clinical": "Ischaemia or tumour in the inferior cerebellar hemisphere may involve this lobule and cause ipsilateral limb ataxia and dysmetria."
+  },
+  "lingula-of-cerebellum": {
+    "summary": "A small tongue-shaped lobule of the anterior vermis, made of a few folia, that rests on the superior medullary velum. It is the most anterior part of the superior vermis.",
+    "location": "In the anterior cerebellar notch, in front of and largely concealed by the central lobule, lying on the dorsal surface of the superior medullary velum above the fourth ventricle.",
+    "structure": "It consists of four or five small folia with white matter continuous with that of the superior medullary velum. It is separated from the central lobule by the precentral fissure and from the brachium conjunctivum laterally by the lateral recess.",
+    "function": "It belongs to the anterior lobe and contributes to spinocerebellar control of posture and truncal tone.",
+    "details": [
+      ["Part of", "Anterior lobe of the cerebellum (superior vermis)"],
+      ["Relations", "Superior medullary velum below; central lobule in front of it"],
+      ["Connections", "Spinocerebellar and vestibular afferents"],
+      ["Role", "Postural and axial motor control"]
+    ],
+    "clinical": ""
+  },
+  "nodule-of-vermis": {
+    "summary": "The most anterior lobule of the inferior vermis, lying against the roof of the fourth ventricle. With the flocculi it forms the flocculonodular lobe, the vestibular part of the cerebellum.",
+    "location": "In the midline of the inferior vermis, on the roof of the fourth ventricle, behind the superior medullary velum and in front of the uvula. It is seen clearly only after separating the cerebellum from the brainstem.",
+    "structure": "It is semilunar in shape and made of a few folia, with white matter continuous laterally with the posterior medullary velum. Thin strands of white matter, the peduncles of the flocculus, connect each side to the flocculus.",
+    "function": "It receives direct vestibular input from the vestibular nerve and nuclei and projects back to the vestibular nuclei, regulating balance, head and eye coordination and the vestibulo-ocular reflex.",
+    "details": [
+      ["Part of", "Flocculonodular lobe (vestibulocerebellum)"],
+      ["Relations", "Roof of the fourth ventricle; posterior medullary velum laterally"],
+      ["Connections", "Vestibular nerve and nuclei afferents; Purkinje cell output to the vestibular nuclei"],
+      ["Role", "Balance and vestibulo-ocular control"]
+    ],
+    "clinical": "The nodule is supplied by the posterior inferior cerebellar artery, and lesions of the flocculonodular lobe produce imbalance with truncal ataxia and abnormal eye movements."
+  },
+  "peduncle-of-flocculus": {
+    "summary": "A thin white matter stalk that attaches the flocculus to the nodule and posterior medullary velum on each side. It carries the fibres entering and leaving the floccular cortex.",
+    "location": "At the base of the flocculus, on the inferior surface of the cerebellum near the lateral recess of the fourth ventricle. It runs medially from the flocculus to the nodule alongside the posterior medullary velum.",
+    "structure": "It is a narrow band of white matter continuous with the medullary core of the flocculus and with the posterior medullary velum. It lies close to the lateral aperture of the fourth ventricle and the rootlets of the glossopharyngeal and vagus nerves.",
+    "function": "It conducts vestibular, visual and pontine fibres into the flocculus and carries Purkinje cell axons from the flocculus to the vestibular nuclei.",
+    "details": [
+      ["Connects", "Flocculus with the nodule and posterior medullary velum"],
+      ["Fibres", "Vestibular and pontine afferents; floccular efferents to the vestibular nuclei"],
+      ["Relations", "Lateral recess of the fourth ventricle and cerebellopontine angle"],
+      ["Role", "Conduit for the circuitry of the vestibulocerebellum"]
+    ],
+    "clinical": ""
+  },
+  "posterior-quadrangular-lobule": {
+    "summary": "A lobule on the superior surface of the cerebellar hemisphere, behind the primary fissure, also called the simple lobule. It belongs to the posterior lobe.",
+    "location": "On the superior surface of the hemisphere, behind the primary fissure and in front of the superior posterior fissure, above the superior semilunar lobule and lateral to the declive.",
+    "structure": "It is a relatively simple lobule of parallel folia, also known as lobulus simplex. It is continuous medially with the declive of the vermis and anteriorly with the anterior quadrangular lobule across the primary fissure.",
+    "function": "It forms part of the neocerebellar posterior lobe and participates in the coordination and timing of voluntary limb movements.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (hemisphere)"],
+      ["Also called", "Simple lobule (lobulus simplex)"],
+      ["Boundaries", "Primary fissure in front; superior posterior fissure behind"],
+      ["Connections", "Pontocerebellar afferents; output through the dentate nucleus"],
+      ["Role", "Coordination of voluntary limb movement"]
+    ],
+    "clinical": ""
+  },
+  "pyramis-of-vermis": {
+    "summary": "A pyramid-shaped lobule in the middle of the inferior vermis, between the tuber and the uvula. It belongs to the posterior lobe and lies between the cerebellar tonsils.",
+    "location": "In the inferior vermis, behind the uvula and in front of the tuber, in the vallecula between the two tonsils. It lies below the declive and folium.",
+    "structure": "It is a triangular prominence formed by several folia, wider in front than behind, and is separated from the uvula by the secondary (postpyramidal) fissure. Laterally it is continuous with the biventral lobule of the hemisphere.",
+    "function": "It receives spinocerebellar and pontocerebellar input and contributes to the regulation of posture, muscle tone and locomotion.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (inferior vermis)"],
+      ["Boundaries", "Uvula in front; tuber behind; tonsils laterally"],
+      ["Connections", "Spinocerebellar and pontocerebellar afferents"],
+      ["Role", "Postural and locomotor control"]
+    ],
+    "clinical": ""
+  },
+  "superior-cerebellar-peduncle": {
+    "summary": "The main output pathway of the cerebellum, connecting it to the midbrain and thalamus. It also carries the ventral spinocerebellar tract back into the cerebellum.",
+    "location": "Emerges from the upper medial white matter of each cerebellar hemisphere and passes forward under the tentorial surface of the cerebellum. It forms the upper lateral wall of the fourth ventricle, then converges into the roof and disappears beneath the inferior colliculus.",
+    "structure": "It is a paired white matter bundle joined to its fellow by the superior medullary velum. Its fibres decussate in the midbrain at the level of the inferior colliculi, the decussation of the superior cerebellar peduncles, before most reach the contralateral red nucleus and thalamus.",
+    "function": "It carries cerebellothalamic and cerebellorubral fibres from the deep nuclei to the motor thalamus and red nucleus, and afferent fibres including the ventral spinocerebellar and tectocerebellar tracts.",
+    "details": [
+      ["Connects", "Cerebellum with the midbrain (red nucleus, inferior colliculus) and thalamus"],
+      ["Main efferents", "Dentatorubrothalamic and cerebellorubral fibres"],
+      ["Main afferents", "Ventral spinocerebellar tract, tectocerebellar and trigeminothalamic fibres"],
+      ["Decussation", "At the level of the inferior colliculi"],
+      ["Role", "Relay of cerebellar output to the motor system"]
+    ],
+    "clinical": "Lesions above the decussation cause cerebellar signs on the opposite side of the body, while lesions below it cause signs on the same side. Compression by a tentorial mass can damage the peduncle."
+  },
+  "superior-semilunar-lobule": {
+    "summary": "A curved lobule on the superior surface of the cerebellar hemisphere, above the horizontal fissure. It represents crus I of the ansiform lobule and belongs to the posterior lobe.",
+    "location": "On the superior surface of the hemisphere, lateral to the folium and tuber of the vermis, above the horizontal fissure and behind the posterior quadrangular lobule.",
+    "structure": "It is a crescent-shaped lobule of many folia, also called crus I of the ansiform lobule. Medially it is continuous with the folium of the vermis, and below it is separated from the inferior semilunar lobule by the horizontal fissure.",
+    "function": "As part of the neocerebellum it receives widespread pontocerebellar input and is involved in skilled movement, timing and cognitive aspects of motor learning through the dentate nucleus.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (hemisphere); ansiform lobule, crus I"],
+      ["Boundaries", "Horizontal fissure below; folium of vermis medially"],
+      ["Connections", "Pontocerebellar afferents; output via the dentate nucleus"],
+      ["Role", "Coordination of skilled limb movement and motor learning"]
+    ],
+    "clinical": ""
+  },
+  "tonsil-of-cerebellum": {
+    "summary": "An ovoid lobule on the inferior surface of each cerebellar hemisphere, close to the foramen magnum. Its position makes it important in raised intracranial pressure and tonsillar herniation.",
+    "location": "On the inferior surface of the hemisphere, behind the uvula and medial to the biventral lobule, lying above the foramen magnum and beside the medulla oblongata.",
+    "structure": "It is a rounded mass of folia with a small white matter core, continuous with the neighbouring lobules and separated from the biventral lobule by the tonsillomedullary cleft. Its medial surface faces the uvula across the vallecula.",
+    "function": "It forms part of the posterior lobe and takes part in the coordination of movement and posture, receiving spinocerebellar and pontocerebellar input.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (hemisphere)"],
+      ["Relations", "Foramen magnum and medulla oblongata below; uvula medially; biventral lobule laterally"],
+      ["Arterial supply", "Branches of the posterior inferior cerebellar artery"],
+      ["Connections", "Spinocerebellar and pontocerebellar afferents"],
+      ["Role", "Coordination of posture and limb movement"]
+    ],
+    "clinical": "The tonsils can be displaced downward through the foramen magnum in tonsillar herniation from raised posterior fossa pressure, or lie low in Chiari malformation, compressing the medulla and causing respiratory arrest."
+  },
+  "tuber-of-vermis": {
+    "summary": "A small lobule forming the most posterior part of the inferior vermis, between the folium and the pyramis. It spreads laterally into the inferior semilunar lobules of the hemispheres.",
+    "location": "In the midline of the inferior vermis, behind the pyramis and below the folium, above the posterior margin of the fourth ventricle. It lies at the posterior aspect of the cerebellum near the horizontal fissure.",
+    "structure": "It is of small size in the vermis and consists of transverse folia. Laterally it expands into the large inferior semilunar lobules, which form much of the inferior surface of each hemisphere.",
+    "function": "It belongs to the posterior vermis and contributes to the coordination of posture and gait through spinocerebellar and vestibular connections.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (inferior vermis)"],
+      ["Boundaries", "Pyramis in front; folium above, across the horizontal fissure"],
+      ["Connections", "Vestibular and pontocerebellar afferents"],
+      ["Role", "Postural and locomotor coordination"]
+    ],
+    "clinical": ""
+  },
+  "uvula-of-vermis": {
+    "summary": "A lobule in the middle of the inferior vermis, lying between the nodule and the pyramis and between the two cerebellar tonsils. It is part of the posterior lobe.",
+    "location": "In the inferior vermis, behind the nodule and in front of the pyramis, projecting into the vallecula between the tonsils. It lies below the fastigium of the fourth ventricle.",
+    "structure": "It is a narrow ridge of folia, pointed at its lower end, and is separated from the nodule by the uvulonodular fissure and from the pyramis by the secondary fissure. Laterally it is related to the tonsils and the biventral lobules.",
+    "function": "It receives vestibular and spinocerebellar input and takes part in the control of balance, posture and eye movements, working with the nodule and flocculi.",
+    "details": [
+      ["Part of", "Posterior lobe of the cerebellum (inferior vermis)"],
+      ["Boundaries", "Nodule in front; pyramis behind; tonsils laterally"],
+      ["Connections", "Vestibular, spinocerebellar and pontocerebellar afferents"],
+      ["Role", "Balance, posture and vestibulo-ocular control"]
+    ],
+    "clinical": ""
+  },
+  "wing-of-central-lobule": {
+    "summary": "The lateral wing-like extension of the central lobule into each cerebellar hemisphere, also called the ala of the central lobule. It is part of the anterior lobe.",
+    "location": "On the upper and anterior part of each cerebellar hemisphere, extending sideways from the central lobule of the superior vermis. It lies between the anterior medullary velum and the anterior quadrangular lobule.",
+    "structure": "It is a narrow band of folia continuous medially with the central lobule. Posteriorly it is separated from the anterior quadrangular lobule by the anterior superior fissure, and below it is related to the flocculus and middle cerebellar peduncle.",
+    "function": "As part of the anterior lobe it receives spinocerebellar input from the trunk and limbs and contributes to posture and gait.",
+    "details": [
+      ["Part of", "Anterior lobe of the cerebellum (hemisphere)"],
+      ["Also called", "Ala lobuli centralis"],
+      ["Boundaries", "Anterior superior fissure behind; folds of the central lobule medially"],
+      ["Connections", "Spinocerebellar and pontocerebellar afferents"],
+      ["Role", "Sensorimotor integration for posture and gait"]
+    ],
+    "clinical": ""
+  },
+  "base-of-peduncle": {
+    "summary": "The basal part of the superior cerebellar peduncle where it is attached to the cerebellum. It is the zone from which the peduncle emerges from the upper medial white matter of the hemisphere and vermis.",
+    "location": "At the upper medial aspect of the cerebellar white matter, deep to the anterior lobe and adjacent to the roof of the fourth ventricle. It lies between the deep cerebellar nuclei and the free part of the superior cerebellar peduncle.",
+    "structure": "It is the broad attachment zone of the superior cerebellar peduncle, formed mainly by fibres from the dentate, emboliform and globose nuclei as they gather to form the peduncle. The superior medullary velum attaches along its medial side.",
+    "function": "It carries the outflow of the deep cerebellar nuclei and the afferent fibres entering the cerebellum through the superior peduncle.",
+    "details": [
+      ["Part of", "Superior cerebellar peduncle"],
+      ["Relations", "Deep cerebellar nuclei laterally; superior medullary velum medially"],
+      ["Fibres", "Dentatorubrothalamic and cerebellorubral efferents; ventral spinocerebellar afferents"],
+      ["Role", "Exit and entry zone for fibres passing through the superior peduncle"]
+    ],
+    "clinical": ""
+  },
+  "lateral-geniculate-body": {
+    "summary": "The thalamic relay nucleus for vision, receiving fibres from the optic tract and projecting to the primary visual cortex. It is a small ovoid swelling on the inferior surface of the thalamus.",
+    "location": "On the posterolateral inferior surface of the thalamus, below the pulvinar and lateral to the medial geniculate body. It lies at the end of the optic tract and above the ambient cistern.",
+    "structure": "It has six layers of neurons separated by white matter: two magnocellular layers concerned with motion and contrast and four parvocellular layers concerned with colour and detail, with interlaminar koniocellular layers. The layers receive input from specific parts of each retina and project through the optic radiation to the visual cortex.",
+    "function": "It relays and organises visual information from the retina to the primary visual cortex, and receives strong feedback from the cortex that modulates transmission.",
+    "details": [
+      ["Connections", "Optic tract afferents; optic radiation efferents to the primary visual cortex (calcarine sulcus)"],
+      ["Parts", "Six layers, magnocellular and parvocellular, with koniocellular interlaminar cells"],
+      ["Arterial supply", "Anterior choroidal and lateral posterior choroidal arteries"],
+      ["Role", "Thalamic relay for vision"]
+    ],
+    "clinical": "Anterior choroidal artery infarction involving the lateral geniculate body produces a contralateral homonymous hemianopia, often with hemiparesis and hemisensory loss."
+  },
+  "mamillary-body": {
+    "summary": "A paired round swelling at the posterior inferior surface of the hypothalamus, part of the limbic system. It receives the columns of the fornix and projects to the anterior thalamic nucleus in the Papez circuit.",
+    "location": "At the posterior end of the hypothalamus, in the interpeduncular cistern in front of the posterior perforated substance and behind the tuber cinereum. Each body lies on either side of the midline and is visible on the inferior surface of the brain.",
+    "structure": "Each is a small spherical mass of grey matter divided into medial and lateral nuclei, covered by a thin layer of white matter. The columns of the fornix terminate in it, and the mammillothalamic tract leaves it to reach the anterior thalamic nucleus.",
+    "function": "It is a relay in the Papez circuit and contributes to episodic memory and spatial navigation, linking the hippocampus with the thalamus and cingulate cortex.",
+    "details": [
+      ["Part of", "Hypothalamus (mammillary region)"],
+      ["Connections", "Fornix afferents; mammillothalamic tract to the anterior thalamic nucleus; mammillotegmental fibres to the brainstem"],
+      ["Role", "Relay in the Papez circuit for memory and spatial processing"],
+      ["Arterial supply", "Branches of the posterior cerebral and posterior communicating arteries"]
+    ],
+    "clinical": "Haemorrhage or atrophy of the mammillary bodies, typically after thiamine deficiency in Wernicke encephalopathy, is associated with Korsakoff syndrome and severe anterograde and retrograde amnesia."
+  },
+  "medial-geniculate-body": {
+    "summary": "The thalamic relay nucleus for hearing, receiving fibres from the inferior colliculus and projecting to the auditory cortex. It is a small swelling on the posterior thalamus.",
+    "location": "On the posterior and inferior surface of the thalamus, medial to the lateral geniculate body and below the pulvinar, near the lateral aspect of the midbrain tectum. It is connected to the inferior colliculus by the brachium of the inferior colliculus.",
+    "structure": "It is divided into ventral, dorsal and medial subnuclei. The ventral division is tonotopically organised and receives most ascending auditory input, while the dorsal and medial divisions receive broader auditory and non-auditory input.",
+    "function": "It relays auditory information from the inferior colliculus to the primary auditory cortex in the transverse temporal gyri, and its connections also influence attention and arousal.",
+    "details": [
+      ["Connections", "Brachium of the inferior colliculus afferents; auditory radiation to the primary auditory cortex"],
+      ["Parts", "Ventral, dorsal and medial subnuclei"],
+      ["Role", "Thalamic relay for hearing"],
+      ["Arterial supply", "Branches of the posterior cerebral artery, including the posterior choroidal arteries"]
+    ],
+    "clinical": "Lesions of the medial geniculate body or its outflow can cause hearing difficulties, though unilateral damage rarely causes complete deafness because auditory pathways are bilateral above the cochlear nuclei."
+  },
+  "optic-chiasm": {
+    "summary": "The X-shaped junction where the two optic nerves meet and partly decussate in front of the hypothalamus. It rearranges visual fibres so each optic tract carries the opposite visual field.",
+    "location": "At the base of the brain in the suprasellar cistern, in front of the tuber cinereum and pituitary stalk and below the hypothalamus. It lies above the diaphragma sellae and the pituitary gland.",
+    "structure": "Fibres from the nasal half of each retina cross the midline, while fibres from the temporal half remain ipsilateral. Each optic tract formed behind it therefore contains fibres from the ipsilateral temporal retina and the contralateral nasal retina.",
+    "function": "It sorts retinal fibres by hemifield so that each cerebral hemisphere receives visual information from the opposite half of the visual field, an arrangement needed for binocular vision.",
+    "details": [
+      ["Connections", "Optic nerves anteriorly; optic tracts posteriorly"],
+      ["Fibres", "Crossing nasal retinal fibres and uncrossed temporal retinal fibres"],
+      ["Relations", "Pituitary gland below; hypothalamus above; internal carotid arteries laterally"],
+      ["Role", "Sorting visual fibres for the visual pathway and pupillary reflexes"]
+    ],
+    "clinical": "A pituitary tumour growing upward compresses the lower crossing nasal fibres and causes bitemporal hemianopia. Other masses in the region, such as craniopharyngioma, can also damage the chiasm."
+  },
+  "habenula": {
+    "summary": "A small collection of epithalamic nuclei on each side of the posterior third ventricle, involved in reward, aversion and mood. It receives input from the limbic forebrain and projects to the midbrain.",
+    "location": "In the epithalamus at the posterior end of the third ventricle, beside the pineal gland and below the stria medullaris. Each habenula lies in the habenular trigone, just anterior to the superior colliculus.",
+    "structure": "It is divided into medial and lateral nuclei and is embedded in the posterior end of the stria medullaris. Its main output is the fasciculus retroflexus, which runs to the interpeduncular nucleus and other paramedian midbrain structures.",
+    "function": "It integrates limbic, olfactory and basal ganglia signals and responds to aversive outcomes, influencing dopaminergic and serotonergic systems and contributing to mood and motivation.",
+    "details": [
+      ["Part of", "Epithalamus"],
+      ["Connection", "Stria medullaris afferents; fasciculus retroflexus to the interpeduncular nucleus"],
+      ["Parts", "Medial and lateral habenular nuclei"],
+      ["Role", "Reward and aversion signalling, mood and sleep-wake regulation"]
+    ],
+    "clinical": "The lateral habenula is being investigated as a target for deep brain stimulation in severe depression, though it is not yet standard treatment."
+  }
+}

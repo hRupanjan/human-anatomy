@@ -1,0 +1,42 @@
+{
+ "superior-mesenteric-artery": {
+  "structure": "After leaving the aorta it passes downward and forward behind the neck of the pancreas and the splenic vein, then runs down between the layers of the mesentery to the left of its companion vein. Its branches form chains of arcades along the gut, joined along the colon by a marginal artery completed by branches of the inferior mesenteric artery."
+ },
+ "supra-orbital-artery": {
+  "location": "It runs forward through the orbit above the eye, then leaves the skull through the supraorbital notch or foramen in the upper rim of the orbit, at about the junction of the medial third and lateral two thirds of the rim."
+ },
+ "angular-vein": {
+  "function": "It drains blood from the medial canthus and the side of the nose.",
+  "details": [
+   [
+    "Drains",
+    "Medial corner of the eye and the side of the nose"
+   ],
+   [
+    "Drains into",
+    "Facial vein, continuing downward toward the internal jugular vein"
+   ]
+  ]
+ },
+ "deep-dorsal-vein-of-penis": {
+  "location": "It runs backward in the midline beneath the deep fascia of the penis, between the two dorsal arteries, and passes below the pubic symphysis into the pelvis."
+ },
+ "inferior-labial-veins": {
+  "location": "They run along the lower lip below the mouth and pass laterally toward the facial vein in the cheek."
+ },
+ "left-ascending-lumbar-vein": {
+  "location": "It runs up the left side of the vertebral column behind the psoas major muscle, in front of the lumbar transverse processes, from the iliac region toward the lower chest."
+ },
+ "right-ascending-lumbar-vein": {
+  "location": "It runs up the right side of the vertebral column behind the psoas major muscle, from the iliac region toward the lower chest."
+ },
+ "splenic-vein": {
+  "location": "It runs behind the body and tail of the pancreas, below the splenic artery, from the hilum of the spleen toward the neck of the pancreas."
+ },
+ "straight-sinus": {
+  "location": "It runs backward along the junction of the falx cerebri and the tentorium cerebelli, from the apex of the tentorial notch to the back of the head."
+ },
+ "subscapular-vein": {
+  "structure": "It receives the circumflex scapular and thoracodorsal veins and opens into the axillary vein near the lower border of the subscapularis. It links with the veins over the scapula and the chest wall."
+ }
+}

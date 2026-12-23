@@ -1,0 +1,302 @@
+{
+  "deep-transverse-metacarpal-ligament": {
+    "summary": "This narrow band links the palmar surfaces of the heads of the index to little finger metacarpals, holding the metacarpal arch together when the hand grips.",
+    "location": "It crosses the palm at the level of the metacarpophalangeal joints, deep to the flexor tendons and just in front of the interosseous muscles.",
+    "structure": "A narrow fibrous band running transversely across the palmar surfaces of the second to fifth metacarpal heads. It blends with the palmar metacarpophalangeal ligaments, and its palmar surface is grooved where the flexor tendons pass over it.",
+    "function": "It keeps the metacarpal heads together and maintains the transverse arch of the palm during gripping. It also supports the metacarpophalangeal joints from the palmar side.",
+    "details": [
+      ["Type", "Fibrous band between metacarpal heads"],
+      ["Connects", "Palmar surfaces of the heads of the second to fifth metacarpals"],
+      ["Resists", "Spreading of the metacarpal heads during grip"]
+    ],
+    "clinical": "In irreducible dislocations of a metacarpophalangeal joint the metacarpal head can become trapped in the ring formed by this ligament with the flexor tendons and the lumbrical, so traction fails to reduce the joint."
+  },
+  "dorsal-radiocarpal-ligament": {
+    "summary": "A thin ligament on the back of the wrist running from the distal radius to the three proximal row carpal bones, steadying the radiocarpal joint.",
+    "location": "It lies on the dorsal aspect of the wrist beneath the extensor tendons, spanning the radiocarpal joint from the radius to the proximal carpal row.",
+    "structure": "It arises from the posterior border of the distal radius and passes distally and medially to the dorsal surfaces of the scaphoid, lunate and triquetrum. Its fibres blend with the dorsal intercarpal ligament, and the extensor tendons of the fingers lie behind it.",
+    "function": "It resists palmar flexion of the wrist and helps keep the proximal carpal row centred on the distal radius.",
+    "details": [
+      ["Type", "Dorsal capsular ligament of the radiocarpal joint"],
+      ["Connects", "Distal radius to the dorsal surfaces of the scaphoid, lunate and triquetrum"],
+      ["Resists", "Excessive palmar flexion of the wrist"]
+    ],
+    "clinical": "Dorsal wrist sprains from a fall onto the outstretched hand can injure this ligament, and it is examined on MRI when dorsal wrist pain persists after such a fall."
+  },
+  "dorsal-ulnocarpal-ligament": {
+    "summary": "One of the dorsal ligaments of the wrist, this band reinforces the back of the radiocarpal joint on its ulnar side and steadies the carpus on the ulna.",
+    "location": "It lies on the back of the wrist on the ulnar side, between the distal ulna and the proximal carpal row, close to the triangular fibrocartilage complex.",
+    "structure": "It is a thickening of the dorsal joint capsule running from the distal ulna to the ulnar side of the proximal carpal row. It blends with the dorsal radiocarpal ligament and with the triangular fibrocartilage complex.",
+    "function": "It helps stabilise the ulnar side of the radiocarpal joint during pronation and gripping. It also resists dorsal displacement of the carpus relative to the ulna.",
+    "details": [
+      ["Type", "Dorsal capsular ligament of the radiocarpal joint"],
+      ["Connects", "Distal ulna to the ulnar side of the proximal carpal row"],
+      ["Resists", "Dorsal displacement of the carpus on the ulna"]
+    ],
+    "clinical": ""
+  },
+  "radial-collateral-ligament-of-wrist-joint": {
+    "summary": "A cordlike band on the thumb side of the wrist linking the radial styloid to the scaphoid, restraining sideways tilt of the hand towards the ulna.",
+    "location": "It stands on the lateral aspect of the wrist at the level of the radial styloid, where the radial artery crosses over the carpus.",
+    "structure": "It springs from the tip of the styloid process of the radius and attaches to the radial side of the scaphoid beside its proximal articular surface, with some fibres reaching the trapezium. The radial artery separates it from the tendons of abductor pollicis longus and extensor pollicis brevis.",
+    "function": "It limits ulnar deviation of the wrist and supports the radial side of the radiocarpal joint. It also helps keep the scaphoid aligned with the radius.",
+    "details": [
+      ["Type", "Fibrous cord (collateral ligament of a synovial joint)"],
+      ["Connects", "Radial styloid to the scaphoid and partly to the trapezium"],
+      ["Resists", "Ulnar deviation of the wrist"]
+    ],
+    "clinical": "Tenderness over the radial side of the wrist after a fall onto the outstretched hand calls for radiographs to exclude a scaphoid fracture before the injury is labelled a sprain of this ligament."
+  },
+  "ulnar-collateral-ligament-of-wrist-joint": {
+    "summary": "A rounded cord on the little finger side of the wrist running from the ulnar styloid to the triquetrum and pisiform, restraining tilt towards the radius.",
+    "location": "It lies on the medial aspect of the wrist just distal to the tip of the ulnar styloid, alongside the tendon of flexor carpi ulnaris.",
+    "structure": "It arises from the end of the styloid process of the ulna and divides below into two parts, one attaching to the medial side of the triquetrum and the other to the pisiform and flexor retinaculum. It sits close to the triangular fibrocartilage complex.",
+    "function": "It restrains radial deviation of the wrist and supports the ulnar side of the carpus.",
+    "details": [
+      ["Type", "Fibrous cord (collateral ligament of a synovial joint)"],
+      ["Connects", "Ulnar styloid to the triquetrum, pisiform and flexor retinaculum"],
+      ["Resists", "Radial deviation of the wrist"]
+    ],
+    "clinical": "A fall onto the palm can injure the ulnar side of the wrist in which this ligament is sprained together with the triangular fibrocartilage complex, leaving persistent pain on the medial side of the wrist."
+  },
+  "radiocapitate-ligament": {
+    "summary": "A palmar band of the wrist running from the front of the distal radius to the capitate, tethering the central carpal bone to the forearm.",
+    "location": "It lies within the palmar radiocarpal ligament on the front of the wrist, between the distal radius and the capitate.",
+    "structure": "It descends obliquely from the anterior surface of the distal radius to the front of the capitate. Some descriptions treat it as a separate band and others as part of the radioscaphocapitate ligament.",
+    "function": "It tethers the capitate to the radius and helps control the glide of the carpus on the distal forearm.",
+    "details": [
+      ["Type", "Palmar radiocarpal ligament (capsular thickening)"],
+      ["Connects", "Distal radius to the capitate"],
+      ["Resists", "Excessive extension and dorsal displacement of the carpus"]
+    ],
+    "clinical": "In perilunate dislocations the palmar radiocarpal ligaments can tear from their attachments, and their integrity influences how stable the wrist remains after the joint is reduced."
+  },
+  "radioscaphocapitate-ligament": {
+    "summary": "A broad band on the palm side of the wrist running from the distal radius over the scaphoid to the capitate, one of the chief restraints of the carpus.",
+    "location": "It crosses the front of the radiocarpal joint on the radial half of the wrist, deep to the tendons of flexor digitorum profundus and flexor pollicis longus.",
+    "structure": "A broad membranous band arising from the front of the distal radius and passing distally to the scaphoid and capitate. The tendons of flexor digitorum profundus and flexor pollicis longus lie in front of it, and small vessels pierce it.",
+    "function": "It links the radius to both carpal rows and resists ulnar translation of the carpus. It also restrains excessive extension at the radiocarpal joint.",
+    "details": [
+      ["Type", "Palmar radiocarpal ligament (broad fasciculus)"],
+      ["Connects", "Distal radius to the scaphoid and capitate"],
+      ["Resists", "Ulnar translation of the carpus and excessive wrist extension"]
+    ],
+    "clinical": "In perilunate dislocations this ligament may be torn away from the radius, leaving the carpus prone to ulnar drift, and it is reviewed on MRI after high-energy wrist trauma."
+  },
+  "ulnocapitate-ligament": {
+    "summary": "A palmar band running from the distal ulna to the capitate, part of the ulnar group of wrist ligaments that steadies the carpus on its medial side.",
+    "location": "It runs on the front of the wrist from the ulnar side of the distal forearm to the capitate, deep to the flexor tendons and beside the ulnolunate ligament.",
+    "structure": "It descends from the palmar aspect of the distal ulna and the triangular fibrocartilage region to the front of the capitate. It is one of the bands making up the palmar ulnocarpal ligament, though sources differ on how many bands that ligament contains.",
+    "function": "It tethers the capitate to the ulnar forearm and helps control carpal movement during grip. It also braces the head of the capitate against the lunate.",
+    "details": [
+      ["Type", "Palmar ulnocarpal ligament (extrinsic carpal ligament)"],
+      ["Connects", "Distal ulna and triangular fibrocartilage region to the capitate"],
+      ["Resists", "Dorsal displacement of the carpus on the ulna"]
+    ],
+    "clinical": ""
+  },
+  "ulnolunate-ligament": {
+    "summary": "A short strong band linking the distal ulna to the lunate, one of the main palmar supports of the ulnar side of the wrist.",
+    "location": "It runs from the front of the distal ulna to the lunate, on the palmar aspect of the wrist between the triangular fibrocartilage and the midline of the carpus.",
+    "structure": "It arises from the palmar rim of the distal ulna and the triangular fibrocartilage and attaches to the front of the lunate. It lies medial to the ulnocapitate ligament and is blended with the palmar capsule.",
+    "function": "It tethers the lunate to the ulnar forearm and resists dorsal tilting of the lunate. It also stabilises the ulnar side of the radiocarpal joint.",
+    "details": [
+      ["Type", "Palmar ulnocarpal ligament (extrinsic carpal ligament)"],
+      ["Connects", "Distal ulna and triangular fibrocartilage to the lunate"],
+      ["Resists", "Dorsal displacement and tilting of the lunate"]
+    ],
+    "clinical": "Tears of the triangular fibrocartilage complex often extend into this ligament, and such damage can contribute to instability patterns in which the lunate tilts backwards."
+  },
+  "ulnopisiform-ligament": {
+    "summary": "A short band joining the distal ulna to the pisiform, the smallest of the palmar ulnocarpal ligaments.",
+    "location": "It lies on the front of the ulnar wrist between the distal ulna and the pisiform, close to the tendon of flexor carpi ulnaris.",
+    "structure": "It passes from the palmar aspect of the distal ulna to the pisiform bone. Some descriptions count it as a separate band and others fold its fibres into the ulnar collateral ligament of the wrist.",
+    "function": "It steadies the pisiform against the ulnar wrist during finger flexion and reinforces the palmar capsule on the ulnar side.",
+    "details": [
+      ["Type", "Palmar ulnocarpal ligament (extrinsic carpal ligament)"],
+      ["Connects", "Distal ulna to the pisiform"],
+      ["Resists", "Distraction of the pisiform from the ulnar wrist"]
+    ],
+    "clinical": ""
+  },
+  "ulnotriquetral-ligament": {
+    "summary": "A palmar band running from the distal ulna to the triquetrum, supporting the ulnar side of the wrist alongside the ulnolunate ligament.",
+    "location": "It lies on the front of the ulnar wrist between the distal ulna and the triquetrum, medial to the ulnolunate ligament.",
+    "structure": "It arises from the palmar border of the distal ulna and the triangular fibrocartilage and passes to the front of the triquetrum. It blends with the palmar capsule and with the ulnar collateral ligament of the wrist.",
+    "function": "It restrains dorsal displacement of the triquetrum and supports the ulnar carpus. It also helps control rotation of the proximal carpal row on the ulna.",
+    "details": [
+      ["Type", "Palmar ulnocarpal ligament (extrinsic carpal ligament)"],
+      ["Connects", "Distal ulna and triangular fibrocartilage to the triquetrum"],
+      ["Resists", "Dorsal displacement of the triquetrum"]
+    ],
+    "clinical": "Ulnar-sided wrist pain after a twisting injury may involve this ligament alongside the triangular fibrocartilage complex, and the region is assessed by MRI when symptoms persist."
+  },
+  "coraco-acromial-ligament": {
+    "summary": "A strong triangular arch spanning the acromion to the coracoid process, forming a protective roof over the head of the humerus.",
+    "location": "It spans the top of the shoulder joint between the coracoid process and the acromion, beneath the deltoid and above the supraspinatus tendon.",
+    "structure": "Its apex attaches to the summit of the acromion just in front of the facet for the clavicle, and its base spreads along the lateral border of the coracoid process. Above it lie the clavicle and deltoid, and below it the supraspinatus tendon with a bursa intervening.",
+    "function": "With the acromion and coracoid process it forms the coracoacromial arch, which blocks superior displacement of the humeral head. It is extrinsic to the glenohumeral joint capsule.",
+    "details": [
+      ["Type", "Fibrous ligament forming an osseofibrous arch"],
+      ["Connects", "Summit of the acromion to the lateral border of the coracoid process"],
+      ["Resists", "Superior displacement of the humeral head"]
+    ],
+    "clinical": "The supraspinatus tendon and subacromial bursa pass beneath this arch, and narrowing of the space beneath it causes subacromial impingement, a common source of shoulder pain."
+  },
+  "inferior-transverse-scapular-ligament": {
+    "summary": "Also called the spinoglenoid ligament, it bridges the notch behind the scapular neck and forms a tunnel for the suprascapular nerve and vessels.",
+    "location": "It lies at the back of the scapula behind the neck of the glenohumeral joint, where the supraspinous fossa opens into the infraspinous fossa.",
+    "structure": "It spans the spinoglenoid notch between the base of the scapular spine and the glenoid neck. The suprascapular nerve and vessels pass deep to it on their way to the infraspinous fossa.",
+    "function": "It keeps the suprascapular nerve and vessels in place as they pass around the scapular neck and completes the walls of the spinoglenoid foramen.",
+    "details": [
+      ["Type", "Fibrous band over the spinoglenoid notch"],
+      ["Connects", "Base of the scapular spine to the glenoid neck"],
+      ["Transmits", "Suprascapular nerve and vessels"]
+    ],
+    "clinical": "A paralabral cyst or thickening of this ligament can trap the suprascapular nerve at the spinoglenoid notch, weakening the infraspinatus while the supraspinatus remains strong."
+  },
+  "superior-transverse-scapular-ligament": {
+    "summary": "A flat band that converts the suprascapular notch into a foramen, roofing the passage of the suprascapular nerve into the supraspinous fossa.",
+    "location": "It crosses the suprascapular notch at the superior border of the scapula, deep to the trapezius and close to the suprascapular vessels.",
+    "structure": "It attaches at one end to the base of the coracoid process and at the other to the medial end of the scapular notch. The suprascapular nerve always passes beneath it, while the suprascapular vessels usually run over its upper surface.",
+    "function": "It forms the roof of the suprascapular foramen and guides the suprascapular nerve into the supraspinous fossa.",
+    "details": [
+      ["Type", "Fibrous band across the suprascapular notch"],
+      ["Connects", "Base of the coracoid process to the medial end of the suprascapular notch"],
+      ["Transmits", "Suprascapular nerve beneath it, with the suprascapular vessels usually above it"]
+    ],
+    "clinical": "The ligament can ossify and narrow the foramen, and entrapment of the suprascapular nerve beneath it weakens supraspinatus and infraspinatus with aching over the shoulder; division of the ligament releases the nerve."
+  },
+  "acromioclavicular-ligament": {
+    "summary": "Banding the acromioclavicular joint above and below, these ligaments hold the outer end of the clavicle against the acromion and give the joint horizontal stability.",
+    "location": "They surround the acromioclavicular joint at the top of the shoulder where the lateral end of the clavicle meets the acromion.",
+    "structure": "The superior part is a quadrilateral band between the upper lateral clavicle and the acromion whose fibres interlace with the aponeuroses of trapezius and deltoid. The inferior part is thinner and covers the underside of the joint above the supraspinatus tendon.",
+    "function": "These ligaments resist anteroposterior displacement of the clavicle on the acromion. Vertical stability of the joint comes mainly from the coracoclavicular ligaments.",
+    "details": [
+      ["Type", "Fibrous capsular reinforcement of a synovial joint"],
+      ["Connects", "Lateral end of the clavicle to the acromion"],
+      ["Resists", "Horizontal displacement of the clavicle on the acromion"]
+    ],
+    "clinical": "In low-grade acromioclavicular injuries these ligaments are sprained or torn while the coracoclavicular ligaments stay intact, giving local tenderness and a small step over the joint."
+  },
+  "articular-capsule-of-acromioclavicular-joint": {
+    "summary": "Enclosing the acromioclavicular joint, this fibrous sleeve is thickened by the acromioclavicular ligaments and contains the synovial cavity of the joint.",
+    "location": "It surrounds the joint between the lateral end of the clavicle and the acromion at the highest point of the shoulder.",
+    "structure": "The capsule attaches around the articular margins of the clavicle and acromion and is reinforced above and below by the acromioclavicular ligaments. It is lined by synovial membrane and encloses an articular disc when one is present.",
+    "function": "It encloses the synovial cavity and restrains distraction of the joint surfaces. Its strong superior part contributes to horizontal stability of the joint.",
+    "details": [
+      ["Type", "Fibrous capsule of a synovial joint"],
+      ["Connects", "Lateral end of the clavicle to the acromion around the joint margins"],
+      ["Resists", "Distraction and displacement of the acromioclavicular joint"]
+    ],
+    "clinical": "Complete disruption of the capsule together with the acromioclavicular and coracoclavicular ligaments produces the visible step of a high-grade acromioclavicular dislocation."
+  },
+  "articular-disc-of-acromioclavicular-joint": {
+    "summary": "A variable fibrocartilage pad within the acromioclavicular joint that cushions load between clavicle and acromion and sometimes divides the joint cavity.",
+    "location": "It sits inside the acromioclavicular joint between the articular surfaces of the clavicle and acromion, in contact with the superior acromioclavicular ligament.",
+    "structure": "It may be a partial blade extending partway into the joint or a complete disc dividing the cavity into two compartments. Its form varies considerably between individuals and it often degenerates with age.",
+    "function": "It absorbs compressive load passing through the outer clavicle and improves the fit between the joint surfaces.",
+    "details": [
+      ["Type", "Fibrocartilage disc (inconstant)"],
+      ["Connects", "Intersposed between the clavicle and acromion and attached at the joint margin"],
+      ["Resists", "Compressive load across the acromioclavicular joint"]
+    ],
+    "clinical": "Tears and degeneration of this disc contribute to pain in the acromioclavicular joint after injury or with osteoarthritis, and the joint is tender when pressed directly."
+  },
+  "conoid-ligament": {
+    "summary": "The posteromedial part of the coracoclavicular ligament, a conical band that suspends the clavicle from the coracoid process and resists its upward displacement.",
+    "location": "It stands beneath the outer end of the clavicle, between the base of the coracoid process and the under surface of the clavicle, behind the trapezoid ligament.",
+    "structure": "A dense band with its apex attached to the rough impression at the base of the coracoid process and its expanded base to the conoid tubercle of the clavicle and a short line running medially from it. It meets the trapezoid ligament at an angle directed backwards.",
+    "function": "With the trapezoid ligament it suspends the scapula from the clavicle and resists upward displacement of the clavicle. It also helps control rotation of the clavicle during shoulder movement.",
+    "details": [
+      ["Type", "Fibrous band, conoid part of the coracoclavicular ligament"],
+      ["Connects", "Base of the coracoid process to the conoid tubercle of the clavicle"],
+      ["Resists", "Superior displacement and rotation of the clavicle"]
+    ],
+    "clinical": "In high-grade acromioclavicular dislocations this ligament tears with the trapezoid part and the clavicle rides upwards; surgery often restores the normal distance between coracoid and clavicle."
+  },
+  "trapezoid-ligament": {
+    "summary": "The anterolateral part of the coracoclavicular ligament, a flat quadrilateral sheet joining the coracoid process to the clavicle.",
+    "location": "It lies beneath the outer end of the clavicle, in front of and lateral to the conoid ligament, between the coracoid process and the clavicle.",
+    "structure": "A thin quadrilateral sheet passing obliquely from the upper surface of the coracoid process to the oblique ridge on the under surface of the clavicle. Its anterior border is free and its posterior border joins the conoid ligament.",
+    "function": "It braces the clavicle against the acromion and resists forward displacement of the clavicle on the scapula.",
+    "details": [
+      ["Type", "Fibrous band, trapezoid part of the coracoclavicular ligament"],
+      ["Connects", "Upper surface of the coracoid process to the oblique ridge on the under surface of the clavicle"],
+      ["Resists", "Forward displacement of the clavicle"]
+    ],
+    "clinical": "Tears of this ligament accompany high-grade acromioclavicular dislocations, and reconstruction of the coracoclavicular ligaments brings the clavicle back to its normal level."
+  },
+  "anterior-sternoclavicular-ligament": {
+    "summary": "A broad band covering the front of the sternoclavicular joint, running from the sternal end of the clavicle to the manubrium of the sternum.",
+    "location": "It crosses the front of the sternoclavicular joint at the base of the neck, deep to the sternal head of sternocleidomastoid.",
+    "structure": "It passes obliquely downwards and medially from the upper front of the sternal end of the clavicle to the front of the upper manubrium. It covers the capsule, the articular disc and the two synovial membranes.",
+    "function": "It resists forward displacement of the sternal end of the clavicle and reinforces the front of the joint capsule.",
+    "details": [
+      ["Type", "Fibrous capsular ligament of a synovial joint"],
+      ["Connects", "Sternal end of the clavicle to the upper manubrium"],
+      ["Resists", "Anterior displacement of the clavicle"]
+    ],
+    "clinical": "A blow to the shoulder can sprain this ligament and displace the sternoclavicular joint; imaging is needed because posterior displacement of the clavicle endangers the great vessels and trachea behind the sternum."
+  },
+  "articular-capsule-of-sternoclavicular-joint": {
+    "summary": "The fibrous sleeve around the sternoclavicular joint, strengthened by the sternoclavicular and costoclavicular ligaments and lined by two synovial membranes.",
+    "location": "It surrounds the joint where the sternal end of the clavicle meets the manubrium and the first costal cartilage, at the root of the neck.",
+    "structure": "It attaches around the articular surfaces of the clavicle, manubrium and first costal cartilage, and the articular disc divides its cavity into two. The anterior and posterior sternoclavicular ligaments thicken it in front and behind.",
+    "function": "It encloses the joint cavity with its synovial membranes, and its ligamentous thickenings restrain displacement of the clavicle on the sternum.",
+    "details": [
+      ["Type", "Fibrous capsule of a synovial joint"],
+      ["Connects", "Sternal end of the clavicle to the manubrium and first costal cartilage"],
+      ["Resists", "Displacement of the clavicle at the sternoclavicular joint"]
+    ],
+    "clinical": "The capsule is sprained in sternoclavicular injuries, and its complete rupture permits dislocation of the joint, of which the posterior type is an emergency because of the structures behind the sternum."
+  },
+  "articular-disc-of-sternoclavicular-joint": {
+    "summary": "A nearly circular fibrocartilage disc inside the sternoclavicular joint that divides the cavity and cushions the force the arm transmits to the trunk.",
+    "location": "It lies between the sternal end of the clavicle and the manubrium, reaching down to the first costal cartilage within the joint capsule.",
+    "structure": "It attaches above to the upper and posterior border of the clavicular articular surface and below to the cartilage of the first rib near the sternum. It is thicker at its margin than at its centre and separates the joint into two synovial cavities.",
+    "function": "It absorbs compressive force passing from the upper limb to the axial skeleton and improves the fit between the clavicle and the manubrium.",
+    "details": [
+      ["Type", "Complete fibrocartilage disc"],
+      ["Connects", "Clavicle to the first costal cartilage and the joint margin"],
+      ["Resists", "Compressive load transmitted through the upper limb"]
+    ],
+    "clinical": "Damage to the disc contributes to pain and clicking in the sternoclavicular joint after a blow to the shoulder, and it is shown by CT or MRI when symptoms persist."
+  },
+  "costoclavicular-ligament": {
+    "summary": "The short rhomboid band that anchors the clavicle to the first costal cartilage and acts as the pivot of movement at the sternoclavicular joint.",
+    "location": "It lies below and behind the sternal end of the clavicle, between the first costal cartilage and the clavicle at the root of the neck.",
+    "structure": "It passes posteriorly and laterally from the upper and medial part of the cartilage of the first rib to the costal tuberosity on the under surface of the clavicle. The tendon of subclavius lies in front of it and the subclavian vein behind it.",
+    "function": "It is the chief stabiliser of the sternoclavicular joint and the axis around which the clavicle turns when the shoulder is raised. It also limits elevation and forward movement of the clavicle.",
+    "details": [
+      ["Type", "Short flat fibrous band (extracapsular ligament)"],
+      ["Connects", "First costal cartilage to the costal tuberosity of the clavicle"],
+      ["Resists", "Elevation and forward displacement of the clavicle"]
+    ],
+    "clinical": "Force driven along the clavicle from a blow to the shoulder stresses this ligament and can displace the sternoclavicular joint, whose posterior dislocation compresses the trachea and great vessels."
+  },
+  "interclavicular-ligament": {
+    "summary": "A curved band passing between the sternal ends of the two clavicles across the top of the sternum, helping to depress the clavicles together.",
+    "location": "It spans the jugular notch at the top of the manubrium, linking the sternal ends of the right and left clavicles.",
+    "structure": "It passes in a curve from the upper part of the sternal end of one clavicle to that of the other and is attached to the upper margin of the sternum. Its form and size vary considerably between individuals.",
+    "function": "It helps depress the clavicles and limits their upward movement, steadying both sternoclavicular joints as the shoulder is raised.",
+    "details": [
+      ["Type", "Fibrous band (extracapsular ligament)"],
+      ["Connects", "Sternal ends of the right and left clavicles across the jugular notch"],
+      ["Resists", "Upward displacement of the medial ends of the clavicles"]
+    ],
+    "clinical": ""
+  },
+  "posterior-sternoclavicular-ligament": {
+    "summary": "A band covering the back of the sternoclavicular joint, running from the sternal end of the clavicle to the back of the manubrium.",
+    "location": "It lies behind the sternoclavicular joint at the root of the neck, in front of the sternohyoid and sternothyroid muscles and close to the trachea and great vessels.",
+    "structure": "It passes obliquely downwards and medially from the upper back of the sternal end of the clavicle to the back of the upper manubrium. The articular disc and synovial membranes lie in front of it.",
+    "function": "It resists posterior displacement of the sternal end of the clavicle and strengthens the back of the joint capsule.",
+    "details": [
+      ["Type", "Fibrous capsular ligament of a synovial joint"],
+      ["Connects", "Sternal end of the clavicle to the back of the upper manubrium"],
+      ["Resists", "Posterior displacement of the clavicle"]
+    ],
+    "clinical": "Posterior dislocation of the sternoclavicular joint tears this ligament and drives the clavicle towards the trachea, oesophagus and great vessels, so it needs urgent reduction."
+  }
+}

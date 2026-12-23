@@ -1,0 +1,264 @@
+{
+  "vertebra-t3": {
+    "structure": "It has a heart-shaped body, a rounded vertebral foramen and a long, downward-sloping spinous process. On each side, the upper and lower costal demifacets meet the heads of ribs 3 and 4 respectively, and the transverse process meets the tubercle of rib 3.",
+    "details": [
+      [
+        "Type",
+        "Typical thoracic vertebra"
+      ],
+      [
+        "Articulates with",
+        "T2, T4 and ribs 3 and 4"
+      ],
+      [
+        "Key landmarks",
+        "Costal demifacets, transverse costal facets and a sloping spinous process"
+      ]
+    ]
+  },
+  "vertebra-t4": {
+    "structure": "It has a heart-shaped body, a rounded vertebral foramen and a long, downward-sloping spinous process. On each side, the upper and lower costal demifacets meet the heads of ribs 4 and 5 respectively, and the transverse process meets the tubercle of rib 4.",
+    "details": [
+      [
+        "Type",
+        "Typical thoracic vertebra"
+      ],
+      [
+        "Articulates with",
+        "T3, T5 and ribs 4 and 5"
+      ],
+      [
+        "Key landmarks",
+        "Costal demifacets, transverse costal facets and a sloping spinous process"
+      ]
+    ],
+    "summary": "The fourth thoracic vertebra supports the upper thorax. The disc immediately below it lies in the plane of the sternal angle."
+  },
+  "vertebra-t5": {
+    "structure": "It has a heart-shaped body, a rounded vertebral foramen and a long, downward-sloping spinous process. On each side, the upper and lower costal demifacets meet the heads of ribs 5 and 6 respectively, and the transverse process meets the tubercle of rib 5.",
+    "details": [
+      [
+        "Type",
+        "Typical thoracic vertebra"
+      ],
+      [
+        "Articulates with",
+        "T4, T6 and ribs 5 and 6"
+      ],
+      [
+        "Key landmarks",
+        "Costal demifacets, transverse costal facets and a sloping spinous process"
+      ]
+    ],
+    "summary": "The fifth thoracic vertebra supports the mid-thorax and articulates with ribs 5 and 6.",
+    "function": "It helps support the thoracic cage, protect the spinal cord and transmit forces along the spine."
+  },
+  "vertebra-t6": {
+    "structure": "It has a heart-shaped body, a rounded vertebral foramen and a long, downward-sloping spinous process. On each side, the upper and lower costal demifacets meet the heads of ribs 6 and 7 respectively, and the transverse process meets the tubercle of rib 6.",
+    "details": [
+      [
+        "Type",
+        "Typical thoracic vertebra"
+      ],
+      [
+        "Articulates with",
+        "T5, T7 and ribs 6 and 7"
+      ],
+      [
+        "Key landmarks",
+        "Costal demifacets, transverse costal facets and a sloping spinous process"
+      ]
+    ]
+  },
+  "vertebra-t7": {
+    "structure": "It has a heart-shaped body, a rounded vertebral foramen and a long, downward-sloping spinous process. On each side, the upper and lower costal demifacets meet the heads of ribs 7 and 8 respectively, and the transverse process meets the tubercle of rib 7.",
+    "details": [
+      [
+        "Type",
+        "Typical thoracic vertebra"
+      ],
+      [
+        "Articulates with",
+        "T6, T8 and ribs 7 and 8"
+      ],
+      [
+        "Key landmarks",
+        "Costal demifacets, transverse costal facets and a sloping spinous process"
+      ]
+    ]
+  },
+  "vertebra-t8": {
+    "structure": "It has a heart-shaped body, a rounded vertebral foramen and a long, downward-sloping spinous process. On each side, the upper and lower costal demifacets meet the heads of ribs 8 and 9 respectively, and the transverse process meets the tubercle of rib 8.",
+    "details": [
+      [
+        "Type",
+        "Typical thoracic vertebra"
+      ],
+      [
+        "Articulates with",
+        "T7, T9 and ribs 8 and 9"
+      ],
+      [
+        "Key landmarks",
+        "Costal demifacets, transverse costal facets and a sloping spinous process"
+      ]
+    ]
+  },
+  "vertebra-t9": {
+    "summary": "The ninth thoracic vertebra supports the lower thorax and may lack the inferior costal demifacet for the tenth rib.",
+    "structure": "It has a heart-shaped body and a small vertebral foramen. The superior demifacet meets the head of the ninth rib, whose tubercle meets the transverse process. An inferior demifacet for the tenth rib may be present.",
+    "details": [
+      [
+        "Type",
+        "Thoracic vertebra with variable costal facets"
+      ],
+      [
+        "Articulates with",
+        "T8, T10 and the ninth rib, with a variable articulation for the tenth rib"
+      ],
+      [
+        "Key landmarks",
+        "Costal facets and sloping spinous process"
+      ]
+    ]
+  },
+  "posterior-tibiofibular-ligament": {
+    "structure": "Its superficial fibres run downwards and laterally across the back of the syndesmosis. The deeper component is the transverse tibiofibular ligament."
+  },
+  "posterior-tibiotalar-ligament": {
+    "location": "It passes from the back of the medial malleolus to the posteromedial talus, deep to the superficial fibres of the deltoid ligament."
+  },
+  "ischiofemoral-ligament": {
+    "structure": "Its fibres arise from the ischial part of the acetabular rim and spiral upwards and laterally across the back of the femoral neck. They blend with circular capsular fibres and attach near the base of the greater trochanter."
+  },
+  "long-plantar-ligament": {
+    "function": "It supports the lateral longitudinal arch and holds the cuboid and calcaneus together. It also roofs the tunnel for the fibularis longus tendon at the cuboid."
+  },
+  "deep-transverse-metatarsal-ligament": {
+    "summary": "A transverse band joining the plantar plates of neighbouring metatarsophalangeal joints and limiting splaying of the forefoot.",
+    "location": "It lies across the plantar aspect of the metatarsal heads, with the flexor tendons passing plantar to it.",
+    "structure": "It runs between the plantar plates of adjacent metatarsophalangeal joints. The flexor tendons run below it and the interosseous tendons pass above it.",
+    "details": [
+      [
+        "Type",
+        "Deep transverse metatarsal ligament"
+      ],
+      [
+        "Connects",
+        "Plantar plates of adjacent metatarsophalangeal joints"
+      ],
+      [
+        "Resists",
+        "Splaying of the metatarsal heads"
+      ]
+    ],
+    "clinical": "A common plantar digital nerve can become thickened and painful under the ligament, most often in the third intermetatarsal space. This is called Morton's neuroma."
+  },
+  "articular-capsule-of-knee-joint": {
+    "summary": "The fibrous envelope enclosing the knee joint, lined by synovial membrane and reinforced by ligaments and tendons.",
+    "location": "It surrounds the tibiofemoral and patellofemoral joints, attaching to the distal femur, proximal tibia and margins of the patella.",
+    "structure": "The capsule attaches around the femoral and tibial articular surfaces and blends anteriorly with the extensor apparatus. The suprapatellar recess extends above the patella, and the cruciate ligaments lie within the fibrous capsule but outside the synovial cavity.",
+    "details": [
+      [
+        "Type",
+        "Fibrous synovial joint capsule"
+      ],
+      [
+        "Connects",
+        "Femur, tibia and patella"
+      ],
+      [
+        "Resists",
+        "Excessive movement of the knee joint"
+      ],
+      [
+        "Relations",
+        "Reinforced by capsular ligaments, patellar retinacula and adjacent tendons"
+      ]
+    ]
+  },
+  "lateral-meniscus": {
+    "details": [
+      [
+        "Type",
+        "Fibrocartilaginous meniscus of knee"
+      ],
+      [
+        "Attachments",
+        "Anterior and posterior roots in the tibial intercondylar region, with peripheral capsular attachments"
+      ],
+      [
+        "Function",
+        "Distributes load across the lateral compartment"
+      ]
+    ]
+  },
+  "medial-meniscus": {
+    "details": [
+      [
+        "Type",
+        "Fibrocartilaginous meniscus of knee"
+      ],
+      [
+        "Attachments",
+        "Anterior and posterior roots in the tibial intercondylar region, with peripheral attachments to the capsule and deep tibial collateral ligament"
+      ],
+      [
+        "Function",
+        "Distributes load across the medial compartment"
+      ]
+    ]
+  },
+  "posterior-ligament-of-fibular-head": {
+    "clinical": "It can be injured in proximal tibiofibular dislocation or severe trauma to the lateral knee."
+  },
+  "pubic-symphysis": {
+    "structure": "It is a secondary cartilaginous joint with an interpubic fibrocartilaginous disc between hyaline-covered pubic surfaces. It is reinforced by pubic ligaments, with particularly strong reinforcement anteriorly."
+  },
+  "stylomandibular-ligament": {
+    "function": "It acts as an accessory ligament of the temporomandibular joint and becomes taut with protrusion of the mandible.",
+    "details": [
+      [
+        "Type",
+        "Accessory ligament of temporomandibular joint (fascial band)"
+      ],
+      [
+        "Connects",
+        "Styloid process and posterior border near the angle of the mandible"
+      ],
+      [
+        "Resists",
+        "Excessive protrusion of the mandible"
+      ]
+    ],
+    "clinical": ""
+  },
+  "articular-capsule-of-radiocarpal-joint": {
+    "details": [
+      [
+        "Type",
+        "Synovial joint capsule"
+      ],
+      [
+        "Connects",
+        "Distal radius and articular disc to scaphoid, lunate and triquetrum"
+      ],
+      [
+        "Resists",
+        "Excessive wrist movement"
+      ]
+    ]
+  },
+  "palmar-interphalangeal-ligaments": {
+    "structure": "Each plate attaches firmly to the base of the phalanx on the distal side of its joint. Its more flexible proximal attachment blends with the capsule and, at the proximal interphalangeal joints, includes check-rein fibres."
+  },
+  "collateral-interphalangeal-ligaments-of-hand": {
+    "structure": "At each joint, the proper collateral ligaments run from the sides of the head of the more proximal phalanx to the sides of the base of the next phalanx. Accessory fibres blend with the palmar plate."
+  },
+  "plantar-interphalangeal-ligaments": {
+    "structure": "Each is a dense fibrocartilaginous plate attached to the base of the phalanx on the distal side of its joint and to the phalanx on the proximal side."
+  },
+  "collateral-metacarpophalangeal-ligaments": {
+    "function": "In the fingers, the proper collateral ligaments tighten in flexion to stabilise the joint in a fist. They relax in extension, allowing the fingers to spread, while the accessory fibres tighten."
+  }
+}

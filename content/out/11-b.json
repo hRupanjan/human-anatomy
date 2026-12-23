@@ -1,0 +1,332 @@
+{
+  "superficial-branch-of-transverse-cervical-artery": {
+    "summary": "Superficial branch of the transverse cervical artery that passes to the trapezius and supplies the muscle and overlying tissues of the neck.",
+    "location": "Posterior triangle of the neck and upper shoulder, running laterally toward the deep surface of the trapezius.",
+    "structure": "Arises from the transverse cervical artery at the anterior border of levator scapulae and passes under the trapezius. It divides into ascending and descending branches that run on the deep surface of the muscle.",
+    "function": "Supplies the trapezius, overlying skin and cervical lymph nodes, and anastomoses with branches of the occipital artery.",
+    "details": [
+      ["Origin", "Transverse cervical artery, or directly from the thyrocervical trunk in some individuals"],
+      ["Course", "Passes laterally across the posterior triangle to the deep surface of trapezius"],
+      ["Branches", "Ascending and descending branches"],
+      ["Supplies", "Trapezius, overlying skin and cervical lymph nodes"],
+      ["Anastomoses", "Occipital artery and neighbouring cervical branches"]
+    ],
+    "clinical": "It is preserved or used in trapezius and myocutaneous flaps during head and neck reconstruction, and it is at risk during posterior triangle lymph node biopsy or neck dissection."
+  },
+  "superficial-epigastric-artery": {
+    "summary": "Branch of the femoral artery that arises below the inguinal ligament and ascends in the superficial fascia of the anterior abdominal wall.",
+    "location": "Upper thigh and anterior abdominal wall, arising near the saphenous opening and passing upward in front of the inguinal ligament.",
+    "structure": "Arises from the anterior aspect of the femoral artery roughly a centimetre below the inguinal ligament and pierces the femoral sheath and cribriform fascia. It ascends between the layers of superficial fascia toward the umbilicus.",
+    "function": "Supplies the skin and superficial fascia of the lower abdomen and superficial inguinal lymph nodes, anastomosing with the inferior epigastric artery.",
+    "details": [
+      ["Origin", "Femoral artery"],
+      ["Course", "Passes upward in front of the inguinal ligament within the superficial fascia"],
+      ["Anastomoses", "Inferior epigastric artery and its fellow of the opposite side"],
+      ["Supplies", "Skin and superficial fascia of the lower anterior abdominal wall and superficial inguinal lymph nodes"]
+    ],
+    "clinical": "It forms the pedicle of the superficial inferior epigastric artery flap used in breast reconstruction and is at risk during inguinal lymph node dissection or groin incisions."
+  },
+  "superficial-external-pudendal-artery": {
+    "summary": "Small branch of the femoral artery that supplies the skin of the external genitalia and the lower medial abdomen.",
+    "location": "Upper medial thigh and groin, arising from the medial side of the femoral artery and passing medially across the spermatic cord or round ligament.",
+    "structure": "Arises from the medial aspect of the femoral artery near the superficial epigastric and superficial circumflex iliac arteries and pierces the femoral sheath and cribriform fascia. It crosses the spermatic cord or round ligament and runs medially across the inguinal ligament.",
+    "function": "Supplies the skin of the lower abdomen, penis and scrotum in males and the labium majus in females, anastomosing with branches of the internal pudendal artery.",
+    "details": [
+      ["Origin", "Femoral artery"],
+      ["Course", "Pierces the femoral sheath and cribriform fascia and passes medially across the spermatic cord or round ligament"],
+      ["Anastomoses", "Branches of the internal pudendal artery"],
+      ["Supplies", "Skin of the lower abdomen, penis and scrotum in males and labium majus in females"]
+    ],
+    "clinical": "It is at risk during groin node dissection and surgery on the spermatic cord, and injury causes bleeding into the superficial tissues of the groin and external genitalia."
+  },
+  "superficial-palmar-arch": {
+    "summary": "Arterial arch in the palm formed mainly by the ulnar artery, with a contribution from the superficial palmar branch of the radial artery.",
+    "location": "Superficial palm, lying deep to the palmar aponeurosis and curving across the palm distal to the deep palmar arch.",
+    "structure": "Formed predominantly by the terminal part of the ulnar artery, which curves laterally across the palm and is usually joined by the superficial palmar branch of the radial artery. It gives off common palmar digital arteries that divide into proper palmar digital arteries, though the radial contribution varies and may be absent.",
+    "function": "Supplies the medial three and a half fingers and superficial palmar structures and links the ulnar and radial arterial systems.",
+    "details": [
+      ["Origin", "Ulnar artery, usually completed by the superficial palmar branch of the radial artery"],
+      ["Course", "Curves laterally across the palm deep to the palmar aponeurosis"],
+      ["Branches", "Common palmar digital arteries and the proper palmar digital artery to the medial side of the little finger"],
+      ["Supplies", "Medial three and a half digits and superficial palm"],
+      ["Variation", "The radial contribution may be absent, with the arch completed by another radial branch or the median artery"]
+    ],
+    "clinical": "Completeness of the superficial palmar arch is assessed by Allen's test before radial artery cannulation or harvest, and it is at risk in palmar lacerations."
+  },
+  "superior-epigastric-artery": {
+    "summary": "Terminal branch of the internal thoracic artery that descends in the anterior abdominal wall to supply the upper rectus abdominis.",
+    "location": "Anterior abdominal wall and lower anterior chest, arising behind the costal margin and descending within the rectus sheath.",
+    "structure": "Arises from the internal thoracic artery behind the sixth costal cartilage and enters the rectus sheath. It descends along the posterior surface of rectus abdominis and anastomoses with the inferior epigastric artery near the umbilicus.",
+    "function": "Supplies the upper rectus abdominis, the anterior part of the diaphragm and the superficial tissues of the upper abdominal wall.",
+    "details": [
+      ["Origin", "Internal thoracic artery"],
+      ["Course", "Descends in the rectus sheath on the posterior surface of rectus abdominis"],
+      ["Anastomoses", "Inferior epigastric artery"],
+      ["Supplies", "Upper rectus abdominis, diaphragm and upper anterior abdominal wall"]
+    ],
+    "clinical": "It enlarges as a collateral route in coarctation of the aorta and in occlusion of the abdominal aorta, and it can be injured in subcostal or upper midline abdominal incisions."
+  },
+  "superior-lateral-genicular-artery": {
+    "summary": "Branch of the popliteal artery that passes above the lateral femoral condyle and joins the arterial network around the knee.",
+    "location": "Lateral aspect of the knee, passing above the lateral condyle of the femur deep to biceps femoris and the lateral head of gastrocnemius.",
+    "structure": "Arises from the popliteal artery and runs laterally above the lateral condyle of the femur. It divides into branches to vastus lateralis and the knee capsule and anastomoses with other genicular vessels.",
+    "function": "Supplies the lateral part of the knee joint, the distal femur and vastus lateralis and contributes to the patellar anastomosis.",
+    "details": [
+      ["Origin", "Popliteal artery"],
+      ["Course", "Passes laterally above the lateral femoral condyle deep to biceps femoris"],
+      ["Branches", "Branches to vastus lateralis and the knee capsule"],
+      ["Anastomoses", "Inferior lateral genicular artery and descending branch of lateral circumflex femoral artery"],
+      ["Supplies", "Lateral knee joint, distal femur and vastus lateralis"]
+    ],
+    "clinical": "It contributes to the patellar anastomosis and is at risk during lateral approaches to the knee and in knee dislocation with vascular injury."
+  },
+  "superior-medial-genicular-artery": {
+    "summary": "Branch of the popliteal artery that passes above the medial femoral condyle to supply the knee and vastus medialis.",
+    "location": "Popliteal fossa and medial knee, passing above the medial femoral condyle beneath the tendon of adductor magnus.",
+    "structure": "Arises from the popliteal artery and passes over the medial condyle of the femur. It divides into a branch to vastus medialis and a branch that supplies the distal femur and knee joint.",
+    "function": "Supplies vastus medialis, the distal femur and the knee joint capsule and contributes to the patellar anastomosis.",
+    "details": [
+      ["Origin", "Popliteal artery"],
+      ["Course", "Passes above the medial femoral condyle beneath the tendon of adductor magnus"],
+      ["Branches", "Branches to vastus medialis and to the femur and knee joint"],
+      ["Anastomoses", "Other genicular arteries, including the superior lateral genicular artery"],
+      ["Supplies", "Vastus medialis, distal femur and knee joint"]
+    ],
+    "clinical": "It is part of the genicular collateral network and may be injured in medial approaches to the knee or in fractures around the distal femur."
+  },
+  "superior-ulnar-collateral-artery": {
+    "summary": "Branch of the brachial artery that accompanies the ulnar nerve down the medial arm and joins the anastomosis behind the medial epicondyle.",
+    "location": "Medial aspect of the arm, arising from the brachial artery and running with the ulnar nerve toward the posterior aspect of the medial epicondyle.",
+    "structure": "Arises from the brachial artery in the middle of the arm and pierces the medial intermuscular septum with the ulnar nerve. It descends behind the medial epicondyle, where it anastomoses with the posterior ulnar recurrent artery.",
+    "function": "Supplies the triceps brachii and the medial elbow region and contributes collateral blood flow around the elbow.",
+    "details": [
+      ["Origin", "Brachial artery"],
+      ["Course", "Accompanies the ulnar nerve through the medial intermuscular septum to the posterior aspect of the medial epicondyle"],
+      ["Anastomoses", "Posterior ulnar recurrent artery"],
+      ["Supplies", "Triceps brachii and structures around the medial epicondyle"]
+    ],
+    "clinical": "It can be injured with the ulnar nerve in medial epicondylar fractures or cubital tunnel surgery, and it helps maintain collateral flow to the forearm when the brachial artery is blocked."
+  },
+  "suprascapular-artery": {
+    "summary": "Branch of the thyrocervical trunk that runs to the superior border of the scapula and supplies the supraspinatus and infraspinatus muscles.",
+    "location": "Root of the neck and posterior scapular region, passing laterally across scalenus anterior, the subclavian vessels and the brachial plexus to the superior border of the scapula.",
+    "structure": "Arises from the thyrocervical trunk and passes inferolaterally across the phrenic nerve, scalenus anterior and subclavian artery. It usually crosses above the superior transverse scapular ligament to enter the supraspinous fossa, then passes through the spinoglenoid notch to the infraspinous fossa.",
+    "function": "Supplies supraspinatus and infraspinatus and sends branches to the shoulder and acromioclavicular joints and to the clavicle.",
+    "details": [
+      ["Origin", "Thyrocervical trunk"],
+      ["Course", "Passes laterally across the neck and over the superior transverse scapular ligament into the supraspinous fossa"],
+      ["Branches", "Branches to supraspinatus and infraspinatus, acromial, articular and nutrient branches"],
+      ["Anastomoses", "Subscapular and dorsal scapular arteries around the scapula"],
+      ["Supplies", "Supraspinatus, infraspinatus, shoulder joint and clavicle"]
+    ],
+    "clinical": "It is a key landmark during suprascapular nerve decompression, where it lies above the superior transverse scapular ligament while the nerve usually lies beneath it."
+  },
+  "supreme-intercostal-artery": {
+    "summary": "Small artery from the costocervical trunk that gives rise to the first and second posterior intercostal arteries.",
+    "location": "Root of the neck and superior posterior thorax, descending in front of the neck of the first rib.",
+    "structure": "Arises from the costocervical trunk of the subclavian artery and descends in front of the neck of the first rib. It continues as the first posterior intercostal artery and gives off the second posterior intercostal artery.",
+    "function": "Supplies the upper two intercostal spaces with their muscles, ribs and deep tissues.",
+    "details": [
+      ["Origin", "Costocervical trunk"],
+      ["Course", "Descends in front of the neck of the first rib"],
+      ["Branches", "First and second posterior intercostal arteries"],
+      ["Supplies", "First and second intercostal spaces"]
+    ],
+    "clinical": "It lies close to the cervical pleura and subclavian artery and is at risk during apical thoracic or upper intercostal procedures, and it may enlarge as a collateral vessel in aortic coarctation."
+  },
+  "thoraco-acromial-artery": {
+    "summary": "Short trunk from the second part of the axillary artery that divides into acromial, clavicular, deltoid and pectoral branches.",
+    "location": "Axilla, arising from the second part of the axillary artery just below the clavicle and deep to pectoralis minor, then piercing the clavipectoral fascia.",
+    "structure": "Arises from the second part of the axillary artery near the upper border of pectoralis minor and divides rapidly within the clavipectoral fascia. Its branches are the acromial, deltoid, clavicular and pectoral arteries.",
+    "function": "Supplies the pectoral muscles, subclavius, deltoid and the anterior shoulder region, including the acromioclavicular and sternoclavicular areas.",
+    "details": [
+      ["Origin", "Second part of the axillary artery"],
+      ["Course", "Passes through the clavipectoral fascia near the upper border of pectoralis minor"],
+      ["Branches", "Acromial, deltoid, clavicular and pectoral branches"],
+      ["Supplies", "Pectoral muscles, deltoid, subclavius and anterior shoulder region"]
+    ],
+    "clinical": "Its deltoid branch runs in the deltopectoral groove as a surgical landmark, and its pectoral branches supply the pectoralis major flaps used in chest wall and head and neck reconstruction."
+  },
+  "thoracodorsal-artery": {
+    "summary": "Branch of the subscapular artery that descends with the thoracodorsal nerve to supply latissimus dorsi.",
+    "location": "Axilla and posterior axillary fold, descending along the anterior border of latissimus dorsi from the subscapular artery.",
+    "structure": "Arises from the subscapular artery and continues along the posterior wall of the axilla with the thoracodorsal nerve. It divides into branches that enter latissimus dorsi and adjacent muscles.",
+    "function": "Supplies latissimus dorsi and serratus anterior and helps vascularise the lateral chest wall.",
+    "details": [
+      ["Origin", "Subscapular artery"],
+      ["Course", "Descends with the thoracodorsal nerve along the lateral chest wall to latissimus dorsi"],
+      ["Branches", "Muscular branches to latissimus dorsi and serratus anterior"],
+      ["Supplies", "Latissimus dorsi and serratus anterior"]
+    ],
+    "clinical": "It forms the vascular pedicle of the latissimus dorsi flap and must be identified and preserved during axillary lymph node dissection for breast cancer."
+  },
+  "thyrocervical-trunk": {
+    "summary": "Short wide branch of the first part of the subclavian artery that gives off the inferior thyroid, suprascapular, ascending cervical and transverse cervical arteries.",
+    "location": "Root of the neck, arising from the first part of the subclavian artery just beyond the vertebral artery and medial to scalenus anterior.",
+    "structure": "A short thick trunk from the first part of the subclavian artery that divides near the medial border of scalenus anterior. Its branches include the inferior thyroid, suprascapular, transverse cervical and ascending cervical arteries, though their origins vary.",
+    "function": "Supplies the thyroid gland, larynx, neck muscles and scapular region and contributes to the cervical and scapular collateral circulations.",
+    "details": [
+      ["Origin", "First part of the subclavian artery"],
+      ["Course", "Short trunk in the root of the neck medial to scalenus anterior"],
+      ["Branches", "Inferior thyroid, suprascapular, transverse cervical and ascending cervical arteries"],
+      ["Variations", "The pattern varies, and the transverse cervical artery may be absent with its branches arising separately"],
+      ["Supplies", "Thyroid gland, larynx, muscles of the neck and scapular region"]
+    ],
+    "clinical": "Its inferior thyroid branch is encountered during thyroid surgery, and the trunk is a landmark during neck dissection and exposure of the subclavian artery."
+  },
+  "transverse-cervical-artery": {
+    "summary": "Branch of the thyrocervical trunk that passes laterally across the posterior triangle of the neck and divides into superficial and deep branches.",
+    "location": "Posterior triangle of the neck, running transversely below the inferior belly of omohyoid toward the anterior border of trapezius.",
+    "structure": "Arises from the thyrocervical trunk and crosses in front of the phrenic nerve, scalenus anterior and the brachial plexus. At the anterior border of levator scapulae it divides into a superficial branch and a deep branch, the latter also called the dorsal scapular artery.",
+    "function": "Supplies trapezius, levator scapulae and the rhomboid muscles and contributes to the scapular collateral circulation.",
+    "details": [
+      ["Origin", "Thyrocervical trunk"],
+      ["Course", "Crosses the posterior triangle below omohyoid to the anterior border of levator scapulae"],
+      ["Branches", "Superficial and deep branches"],
+      ["Supplies", "Trapezius, levator scapulae, rhomboids and regional lymph nodes"]
+    ],
+    "clinical": "Its deep branch corresponds to the dorsal scapular artery and must be preserved during neck dissection, while its superficial branch can be used in trapezius flaps."
+  },
+  "ulnar-artery": {
+    "summary": "Larger terminal branch of the brachial artery that runs along the medial forearm and ends as the superficial palmar arch.",
+    "location": "Medial aspect of the forearm, arising in the cubital fossa and descending deep to the flexor muscles before passing into the palm.",
+    "structure": "Arises from the brachial artery in the cubital fossa, passes obliquely to the medial side of the forearm and descends between flexor carpi ulnaris and flexor digitorum profundus. At the wrist it crosses the flexor retinaculum and divides into branches that form the superficial and deep palmar arches.",
+    "function": "Supplies the medial forearm muscles and the medial side of the hand and fingers.",
+    "details": [
+      ["Origin", "Brachial artery in the cubital fossa"],
+      ["Course", "Descends along the medial forearm and passes into the hand at the wrist"],
+      ["Branches", "Anterior and posterior ulnar recurrent, common interosseous, palmar and dorsal carpal, and deep palmar branches"],
+      ["Supplies", "Medial forearm, medial palm and medial three and a half fingers"]
+    ],
+    "clinical": "The ulnar pulse is palpated at the wrist just lateral to the tendon of flexor carpi ulnaris, and the artery is at risk in medial wrist lacerations and during surgery in Guyon's canal."
+  },
+  "ulnar-recurrent-artery": {
+    "summary": "Either of two branches of the ulnar artery, the anterior and posterior ulnar recurrent arteries, that ascend to the elbow and join its arterial anastomosis.",
+    "location": "Proximal medial forearm, ascending from the ulnar artery near the elbow toward the medial epicondyle.",
+    "structure": "The anterior ulnar recurrent artery arises just below the elbow and passes upward in front of the medial epicondyle, while the posterior ulnar recurrent artery arises nearby and passes behind the medial epicondyle. Both are small muscular and articular branches.",
+    "function": "Supply the medial elbow region and join the collateral circulation, the anterior with the inferior ulnar collateral artery and the posterior with the superior ulnar collateral artery.",
+    "details": [
+      ["Origin", "Ulnar artery"],
+      ["Course", "Anterior branch passes in front of the medial epicondyle; posterior branch passes behind it"],
+      ["Anastomoses", "Inferior and superior ulnar collateral arteries respectively"],
+      ["Supplies", "Medial forearm muscles and elbow joint"]
+    ],
+    "clinical": "They form part of the medial elbow collateral circulation and are at risk in medial epicondyle fractures or medial surgical approaches to the elbow."
+  },
+  "abdominal-aorta": {
+    "summary": "Abdominal part of the descending aorta that supplies the abdominal viscera and walls and ends at the aortic bifurcation.",
+    "location": "Posterior abdominal wall, beginning at the aortic hiatus of the diaphragm and descending anterior to the lumbar vertebrae slightly left of the inferior vena cava.",
+    "structure": "Begins at the aortic hiatus of the diaphragm and descends retroperitoneally anterior to the lumbar spine. It gives off anterior visceral branches, lateral paired branches and posterior branches before dividing into the common iliac arteries at the level of the fourth lumbar vertebra.",
+    "function": "Supplies the abdominal organs, diaphragm, abdominal wall and gonads and delivers blood to the pelvis and lower limbs through its terminal branches.",
+    "details": [
+      ["Origin", "Continuation of the descending thoracic aorta at the aortic hiatus"],
+      ["Course", "Descends retroperitoneally in front of the lumbar vertebrae to its bifurcation"],
+      ["Branches", "Coeliac trunk, superior and inferior mesenteric, renal, suprarenal, gonadal, inferior phrenic, lumbar and median sacral arteries"],
+      ["Supplies", "Abdominal viscera, abdominal wall, diaphragm and gonads"]
+    ],
+    "clinical": "Its infrarenal segment is the commonest site of abdominal aortic aneurysm, which may be treated by open graft repair or endovascular stent grafting, and rupture presents with severe abdominal or back pain and shock."
+  },
+  "accessory-branch-of-middle-meningeal-artery": {
+    "summary": "Small branch of the middle meningeal artery that passes through the foramen ovale to supply the dura of the middle cranial fossa.",
+    "location": "Infratemporal fossa and middle cranial fossa, running from the middle meningeal artery to the foramen ovale.",
+    "structure": "Arises from the middle meningeal artery in the infratemporal fossa and passes anteromedially to enter the skull through the foramen ovale. It ends in branches to the dura and the trigeminal ganglion.",
+    "function": "Supplies the dura of the middle cranial fossa and the trigeminal ganglion and anastomoses with other dural branches.",
+    "details": [
+      ["Origin", "Middle meningeal artery, though it may also arise from the maxillary artery"],
+      ["Course", "Passes through the foramen ovale into the middle cranial fossa"],
+      ["Supplies", "Dura of the middle cranial fossa and trigeminal ganglion"]
+    ],
+    "clinical": "It can bleed during percutaneous procedures through the foramen ovale or skull base surgery, and it is at risk in fractures involving the middle cranial fossa."
+  },
+  "angular-artery": {
+    "summary": "Terminal part of the facial artery that ascends to the medial angle of the orbit and supplies the side of the nose and eyelid.",
+    "location": "Face, running upward alongside the nose to the medial canthus after the facial artery has crossed the cheek and maxilla.",
+    "structure": "Continues from the facial artery near the side of the nose and ascends to the medial angle of the orbit. It is embedded in the angular head of levator labii superioris and is accompanied by the angular vein.",
+    "function": "Supplies the skin and muscles of the medial cheek, lower eyelid, lacrimal sac and lateral nose, and anastomoses with the dorsal nasal branch of the ophthalmic artery and the infraorbital artery.",
+    "details": [
+      ["Origin", "Terminal part of the facial artery"],
+      ["Course", "Ascends beside the nose to the medial angle of the orbit"],
+      ["Anastomoses", "Dorsal nasal branch of the ophthalmic artery and infraorbital artery"],
+      ["Supplies", "Lacrimal sac, orbicularis oculi, lower eyelid and side of the nose"]
+    ],
+    "clinical": "It is an important source of blood for nasolabial and dorsal nasal flaps, and its connections with the ophthalmic circulation are relevant to the risk of retrograde embolisation during injectable fillers at the nose."
+  },
+  "anterior-branch-of-renal-artery": {
+    "summary": "Anterior division of the renal artery that gives off most of its segmental branches and lies in front of the renal pelvis.",
+    "location": "Renal hilum and renal sinus, with its branches lying between the renal vein in front and the renal pelvis behind.",
+    "structure": "Before reaching the hilum, the renal artery divides into anterior and posterior branches. The anterior branch divides into several segmental arteries that supply the apical, upper, middle and lower segments of the kidney.",
+    "function": "Supplies most of the renal parenchyma, including the anterior and polar regions, through its segmental arteries.",
+    "details": [
+      ["Origin", "Renal artery"],
+      ["Branches", "Apical, upper, middle and lower segmental arteries"],
+      ["Relations", "Lies between the renal vein anteriorly and the renal pelvis posteriorly"],
+      ["Supplies", "Most of the renal parenchyma except the posterior segment"]
+    ],
+    "clinical": "Its segmental branches are end arteries, so occlusion causes renal infarction, and selective catheterisation of individual branches is used in partial nephrectomy and renal embolisation."
+  },
+  "anterior-cerebral-artery": {
+    "summary": "Paired cerebral artery that supplies the medial surfaces of the frontal and parietal lobes and forms part of the circle of Willis.",
+    "location": "Base of the brain and longitudinal cerebral fissure, arising from the internal carotid artery and curving above the corpus callosum.",
+    "structure": "Arises from the internal carotid artery and is connected to its fellow by the anterior communicating artery. It gives cortical branches to the midline frontal and parietal lobes and central branches to the basal ganglia and internal capsule, including the recurrent artery of Heubner.",
+    "function": "Supplies the medial and superior surfaces of the frontal and parietal lobes, including the motor and sensory areas for the lower limb, and the corpus callosum.",
+    "details": [
+      ["Origin", "Internal carotid artery"],
+      ["Course", "Passes medially above the optic chiasm and curves around the corpus callosum"],
+      ["Branches", "Orbitofrontal, frontopolar, callosomarginal and pericallosal arteries, plus perforating branches including the recurrent artery of Heubner"],
+      ["Connections", "Anterior communicating artery and circle of Willis"],
+      ["Supplies", "Medial frontal and parietal lobes, corpus callosum and parts of the basal ganglia and internal capsule"]
+    ],
+    "clinical": "Occlusion of the anterior cerebral artery causes contralateral weakness and sensory loss affecting the leg more than the arm, often with urinary urgency or abulia."
+  },
+  "anterior-deep-temporal-artery": {
+    "summary": "Branch of the maxillary artery that ascends deep to temporalis and supplies the muscle and adjacent temporal structures.",
+    "location": "Temporal fossa, ascending from the infratemporal fossa between the skull and the deep surface of temporalis.",
+    "structure": "Arises from the maxillary artery in the infratemporal fossa and passes upward through the temporal fossa on the outer surface of the skull. It enters the deep surface of temporalis and anastomoses with other deep temporal branches.",
+    "function": "Supplies temporalis muscle and adjacent pericranium and bone.",
+    "details": [
+      ["Origin", "Maxillary artery"],
+      ["Course", "Ascends in the temporal fossa deep to temporalis"],
+      ["Anastomoses", "Posterior deep temporal and middle deep temporal arteries"],
+      ["Supplies", "Temporalis muscle and adjacent pericranium"]
+    ],
+    "clinical": "It can bleed during pterional craniotomy or temporalis dissection and is encountered in surgery on the infratemporal and temporal fossae."
+  },
+  "anterior-division-of-internal-iliac-artery": {
+    "summary": "Anterior trunk of the internal iliac artery that supplies the pelvic viscera, perineum, gluteal region and upper medial thigh.",
+    "location": "Pelvis, arising from the internal iliac artery within the pelvis near the greater sciatic foramen.",
+    "structure": "The internal iliac artery divides into an anterior and a posterior division. The anterior division gives off visceral branches to the bladder, rectum and reproductive organs and parietal branches including the obturator, internal pudendal and inferior gluteal arteries.",
+    "function": "Supplies the pelvic viscera, the perineum, the gluteal region and the medial and posterior thigh.",
+    "details": [
+      ["Origin", "Internal iliac artery"],
+      ["Branches", "Obturator, internal pudendal, inferior gluteal, uterine, vaginal, superior and inferior vesical, middle rectal and prostatic or deferential branches"],
+      ["Supplies", "Pelvic viscera, perineum, gluteal region and upper medial thigh"]
+    ],
+    "clinical": "Ligation or embolisation of the anterior division is used to control severe postpartum or pelvic haemorrhage, and its internal pudendal branch is at risk during pelvic surgery."
+  },
+  "anterior-ethmoidal-artery": {
+    "summary": "Branch of the ophthalmic artery that passes through the anterior ethmoidal foramen to supply the ethmoid sinuses, frontal sinus and nasal cavity.",
+    "location": "Orbit, anterior cranial fossa and nasal cavity, running from the medial orbital wall through the anterior ethmoidal canal to the cribriform plate.",
+    "structure": "Arises from the ophthalmic artery in the orbit and passes through the anterior ethmoidal foramen with the anterior ethmoidal nerve. In the anterior cranial fossa it divides into a meningeal branch and a nasal branch, which enters the nasal cavity through the cribriform plate.",
+    "function": "Supplies the frontal sinus, anterior and middle ethmoid air cells, anterior meninges and the nasal septum and lateral nasal wall.",
+    "details": [
+      ["Origin", "Ophthalmic artery"],
+      ["Course", "Passes through the anterior ethmoidal foramen and enters the anterior cranial fossa before descending into the nasal cavity"],
+      ["Branches", "Meningeal and nasal branches"],
+      ["Supplies", "Frontal and ethmoid sinuses, anterior cranial dura and nasal cavity"]
+    ],
+    "clinical": "It is at risk during endoscopic sinus and anterior skull base surgery, where injury can cause brisk nasal bleeding or an orbital haematoma."
+  },
+  "anterior-inferior-pancreaticoduodenal-artery": {
+    "summary": "Branch of the superior mesenteric artery that runs across the head of the pancreas and anastomoses with the anterior superior pancreaticoduodenal artery.",
+    "location": "Upper abdomen, passing from the superior mesenteric artery across the anterior aspect of the head of the pancreas toward the duodenum.",
+    "structure": "Arises from the superior mesenteric artery, usually with the posterior inferior pancreaticoduodenal artery, and passes to the right across the pancreatic head. It anastomoses with the anterior superior pancreaticoduodenal artery from the gastroduodenal artery.",
+    "function": "Supplies the head of the pancreas, the duodenum and the distal common bile duct.",
+    "details": [
+      ["Origin", "Superior mesenteric artery"],
+      ["Course", "Runs across the anterior surface of the head of the pancreas"],
+      ["Anastomoses", "Anterior superior pancreaticoduodenal artery from the gastroduodenal artery"],
+      ["Supplies", "Pancreatic head, duodenum and distal common bile duct"]
+    ],
+    "clinical": "The pancreaticoduodenal arcade is a collateral connection between the coeliac trunk and the superior mesenteric artery, and its branches can bleed in pancreatic trauma or surgery."
+  }
+}

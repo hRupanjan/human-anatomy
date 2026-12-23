@@ -1,0 +1,847 @@
+{
+  "tensor-fasciae-latae": {
+    "function": "It tenses the fascia lata and iliotibial tract, helping to steady the knee. At the hip it assists flexion, abduction and medial rotation and helps steady the pelvis in single-leg stance.",
+    "details": [
+      [
+        "Origin",
+        "Front of the outer lip of the iliac crest and the outer surface of the anterior superior iliac spine"
+      ],
+      [
+        "Insertion",
+        "Iliotibial tract of the fascia lata, near the junction of the upper and middle thirds of the thigh"
+      ],
+      [
+        "Nerve supply",
+        "Superior gluteal nerve (L4 to S1)"
+      ],
+      [
+        "Blood supply",
+        "Superior gluteal artery and the ascending branch of the lateral circumflex femoral artery"
+      ],
+      [
+        "Action",
+        "Tenses the fascia lata and assists hip flexion, abduction and medial rotation"
+      ]
+    ],
+    "clinical": "Iliotibial band syndrome produces pain over the lateral femoral epicondyle during activities such as running. A superior gluteal nerve injury can weaken this muscle together with gluteus medius and gluteus minimus."
+  },
+  "deep-head-of-pronator-teres": {
+    "structure": "It arises from the medial side of the coronoid process and joins the superficial head. The median nerve usually passes between the two heads. Their common insertion is on the middle of the lateral surface of the radius."
+  },
+  "humeral-head-of-flexor-carpi-ulnaris": {
+    "location": "It lies on the medial side of the forearm near the elbow, arising from the humerus beside the ulnar head. The ulnar nerve usually passes between the two heads.",
+    "structure": "It arises from the medial epicondyle through the common flexor tendon. Together with the ulnar head it forms a tendon that inserts on the pisiform and continues through the pisohamate and pisometacarpal ligaments to the hook of the hamate and the fifth metacarpal.",
+    "details": [
+      [
+        "Origin",
+        "Medial epicondyle of the humerus, via the common flexor tendon"
+      ],
+      [
+        "Insertion",
+        "Pisiform bone, continuing to the hook of the hamate and the fifth metacarpal"
+      ],
+      [
+        "Nerve supply",
+        "Ulnar nerve (C8, T1)"
+      ],
+      [
+        "Action",
+        "Flexes and adducts the wrist"
+      ]
+    ],
+    "clinical": "The ulnar nerve can be compressed beneath the aponeurosis between the two heads, causing altered sensation in the ulnar digits and weakness of the intrinsic hand muscles."
+  },
+  "superficial-head-of-pronator-teres": {
+    "function": "It pronates the forearm, especially in rapid or resisted movements, and assists flexion of the elbow."
+  },
+  "ulnar-head-of-flexor-carpi-ulnaris": {
+    "location": "It arises along the posterior border of the ulna and forms part of the superficial anterior compartment on the ulnar side of the forearm."
+  },
+  "deep-head-of-flexor-pollicis-brevis": {
+    "location": "It lies in the deep part of the thenar eminence near the distal carpal row, deep to the superficial head and close to the tendon of flexor pollicis longus."
+  },
+  "lumbrical-muscles-of-hand": {
+    "structure": "The first two arise from the radial side of a single profundus tendon and are unipennate. The third and fourth are bipennate and arise from adjacent sides of two tendons. Each passes to the radial side of the extensor expansion of its finger.",
+    "details": [
+      [
+        "Origin",
+        "Radial side of one flexor digitorum profundus tendon for each of the first two, adjacent sides of two tendons for each of the last two"
+      ],
+      [
+        "Insertion",
+        "Radial sides of the extensor expansions of the index, middle, ring and little fingers"
+      ],
+      [
+        "Nerve supply",
+        "Median nerve to the first two and deep branch of the ulnar nerve to the third and fourth"
+      ],
+      [
+        "Blood supply",
+        "Superficial and deep palmar arches and the digital arteries"
+      ],
+      [
+        "Action",
+        "Flex the metacarpophalangeal joints and extend the interphalangeal joints"
+      ]
+    ]
+  },
+  "palmar-interossei-muscles": {
+    "clinical": "Ulnar nerve palsy weakens finger adduction. Difficulty holding a strip of paper between adjacent fingers can reveal this weakness."
+  },
+  "superficial-head-of-flexor-pollicis-brevis": {
+    "details": [
+      [
+        "Origin",
+        "Distal edge of the flexor retinaculum and the tubercle of the trapezium"
+      ],
+      [
+        "Insertion",
+        "Radial side of the base of the proximal phalanx of the thumb, together with the deep head"
+      ],
+      [
+        "Nerve supply",
+        "Usually the recurrent branch of the median nerve"
+      ],
+      [
+        "Blood supply",
+        "Superficial palmar branches of the radial artery"
+      ],
+      [
+        "Action",
+        "Flexes the thumb at the metacarpophalangeal joint"
+      ]
+    ],
+    "clinical": "Median nerve compression in the carpal tunnel can weaken the superficial head along with the other median-innervated thenar muscles."
+  },
+  "lateral-head-of-triceps-brachii": {
+    "clinical": "A humeral shaft fracture can injure the radial nerve in its groove, causing wrist and finger drop. Elbow extension is often preserved because some triceps branches arise above the injury."
+  },
+  "medial-head-of-triceps-brachii": {
+    "function": "It extends the elbow and contributes to extension across a range of loads and joint positions.",
+    "clinical": "A humeral shaft fracture can damage the radial nerve in its groove, causing wrist and finger drop. Elbow extension may remain possible because branches to the triceps often arise proximal to the injury."
+  },
+  "abductor-pollicis-longus": {
+    "summary": "A deep forearm muscle whose tendon curves around the distal radius to move the thumb away from the index finger at the thumb carpometacarpal joint.",
+    "function": "It abducts and assists extension of the thumb at the carpometacarpal joint.",
+    "details": [
+      [
+        "Origin",
+        "Dorsal surface of the ulna below the anconeus, the interosseous membrane and the middle third of the dorsal surface of the radius"
+      ],
+      [
+        "Insertion",
+        "Radial side of the base of the first metacarpal, with variable slips to the trapezium or thenar muscles"
+      ],
+      [
+        "Nerve supply",
+        "Posterior interosseous nerve (C7, C8)"
+      ],
+      [
+        "Blood supply",
+        "Posterior interosseous artery"
+      ],
+      [
+        "Action",
+        "Abducts and assists extension of the thumb at the carpometacarpal joint"
+      ]
+    ]
+  },
+  "brachioradialis-muscle": {
+    "location": "It runs along the lateral side of the forearm from the lower humerus to the distal radius and forms the lateral boundary of the cubital fossa."
+  },
+  "extensor-carpi-radialis-brevis": {
+    "details": [
+      [
+        "Origin",
+        "Lateral epicondyle of the humerus via the common extensor tendon, and the radial collateral ligament"
+      ],
+      [
+        "Insertion",
+        "Dorsal surface of the base of the third metacarpal, with fibres to the second metacarpal"
+      ],
+      [
+        "Nerve supply",
+        "Usually the deep branch of the radial nerve, with variation in the branch of origin (C7, C8)"
+      ],
+      [
+        "Action",
+        "Extends and abducts the wrist"
+      ]
+    ]
+  },
+  "extensor-digiti-minimi": {
+    "clinical": "In rheumatoid arthritis, attrition of the extensor tendons at the distal ulna may first cause loss of active little finger extension and then involve other fingers."
+  },
+  "extensor-digitorum": {
+    "clinical": "In a mallet finger, disruption of the terminal extensor tendon leaves the distal interphalangeal joint flexed. A central slip injury can produce a boutonnière deformity, with proximal interphalangeal flexion and distal interphalangeal hyperextension."
+  },
+  "extensor-indicis": {
+    "clinical": "The tendon is commonly transferred to restore thumb extension after rupture of extensor pollicis longus, because extensor digitorum can still extend the index finger."
+  },
+  "extensor-pollicis-brevis": {
+    "structure": "It arises from the posterior radius and adjoining interosseous membrane, distal to the origin of abductor pollicis longus. Their tendons pass together in the first dorsal compartment and form the radial border of the anatomical snuffbox.",
+    "details": [
+      [
+        "Origin",
+        "Dorsal surface of the radius and adjacent interosseous membrane"
+      ],
+      [
+        "Insertion",
+        "Base of the proximal phalanx of the thumb"
+      ],
+      [
+        "Nerve supply",
+        "Posterior interosseous nerve (C7, C8)"
+      ],
+      [
+        "Action",
+        "Extends the thumb at the metacarpophalangeal joint and assists extension and abduction at the carpometacarpal joint"
+      ]
+    ]
+  },
+  "extensor-pollicis-longus": {
+    "function": "It extends the thumb at the interphalangeal joint and assists extension at the metacarpophalangeal and carpometacarpal joints. Its tendon forms the ulnar border of the anatomical snuffbox.",
+    "details": [
+      [
+        "Origin",
+        "Dorsal surface of the ulna and the interosseous membrane"
+      ],
+      [
+        "Insertion",
+        "Base of the distal phalanx of the thumb"
+      ],
+      [
+        "Nerve supply",
+        "Posterior interosseous nerve (C7, C8)"
+      ],
+      [
+        "Blood supply",
+        "Anterior and posterior interosseous arteries"
+      ],
+      [
+        "Action",
+        "Extends the thumb, particularly at the interphalangeal joint"
+      ]
+    ],
+    "clinical": "The tendon can rupture after a distal radius fracture, sometimes after a delay, leaving the tip of the thumb unable to straighten actively."
+  },
+  "humeral-head-of-extensor-carpi-ulnaris": {
+    "clinical": "Injury to the tendon subsheath at the distal ulna can cause the tendon to snap out of its groove, producing pain on the ulnar side of the wrist."
+  },
+  "ulnar-head-of-extensor-carpi-ulnaris": {
+    "clinical": "Injury to the tendon subsheath can let the tendon slip out of its groove on the distal ulna. This can cause persistent ulnar-sided wrist pain in racquet players."
+  },
+  "acromial-part-of-deltoid-muscle": {
+    "structure": "It arises from the lateral border and superior surface of the acromion and descends to the deltoid tuberosity of the humerus. Its multipennate fibres give it a strong pull in abduction.",
+    "function": "It is a prime mover of arm abduction at the shoulder and works with supraspinatus from the start of the movement."
+  },
+  "infraspinatus-muscle": {
+    "structure": "It arises from the medial two thirds of the infraspinous fossa and the fascia covering it. Its tendon passes behind the shoulder joint to the middle facet of the greater tubercle of the humerus, blending with the joint capsule."
+  },
+  "subscapularis-muscle": {
+    "location": "It fills the subscapular fossa on the costal surface of the scapula. Serratus anterior lies between it and the ribs, and its tendon reaches the front of the shoulder joint.",
+    "function": "It medially rotates the arm and helps hold the humeral head centred in the glenoid during movement."
+  },
+  "supraspinatus-muscle": {
+    "summary": "A rotator cuff muscle above the scapular spine that assists abduction of the arm and holds the humeral head in its socket.",
+    "function": "It works with the deltoid to abduct the arm, including at the start of the movement, and compresses the humeral head against the glenoid.",
+    "details": [
+      [
+        "Origin",
+        "Supraspinous fossa of the scapula"
+      ],
+      [
+        "Insertion",
+        "Superior facet of the greater tubercle of the humerus"
+      ],
+      [
+        "Nerve supply",
+        "Suprascapular nerve (C5, C6)"
+      ],
+      [
+        "Action",
+        "Assists abduction of the arm and steadies the humeral head"
+      ]
+    ],
+    "clinical": "Its tendon is the most commonly torn part of the rotator cuff. A tear can cause pain and weakness on abduction, and a large chronic cuff tear can narrow the gap between the humeral head and acromion."
+  },
+  "masseteric-fascia": {
+    "clinical": "The parotid duct crosses superficial to the fascia over the masseter before turning medially around the muscle's anterior border. Injury to the duct here can cause a salivary fistula."
+  },
+  "pectoral-fascia": {
+    "summary": "A sheet of deep fascia covering pectoralis major and continuing laterally into the fascia of the shoulder and axilla.",
+    "structure": "It is attached to the sternum and clavicle and continues laterally into the fascia around the shoulder and axilla. Deep to pectoralis major, the clavipectoral fascia encloses pectoralis minor and forms the suspensory ligament of the axilla.",
+    "function": "It invests pectoralis major and provides a fascial plane between that muscle and the overlying tissues.",
+    "details": [
+      [
+        "Type",
+        "Deep fascia investing pectoralis major"
+      ],
+      [
+        "Connects",
+        "Sternum and clavicle to the fascia of the shoulder and axilla"
+      ]
+    ],
+    "clinical": "The fascia over pectoralis major is encountered in the deep dissection plane during mastectomy."
+  },
+  "popliteal-fascia": {
+    "function": "It forms the deep fascial roof of the popliteal fossa and covers the vessels and nerves behind the knee."
+  },
+  "common-flexor-tendon-sheath": {
+    "clinical": "Infection can spread from the little finger through its communicating sheath into the carpal tunnel and distal forearm. Suspected pyogenic flexor tenosynovitis needs urgent surgical assessment."
+  },
+  "intertubercular-tendon-sheath": {
+    "details": [
+      [
+        "Type",
+        "Synovial tendon sheath"
+      ],
+      [
+        "Contents",
+        "Tendon of the long head of biceps brachii"
+      ],
+      [
+        "Extends",
+        "From the synovial lining of the shoulder joint down into the intertubercular groove"
+      ]
+    ]
+  },
+  "synovial-sheaths-of-digits-of-hand": {
+    "summary": "Synovial sleeves around the flexor tendons of the thumb and fingers that allow them to glide as the digits bend.",
+    "structure": "The sheaths of the fingers surround the superficial and deep flexor tendons. The little finger sheath usually communicates with the common flexor sheath, and the long flexor of the thumb lies in a separate sheath continuous with the radial bursa.",
+    "details": [
+      [
+        "Type",
+        "Synovial tendon sheaths of the digits"
+      ],
+      [
+        "Contents",
+        "Flexor pollicis longus in the thumb and flexor digitorum superficialis and profundus in the fingers"
+      ],
+      [
+        "Extends",
+        "Along the palmar surface of each digit within its fibrous sheath"
+      ]
+    ]
+  },
+  "tendon-sheath-abd-pollicis-longus-ext-pollicis-brevis": {
+    "structure": "The tendons are enclosed in a synovial sheath as they cross the distal radius beneath the extensor retinaculum. A septum sometimes separates the extensor pollicis brevis tendon into its own compartment."
+  },
+  "tendon-sheath-of-extensor-hallucis-longus": {
+    "structure": "It is a synovial sleeve around the tendon where it passes beneath the extensor retinacula and onto the proximal dorsum of the foot.",
+    "details": [
+      [
+        "Type",
+        "Synovial tendon sheath at the front of the ankle"
+      ],
+      [
+        "Contents",
+        "Tendon of extensor hallucis longus"
+      ],
+      [
+        "Extends",
+        "Across the front of the ankle to the proximal dorsum of the foot"
+      ]
+    ]
+  },
+  "tendon-sheath-of-flexor-carpi-radialis": {
+    "summary": "The synovial sheath that lets the flexor carpi radialis tendon glide in its own tunnel on the radial side of the wrist.",
+    "location": "It lies on the radial side of the wrist in a separate fibro-osseous tunnel formed by the flexor retinaculum and the groove in the trapezium, outside the carpal tunnel proper.",
+    "details": [
+      [
+        "Type",
+        "Synovial tendon sheath in the separate radial tunnel of the wrist"
+      ],
+      [
+        "Contents",
+        "Tendon of flexor carpi radialis"
+      ],
+      [
+        "Extends",
+        "From the distal forearm along the groove of the trapezium towards the base of the second metacarpal"
+      ]
+    ]
+  },
+  "tendon-sheath-of-flexor-hallucis-longus": {
+    "structure": "The proximal synovial sheath surrounds the tendon at the back of the ankle and beneath the sustentaculum tali. A separate digital sheath surrounds the tendon as it approaches its insertion in the great toe.",
+    "details": [
+      [
+        "Type",
+        "Synovial tendon sheath behind the medial malleolus"
+      ],
+      [
+        "Contents",
+        "Tendon of flexor hallucis longus"
+      ],
+      [
+        "Extends",
+        "From the back of the ankle under the sustentaculum tali into the proximal sole"
+      ]
+    ]
+  },
+  "tendon-sheath-of-tibialis-anterior": {
+    "structure": "It is a synovial sleeve enclosing the tendon of tibialis anterior where it crosses the ankle under the extensor retinacula.",
+    "details": [
+      [
+        "Type",
+        "Synovial tendon sheath at the front of the ankle"
+      ],
+      [
+        "Contents",
+        "Tendon of tibialis anterior"
+      ],
+      [
+        "Extends",
+        "From above the extensor retinacula to the medial side of the proximal foot"
+      ]
+    ]
+  },
+  "tendon-sheath-of-tibialis-posterior-muscle": {
+    "structure": "It is a synovial sleeve surrounding the tendon from the distal leg to the region of its main attachment on the navicular bone.",
+    "details": [
+      [
+        "Type",
+        "Synovial tendon sheath behind the medial malleolus"
+      ],
+      [
+        "Contents",
+        "Tendon of tibialis posterior"
+      ],
+      [
+        "Extends",
+        "From above the medial malleolus to the region of the navicular bone"
+      ]
+    ]
+  },
+  "abdominal-part-of-pectoralis-major-muscle": {
+    "structure": "It arises from the aponeurosis of external oblique near the upper rectus sheath. Its fibres pass upwards and laterally, twisting to attach high on the posterior lamina of the pectoralis major tendon. This part varies in size.",
+    "details": [
+      [
+        "Origin",
+        "Aponeurosis of the external oblique muscle near the upper rectus sheath"
+      ],
+      [
+        "Insertion",
+        "Upper part of the posterior lamina of the tendon on the lateral lip of the intertubercular groove of the humerus"
+      ],
+      [
+        "Nerve supply",
+        "Medial and lateral pectoral nerves (C5 to T1)"
+      ],
+      [
+        "Action",
+        "Adducts and medially rotates the arm and draws it downwards"
+      ]
+    ]
+  },
+  "clavicular-head-of-pectoralis-major-muscle": {
+    "structure": "It arises from the front of the medial half of the clavicle. Its fibres pass downwards and laterally to the anterior lamina of the pectoralis major tendon.",
+    "details": [
+      [
+        "Origin",
+        "Anterior surface of the medial half of the clavicle"
+      ],
+      [
+        "Insertion",
+        "Anterior lamina of the tendon on the lateral lip of the intertubercular groove of the humerus"
+      ],
+      [
+        "Nerve supply",
+        "Lateral pectoral nerve (C5 to C7)"
+      ],
+      [
+        "Action",
+        "Flexes, adducts and medially rotates the arm"
+      ]
+    ]
+  },
+  "anterior-chamber-of-eyeball": {
+    "structure": "It is bounded in front by the corneal endothelium and behind by the iris and the exposed part of the lens at the pupil. Aqueous humour flows into it through the pupil from the posterior chamber and drains mainly through the trabecular meshwork at the angle of the chamber.",
+    "details": [
+      [
+        "Type",
+        "Fluid-filled space within the eyeball"
+      ],
+      [
+        "Boundaries",
+        "Cornea in front, iris and the anterior lens surface at the pupil behind"
+      ],
+      [
+        "Contents",
+        "Aqueous humour"
+      ]
+    ]
+  },
+  "anterior-corticospinal-tract": {
+    "structure": "Its fibres descend without crossing at the pyramidal decussation. Many cross near their spinal level of termination and influence axial motor neurons through interneurons on both sides.",
+    "details": [
+      [
+        "Connections",
+        "Motor cortex to spinal interneurons serving axial motor neurons, with many fibres crossing near their level of termination"
+      ],
+      [
+        "Role",
+        "Voluntary control of the axial muscles of the trunk"
+      ]
+    ]
+  },
+  "anterior-fasciculus-proprius": {
+    "location": "It lies in the anterior funiculus of the spinal cord, immediately next to the anterior grey matter.",
+    "clinical": ""
+  },
+  "anterior-spinocerebellar-tract": {
+    "function": "It relays information about activity in lower spinal motor circuits and sensory input from the lower limbs so the cerebellum can coordinate movement.",
+    "details": [
+      [
+        "Connections",
+        "Grey matter of the lumbosacral cord to the cerebellum through the superior cerebellar peduncle"
+      ],
+      [
+        "Role",
+        "Relays lower limb sensory input and spinal motor circuit activity for coordination"
+      ]
+    ]
+  },
+  "anterior-spinothalamic-tract": {
+    "location": "It ascends in the anterolateral white matter of the spinal cord, where its fibres overlap with other ascending fibres of the anterolateral system."
+  },
+  "auditory-tube": {
+    "structure": "Its posterolateral third, nearest the middle ear, is bony. Its anteromedial two thirds are cartilaginous and usually closed at rest, opening during swallowing and yawning."
+  },
+  "central-canal": {
+    "summary": "A narrow channel within the spinal cord, continuous with the fourth ventricle in early life and often partly or completely closed in adults.",
+    "function": "Where it remains open, it contains cerebrospinal fluid within the spinal cord.",
+    "details": [
+      [
+        "Connections",
+        "The upper end meets the fourth ventricle at the obex"
+      ],
+      [
+        "Lining",
+        "Ependymal cells continuous with the ventricular lining"
+      ]
+    ],
+    "clinical": "A fluid-filled syrinx in the spinal cord can interrupt crossing pain and temperature fibres, causing loss of these sensations over the shoulders and arms."
+  },
+  "cornea": {
+    "details": [
+      [
+        "Blood supply",
+        "Avascular. Oxygen and nutrients reach it from the tear film, aqueous humour and vessels at the limbus."
+      ],
+      [
+        "Nerve supply",
+        "Chiefly the long ciliary nerves from the nasociliary branch of the ophthalmic nerve (V1)"
+      ]
+    ]
+  },
+  "cuneate-fasciculus": {
+    "location": "It lies in the posterior column between the gracile fasciculus and the posterior grey horn at upper thoracic and cervical levels.",
+    "function": "It carries fine touch, vibration and conscious proprioception from the upper trunk and limbs to the cuneate nucleus. Fibres from that nucleus cross in the medulla and ascend in the medial lemniscus."
+  },
+  "gracile-fasciculus": {
+    "function": "It carries fine touch, vibration and conscious proprioception from the lower half of the body to the gracile nucleus. Fibres from that nucleus cross in the medulla and ascend in the medial lemniscus."
+  },
+  "intermediolateral-nucleus": {
+    "location": "It lies in the lateral grey column of the spinal cord, typically from T1 to L2, with some variation at its lower end.",
+    "function": "It is the main source of preganglionic sympathetic fibres. These pathways regulate the heart, blood vessels, sweat glands and other organs.",
+    "clinical": "A spinal cord injury, typically at or above T6, can interrupt descending control of intact spinal sympathetic circuits. A stimulus below the injury can then trigger autonomic dysreflexia with severe hypertension."
+  },
+  "iris": {
+    "function": "It adjusts pupil size to regulate light entering the eye. A smaller pupil also increases depth of focus.",
+    "details": [
+      [
+        "Type",
+        "Pigmented muscular diaphragm of the eye"
+      ],
+      [
+        "Blood supply",
+        "Mainly long posterior ciliary and anterior ciliary arteries, which form the major arterial circle of the iris"
+      ],
+      [
+        "Nerve supply",
+        "Parasympathetic fibres via the oculomotor nerve, ciliary ganglion and short ciliary nerves to the sphincter, and sympathetic fibres from the superior cervical ganglion to the dilator"
+      ]
+    ],
+    "clinical": "Iritis can cause a painful red eye, light sensitivity and a small or irregular pupil. Adhesions between the iris and lens can block aqueous flow through the pupil and raise intraocular pressure."
+  },
+  "lateral-fasciculus-proprius": {
+    "location": "It lies in the lateral funiculus directly beside the spinal grey matter, continuous in front with the anterior fasciculus proprius.",
+    "structure": "Its fibres arise in spinal grey matter, ascend or descend for varying distances, and re-enter the grey matter at other levels.",
+    "details": [
+      [
+        "Connections",
+        "Grey matter of one spinal segment with the grey matter of other spinal segments"
+      ],
+      [
+        "Role",
+        "Coordination of reflex activity between spinal segments"
+      ]
+    ],
+    "clinical": ""
+  },
+  "lateral-intermediate-substance": {
+    "clinical": "A high spinal cord injury can disconnect this sympathetic grey matter from descending control. Intact spinal sympathetic circuits below the lesion can then produce autonomic dysreflexia."
+  },
+  "lateral-reticulospinal-tract": {
+    "structure": "In the classical division, this tract arises chiefly from the medullary reticular formation. Its fibres descend bilaterally and act mainly through spinal interneurons.",
+    "details": [
+      [
+        "Connections",
+        "Chiefly medullary reticular formation to interneurons and motor circuits in the spinal cord"
+      ],
+      [
+        "Role",
+        "Modulation of muscle tone and movement of the limbs"
+      ]
+    ]
+  },
+  "lateral-spinothalamic-tract": {
+    "location": "It lies in the anterolateral white matter of the spinal cord, intermingled with other fibres of the anterolateral system.",
+    "structure": "Primary sensory neurons in the dorsal root ganglia synapse in the posterior horn. Their second-order neurons cross through the anterior white commissure and ascend to the thalamus, including its ventral posterolateral nucleus."
+  },
+  "medial-reticulospinal-tract": {
+    "structure": "In the classical division, this tract arises chiefly from the pontine reticular formation. Its fibres descend predominantly on the same side and influence spinal motor circuits on both sides.",
+    "details": [
+      [
+        "Connections",
+        "Chiefly pontine reticular formation to spinal motor circuits serving the trunk and proximal limbs"
+      ],
+      [
+        "Role",
+        "Postural control and regulation of muscle tone"
+      ]
+    ]
+  },
+  "medial-vestibulospinal-tract": {
+    "summary": "A descending tract that stabilises the head by relaying vestibular signals to the spinal circuits that control neck muscles.",
+    "location": "It descends in the medial longitudinal fasciculus and the anterior white matter of the cervical and upper thoracic spinal cord.",
+    "structure": "Fibres arise mainly from the medial vestibular nucleus and descend on both sides to cervical and upper thoracic spinal circuits controlling the neck and upper trunk.",
+    "function": "It mediates vestibulocollic responses that help stabilise the head when the body moves.",
+    "details": [
+      [
+        "Connections",
+        "Medial vestibular nucleus to cervical and upper thoracic motor circuits"
+      ],
+      [
+        "Role",
+        "Reflex stabilisation of the head and neck"
+      ]
+    ],
+    "clinical": ""
+  },
+  "nucleus-of-trochlear-nerve": {
+    "summary": "The midbrain motor nucleus whose fibres cross to supply the opposite superior oblique muscle, which intorts and depresses the eye.",
+    "location": "It lies at the level of the inferior colliculus in the midbrain tegmentum, close to the midline and just ventral to the cerebral aqueduct.",
+    "function": "The superior oblique intorts the eye and contributes to abduction. It is particularly effective at depressing the eye when the eye is adducted.",
+    "details": [
+      [
+        "Connections",
+        "Receives input from gaze control pathways and sends crossed axons in the trochlear nerve to the opposite superior oblique"
+      ],
+      [
+        "Role",
+        "Intortion and depression of the eye, especially depression in adduction"
+      ]
+    ],
+    "clinical": "A trochlear nerve palsy causes vertical double vision that is often worse while reading or walking downstairs. A lesion of the nucleus affects the opposite eye because its fibres cross before leaving the brainstem."
+  },
+  "nucleus-proprius": {
+    "summary": "A group of neurons in the posterior horn that receives cutaneous sensory input and relays it within the spinal cord and towards the brain.",
+    "structure": "It corresponds chiefly to Rexed laminae III and IV, just deep to the substantia gelatinosa. It receives substantial input from low-threshold touch receptors.",
+    "function": "It processes touch and pressure signals and contributes to spinal circuits that modulate nociceptive input.",
+    "details": [
+      [
+        "Connections",
+        "Receives dorsal root afferents and communicates with other dorsal horn neurons and ascending sensory pathways"
+      ],
+      [
+        "Role",
+        "Processing of cutaneous sensory signals in the dorsal horn"
+      ]
+    ],
+    "clinical": ""
+  },
+  "posterior-cochlear-nucleus": {
+    "details": [
+      [
+        "Connections",
+        "Receives cochlear nerve fibres and sends output mainly across the brainstem through the dorsal acoustic stria towards the inferior colliculus"
+      ],
+      [
+        "Role",
+        "First central relay and processing station for hearing"
+      ]
+    ],
+    "clinical": "A vestibular schwannoma at the cerebellopontine angle can compress the cochlear nerve before it reaches this nucleus, causing progressive unilateral hearing loss."
+  },
+  "posterior-fasciculus-proprius": {
+    "clinical": ""
+  },
+  "posterior-nucleus-of-vagus-nerve": {
+    "location": "It lies in the dorsal medulla beneath the vagal trigone in the floor of the fourth ventricle, lateral to the hypoglossal nucleus.",
+    "function": "It provides vagal parasympathetic output to the lungs and digestive tract, influencing airway calibre, gut movement and secretion. Most vagal slowing of the heart is mediated by neurons in the nucleus ambiguus.",
+    "clinical": ""
+  },
+  "posterior-segment-of-eyeball": {
+    "summary": "The part of the eyeball behind the lens, containing the vitreous body, retina, choroid and optic disc.",
+    "location": "It occupies the back of the eyeball, from the posterior surface of the lens and the anterior vitreous face to the retina and optic disc.",
+    "function": "The clear vitreous lets light reach the retina, where it is converted into neural signals that leave the eye through the optic nerve.",
+    "details": [
+      [
+        "Type",
+        "Back part of the eyeball"
+      ],
+      [
+        "Boundaries",
+        "Anterior vitreous face in front, retina and optic disc at the back"
+      ],
+      [
+        "Contents",
+        "Vitreous body, retina including the optic disc, and choroid"
+      ]
+    ]
+  },
+  "posterior-spinocerebellar-tract": {
+    "clinical": "Damage to this tract can contribute to incoordination of the leg on the same side and an unsteady gait."
+  },
+  "posterolateral-tract": {
+    "clinical": "A spinal cord lesion at the dorsal root entry zone can interrupt these fibres and impair pain and temperature sensation on the same side near the level of injury."
+  },
+  "retina": {
+    "details": [
+      [
+        "Blood supply",
+        "Central retinal artery to the inner retina, with the outer retina supplied by the choroid"
+      ],
+      [
+        "Connections",
+        "Retinal ganglion cell axons form the optic nerve"
+      ],
+      [
+        "Layers",
+        "Rods, cones, bipolar and ganglion cells supported by the retinal pigment epithelium"
+      ]
+    ],
+    "clinical": "The retina and optic disc can be examined directly by ophthalmoscopy for signs of diabetes, high blood pressure and raised pressure within the skull."
+  },
+  "spinotectal-tract": {
+    "summary": "A tract from the spinal cord to the superior colliculus that helps orient the head and eyes towards touch or painful stimuli.",
+    "structure": "Its axons arise from neurons in the spinal grey matter, cross near their level of origin and ascend in the anterolateral system to the superior colliculus and adjacent midbrain regions.",
+    "details": [
+      [
+        "Connections",
+        "Spinal grey matter to the superior colliculus and adjacent midbrain regions"
+      ],
+      [
+        "Role",
+        "Orients head and eye movements towards sensory stimuli"
+      ]
+    ],
+    "clinical": ""
+  },
+  "tectospinal-tract": {
+    "structure": "It begins in the superior colliculus, crosses near its origin and descends mainly to the upper cervical segments, where it acts through spinal interneurons.",
+    "function": "It helps turn the head and neck towards sensory stimuli in coordination with gaze pathways from the superior colliculus.",
+    "details": [
+      [
+        "Connections",
+        "Superior colliculus to upper cervical spinal motor circuits"
+      ],
+      [
+        "Role",
+        "Reflex orientation of the head and neck towards sensory stimuli"
+      ]
+    ]
+  },
+  "vitreous-body": {
+    "summary": "The transparent gel behind the lens that fills most of the eyeball and lets light reach the retina.",
+    "structure": "It is a colourless gel with a denser peripheral cortex. It attaches most firmly at the vitreous base around the ora serrata and also adheres at the optic disc, macula and posterior lens.",
+    "function": "It transmits light to the retina and helps maintain the shape of the globe.",
+    "details": [
+      [
+        "Type",
+        "Transparent gel filling the vitreous chamber"
+      ],
+      [
+        "Contents",
+        "Water, collagen fibrils and hyaluronic acid"
+      ],
+      [
+        "Attachments",
+        "Strongest at the vitreous base, with additional attachments at the optic disc, macula and posterior lens"
+      ]
+    ]
+  },
+  "white-matter-of-spinal-cord": {
+    "structure": "It contains ascending and descending tracts and fibres linking spinal segments. The median fissure, posterior median septum and zones of nerve root entry and exit mark the boundaries of the anterior, lateral and posterior funiculi.",
+    "clinical": "In multiple sclerosis, demyelination within the spinal cord can disrupt these tracts and cause weakness, altered sensation or problems with bladder control."
+  },
+  "zonular-fibres": {
+    "structure": "The fibres arise from the ciliary body and fan out to insert into the lens capsule at and around the equator.",
+    "clinical": "Trauma and disorders such as Marfan syndrome can weaken these fibres and displace the lens. In routine cataract surgery they support the capsular bag in which the replacement lens is usually placed."
+  },
+  "medulla-oblongata": {
+    "details": [
+      [
+        "Connections",
+        "Connects the brain to the spinal cord and contains nuclei associated with several lower cranial nerves, including IX, X and XII"
+      ],
+      [
+        "Role",
+        "Control of breathing, heart rate and blood pressure, and relay of signals to and from the body"
+      ]
+    ]
+  },
+  "pyramid-of-medulla-oblongata": {
+    "structure": "Each pyramid contains descending corticospinal fibres. Near its lower end most of these cross in the pyramidal decussation to form the lateral corticospinal tract.",
+    "function": "It carries voluntary motor commands from the cerebral cortex towards spinal motor circuits. At the lower end of the medulla most of these fibres cross to the opposite side.",
+    "details": [
+      [
+        "Connections",
+        "Motor cortex through the internal capsule and brainstem to the spinal cord"
+      ],
+      [
+        "Role",
+        "Carries corticospinal fibres through the medulla to the pyramidal decussation"
+      ]
+    ],
+    "clinical": "A lesion of one pyramid above the decussation can cause upper motor neuron weakness on the opposite side of the body."
+  },
+  "interpeduncular-fossa": {
+    "function": "It marks the ventral surface of the midbrain where the oculomotor nerves emerge and where small arterial branches penetrate the posterior perforated substance.",
+    "clinical": "A posterior communicating artery aneurysm can compress the nearby oculomotor nerve, causing a drooping eyelid, double vision and a dilated pupil."
+  },
+  "aqueduct-of-midbrain": {
+    "function": "It allows cerebrospinal fluid to flow from the third ventricle into the fourth ventricle."
+  },
+  "nucleus-of-oculomotor-nerve": {
+    "location": "It lies in the midbrain, ventral to the cerebral aqueduct at the level of the superior colliculi.",
+    "structure": "It contains subnuclei for individual eye muscles. Most innervate muscles on the same side, but the superior rectus receives fibres from the opposite nucleus and a shared midline subnucleus supplies both upper eyelids."
+  },
+  "inferior-colliculus": {
+    "clinical": "A lesion affecting the inferior colliculi can impair sound localisation and other aspects of central auditory processing. The effect may be greater when both sides are involved."
+  },
+  "superior-colliculus": {
+    "structure": "Its superficial layers receive visual signals and contain a map of visual space. Its deeper layers integrate visual, auditory and somatosensory inputs and contain neurons that help initiate orienting movements.",
+    "details": [
+      [
+        "Connections",
+        "Receives visual, auditory and somatosensory input and projects to brainstem gaze centres and spinal circuits for head movement"
+      ],
+      [
+        "Role",
+        "Directs eye and head movements towards visual and other sensory targets"
+      ]
+    ]
+  },
+  "nucleus-of-abducens-nerve": {
+    "clinical": "Damage to the nucleus prevents both eyes from turning towards the affected side. Damage confined to the sixth nerve prevents only the affected eye from turning outwards."
+  },
+  "superior-salivatory-nucleus": {
+    "clinical": "A proximal facial nerve lesion can reduce both tearing and submandibular and sublingual salivation on the affected side. An isolated greater petrosal nerve lesion reduces tearing and nasal or palatal secretion."
+  },
+  "vestibular-nuclei": {
+    "location": "They lie in the caudal pons and rostral medulla beneath the lateral part of the floor of the fourth ventricle."
+  }
+}

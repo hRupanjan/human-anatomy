@@ -1,0 +1,304 @@
+{
+  "posterior-talocalcaneal-ligament": {
+    "summary": "A short band from the lateral tubercle of the talus to the calcaneus that stabilises the back of the subtalar joint.",
+    "location": "It lies at the back of the hindfoot, behind the subtalar joint and deep to the Achilles tendon.",
+    "structure": "It connects the lateral tubercle of the posterior process of the talus with the upper and medial part of the calcaneus. It is a short band whose fibres radiate from a narrow attachment on the talus.",
+    "function": "It resists excessive movement between the talus and calcaneus and stabilises the posterior part of the subtalar joint.",
+    "details": [
+      ["Type", "Talocalcaneal ligament"],
+      ["Connects", "Lateral tubercle of talus and upper calcaneus"],
+      ["Resists", "Excessive talocalcaneal movement posteriorly"]
+    ],
+    "clinical": "It lies near the posterior ankle and can be injured in severe subtalar sprains or fractures of the posterior talar process."
+  },
+  "talocalcaneal-interosseous-ligament": {
+    "summary": "The strong ligament occupying the tarsal canal and sinus tarsi, the main bond between the talus and calcaneus.",
+    "location": "It lies between the talus and calcaneus in the sinus tarsi and tarsal canal, deep to the other talocalcaneal ligaments.",
+    "structure": "It consists of strong oblique fibres running from the sulcus tali to the sulcus calcanei. It has anterior, posterior and medial bands and is the strongest talocalcaneal ligament.",
+    "function": "It binds the talus to the calcaneus, resists excessive movement and maintains alignment of the subtalar joint.",
+    "details": [
+      ["Type", "Interosseous talocalcaneal ligament"],
+      ["Connects", "Sulcus tali and sulcus calcanei"],
+      ["Resists", "Separation and excessive movement of the subtalar joint"]
+    ],
+    "clinical": "It is a key stabiliser of the subtalar joint and is frequently injured in inversion ankle and subtalar sprains, contributing to sinus tarsi pain."
+  },
+  "long-plantar-ligament": {
+    "summary": "The longest ligament of the tarsus, running on the sole from the calcaneus to the cuboid and metatarsal bases.",
+    "location": "It lies on the plantar surface of the foot, deep to the plantar fascia and superficial to the short plantar ligament.",
+    "structure": "It attaches behind to the plantar surface of the calcaneus in front of the tuberosity and in front to the cuboid tuberosity, with superficial fibres continuing to the bases of the second to fourth metatarsals. It converts the cuboid groove into a canal for the fibularis longus tendon.",
+    "function": "It supports the lateral longitudinal arch and holds the cuboid and calcaneus together. It also forms a tunnel for fibularis longus and separates the two heads of quadratus plantae.",
+    "details": [
+      ["Type", "Plantar tarsal ligament"],
+      ["Connects", "Calcaneus, cuboid and bases of the lateral metatarsals"],
+      ["Resists", "Depression of the lateral longitudinal arch"],
+      ["Relations", "Deep to plantar fascia and superficial to plantar calcaneocuboid ligament"]
+    ],
+    "clinical": "It is an important passive support of the lateral arch; injury or laxity contributes to flatfoot and midfoot instability."
+  },
+  "calcaneocuboid-ligament": {
+    "summary": "The lateral limb of the bifurcate ligament, running from the calcaneus to the cuboid.",
+    "location": "It lies on the dorsolateral aspect of the midfoot, between the anterior process of the calcaneus and the dorsal cuboid.",
+    "structure": "It is one of two parts of the bifurcate ligament, attaching behind to the depression on the superior surface of the calcaneus and in front to the dorsal surface of the cuboid. It is also called the calcaneocuboid part of the bifurcate ligament.",
+    "function": "It stabilises the calcaneocuboid joint and the transverse tarsal joint and resists inversion of the midfoot.",
+    "details": [
+      ["Type", "Bifurcate ligament (calcaneocuboid part)"],
+      ["Connects", "Anterior calcaneus and dorsal cuboid"],
+      ["Resists", "Inversion and separation at the calcaneocuboid joint"]
+    ],
+    "clinical": "It is injured in inversion ankle sprains and can cause an avulsion fracture of the anterior process of the calcaneus."
+  },
+  "calcaneonavicular-ligament": {
+    "summary": "The medial limb of the bifurcate ligament, connecting the calcaneus to the lateral side of the navicular.",
+    "location": "It lies on the dorsomedial aspect of the midfoot, from the calcaneus to the navicular.",
+    "structure": "It is the upper medial part of the bifurcate ligament, attaching behind to the calcaneus and in front to the lateral side of the navicular. It is distinct from the plantar calcaneonavicular (spring) ligament.",
+    "function": "It stabilises the talocalcaneonavicular and transverse tarsal joints and resists inversion of the midfoot.",
+    "details": [
+      ["Type", "Bifurcate ligament (calcaneonavicular part)"],
+      ["Connects", "Anterior calcaneus and lateral navicular"],
+      ["Resists", "Inversion and separation at the talocalcaneonavicular joint"]
+    ],
+    "clinical": "It is commonly injured in inversion sprains, producing an avulsion fracture at the anterior process of the calcaneus."
+  },
+  "dorsal-calcaneocuboid-ligament": {
+    "summary": "A thin broad band on the dorsum of the foot connecting the calcaneus to the cuboid.",
+    "location": "It lies on the dorsal surface of the calcaneocuboid joint, deep to the extensor tendons.",
+    "structure": "It is a thin but broad fasciculus passing between the contiguous dorsal surfaces of the calcaneus and cuboid. It is distinct from the calcaneocuboid part of the bifurcate ligament.",
+    "function": "It reinforces the dorsal capsule of the calcaneocuboid joint and resists dorsal separation of the two bones.",
+    "details": [
+      ["Type", "Dorsal tarsal ligament"],
+      ["Connects", "Dorsal surfaces of calcaneus and cuboid"],
+      ["Resists", "Dorsal separation at the calcaneocuboid joint"]
+    ],
+    "clinical": "It may be sprained in forced inversion of the foot and is weaker than the plantar calcaneocuboid ligament."
+  },
+  "plantar-calcaneocuboid-ligament": {
+    "summary": "A short, wide, strong ligament on the sole connecting the calcaneus to the cuboid, deep to the long plantar ligament.",
+    "location": "It lies on the plantar aspect of the calcaneocuboid joint, deep to the long plantar ligament and plantar fascia.",
+    "structure": "It is a short but wide and strong band extending from the anterior tubercle of the calcaneus to the plantar surface of the cuboid behind the groove for fibularis longus. It lies nearer the bones than the long plantar ligament.",
+    "function": "It stabilises the calcaneocuboid joint and supports the lateral longitudinal arch.",
+    "details": [
+      ["Type", "Plantar tarsal ligament"],
+      ["Connects", "Anterior calcaneus and plantar cuboid"],
+      ["Resists", "Depression of the lateral arch and separation of the calcaneocuboid joint"]
+    ],
+    "clinical": "Together with the long plantar ligament it is an important passive support of the lateral arch and can be injured in midfoot sprains."
+  },
+  "plantar-calcaneonavicular-ligament": {
+    "summary": "A broad fibrocartilaginous complex on the sole that connects the calcaneus to the navicular and supports the talar head.",
+    "location": "It lies on the medial side of the sole, beneath the head of the talus, between the sustentaculum tali and the navicular.",
+    "structure": "It is a thick complex of three parts, the superomedial, medioplantar oblique and inferior calcaneonavicular ligaments, connecting the sustentaculum tali to the plantar navicular. Its superomedial part has a fibrocartilaginous facet for the talar head and blends with the deltoid ligament and tibialis posterior tendon.",
+    "function": "It supports the head of the talus, forms part of the talocalcaneonavicular joint and maintains the medial longitudinal arch.",
+    "details": [
+      ["Type", "Plantar talocalcaneonavicular ligament complex"],
+      ["Connects", "Sustentaculum tali of calcaneus and plantar navicular"],
+      ["Resists", "Plantar displacement of the talar head and flattening of the medial arch"]
+    ],
+    "clinical": "Sprain or insufficiency of the spring ligament can result in acquired flatfoot deformity and loss of arch height."
+  },
+  "talonavicular-ligament": {
+    "summary": "A broad thin band on the dorsum of the foot connecting the neck of the talus to the navicular.",
+    "location": "It lies on the dorsum of the midfoot, deep to the extensor tendons, between the talar neck and navicular.",
+    "structure": "It is a broad, thin band that connects the neck of the talus to the dorsal surface of the navicular bone. It is covered by the extensor tendons and reinforces the talocalcaneonavicular joint.",
+    "function": "It stabilises the talonavicular joint and resists dorsal separation of the talus and navicular during weight-bearing.",
+    "details": [
+      ["Type", "Dorsal talocalcaneonavicular ligament"],
+      ["Connects", "Neck of talus and dorsal navicular"],
+      ["Resists", "Dorsal separation at the talonavicular joint"]
+    ],
+    "clinical": "It may be injured in midfoot sprains; it is weaker than the plantar calcaneonavicular ligament that supports the talar head."
+  },
+  "articular-capsules-of-metatarsophalangeal-joints": {
+    "summary": "The fibrous capsules enclosing the metatarsophalangeal joints of the toes, reinforced by collateral and plantar ligaments.",
+    "location": "They surround the joints between the heads of the metatarsals and the bases of the proximal phalanges.",
+    "structure": "Each capsule attaches to the margin of the metatarsal head and to the base of the proximal phalanx. It is reinforced by collateral ligaments at the sides and a plantar fibrocartilaginous plate beneath, with the extensor tendons covering the dorsal aspect.",
+    "function": "They enclose the synovial cavities and stabilise the joints during walking, standing and toe movement.",
+    "details": [
+      ["Type", "Synovial joint capsules"],
+      ["Connects", "Metatarsal heads and proximal phalanges"],
+      ["Resists", "Lateral deviation, hyperextension and plantar displacement"]
+    ],
+    "clinical": "Capsulitis and plantar plate injury at the first metatarsophalangeal joint are common in forefoot pain and hallux valgus."
+  },
+  "collateral-metatarsophalangeal-ligaments": {
+    "summary": "Strong rounded cords on each side of the metatarsophalangeal joints, stabilising the toes against sideways movement.",
+    "location": "They lie on the medial and lateral sides of each metatarsophalangeal joint, deep to the extensor tendons.",
+    "structure": "They are strong, rounded cords attached proximally to the posterior tubercle on the side of the metatarsal head and distally to the contiguous end of the proximal phalanx. They blend with the plantar plate.",
+    "function": "They resist varus and valgus stress at the metatarsophalangeal joints and prevent sideways deviation of the toes.",
+    "details": [
+      ["Type", "Collateral ligaments of the metatarsophalangeal joints"],
+      ["Connects", "Metatarsal heads and bases of proximal phalanges"],
+      ["Resists", "Medial and lateral deviation of the toes"]
+    ],
+    "clinical": "They can be injured in stubbed-toe or turf toe injuries, and may be released or tightened in hallux valgus surgery."
+  },
+  "deep-transverse-metatarsal-ligament": {
+    "summary": "A narrow transverse band connecting the heads of all the metatarsals across the sole of the forefoot.",
+    "location": "It lies under the metatarsal heads, deep to the flexor tendons and plantar plates.",
+    "structure": "It is a narrow band that runs across and connects the heads of the metatarsals, blending anteriorly with the plantar ligaments of the metatarsophalangeal joints. Its plantar surface is concave where the flexor tendons run, and the interossei tendons pass above it.",
+    "function": "It holds the metatarsal heads together, helps maintain the transverse arch and stabilises the forefoot during weight-bearing.",
+    "details": [
+      ["Type", "Deep transverse metatarsal ligament"],
+      ["Connects", "Heads of the metatarsals"],
+      ["Resists", "Splaying of the metatarsal heads"]
+    ],
+    "clinical": "It can compress the dorsal digital nerves of the foot, contributing to Morton's neuroma between the metatarsal heads."
+  },
+  "plantar-metatarsophalangeal-ligaments": {
+    "summary": "Fibrocartilaginous plantar plates strengthening the capsules of the metatarsophalangeal joints.",
+    "location": "They lie on the sole aspect of the metatarsophalangeal joints, deep to the flexor tendons.",
+    "structure": "Each is a firm fibrocartilaginous plate attached distally to the base of the proximal phalanx and proximally to the metatarsal neck, blending with the collateral ligaments and the deep transverse metatarsal ligament. The plate of the great toe contains the two sesamoids.",
+    "function": "They support the metatarsal heads during weight-bearing, resist hyperextension and form a smooth gliding surface for the flexor tendons.",
+    "details": [
+      ["Type", "Plantar ligaments (plantar plates)"],
+      ["Connects", "Metatarsal heads and bases of proximal phalanges"],
+      ["Resists", "Hyperextension of the metatarsophalangeal joints"]
+    ],
+    "clinical": "Plantar plate tears are a common cause of forefoot pain and can lead to dorsal subluxation of the toe and hammer toe deformity."
+  },
+  "cuneometatarsal-interosseous-ligaments": {
+    "summary": "Short strong fibres between the cuneiform bones and the bases of the medial metatarsals.",
+    "location": "They lie in the deep part of the tarsometatarsal joints, between the cuneiforms and the bases of the first three metatarsals.",
+    "structure": "They are short, strong interosseous bands connecting the cuneiform bones to the adjacent metatarsal bases. The largest is the interosseous ligament from the medial cuneiform to the base of the second metatarsal, part of the Lisfranc complex.",
+    "function": "They bind the medial and middle metatarsals to the cuneiforms and stabilise the tarsometatarsal joints during weight-bearing.",
+    "details": [
+      ["Type", "Interosseous tarsometatarsal ligaments"],
+      ["Connects", "Cuneiforms and bases of the first three metatarsals"],
+      ["Resists", "Separation and dorsal displacement of the medial metatarsals"]
+    ],
+    "clinical": "The interosseous ligament between the medial cuneiform and second metatarsal base is critical to the midfoot; its rupture causes Lisfranc instability."
+  },
+  "dorsal-tarsometatarsal-ligaments": {
+    "summary": "Flat strong bands on the dorsum of the foot connecting the tarsal bones to the metatarsal bases.",
+    "location": "They lie on the dorsal surface of the tarsometatarsal joints, deep to the tendons of extensor digitorum brevis and the long extensors.",
+    "structure": "They are strong flat bands passing from the tarsal bones to the metatarsal bases. The first metatarsal is joined to the medial cuneiform by a broad thin band, the second receives three bands from the cuneiforms, and the third to fifth receive bands from the cuneiforms and cuboid.",
+    "function": "They stabilise the tarsometatarsal joints from above and resist dorsal displacement of the metatarsal bases.",
+    "details": [
+      ["Type", "Dorsal tarsometatarsal ligaments"],
+      ["Connects", "Tarsal bones and metatarsal bases"],
+      ["Resists", "Dorsal displacement of the metatarsal bases"]
+    ],
+    "clinical": "They are weaker than the plantar ligaments, so dorsal dislocation is common in tarsometatarsal (Lisfranc) injuries."
+  },
+  "plantar-tarsometatarsal-ligaments": {
+    "summary": "Longitudinal and oblique bands on the sole connecting the tarsal bones to the metatarsal bases.",
+    "location": "They lie on the plantar aspect of the tarsometatarsal joints, deep to the long plantar ligament and tendons.",
+    "structure": "They consist of longitudinal and oblique bands arranged less regularly than the dorsal ligaments. Those for the first and second metatarsals are the strongest, the second and third metatarsals are joined by oblique bands to the medial cuneiform, and the fourth and fifth are connected by a few fibres to the cuboid.",
+    "function": "They stabilise the tarsometatarsal joints from below and resist plantar separation and dorsal displacement of the metatarsals.",
+    "details": [
+      ["Type", "Plantar tarsometatarsal ligaments"],
+      ["Connects", "Plantar tarsal bones and metatarsal bases"],
+      ["Resists", "Separation at the tarsometatarsal joints"]
+    ],
+    "clinical": "They are stronger than the dorsal ligaments and contribute to midfoot stability in Lisfranc injuries."
+  },
+  "anterior-cruciate-ligament": {
+    "summary": "A strong intracapsular ligament of the knee that resists anterior translation of the tibia on the femur.",
+    "location": "It runs obliquely within the knee joint from the anterior intercondylar region of the tibia to the medial wall of the lateral femoral condyle.",
+    "structure": "It arises in front of the intercondylar eminence of the tibia and passes upwards, backwards and laterally to the medial surface of the lateral femoral condyle. It has anteromedial and posterolateral bundles named after their tibial attachments.",
+    "function": "It resists anterior translation and internal rotation of the tibia and provides proprioceptive feedback from mechanoreceptors.",
+    "details": [
+      ["Type", "Intracapsular, extrasynovial ligament of knee"],
+      ["Connects", "Anterior intercondylar area of tibia and lateral femoral condyle"],
+      ["Resists", "Anterior translation and internal rotation of the tibia"]
+    ],
+    "clinical": "It is commonly torn in pivoting sports; a torn ACL gives a positive anterior drawer and Lachman test and may require reconstruction."
+  },
+  "arcuate-popliteal-ligament": {
+    "summary": "A Y-shaped extracapsular ligament of the knee attached to the fibular head and reinforcing the posterolateral corner.",
+    "location": "It lies at the back of the knee over the popliteus muscle, arising from the head of the fibula.",
+    "structure": "It is Y-shaped and attached to the posterior part of the fibular head. Its medial limb passes over the popliteus and blends with the oblique popliteal ligament, while its lateral limb passes to the lateral femoral epicondyle and blends with the lateral head of gastrocnemius.",
+    "function": "It reinforces the posterior capsule of the knee and supports the posterolateral corner, resisting posterolateral rotation and varus.",
+    "details": [
+      ["Type", "Extracapsular ligament of knee"],
+      ["Connects", "Fibular head, oblique popliteal ligament and lateral femoral epicondyle"],
+      ["Resists", "Posterolateral rotation and varus stress"]
+    ],
+    "clinical": "It is part of the posterolateral corner of the knee and may be injured alongside the fibular collateral ligament or posterior cruciate ligament."
+  },
+  "articular-capsule-of-knee-joint": {
+    "summary": "The fibrous envelope around the knee joint lining its synovial cavity and reinforced by ligaments and tendons.",
+    "location": "It surrounds the tibiofemoral and patellofemoral joints, attaching to the distal femur, proximal tibia, fibula and patella.",
+    "structure": "It is a complex fibrous capsule attached to the margins of the femoral and tibial condyles and to the patella, enclosing the synovial membrane and suprapatellar bursa. It is reinforced by the collateral, cruciate and popliteal ligaments and by tendons such as quadriceps and popliteus.",
+    "function": "It contains synovial fluid, stabilises the knee and limits excessive movement while allowing flexion, extension and slight rotation.",
+    "details": [
+      ["Type", "Fibrous synovial joint capsule"],
+      ["Connects", "Femur, tibia, fibula and patella"],
+      ["Resists", "Excessive movement and distension of the knee joint"],
+      ["Relations", "Reinforced by collateral, cruciate and popliteal ligaments"]
+    ],
+    "clinical": "Joint effusions collect within the capsule and suprapatellar bursa; capsular tightening or contracture reduces knee flexion after injury or surgery."
+  },
+  "fibular-collateral-ligament": {
+    "summary": "A rounded ligament on the lateral side of the knee, running from the lateral femoral epicondyle to the fibular head.",
+    "location": "It lies on the lateral aspect of the knee, outside the joint capsule, covered by the biceps femoris tendon.",
+    "structure": "It is rounded and cord-like, running downwards and backwards from the lateral epicondyle of the femur to the head of the fibula. Unlike the medial collateral ligament it does not fuse with the capsule or lateral meniscus.",
+    "function": "It resists varus stress and stabilises the lateral side of the knee, becoming taut in extension and lax in flexion.",
+    "details": [
+      ["Type", "Extracapsular collateral ligament of knee"],
+      ["Connects", "Lateral femoral epicondyle and head of fibula"],
+      ["Resists", "Varus stress and lateral joint opening"]
+    ],
+    "clinical": "It is usually injured by a varus force to the knee; isolated tears are uncommon and often occur with cruciate or posterolateral corner injuries."
+  },
+  "infrapatellar-fat-pad": {
+    "summary": "A mass of fat deep to the patellar tendon that cushions the front of the knee and supports the synovium.",
+    "location": "It lies behind and below the patella, deep to the patellar ligament and superficial to the synovial membrane of the knee.",
+    "structure": "It is a roughly cylindrical or wedge-shaped pad of fat occupying the space between the patella, patellar ligament, femoral condyles and tibial plateau. It is intracapsular but extrasynovial, covered by synovium on its posterior surface.",
+    "function": "It cushions the patellar tendon and joint, fills dead space during knee movement and helps distribute synovial fluid.",
+    "details": [
+      ["Type", "Adipose pad of knee"],
+      ["Relations", "Deep to patellar ligament, superficial to synovial membrane"],
+      ["Function", "Cushions the anterior knee and fills changing joint space"]
+    ],
+    "clinical": "It can become inflamed or impinged between the patella and femoral condyle, causing Hoffa syndrome with anterior knee pain that is worse in extension."
+  },
+  "lateral-meniscus": {
+    "summary": "A nearly circular fibrocartilaginous disc on the lateral side of the knee that deepens the tibial surface.",
+    "location": "It lies between the lateral femoral condyle and the lateral tibial plateau, on the lateral side of the knee joint.",
+    "structure": "It is nearly circular and covers a larger part of its articular surface than the medial meniscus. Its anterior and posterior ends attach to the intercondylar area of the tibia, and it is grooved laterally for the popliteus tendon and gives off the meniscofemoral ligament posteriorly.",
+    "function": "It distributes load, absorbs shock and deepens the lateral tibial plateau. It moves more freely than the medial meniscus during knee movement.",
+    "details": [
+      ["Type", "Fibrocartilaginous meniscus of knee"],
+      ["Connects", "Lateral tibial plateau and lateral femoral condyle via the capsule"],
+      ["Resists", "Axial loading and shock across the lateral compartment"]
+    ],
+    "clinical": "It is less frequently torn than the medial meniscus but can tear with twisting or direct force; diagnosis involves the McMurray test and MRI."
+  },
+  "meniscopatellar-ligament": {
+    "summary": "Small fibrous bands connecting the menisci to the patella and its retinacula.",
+    "location": "They lie at the front of the knee, between the anterior horns of the menisci and the patella or patellar retinacula.",
+    "structure": "They are thin fascicles that pass from the anterior margins of the menisci to the lower border of the patella and the patellar retinacula. They are variable in presence and thickness.",
+    "function": "They help stabilise the anterior horns of the menisci during knee extension and tie the menisci to the extensor mechanism.",
+    "details": [
+      ["Type", "Meniscal ligament"],
+      ["Connects", "Anterior menisci and patella or patellar retinaculum"],
+      ["Resists", "Anterior displacement of the meniscal horns"]
+    ],
+    "clinical": "They are small and variable; injury is uncommon and they are mainly noted during knee surgery or MRI."
+  },
+  "oblique-popliteal-ligament": {
+    "summary": "A broad flat band on the back of the knee arising from the semimembranosus tendon and reinforcing the posterior capsule.",
+    "location": "It lies in the floor of the popliteal fossa, behind the knee joint and deep to the popliteal vessels.",
+    "structure": "It arises from the semimembranosus tendon and the medial femoral condyle and runs upwards and laterally to the lateral femoral condyle and intercondylar area. It is perforated by branches of the middle genicular vessels and by the obturator and tibial nerves.",
+    "function": "It resists hyperextension, external rotation of the tibia and valgus opening in full extension.",
+    "details": [
+      ["Type", "Posterior capsular ligament of knee"],
+      ["Connects", "Semimembranosus tendon and lateral femoral condyle"],
+      ["Resists", "Hyperextension and external rotation of the tibia"]
+    ],
+    "clinical": "It can be damaged in high-energy knee injuries causing valgus or posteromedial instability and may be cut during meniscal surgery."
+  },
+  "popliteofibular-ligament": {
+    "summary": "A ligament of the posterolateral knee connecting the popliteus musculotendinous junction to the fibular styloid.",
+    "location": "It lies at the back of the knee, from the popliteus tendon to the posterior and medial part of the fibular styloid.",
+    "structure": "It has anterior and posterior divisions that connect the popliteus muscle at its musculotendinous junction to the fibular styloid. It forms part of the posterolateral corner of the knee.",
+    "function": "It stabilises the knee against external rotation and posterior tibial translation and supports the posterolateral corner.",
+    "details": [
+      ["Type", "Posterolateral ligament of knee"],
+      ["Connects", "Popliteus tendon and fibular styloid"],
+      ["Resists", "External rotation of the tibia and posterolateral instability"]
+    ],
+    "clinical": "It is often injured in posterolateral corner injuries and should be assessed together with the fibular collateral ligament and posterior cruciate ligament."
+  }
+}

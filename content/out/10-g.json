@@ -1,0 +1,28 @@
+{
+  "medial-circumflex-femoral-artery": {
+    "summary": "A branch of the deep femoral artery that winds around the medial side and back of the femur and provides much of the blood supply to the femoral head and neck.",
+    "location": "It arises in the upper thigh and passes medially between psoas and pectineus, then winds around the femur below the lesser trochanter toward the back of the hip.",
+    "structure": "It usually arises from the deep femoral artery near its origin and passes medially deep to pectineus and psoas. It winds around the medial side of the femur between the insertions of iliopsoas and pectineus, then runs posteriorly above the quadratus femoris, giving branches to the hip joint and femoral neck before anastomosing with the lateral circumflex femoral, gluteal and first perforating arteries.",
+    "function": "It supplies the hip joint, the femoral head and neck, and the muscles around the obturator and adductor regions, and forms the trochanteric anastomosis at the back of the hip.",
+    "details": [
+      ["Origin", "Deep femoral artery, usually near its origin"],
+      ["Course", "Medially between psoas and pectineus, then around the medial side and back of the femur"],
+      ["Branches", "Branches to the hip joint, femoral head and neck, acetabular branch and muscular branches"],
+      ["Supplies", "Hip joint, femoral head and neck, and medial thigh muscles"]
+    ],
+    "clinical": "It provides the main blood supply to the femoral head, so displaced femoral neck fractures or posterior hip dislocations can tear its branches and cause avascular necrosis of the femoral head."
+  },
+  "medial-plantar-artery": {
+    "summary": "The smaller terminal branch of the posterior tibial artery in the sole, which runs forward along the medial side of the foot to supply the medial sole and the great toe.",
+    "location": "It begins in the sole beneath the flexor retinaculum, passes forward along the medial side of the foot deep to abductor hallucis and above flexor digitorum brevis.",
+    "structure": "It runs forward first above abductor hallucis and then between it and flexor digitorum brevis, both of which it supplies. Near the base of the first metatarsal it divides into a superficial branch, which gives a plantar digital artery to the medial side of the great toe, and a deep branch, which assists the plantar metatarsal arteries.",
+    "function": "It supplies the abductor hallucis, flexor digitorum brevis and adjacent medial sole, the medial side of the great toe and contributes to the plantar metatarsal arteries.",
+    "details": [
+      ["Origin", "Posterior tibial artery in the sole"],
+      ["Course", "Forward along the medial side of the foot, deep to abductor hallucis and above flexor digitorum brevis"],
+      ["Branches", "Superficial branch and deep branch, plantar digital artery to the medial side of the great toe"],
+      ["Supplies", "Abductor hallucis, flexor digitorum brevis, medial sole and great toe"]
+    ],
+    "clinical": "It is smaller than the lateral plantar artery and supplies the medial sole, and its branches are relevant when planning a medial plantar flap for heel reconstruction or when operating on the medial forefoot."
+  }
+}

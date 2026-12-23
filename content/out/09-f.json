@@ -1,0 +1,178 @@
+{
+"eyebrow": {
+"summary": "The strip of short hairs above each eye that shields it from sweat and shapes facial expression.",
+"location": "It arches over the upper margin of the orbit, following the lower edge of the frontal bone above the eye.",
+"structure": "Short stiff hairs grow from dense follicles in the skin and are moved by the frontalis and corrugator muscles, the hairs lying obliquely toward the side of the face.",
+"function": "They deflect sweat and rain away from the eye, and their movement communicates expression.",
+"details": [["Type", "Short hairs over the orbit"], ["Muscles", "Frontalis, corrugator supercilii and orbicularis oculi"]],
+"clinical": "Loss of the outer third of the eyebrow can occur in underactive thyroid disease, and lacerations of the brow can damage the supraorbital nerve."
+},
+"frontal-region": {
+"summary": "The forehead, the area of the face and scalp above the eyebrows and below the hairline.",
+"location": "It lies between the two temples and above the orbits and the root of the nose.",
+"structure": "The frontalis muscle and galea aponeurotica cover the frontal bone, and the supraorbital and supratrochlear vessels emerge above the orbit to supply it.",
+"function": "It overlies the frontal lobes of the brain and the frontal sinuses, and its skin creases show the action of the frontalis muscle.",
+"details": [["Bony landmarks", "Frontal eminences and the supraorbital margin"], ["Beneath", "Frontal bone, frontal sinuses and the frontal lobes of the brain"]],
+"clinical": "Fractures of the frontal bone can involve the frontal sinus and the anterior cranial fossa, and brow movement is examined when testing the facial nerve."
+},
+"buccal-region": {
+"summary": "The cheek, the side of the face between the mouth in front and the ear behind.",
+"location": "It lies below the orbit and the zygomatic region and above the mandible, forming the side wall of the mouth.",
+"structure": "It contains the buccinator muscle and the buccal fat pad, and the parotid duct pierces the cheek to open opposite an upper molar tooth.",
+"function": "The cheek keeps food between the teeth during chewing and its muscle helps force food back into the mouth.",
+"details": [["Muscles", "Buccinator, with the muscles of facial expression over it"], ["Beneath", "Buccal fat pad, parotid duct and the buccal nerve"]],
+"clinical": "People bite the cheek after dental anaesthesia, and the opening of the parotid duct here can become inflamed or blocked."
+},
+"infra-orbital-region": {
+"summary": "The area of the face below the eye and above the cheek, over the infraorbital foramen.",
+"location": "It lies below the lower orbital margin, between the nose medially and the buccal region laterally.",
+"structure": "It covers the maxilla and the muscles that lift the upper lip, with the infraorbital nerve and vessels emerging from the infraorbital foramen.",
+"function": "It marks the position of the infraorbital foramen, which is used to block the infraorbital nerve in dentistry and facial surgery.",
+"details": [["Bony landmarks", "Lower orbital margin and the infraorbital foramen"], ["Beneath", "Maxilla and the infraorbital nerve and vessels"]],
+"clinical": "Fractures of the maxilla often involve the infraorbital rim and numb the skin of this region, and the nerve is blocked here for procedures on the upper lip."
+},
+"mental-region": {
+"summary": "The chin, the prominence of the face below the lower lip.",
+"location": "It lies below the mouth between the two sides of the mandible, above the neck.",
+"structure": "The mentalis muscle and skin cover the mental protuberance of the mandible, and the mental nerve and vessels emerge from the mental foramen beneath it.",
+"function": "The region marks the mental foramen and the front of the mandible, and the mentalis muscle wrinkles the skin of the chin.",
+"details": [["Bony landmarks", "Mental protuberance and the mental foramen"], ["Beneath", "Mandible and the mental nerve and vessels"]],
+"clinical": "Fractures of the mandible commonly cross this region, and damage to the mental nerve causes numbness of the lower lip."
+},
+"mentolabial-sulcus": {
+"summary": "The horizontal groove between the lower lip and the chin.",
+"location": "It runs across the face below the lower lip and above the mental region, between the two corners of the mouth.",
+"structure": "It is a shallow skin crease over the attachment of the orbicularis oris and the muscles that depress the lip.",
+"function": "It allows the lower lip to move independently of the chin, and it deepens with age as the soft tissues sag.",
+"details": [["Part of", "Lower face between the lip and the chin"], ["Beneath", "Orbicularis oris and depressor anguli oris"]],
+"clinical": "Local anaesthetic and filler injections are placed along the sulcus in facial surgery, and it deepens as part of facial ageing."
+},
+"nasolabial-sulcus": {
+"summary": "The oblique groove running from the side of the nose to the corner of the mouth.",
+"location": "It lies on each side of the face between the cheek and the upper lip, from the ala of the nose downward and laterally.",
+"structure": "It is a skin fold over the muscles that lift the upper lip and the zygomaticus, and it deepens with age as the cheek fat descends.",
+"function": "It marks the boundary between the cheek and the upper lip, and its movement shapes smiling and speaking.",
+"details": [["Part of", "Between the nose and the corner of the mouth"], ["Beneath", "Levator labii superioris and the zygomaticus muscles"]],
+"clinical": "The fold is a common site for skin cancers and is used as a landmark in facial nerve blocks and reconstructive surgery."
+},
+"parotideomasseteric-region": {
+"summary": "The side of the face over the parotid gland and the masseter muscle, in front of the ear.",
+"location": "It lies below the zygomatic arch and in front of the auricle, over the ramus of the mandible.",
+"structure": "The parotid gland and its duct cross the masseter here before the duct pierces the cheek, and the branches of the facial nerve spread through the gland.",
+"function": "As a landmark it marks the parotid gland and the facial nerve, and the masseter that closes the jaw.",
+"details": [["Bony landmarks", "Zygomatic arch and the ramus of the mandible"], ["Beneath", "Parotid gland, masseter muscle and the branches of the facial nerve"]],
+"clinical": "Swelling here suggests inflammation or a tumour of the parotid, and surgery on the gland risks permanent facial weakness."
+},
+"zygomatic-region": {
+"summary": "The cheekbone area of the face over the zygomatic bone and arch.",
+"location": "It lies below the outer corner of the eye and above the buccal region, between the nose and the ear.",
+"structure": "The zygomaticus muscles run over the zygomatic bone and arch, with the malar fat pad beneath the skin.",
+"function": "It gives the face its width and marks the position of the zygomatic arch and the masseter beneath it.",
+"details": [["Bony landmarks", "Zygomatic bone and the zygomatic arch"], ["Beneath", "Zygomaticus muscles, masseter and the temporal muscle"]],
+"clinical": "Fractures of the zygomatic arch can limit jaw movement by pressing on the temporal muscle, and the prominence is often injured in facial trauma."
+},
+"nasal-region": {
+"summary": "The central area of the face over the nose, between the two orbits and above the mouth.",
+"location": "It lies in the middle of the face, extending from the root of the nose between the eyebrows down to the tip and the alae.",
+"structure": "It covers the nasal bones and the upper and lower nasal cartilages, with the muscles that compress and dilate the nostrils in its skin.",
+"function": "It marks the airway beneath, and its shape directs air into the nostrils where it is warmed and filtered.",
+"details": [["Bony landmarks", "Nasal bones and the cartilaginous framework"], ["Beneath", "Nasal cavity, nasal septum and the lateral nasal cartilages"]],
+"clinical": "The nose is the most commonly injured part of the face, and the plexus of veins on its septum is the usual source of nosebleeds."
+},
+"angle-of-mouth": {
+"summary": "The corner of the mouth where the upper and lower lips meet.",
+"location": "It lies at each end of the mouth opening, at the junction of the lips and the cheek.",
+"structure": "Several muscles converge here, including orbicularis oris, zygomaticus, risorius and depressor anguli oris, forming a dense fibromuscular point sometimes called the modiolus.",
+"function": "It allows the mouth to open, close and change shape for eating, speaking and expression.",
+"details": [["Part of", "Oral region of the face"], ["Muscles", "Orbicularis oris, zygomaticus, risorius and depressor anguli oris"]],
+"clinical": "The corners crack and ulcerate in angular cheilitis, and facial nerve paralysis droops the angle on the affected side."
+},
+"labial-commissure": {
+"summary": "The point at each corner of the mouth where the coloured borders of the upper and lower lips meet.",
+"location": "It sits at the lateral end of the oral fissure, where the vermilion of the lips turns into the skin of the cheek.",
+"structure": "It is a fibromuscular junction where the muscles of the lips converge around the orbicularis oris, and its vermilion border is a common site of cosmetic procedures.",
+"function": "Movement of the commissure shapes smiling and speaking and shows facial nerve function clearly.",
+"details": [["Part of", "Oral region, at the corner of the mouth"], ["Beneath", "The convergence of the orbicularis oris and the perioral muscles"]],
+"clinical": "Fissuring at the commissures, angular cheilitis, is common in denture wearers and in people with iron or vitamin deficiency."
+},
+"oral-region": {
+"summary": "The mouth area of the face, containing the lips, the oral opening and the structures around it.",
+"location": "It lies below the nose and above the chin, between the two buccal regions.",
+"structure": "It is bounded by the lips and contains the philtrum, the tubercle of the upper lip, the angles of the mouth and the labial commissures.",
+"function": "It is the entrance for food and air, and its muscles produce speech and facial expression.",
+"details": [["Part of", "Lower face"], ["Contains", "Philtrum, tubercle of the upper lip, angles of the mouth and the labial commissures"]],
+"clinical": "Lesions of the oral region, from cold sores to malignancy, need careful examination because the area has a rich blood and lymphatic supply."
+},
+"philtrum": {
+"summary": "The vertical groove in the middle of the upper lip between the nose and the tubercle of the lip.",
+"location": "It runs down the midline of the upper lip from the nasal septum to the tubercle of the upper lip.",
+"structure": "It is a shallow depression bounded by two ridges, formed where the medial nasal and maxillary processes fused in the embryo.",
+"function": "In humans it has no known function and is a vestige of the groove that carries scent toward the vomeronasal organ in other mammals.",
+"details": [["Part of", "Upper lip, in the midline"], ["Formed by", "Fusion of the medial nasal and maxillary processes"]],
+"clinical": "Failure of the embryonic fusion that forms it results in a cleft lip, and a flattened philtrum is a recognised feature of foetal alcohol syndrome."
+},
+"tubercle-of-upper-lip": {
+"summary": "The small rounded projection in the middle of the upper lip at the lower end of the philtrum.",
+"location": "It lies on the coloured border of the upper lip in the midline, just below the philtrum.",
+"structure": "It is a small cushion of fibrofatty tissue covered by the mucosa and vermilion of the lip, with the orbicularis oris beneath it.",
+"function": "It shapes the central point of the upper lip and helps the lips seal together.",
+"details": [["Part of", "Upper lip, at the lower end of the philtrum"], ["Beneath", "Orbicularis oris and the fat of the lip"]],
+"clinical": "It is a landmark in cleft lip repair and in planning lip surgery, and it can be injured in facial trauma."
+},
+"orbital-region": {
+"summary": "The area around the eye socket, containing the eye, its muscles and the eyelids.",
+"location": "It lies below the forehead and between the nasal and zygomatic regions, centred on the orbit of the skull.",
+"structure": "The eyebrows and eyelids bound it, and the orbicularis oculi closes the eye while the levator palpebrae lifts the upper lid.",
+"function": "It protects the eye, and as a landmark region it marks the orbit, the lacrimal apparatus and the orbital vessels.",
+"details": [["Bony landmarks", "Orbital margins and the supraorbital notch"], ["Beneath", "Eyeball, extraocular muscles and the orbital fat"]],
+"clinical": "A blow to the eye can fracture the thin floor of the orbit and trap the inferior rectus, causing double vision."
+},
+"posterior-region-of-thigh": {
+"summary": "The back of the thigh, containing the hamstring muscles and the sciatic nerve.",
+"location": "It lies below the gluteal fold and above the back of the knee, between the medial and lateral sides of the thigh.",
+"structure": "The hamstrings cover the posterior femur, and the sciatic nerve runs deep to them down the midline of the thigh.",
+"function": "As a landmark it marks the hamstrings, which extend the hip and flex the knee, and the path of the sciatic nerve.",
+"details": [["Bony landmarks", "Ischial tuberosity and the popliteal surface of the femur"], ["Beneath", "Hamstring muscles and the sciatic nerve"]],
+"clinical": "Sudden hamstring contraction tears the muscle near its proximal attachment, and the sciatic nerve can be injured by injections placed too far back in the buttock."
+},
+"anterior-region-of-thigh": {
+"summary": "The front of the thigh, containing the quadriceps and the femoral nerve and vessels.",
+"location": "It lies between the inguinal ligament above and the front of the knee below, bounded medially by the femoral triangle and laterally by the iliotibial tract.",
+"structure": "The quadriceps femoris covers the anterior femur beneath the fascia lata, and the femoral artery and nerve run through the upper part of the region.",
+"function": "It marks the quadriceps that extend the knee, and its upper part contains the femoral triangle used for vascular access.",
+"details": [["Bony landmarks", "Anterior superior iliac spine and the patella"], ["Beneath", "Quadriceps femoris, femoral artery and femoral nerve"]],
+"clinical": "A direct blow here causes a bleeding haematoma within the quadriceps, and the femoral artery in this region is a common site for catheterisation."
+},
+"femoral-triangle": {
+"summary": "A hollow in the upper third of the front of the thigh that holds the femoral nerve, artery and vein just under the skin.",
+"location": "It lies below the inguinal ligament, bounded medially by the adductor longus and laterally by the sartorius, with its apex pointing downward into the adductor canal.",
+"structure": "Its roof is the fascia lata and its floor is formed by iliopsoas, pectineus and adductor longus, and the femoral sheath encloses the vessels and lymph nodes.",
+"function": "It is the passage for the main vessels and nerve of the limb, and it is where the femoral pulse is taken.",
+"details": [["Boundaries", "Inguinal ligament above, adductor longus medially, sartorius laterally"], ["Contents", "Femoral nerve, artery and vein with the deep inguinal lymph nodes"]],
+"clinical": "Femoral hernias enter through this region, and the femoral artery is punctured here for catheterisation and in emergencies."
+},
+"gluteal-fold": {
+"summary": "The skin crease below the buttock that marks the lower limit of the gluteal region.",
+"location": "It runs across the back of the upper thigh below the gluteal mass, above the posterior region of the thigh.",
+"structure": "It is a deep skin fold where the buttock skin is tethered to the deep fascia by fibrous septa, with the ischial tuberosity felt just above it medially.",
+"function": "The fold marks the boundary between the buttock and the back of the thigh and is used to assess gluteal shape and hip movement.",
+"details": [["Part of", "Lower border of the gluteal region"], ["Beneath", "Upper hamstring attachments and the ischial tuberosity"]],
+"clinical": "Asymmetry of the gluteal folds in a baby suggests developmental dysplasia of the hip, and pressure sores develop nearby over the sacrum and ischium."
+},
+"gluteal-region": {
+"summary": "The buttock, the rounded area over the hip and pelvis formed by the gluteal muscles.",
+"location": "It lies behind the hip between the iliac crest above and the gluteal fold below, extending from the sacrum to the side of the thigh.",
+"structure": "Gluteus maximus covers gluteus medius and minimus, and the sciatic nerve emerges from the pelvis beneath these muscles.",
+"function": "The gluteal muscles extend and abduct the hip and support the trunk, and the region is used for intramuscular injections.",
+"details": [["Bony landmarks", "Posterior superior iliac spine, iliac crest and the ischial tuberosity"], ["Beneath", "Gluteal muscles, sciatic nerve and the hip joint"]],
+"clinical": "Injections are given in the upper outer part of the region to avoid the sciatic nerve, and hip fractures and piriformis syndrome cause pain here."
+},
+"anterior-region-of-knee": {
+"summary": "The front of the knee over the patella and the quadriceps tendon.",
+"location": "It lies between the lower thigh and the upper leg, over the knee joint in front of the femoral condyles and tibial plateau.",
+"structure": "The patella sits within the quadriceps tendon, the patellar ligament continues from it to the tibial tuberosity, and the infrapatellar fat pad lies behind it.",
+"function": "It marks the extensor mechanism of the knee, and the patella protects the joint and improves the leverage of the quadriceps.",
+"details": [["Bony landmarks", "Patella and the tibial tuberosity"], ["Beneath", "Knee joint, quadriceps tendon and the patellar ligament"]],
+"clinical": "The prepatellar bursa swells in those who kneel for long periods, and tenderness of the patellar ligament below the kneecap is common in jumping sports."
+}
+}

@@ -1,0 +1,26 @@
+// Checks the shipped data in public/data: ids match between manifest and GLB, sides are right, boxes agree, nothing sits outside the skin. node pipeline/check.mjs
+import { readFileSync, existsSync } from 'node:fs';
+import { NodeIO, getBounds } from '@gltf-transform/core';
+import { EXTMeshoptCompression, KHRMeshQuantization } from '@gltf-transform/extensions';
+import { MeshoptDecoder } from 'meshoptimizer';
+await MeshoptDecoder.ready;
+const io = new NodeIO().registerExtensions([EXTMeshoptCompression, KHRMeshQuantization]).registerDependencies({ 'meshopt.decoder': MeshoptDecoder });
+let fail = 0; const bad = (...a) => { fail++; if (fail < 40) console.log('FAIL', ...a); };
+for (const sex of ['male', 'female']) {
+  const m = JSON.parse(readFileSync(`public/data/${sex}/manifest.json`)), mid = sex === 'male' ? 0 : -0.006, seen = new Set(), skin = [9, 9, 9, -9, -9, -9];
+  const by = new Map(m.parts.map(p => [p.id, p])); if (by.size !== m.parts.length) bad(sex, 'duplicate ids');
+  for (const p of m.parts) if (p.layer === 'skin' && !/hair/.test(p.slug)) for (let i = 0; i < 3; i++) { skin[i] = Math.min(skin[i], p.box[i]); skin[i + 3] = Math.max(skin[i + 3], p.box[i + 3]); }
+  for (const l of m.layers) for (const n of (await io.read(`public/data/${sex}/${l.file}`)).getRoot().listNodes()) {
+    const p = by.get(n.getName()); if (!p) { bad(sex, l.id, 'not in manifest', n.getName()); continue; } if (p.layer !== l.id) bad(p.id, 'wrong layer'); seen.add(p.id);
+    const b = getBounds(n), a = [...b.min, ...b.max]; const tol = Math.max(0.0065, 0.055 * Math.hypot(...[0, 1, 2].map(k => p.box[k + 3] - p.box[k]))); if (a.some((x, i) => !(Math.abs(x - p.box[i]) < tol))) bad(sex, p.id, 'box differs', a.map((x, i) => +(x - p.box[i]).toFixed(4)).join());
+  }
+  for (const p of m.parts) {
+    if (!seen.has(p.id)) bad(sex, 'no mesh', p.id);
+    const x = (p.box[0] + p.box[3]) / 2 - mid; if (p.side && p.slug !== 'vagus-nerve-x' /* its abdominal end really crosses */ && (p.side === 'l' ? x : -x) < -0.004) bad(sex, p.id, 'on the wrong side', x.toFixed(3));
+    const named = /^(Left|Right) /.exec(p.name); if (named && !p.side && Math.abs(x) > 0.02 && (named[1] === 'Left') !== x > 0) console.log('note', sex, p.name, 'centre x', x.toFixed(3));
+    if (!/hair|eyelash/.test(p.slug) && p.box.some((v, i) => i < 3 ? v < skin[i] - 0.004 : v > skin[i] + 0.004)) bad(sex, p.id, 'outside skin bounds');
+    if (existsSync('public/data/content') && process.argv[2] === 'all') { by.c ??= {}; by.c[p.layer] ??= JSON.parse(readFileSync(`public/data/content/${p.layer}.json`)); if (!by.c[p.layer][p.slug]) bad(sex, 'no description', p.slug); }
+  }
+  console.log(sex, seen.size, 'parts checked');
+}
+console.log(fail ? `${fail} failures` : 'all checks passed'); process.exit(fail ? 1 : 0);

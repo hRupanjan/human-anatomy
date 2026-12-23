@@ -1,0 +1,299 @@
+{
+  "lateral-vesical-nodes": {
+    "summary": "Lymph nodes along the outer side of the urinary bladder that drain the lateral wall of the bladder.",
+    "location": "They lie on the lateral surface of the bladder within the pelvis, near the pelvic wall and the obliterated umbilical artery.",
+    "structure": "Small nodes in the fat on the lateral aspect of the bladder, receiving lymph from the lateral and superior walls of the bladder. Their efferents pass to the external and internal iliac nodes.",
+    "function": "They filter lymph from the bladder wall and pass it to the iliac chains.",
+    "details": [
+      ["Drains", "Lateral and superior walls of the urinary bladder"],
+      ["Drains into", "External and internal iliac nodes"]
+    ],
+    "clinical": "They are removed in pelvic lymph node dissection for bladder cancer, and their involvement raises the stage of the tumour."
+  },
+  "left-colic-nodes": {
+    "summary": "Lymph nodes along the left colic artery that drain the descending colon and the splenic flexure.",
+    "location": "They lie along the left colic artery in the mesentery of the descending colon, on the posterior abdominal wall to the left of the aorta.",
+    "structure": "A chain of nodes following the branches of the left colic artery from its origin to the bowel wall. They receive lymph from the descending colon and splenic flexure.",
+    "function": "They filter lymph from the left side of the colon and pass it to the inferior mesenteric and pre-aortic nodes.",
+    "details": [
+      ["Drains", "Descending colon and splenic flexure"],
+      ["Drains into", "Inferior mesenteric nodes and then the pre-aortic nodes"]
+    ],
+    "clinical": "They are removed with the left colon in operations for descending colon cancer, and their number and involvement guide the staging of the disease."
+  },
+  "mandibular-node": {
+    "summary": "A small and inconstant lymph node on the body of the mandible that drains the skin of the lower face.",
+    "location": "It lies near the lower border of the mandible beside the facial vessels, between the submandibular region and the chin.",
+    "structure": "A small node in the fascia on the outer surface of the mandible, present inconsistently between individuals. It receives superficial lymphatics from the cheek, lower lip and chin.",
+    "function": "It filters lymph from the skin of the lower face and passes it to the submandibular and deep cervical nodes.",
+    "details": [
+      ["Drains", "Skin of the cheek, lower lip and chin"],
+      ["Drains into", "Submandibular nodes and deep cervical nodes"]
+    ],
+    "clinical": "It can be felt below the jaw when it enlarges after infection of the face, and skin cancers of the lower face can metastasise to it."
+  },
+  "medial-lacunar-node": {
+    "summary": "The innermost node of the femoral canal group, lying against the lacunar ligament at the medial edge of the femoral ring.",
+    "location": "It lies in the femoral canal at the medial side of the femoral ring, against the lacunar ligament and behind the inguinal ligament.",
+    "structure": "A small node in the fat of the femoral canal beside the intermediate and lateral lacunar nodes. It is inconsistent in number and is sometimes absent.",
+    "function": "It filters lymph from the groin and lower limb on its way to the external iliac nodes.",
+    "details": [
+      ["Drains", "Superficial and deep inguinal nodes"],
+      ["Drains into", "External iliac nodes"]
+    ],
+    "clinical": "The highest node in the femoral canal is inspected during groin dissection for cancer of the vulva or lower limb, and an enlarged node there alters the staging of the disease."
+  },
+  "median-sacral-nodes": {
+    "summary": "Small lymph nodes along the median sacral vessels in front of the lower sacrum and coccyx.",
+    "location": "They lie in the midline on the pelvic surface of the sacrum and coccyx, beside the median sacral vessels between the two internal iliac regions.",
+    "structure": "A few small nodes follow the median sacral artery and vein. They receive lymph from the pelvic surface of the sacrum and the pelvic floor.",
+    "function": "They filter lymph from the midline of the sacral region and pass it to the common iliac and lateral aortic nodes.",
+    "details": [
+      ["Drains", "Pelvic surface of the sacrum and coccyx and the pelvic floor"],
+      ["Drains into", "Common iliac and lateral aortic nodes"]
+    ],
+    "clinical": "They can be involved when tumours of the sacrum or rectum spread along the midline, and they lie behind the rectum during pelvic surgery."
+  },
+  "middle-colic-nodes": {
+    "summary": "Lymph nodes along the middle colic artery that drain the transverse colon.",
+    "location": "They lie along the middle colic artery within the transverse mesocolon, behind the stomach and in front of the pancreas.",
+    "structure": "A chain of nodes following the middle colic vessels from the root of the mesentery to the transverse colon. They receive lymph from the wall of the transverse colon.",
+    "function": "They filter lymph from the transverse colon and pass it to the superior mesenteric nodes.",
+    "details": [
+      ["Drains", "Transverse colon"],
+      ["Drains into", "Central superior mesenteric nodes and the intestinal lymphatic trunk"]
+    ],
+    "clinical": "They are removed with the transverse colon in operations for transverse colon cancer, and their involvement guides the staging of the disease."
+  },
+  "nasolabial-node": {
+    "summary": "A tiny and inconstant lymph node in the nasolabial fold that drains the skin of the nose and upper lip.",
+    "location": "It lies in the subcutaneous fat of the nasolabial fold beside the nose and the corner of the mouth.",
+    "structure": "A minute node in the fascia of the nasolabial fold, often absent. It receives superficial lymphatics from the skin of the nose, cheek and upper lip.",
+    "function": "It filters lymph from the central face and passes it to the submandibular nodes.",
+    "details": [
+      ["Drains", "Skin of the nose, cheek and upper lip"],
+      ["Drains into", "Submandibular nodes and deep cervical nodes"]
+    ],
+    "clinical": "Skin cancers of the central face can metastasise to it, and a node in the nasolabial fold is examined when such a lesion is assessed."
+  },
+  "node-of-arch-of-azygos-vein": {
+    "summary": "A lymph node at the arch of the azygos vein where it hooks over the root of the right lung.",
+    "location": "It lies on the right side of the mediastinum at the arch of the azygos vein, above the hilum of the right lung and behind the trachea.",
+    "structure": "A small node resting on the azygos arch where the vein crosses over the right main bronchus to reach the superior vena cava. It receives lymph from the right bronchopulmonary region.",
+    "function": "It filters lymph from the right lung and airway and passes it to the right bronchomediastinal trunk.",
+    "details": [
+      ["Drains", "Right bronchopulmonary nodes and the right lung"],
+      ["Drains into", "Right bronchomediastinal lymphatic trunk"]
+    ],
+    "clinical": "Its enlargement on CT can be an early sign of spread from a right-sided lung tumour, and it lies where the azygos arch is divided during thoracic surgery."
+  },
+  "node-of-ligamentum-arteriosum": {
+    "summary": "A lymph node beside the ligamentum arteriosum on the left of the tracheal bifurcation, part of the tracheobronchial group.",
+    "location": "It lies between the arch of the aorta and the left main bronchus, beside the ligamentum arteriosum at the left side of the carina.",
+    "structure": "A small node in the left part of the tracheobronchial region, receiving efferents from the left bronchopulmonary nodes. It lies just below the arch of the aorta.",
+    "function": "It filters lymph from the left lung and passes it to the tracheobronchial and left paratracheal nodes.",
+    "details": [
+      ["Drains", "Left bronchopulmonary nodes and the left lung"],
+      ["Drains into", "Tracheobronchial and left paratracheal nodes"]
+    ],
+    "clinical": "Its enlargement on CT suggests spread from a left-sided lung or oesophageal tumour, and it is one of the nodes sampled during mediastinal staging."
+  },
+  "obturator-nodes": {
+    "summary": "Deep pelvic lymph nodes lying in the obturator fossa along the obturator vessels and nerve.",
+    "location": "They lie on the lateral wall of the pelvis in the obturator fossa, between the external iliac vessels and the pelvic sidewall.",
+    "structure": "A small group of nodes in the fat around the obturator vessels and nerve as they enter the obturator canal. They receive lymph from the pelvic organs and the pelvic wall.",
+    "function": "They filter lymph from the bladder, prostate or cervix and pass it to the external and internal iliac nodes.",
+    "details": [
+      ["Drains", "Bladder, prostate or cervix and the pelvic wall"],
+      ["Drains into", "External and internal iliac nodes"]
+    ],
+    "clinical": "They are removed in pelvic lymph node dissection for bladder, prostate and cervical cancer, and the obturator nerve runs among them and must be preserved."
+  },
+  "paracolic-superior-mesenteric-nodes": {
+    "summary": "Lymph nodes along the mesenteric border of the colon within the territory of the superior mesenteric artery.",
+    "location": "They lie in the mesentery beside the caecum, ascending colon and transverse colon, close to the bowel wall.",
+    "structure": "Small nodes along the marginal vessels at the mesenteric border of the colon. They receive lymph from the bowel wall and pass it to the ileocolic, right colic and middle colic nodes.",
+    "function": "They form the first filtration relay for the colon of the midgut before lymph follows the colic arteries.",
+    "details": [
+      ["Drains", "Wall of the caecum, ascending colon and transverse colon"],
+      ["Drains into", "Ileocolic, right colic and middle colic nodes"]
+    ],
+    "clinical": "They are resected with the colon in operations for cancer of the right and transverse colon, and their involvement guides the staging of the disease."
+  },
+  "pararectal-nodes": {
+    "summary": "Lymph nodes beside the rectum that drain the rectal wall within the pelvis.",
+    "location": "They lie in the fat around the rectum within the mesorectum, below the peritoneal reflection and above the pelvic floor.",
+    "structure": "Small nodes in the mesorectal fat along the superior rectal vessels. They receive lymph from the rectal wall and pass it upwards to the inferior mesenteric nodes.",
+    "function": "They filter lymph from the rectum and pass it along the superior rectal vessels to the pre-aortic nodes.",
+    "details": [
+      ["Drains", "Wall of the rectum"],
+      ["Drains into", "Inferior mesenteric nodes and then the pre-aortic nodes"]
+    ],
+    "clinical": "They lie within the mesorectum removed at total mesorectal excision for rectal cancer, and their involvement determines the stage of the disease and the follow-up plan."
+  },
+  "parasternal-nodes": {
+    "summary": "Nodes beside the sternum along the internal thoracic vessels that drain the breast, anterior chest wall and upper abdomen.",
+    "location": "They lie at the anterior ends of the intercostal spaces beside the internal thoracic vessels, along each side of the sternum.",
+    "structure": "A chain of nodes following the internal thoracic artery behind the costal cartilages. They receive lymph from the mammary gland, the deeper anterior thoracic and upper abdominal wall, and a small group behind the xiphoid draining the upper surface of the liver.",
+    "function": "They filter lymph from the front of the chest and upper abdomen and pass it towards the venous system at the root of the neck.",
+    "details": [
+      ["Drains", "Mammary gland, deeper anterior thoracic and abdominal wall above the umbilicus and the upper surface of the liver"],
+      ["Drains into", "Bronchomediastinal trunks and the junction of the internal jugular and subclavian veins"]
+    ],
+    "clinical": "They can be involved by cancers of the medial half of the breast, and their status on imaging influences whether internal mammary radiotherapy is considered."
+  },
+  "paratracheal-cervical-nodes": {
+    "summary": "Lymph nodes beside the trachea in the neck, forming the paratracheal chains on each side.",
+    "location": "They lie along the sides of the trachea in the neck, in the fat between the trachea and the carotid sheath.",
+    "structure": "Chains of nodes along the lateral aspects of the cervical trachea, unlike the pretracheal nodes which lie in front of it. They receive lymph from the trachea, thyroid and pretracheal nodes.",
+    "function": "They filter lymph from the thyroid, trachea and larynx and pass it to the deep cervical nodes.",
+    "details": [
+      ["Drains", "Trachea, thyroid gland and pretracheal nodes"],
+      ["Drains into", "Deep cervical nodes and the bronchomediastinal trunks"]
+    ],
+    "clinical": "They are involved early in thyroid cancer and are removed during thyroidectomy with central neck dissection."
+  },
+  "paratracheal-thoracic-nodes": {
+    "summary": "Nodes beside the trachea within the thorax that drain the trachea and the mediastinal structures around it.",
+    "location": "They lie along the sides of the trachea in the superior mediastinum, between the trachea and the great vessels on each side.",
+    "structure": "Chains of nodes in the fat beside the thoracic trachea, continuous above with the cervical paratracheal nodes. They receive lymph from the trachea, oesophagus and upper mediastinal structures.",
+    "function": "They filter lymph from the trachea and mediastinum and pass it to the bronchomediastinal lymphatic trunks.",
+    "details": [
+      ["Drains", "Trachea, oesophagus and upper mediastinal structures"],
+      ["Drains into", "Bronchomediastinal lymphatic trunks"]
+    ],
+    "clinical": "Their enlargement on CT guides the staging of lung cancer, and they are sampled at mediastinoscopy or by endobronchial ultrasound."
+  },
+  "posterior-axillary-nodes": {
+    "summary": "The subscapular group of axillary nodes, lying along the back wall of the axilla in the course of the subscapular vessels.",
+    "location": "They lie along the lower margin of the posterior wall of the axilla, following the subscapular artery over the subscapularis muscle.",
+    "structure": "A chain of several nodes in the fat of the posterior axilla. They receive lymph from the skin and muscles of the lower back of the neck, the posterior thoracic wall and the scapular region.",
+    "function": "They filter lymph from the back and shoulder region and pass it to the central axillary nodes.",
+    "details": [
+      ["Drains", "Skin and muscles of the lower back of the neck, posterior thoracic wall and scapular region"],
+      ["Drains into", "Central and apical axillary nodes"]
+    ],
+    "clinical": "They enlarge after infection or melanoma of the back and are examined during axillary clearance for breast cancer."
+  },
+  "pre-aortic-nodes": {
+    "summary": "The nodes in front of the abdominal aorta around the origins of the three gut arteries, the main abdominal relay for the digestive tract.",
+    "location": "They lie in front of the abdominal aorta around the origins of the coeliac, superior mesenteric and inferior mesenteric arteries.",
+    "structure": "Three groups of nodes surround the corresponding arteries and together receive lymph from the digestive organs supplied by those vessels. Their efferents unite to form the intestinal lymphatic trunk.",
+    "function": "They filter lymph from the digestive tract and pass most of it into the intestinal trunk and cisterna chyli.",
+    "details": [
+      ["Drains", "Digestive organs supplied by the coeliac, superior mesenteric and inferior mesenteric arteries"],
+      ["Drains into", "Intestinal lymphatic trunk and the cisterna chyli"]
+    ],
+    "clinical": "Their enlargement on CT is a key sign of spread from cancers of the stomach, colon and pancreas and determines whether these tumours can be removed."
+  },
+  "pre-auricular-nodes": {
+    "summary": "Lymph nodes in front of the external ear that drain the scalp, temple and outer ear.",
+    "location": "They lie over the parotid fascia in front of the tragus of the ear, below the superficial temporal vessels.",
+    "structure": "One or two small nodes in the subcutaneous tissue in front of the auricle. They receive superficial lymphatics from the temple, scalp, eyelids and outer ear.",
+    "function": "They filter lymph from the side of the head and pass it to the parotid and deep cervical nodes.",
+    "details": [
+      ["Drains", "Scalp, temple, eyelids and the auricle"],
+      ["Drains into", "Parotid and deep cervical nodes"]
+    ],
+    "clinical": "They enlarge in infections of the ear and scalp, and skin cancers of the temple or ear can metastasise to them."
+  },
+  "precaval-nodes": {
+    "summary": "Lymph nodes lying in front of the inferior vena cava in the upper abdomen.",
+    "location": "They lie on the anterior surface of the inferior vena cava in the upper lumbar region, to the right of the aorta and behind the duodenum and pancreas.",
+    "structure": "A few nodes in the fat covering the front of the vena cava, receiving lymph from the kidneys, liver and nodes further down. Their efferents pass to the central lumbar nodes and the cisterna chyli.",
+    "function": "They filter lymph from the right side of the posterior abdominal wall and pass it towards the cisterna chyli.",
+    "details": [
+      ["Drains", "Right kidney, liver and the intermediate lumbar nodes"],
+      ["Drains into", "Intermediate lumbar nodes and the lumbar lymphatic trunks"]
+    ],
+    "clinical": "Their enlargement beside the vena cava is assessed when staging renal and testicular cancers, and they lie where the vena cava is exposed in vascular surgery."
+  },
+  "prepericardial-nodes": {
+    "summary": "Small lymph nodes between the sternum and the pericardium that drain the front of the pericardium and the sternum.",
+    "location": "They lie in the space between the back of the sternum and the fibrous pericardium, in the anterior mediastinum.",
+    "structure": "A few nodes in the fat behind the sternum and in front of the pericardium. They receive lymph from the sternum and the anterior part of the pericardium.",
+    "function": "They filter lymph from the front of the mediastinum and pass it to the parasternal nodes.",
+    "details": [
+      ["Drains", "Sternum and the anterior part of the pericardium"],
+      ["Drains into", "Parasternal nodes"]
+    ],
+    "clinical": "They lie where anterior mediastinal masses such as thymic tumours and lymphoma appear on imaging, and their enlargement is assessed in that region."
+  },
+  "pretracheal-nodes": {
+    "summary": "Nodes in front of the trachea in the neck that drain the thyroid gland, larynx and trachea.",
+    "location": "They lie in front of the trachea in the lower neck, following the anterior jugular veins on each side of the midline.",
+    "structure": "A group of nodes embedded in the pretracheal fascia in front of the cervical trachea. They receive lymph from the thyroid gland, larynx and trachea.",
+    "function": "They filter lymph from these neck structures and pass it to the deep cervical nodes on the right and the thoracic duct on the left.",
+    "details": [
+      ["Drains", "Thyroid gland, larynx and trachea"],
+      ["Drains into", "Deep cervical nodes on the right and the thoracic duct on the left"]
+    ],
+    "clinical": "They are involved early in thyroid cancer and are removed during central neck dissection at thyroidectomy."
+  },
+  "prevertebral-nodes": {
+    "summary": "Lymph nodes lying on the front of the vertebral column in the posterior mediastinum.",
+    "location": "They lie between the vertebral bodies and the oesophagus and great vessels, along the front of the thoracic and upper lumbar spine.",
+    "structure": "Small nodes in the fat on the anterior surface of the vertebral column, receiving lymph from the vertebral bodies and the deep structures of the back. Their efferents pass towards the thoracic duct.",
+    "function": "They filter lymph from the vertebral column and posterior mediastinal structures and pass it to the thoracic duct.",
+    "details": [
+      ["Drains", "Vertebral column and deep structures of the posterior mediastinum"],
+      ["Drains into", "Thoracic duct and the posterior mediastinal lymphatic trunks"]
+    ],
+    "clinical": "They can be involved by spread from oesophageal or spinal tumours and appear enlarged on CT in front of the spine."
+  },
+  "prevesical-nodes": {
+    "summary": "Lymph nodes in the fat in front of the urinary bladder within the pelvis.",
+    "location": "They lie in the prevesical space behind the pubic bones and in front of the bladder.",
+    "structure": "A few small nodes in the fat of the retropubic space, receiving lymph from the front of the bladder and the anterior abdominal wall above the pubis. Their efferents pass to the external iliac nodes.",
+    "function": "They filter lymph from the front of the bladder and pass it to the iliac chains.",
+    "details": [
+      ["Drains", "Anterior wall of the urinary bladder and the lower anterior abdominal wall"],
+      ["Drains into", "External iliac nodes"]
+    ],
+    "clinical": "They lie in the space opened during retropubic prostatectomy and are removed with the other pelvic nodes in surgery for bladder or prostate cancer."
+  },
+  "retropyloric-nodes": {
+    "summary": "Lymph nodes lying behind the pylorus of the stomach along the gastroduodenal vessels.",
+    "location": "They lie behind the pylorus and the first part of the duodenum, near the gastroduodenal artery and the head of the pancreas.",
+    "structure": "A small group of nodes in the fat behind the pylorus, receiving lymph from the pyloric end of the stomach and the duodenum. Their efferents pass to the hepatic and coeliac nodes.",
+    "function": "They filter lymph from the pylorus and duodenum and pass it to the coeliac nodes.",
+    "details": [
+      ["Drains", "Pylorus and the first part of the duodenum"],
+      ["Drains into", "Hepatic and coeliac nodes"]
+    ],
+    "clinical": "They are removed during gastrectomy for stomach cancer, where clearance of the nodes behind the pylorus is part of the standard operation."
+  },
+  "right-colic-nodes": {
+    "summary": "Lymph nodes along the right colic artery that drain the ascending colon.",
+    "location": "They lie along the right colic artery in the mesentery of the ascending colon, on the posterior abdominal wall to the right of the aorta.",
+    "structure": "A chain of nodes following the right colic vessels from the root of the mesentery to the ascending colon. They receive lymph from the wall of the ascending colon.",
+    "function": "They filter lymph from the ascending colon and pass it to the superior mesenteric nodes.",
+    "details": [
+      ["Drains", "Ascending colon"],
+      ["Drains into", "Central superior mesenteric nodes and the intestinal lymphatic trunk"]
+    ],
+    "clinical": "They are removed with the right colon in operations for ascending colon cancer, and their involvement guides the staging of the disease."
+  },
+  "right-gastric-nodes": {
+    "summary": "Nodes along the lesser curvature of the stomach that follow the right gastric artery and drain the pyloric part of the stomach.",
+    "location": "They lie along the lesser curvature within the hepatogastric ligament, following the right gastric vessels.",
+    "structure": "A chain of nodes along the right gastric artery on the lesser curvature of the stomach. They receive lymph from the pyloric end and lesser curvature of the stomach.",
+    "function": "They filter lymph from the stomach and pass it to the coeliac nodes.",
+    "details": [
+      ["Drains", "Pyloric part and lesser curvature of the stomach"],
+      ["Drains into", "Coeliac nodes"]
+    ],
+    "clinical": "They are removed at gastrectomy for stomach cancer, and involvement of the nodes along the lesser curvature changes the stage of the disease."
+  },
+  "right-gastro-omental-nodes": {
+    "summary": "Nodes along the greater curvature of the stomach that follow the right gastro-omental vessels and drain the stomach and greater omentum.",
+    "location": "They lie along the greater curvature within the greater omentum, following the right gastro-omental artery.",
+    "structure": "A chain of nodes along the right gastro-omental vessels between the stomach and the greater omentum. They receive lymph from the greater curvature of the stomach and the omentum.",
+    "function": "They filter lymph from the stomach and omentum and pass it to the hepatic nodes on the right side.",
+    "details": [
+      ["Drains", "Greater curvature of the stomach and the greater omentum"],
+      ["Drains into", "Hepatic nodes and then the coeliac nodes"]
+    ],
+    "clinical": "They are removed during gastrectomy for stomach cancer, and deposits of tumour in the omentum along this chain are sought at operation."
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "splenic-nodes": {
+    "summary": "Lymph nodes at the splenic hilum that collect lymph from the spleen and nearby tissues.",
+    "structure": "They cluster around the splenic vessels at the hilum, near the tail of the pancreas, and connect with nodes along the splenic artery.",
+    "function": "They receive lymph from the spleen and adjacent tissues and pass it along the splenic vessels towards the coeliac nodes.",
+    "details": [
+      [
+        "Drains",
+        "Spleen and neighbouring parts of the stomach and pancreas"
+      ],
+      [
+        "Drains into",
+        "Nodes along the splenic artery and then coeliac nodes"
+      ]
+    ]
+  },
+  "subpyloric-nodes": {
+    "location": "They lie just below the pylorus along the proximal right gastro-omental vessels, near the gastroduodenal vessels."
+  },
+  "superior-gluteal-nodes": {
+    "function": "They receive lymph from the deep gluteal region and posterior hip and pass it to the internal iliac nodes.",
+    "details": [
+      [
+        "Drains",
+        "Deep gluteal region and posterior hip"
+      ],
+      [
+        "Drains into",
+        "Internal iliac nodes"
+      ]
+    ]
+  },
+  "superior-tracheobronchial-nodes": {
+    "location": "They lie to either side of the lower trachea, above the main bronchi in the angles where the bronchi branch from the trachea.",
+    "clinical": "These nodes can enlarge in sarcoidosis or receive metastases from lung cancer. Their position beside the trachea and main bronchi helps identify them on chest CT."
+  },
+  "superomedial-superficial-inguinal-nodes": {
+    "function": "They receive lymph from the lower abdominal wall, perineum, parts of the external genitalia and anal canal below the pectinate line. Lymph continues to the deep inguinal and external iliac nodes.",
+    "details": [
+      [
+        "Drains",
+        "Lower abdominal wall, perineum, parts of the external genitalia and anal canal below the pectinate line"
+      ],
+      [
+        "Drains into",
+        "Deep inguinal and external iliac nodes"
+      ]
+    ],
+    "clinical": "They can receive early lymphatic spread from cancers of the vulva, penis or anal canal below the pectinate line."
+  },
+  "anterior-tibial-node": {
+    "function": "It receives deep lymphatic vessels accompanying the anterior tibial vessels and sends lymph to the popliteal nodes.",
+    "details": [
+      [
+        "Drains",
+        "Deep tissues of the anterior leg"
+      ],
+      [
+        "Drains into",
+        "Popliteal nodes"
+      ]
+    ]
+  },
+  "posterior-tibial-node": {
+    "function": "It receives deep lymphatic vessels from the sole and posterior leg and sends lymph to the popliteal nodes.",
+    "details": [
+      [
+        "Drains",
+        "Deep tissues of the sole and posterior leg"
+      ],
+      [
+        "Drains into",
+        "Popliteal nodes"
+      ]
+    ]
+  },
+  "proximal-deep-inguinal-node": {
+    "function": "It receives lymph from lower deep inguinal nodes and may receive lymph from the glans penis or clitoris. Its efferent vessels pass to the external iliac nodes.",
+    "details": [
+      [
+        "Drains",
+        "Deep inguinal lymphatics, with drainage from the glans penis or clitoris"
+      ],
+      [
+        "Drains into",
+        "External iliac nodes"
+      ]
+    ],
+    "clinical": "It may be identified during groin lymph node dissection or encountered during femoral hernia repair."
+  },
+  "retropharyngeal-nodes": {
+    "location": "They lie behind the pharynx, posterior to the buccopharyngeal fascia and anterior to the alar fascia.",
+    "structure": "They form medial and lateral groups within the retropharyngeal space. The lateral nodes lie near the internal carotid arteries.",
+    "clinical": "They are more prominent in young children and tend to regress with age. Infection can suppurate and form a retropharyngeal abscess that threatens the airway."
+  },
+  "supraclavicular-nodes": {
+    "summary": "Lower cervical lymph nodes above the clavicle. An enlarged node here can be a sign of thoracic or abdominal malignancy.",
+    "structure": "They lie in the lower deep cervical region near the jugular and subclavian veins. On the left the thoracic duct terminates nearby.",
+    "function": "They receive lymph from nearby cervical lymphatic pathways and may receive lymph from the thorax. The left supraclavicular region can also receive disease spreading from the abdomen along the thoracic duct pathway.",
+    "details": [
+      [
+        "Drains",
+        "Lower cervical and thoracic lymphatic territories, with connections to the thoracic duct pathway on the left"
+      ],
+      [
+        "Drains into",
+        "Lower cervical lymphatic channels leading to the venous angle"
+      ]
+    ]
+  },
+  "cruciform-part-of-fibrous-sheath-of-digit-of-hand": {
+    "location": "They lie on the palmar side of the fingers between the annular pulleys, around the proximal and distal interphalangeal joints and along the middle phalanx."
+  },
+  "external-abdominal-oblique-muscle": {
+    "location": "It covers the lateral and anterior abdomen, superficial to the internal oblique and deep to the superficial fascia. Its aponeurosis gives rise to the external spermatic fascia at the superficial inguinal ring.",
+    "details": [
+      [
+        "Origin",
+        "External surfaces and inferior borders of the lower eight ribs"
+      ],
+      [
+        "Insertion",
+        "Anterior half of the outer lip of the iliac crest, linea alba and pubic tubercle via the aponeurosis"
+      ],
+      [
+        "Nerve supply",
+        "Thoracoabdominal nerves T7 to T11 and the subcostal nerve T12"
+      ],
+      [
+        "Blood supply",
+        "Lower posterior intercostal and subcostal arteries and the deep circumflex iliac artery"
+      ],
+      [
+        "Action",
+        "Compresses abdominal contents, flexes the trunk and rotates it to the opposite side"
+      ]
+    ],
+    "clinical": "Its aponeurosis forms the anterior wall of the inguinal canal; direct inguinal hernias protrude through a weakness in the posterior wall."
+  },
+  "transversus-abdominis-muscle": {
+    "structure": "It arises from the lower six costal cartilages, thoracolumbar fascia, iliac crest and lateral inguinal ligament. Its aponeurosis reaches the linea alba and contributes fibres to the pubic crest and pectineal line.",
+    "details": [
+      [
+        "Origin",
+        "Lower six costal cartilages, thoracolumbar fascia, iliac crest and lateral inguinal ligament"
+      ],
+      [
+        "Insertion",
+        "Linea alba and, through lower aponeurotic fibres, pubic crest and pectineal line"
+      ],
+      [
+        "Nerve supply",
+        "Lower thoracoabdominal and subcostal nerves and the iliohypogastric and ilioinguinal nerves"
+      ],
+      [
+        "Blood supply",
+        "Lower intercostal, subcostal, deep circumflex iliac and inferior epigastric arteries"
+      ],
+      [
+        "Action",
+        "Compresses the abdominal contents, stabilises the trunk and assists forced expiration"
+      ]
+    ],
+    "clinical": "A transversus abdominis plane block places local anaesthetic between internal oblique and transversus abdominis to block nerves of the abdominal wall."
+  },
+  "iliopectineal-bursa": {
+    "summary": "A large synovial bursa between the iliopsoas tendon and the hip joint capsule that helps the tendon glide.",
+    "clinical": "Iliopsoas bursitis can cause groin pain or a palpable mass. Where the bursa communicates with the hip joint, a joint effusion can distend it."
+  },
+  "subcutaneous-prepatellar-bursa": {
+    "clinical": "Repeated kneeling can cause a fluctuant swelling over the patella, called housemaid's knee. Infection can follow a break in the overlying skin."
+  },
+  "subcutaneous-trochanteric-bursa": {
+    "location": "It lies in the subcutaneous tissue over the lateral hip, superficial to the fascia and iliotibial tract over the greater trochanter."
+  },
+  "subtendinous-bursa-of-infraspinatus-muscle": {
+    "structure": "It is a small synovial sac deep to the infraspinatus tendon near its humeral attachment.",
+    "clinical": ""
+  },
+  "subtendinous-bursa-of-tibialis-anterior": {
+    "summary": "A small synovial bursa deep to the distal tibialis anterior tendon near its attachment to the medial cuneiform and first metatarsal.",
+    "location": "It lies at the medial midfoot, near the plantar-medial insertion of the tibialis anterior tendon.",
+    "structure": "It separates the distal tendon from the adjacent bony surfaces near its attachment."
+  },
+  "subtendinous-prepatellar-bursa": {
+    "summary": "A deep bursa over the front of the patella, beneath the tendinous fibres that cross it.",
+    "location": "It lies between the tendinous expansion of quadriceps and the anterior surface of the patella.",
+    "structure": "It is the deepest of the prepatellar bursae and lies in front of the patella.",
+    "function": "It reduces friction as the tendinous fibres glide over the front of the patella.",
+    "details": [
+      [
+        "Type",
+        "Synovial bursa"
+      ],
+      [
+        "Location",
+        "Between the quadriceps tendinous expansion and the anterior patella"
+      ],
+      [
+        "Function",
+        "Reduces friction over the patella during knee movement"
+      ]
+    ],
+    "clinical": "It may become distended in prepatellar bursitis."
+  },
+  "longus-capitis-muscle": {
+    "details": [
+      [
+        "Origin",
+        "Anterior tubercles of the transverse processes of C3 to C6"
+      ],
+      [
+        "Insertion",
+        "Inferior surface of the basilar part of the occipital bone"
+      ],
+      [
+        "Nerve supply",
+        "Ventral rami of upper cervical spinal nerves"
+      ],
+      [
+        "Blood supply",
+        "Ascending pharyngeal and vertebral arteries"
+      ],
+      [
+        "Action",
+        "Flexes the head and upper cervical spine"
+      ]
+    ]
+  },
+  "longus-colli-muscle": {
+    "details": [
+      [
+        "Origin",
+        "Lower cervical and upper thoracic vertebral bodies and anterior tubercles of mid-cervical transverse processes"
+      ],
+      [
+        "Insertion",
+        "Anterior tubercle of the atlas, bodies of C2 to C4 and transverse processes of C5 and C6"
+      ],
+      [
+        "Nerve supply",
+        "Ventral rami of C2 to C6"
+      ],
+      [
+        "Blood supply",
+        "Ascending pharyngeal, vertebral and ascending cervical arteries"
+      ],
+      [
+        "Action",
+        "Flexes and stabilises the cervical spine"
+      ]
+    ],
+    "clinical": "Acute calcific tendinitis of the muscle causes severe neck pain and painful swallowing and can mimic a retropharyngeal abscess."
+  },
+  "mylohyoid-muscle": {
+    "clinical": "It separates the sublingual space above from the submandibular space below. Infection can spread between the two around its posterior border, as in Ludwig angina."
+  },
+  "omohyoid-muscle": {
+    "clinical": "The upper belly helps define the carotid and muscular triangles. The lower belly divides the posterior triangle, and the intermediate tendon helps identify the internal jugular vein during neck dissection."
+  },
+  "platysma": {
+    "details": [
+      [
+        "Origin",
+        "Fascia over pectoralis major and deltoid"
+      ],
+      [
+        "Insertion",
+        "Lower border of the mandible and skin of the lower face"
+      ],
+      [
+        "Nerve supply",
+        "Cervical branch of the facial nerve (CN VII)"
+      ],
+      [
+        "Blood supply",
+        "Submental branch of the facial artery and branches of the transverse cervical artery"
+      ],
+      [
+        "Action",
+        "Tenses the neck skin and depresses the lower lip and mandible"
+      ]
+    ]
+  },
+  "sternocleidomastoid-muscle": {
+    "clinical": "The spinal accessory nerve enters its deep surface and is at risk during neck dissection. Weakness of the muscle impairs rotation of the head to the opposite side."
+  },
+  "stylohyoid-muscle": {
+    "clinical": "It develops from the second pharyngeal arch and shares facial nerve innervation with the posterior belly of digastric. Its split near the hyoid helps identify the digastric tendon."
+  },
+  "thyrohyoid-muscle": {
+    "structure": "It arises from the oblique line of the thyroid cartilage and inserts into the lower border of the hyoid body and greater cornu.",
+    "details": [
+      [
+        "Origin",
+        "Oblique line of the thyroid cartilage"
+      ],
+      [
+        "Insertion",
+        "Lower border of the body and greater cornu of the hyoid bone"
+      ],
+      [
+        "Nerve supply",
+        "C1 fibres carried with the hypoglossal nerve"
+      ],
+      [
+        "Blood supply",
+        "Superior thyroid artery"
+      ],
+      [
+        "Action",
+        "Depresses the hyoid or elevates the larynx when the hyoid is fixed"
+      ]
+    ]
+  },
+  "thyro-epiglottic-part-of-thyro-arytenoid-muscle": {
+    "summary": "The thyro-epiglottic part of thyro-arytenoid runs from the thyroid cartilage towards the epiglottis and helps widen the laryngeal inlet.",
+    "function": "It draws the aryepiglottic folds laterally to widen the laryngeal inlet.",
+    "details": [
+      [
+        "Origin",
+        "Internal surface of the thyroid cartilage"
+      ],
+      [
+        "Insertion",
+        "Lateral epiglottis and aryepiglottic fold"
+      ],
+      [
+        "Nerve supply",
+        "Recurrent laryngeal nerve (vagus nerve, CN X)"
+      ],
+      [
+        "Action",
+        "Widens the laryngeal inlet"
+      ]
+    ],
+    "clinical": ""
+  },
+  "inferior-pharyngeal-constrictor": {
+    "structure": "Thyropharyngeus arises from the thyroid cartilage and inserts into the median pharyngeal raphe. The lower cricopharyngeal fibres arise from the cricoid cartilage and sweep horizontally around the pharyngoesophageal junction.",
+    "details": [
+      [
+        "Origin",
+        "Oblique line of the thyroid cartilage and lateral cricoid cartilage"
+      ],
+      [
+        "Insertion",
+        "Median pharyngeal raphe for thyropharyngeus; continuous posterior sling for cricopharyngeus"
+      ],
+      [
+        "Nerve supply",
+        "Vagus nerve through the pharyngeal plexus and laryngeal branches"
+      ],
+      [
+        "Blood supply",
+        "Inferior thyroid and ascending pharyngeal arteries"
+      ],
+      [
+        "Action",
+        "Propels the bolus during swallowing and maintains upper oesophageal sphincter tone between swallows"
+      ]
+    ]
+  },
+  "middle-pharyngeal-constrictor": {
+    "location": "It lies in the lateral and posterior wall of the pharynx at the level of the hyoid, overlapping the lower part of the superior constrictor. The inferior constrictor overlaps its lower part.",
+    "clinical": "The stylopharyngeus and glossopharyngeal nerve enter the pharynx through the gap between the superior and middle constrictors."
+  },
+  "genioglossus-muscle": {
+    "summary": "A large fan-shaped extrinsic tongue muscle from the mandible that protrudes and depresses the tongue.",
+    "location": "The paired muscles lie on either side of the midline, extending from the mandibular symphysis into the tongue.",
+    "function": "Its posterior fibres protrude the tongue by drawing its base forward, and its middle fibres depress the central tongue. Bilateral tone helps keep the airway open."
+  },
+  "inferior-rectus-muscle": {
+    "clinical": "It is tested by asking the patient to look down with the eye abducted. Entrapment in an orbital floor fracture or fibrosis in thyroid eye disease can restrict elevation."
+  },
+  "inferior-tarsus": {
+    "location": "It lies in the lower eyelid in front of the palpebral conjunctiva and attaches to the medial and lateral palpebral ligaments.",
+    "structure": "It is a narrow plate of dense connective tissue containing the tarsal glands. The lower eyelid retractors attach to its inferior margin."
+  },
+  "levator-palpebrae-superioris": {
+    "structure": "It arises from the lesser wing of the sphenoid above the optic canal. Its broad aponeurosis inserts into the superior tarsus and skin of the upper lid. The adjacent superior tarsal muscle is smooth muscle with separate sympathetic innervation.",
+    "clinical": "Oculomotor nerve palsy can cause marked ptosis and a down-and-out eye. Damage to the sympathetic supply of the superior tarsal muscle causes the milder ptosis of Horner syndrome."
+  },
+  "medial-pterygoid-muscle": {
+    "summary": "A muscle of mastication that runs from the sphenoid, maxilla and palatine bone to the medial mandibular ramus, elevating and protruding the jaw.",
+    "structure": "Its deep head arises mainly from the medial surface of the lateral pterygoid plate. The superficial head arises from the maxillary tuberosity and adjacent pyramidal process of the palatine bone. Both attach to the medial ramus and angle of the mandible.",
+    "details": [
+      [
+        "Origin",
+        "Medial surface of the lateral pterygoid plate, maxillary tuberosity and pyramidal process of the palatine bone"
+      ],
+      [
+        "Insertion",
+        "Medial surface of the ramus and angle of the mandible"
+      ],
+      [
+        "Nerve supply",
+        "Nerve to medial pterygoid from the mandibular division of the trigeminal nerve"
+      ],
+      [
+        "Blood supply",
+        "Pterygoid branches of the maxillary artery"
+      ],
+      [
+        "Action",
+        "Elevates and protrudes the mandible and assists side-to-side movement"
+      ]
+    ]
+  },
+  "temporoparietalis-muscle": {
+    "summary": "A thin, variable scalp muscle above the ear that blends with the epicranial aponeurosis and can help move the auricle.",
+    "structure": "Its fibres fan out from the auricular region to blend with the lateral part of the epicranial aponeurosis.",
+    "details": [
+      [
+        "Attachments",
+        "Auricular region and lateral part of the epicranial aponeurosis"
+      ],
+      [
+        "Nerve supply",
+        "Temporal branches of the facial nerve (CN VII)"
+      ],
+      [
+        "Blood supply",
+        "Superficial temporal artery"
+      ],
+      [
+        "Action",
+        "Tenses the scalp and can help move the auricle"
+      ]
+    ],
+    "clinical": ""
+  }
+}

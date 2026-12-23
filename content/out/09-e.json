@@ -1,0 +1,178 @@
+{
+"apex-of-auricle": {
+"summary": "The upper tip of the ear, the free rounded top of the helix.",
+"location": "It forms the highest point of the auricle, above the level of the eyebrow and the external ear canal.",
+"structure": "It is the point where the helix curves over at the top of the ear, made of elastic cartilage covered by thin skin.",
+"function": "It completes the funnel shape of the auricle that collects sound and directs it toward the ear canal.",
+"details": [["Part of", "Upper end of the helix"], ["Above", "Crura of the antihelix and the triangular fossa"]],
+"clinical": "Because it is exposed, the apex is a common site for frostbite and for skin cancers of the ear."
+},
+"auricular-region": {
+"summary": "The side-of-head region containing the external ear, lying over the temporal bone and the parotid area.",
+"location": "It lies between the temple in front and the mastoid process behind, on each side of the head at the level of the eyes and nose.",
+"structure": "It contains the auricle and the external acoustic meatus, with the superficial temporal and posterior auricular vessels and the great auricular nerve in its skin.",
+"function": "As a landmark it marks the ear canal, the temporomandibular joint in front of it and the mastoid process behind it.",
+"details": [["Bony landmarks", "External acoustic meatus, mastoid process and the zygomatic arch"], ["Beneath", "Parotid gland, temporomandibular joint and the temporal bone"]],
+"clinical": "Swelling behind the ear over the mastoid suggests mastoiditis, and the skin of the region drains to nodes in front of and behind the auricle."
+},
+"auricular-tubercle": {
+"summary": "A small bump on the upper back edge of the helix, a variable feature of the external ear.",
+"location": "It projects from the helix near the top of the ear, behind the crura of the antihelix.",
+"structure": "It is a small rounded or pointed eminence of elastic cartilage covered by skin, present in some people and absent in others.",
+"function": "It has no known function in hearing and is one of the many minor variations in the shape of the auricle.",
+"details": [["Part of", "Posterior part of the helix"], ["Variation", "Well marked in some individuals and absent in others"]],
+"clinical": "It is a harmless variation of ear shape and needs no treatment."
+},
+"crura-of-antihelix": {
+"summary": "The two upper limbs of the antihelix that enclose the triangular fossa at the front of the ear.",
+"location": "They branch from the top of the antihelix, the anterior crus running forward and the posterior crus upward and backward.",
+"structure": "They are ridges of elastic cartilage covered by skin and form a V shape at the upper front of the auricle.",
+"function": "They help shape the funnel of the ear and bound the triangular fossa between them.",
+"details": [["Part of", "Upper end of the antihelix"], ["Enclose", "The triangular fossa between the two crura"]],
+"clinical": "The folds of the crura trap wax and debris, and eczema of the ear often shows in these creases."
+},
+"eminentia-conchae": {
+"summary": "The rounded bulge on the back of the ear that corresponds to the concha on its front surface.",
+"location": "It lies on the medial surface of the auricle, directly behind the concha and above the lobule.",
+"structure": "It is a smooth convexity of elastic cartilage covered by skin, with the posterior auricular muscle attaching nearby.",
+"function": "It takes no part in hearing and simply marks the position of the concha on the unseen back of the ear.",
+"details": [["Part of", "Medial (posterior) surface of the auricle"], ["Opposite", "Concha of the auricle"]],
+"clinical": "Pressure from a hearing aid can ulcerate the thin skin over it, and the posterior auricular artery runs just behind it."
+},
+"eminentia-fossae-triangularis": {
+"summary": "The bulge on the back of the ear that corresponds to the triangular fossa on its front surface.",
+"location": "It lies on the medial surface of the auricle above the eminentia conchae, directly behind the triangular fossa.",
+"structure": "A smooth rounded convexity of elastic cartilage and skin that mirrors the depression on the front of the ear.",
+"function": "It completes the contour of the back of the ear and marks the position of the triangular fossa.",
+"details": [["Part of", "Medial surface of the auricle"], ["Opposite", "Triangular fossa"]],
+"clinical": "The thin skin over it is vulnerable to pressure injury from hearing aids and to minor trauma."
+},
+"eminentia-scaphae": {
+"summary": "The ridge on the back of the ear that mirrors the scapha on the front of the auricle.",
+"location": "It runs along the medial surface of the auricle just inside the helix, behind the scapha.",
+"structure": "It is a smooth curved convexity of elastic cartilage covered by thin skin, following the outline of the helix.",
+"function": "It gives the back of the ear its shape and marks the position of the scapha on the unseen front surface.",
+"details": [["Part of", "Medial surface of the auricle"], ["Opposite", "Scapha"]],
+"clinical": "The thin skin here is easily torn and bleeds readily after minor trauma to the ear."
+},
+"fossa-antihelica": {
+"summary": "The shallow groove on the back of the ear that follows the line of the antihelix on the front.",
+"location": "It runs along the medial surface of the auricle between the eminentia scaphae and the eminences of the concha and triangular fossa.",
+"structure": "It is a furrow in the elastic cartilage of the auricle covered by thin skin, mirroring the ridge of the antihelix on the lateral surface.",
+"function": "It has no role in hearing and marks the position of the antihelix on the back of the ear.",
+"details": [["Part of", "Medial surface of the auricle"], ["Opposite", "Antihelix"]],
+"clinical": "Debris and eczema collect in the furrow, and the skin over the cartilage can be injured by pressure from hearing aids."
+},
+"helix": {
+"summary": "The curved outer rim of the ear, a roll of elastic cartilage that gives the auricle its shape.",
+"location": "It begins in front at the crus of the helix above the tragus and sweeps up and back to form the top and rear border of the auricle.",
+"structure": "It is a rounded fold of elastic cartilage covered by skin, with fine hairs and sebaceous glands on its inner surface near the meatus.",
+"function": "Its rim helps funnel sound into the external acoustic meatus and protects the deeper parts of the ear.",
+"details": [["Part of", "Outer rim of the auricle"], ["Bordered by", "The scapha on its inner side"]],
+"clinical": "The helix is a common site for skin cancer and for inflammation of the cartilage after piercing, and its free edge tears easily."
+},
+"intertragic-incisure": {
+"summary": "The small notch between the tragus and antitragus at the lower front of the ear.",
+"location": "It lies at the lower front of the auricle, above the lobule, between the tragus in front and the antitragus behind.",
+"structure": "It is a shallow V-shaped indentation in the cartilage and skin at the lower end of the concha.",
+"function": "It helps define the entrance to the external acoustic meatus and is used as a landmark when examining the ear.",
+"details": [["Part of", "Lower anterior auricle"], ["Between", "Tragus and antitragus"]],
+"clinical": "The notch is a useful landmark when fitting ear moulds and when examining the ear canal with an otoscope."
+},
+"lobule-of-auricle": {
+"summary": "The soft fleshy lower part of the ear, made of fibrofatty tissue without cartilage.",
+"location": "It hangs below the antitragus and the concha at the bottom of the auricle.",
+"structure": "It is filled with fat and connective tissue covered by skin, and it is the only part of the auricle without cartilage.",
+"function": "It has little role in hearing but is a common site for jewellery and for taking blood samples.",
+"details": [["Part of", "Lower end of the auricle"], ["Contains", "Fibrofatty tissue and blood vessels"]],
+"clinical": "The lobule heals well after piercing, but thick scars known as keloids can form there."
+},
+"posterior-auricular-groove": {
+"summary": "The groove behind the ear where the auricle meets the mastoid part of the skull.",
+"location": "It runs along the back of the auricle between the helix and the mastoid process, above the attachment of the earlobe.",
+"structure": "It is a shallow furrow in the skin containing the posterior auricular artery and vein and the posterior auricular nerve.",
+"function": "As a landmark it marks the course of the posterior auricular vessels and the attachment of the auricular muscles.",
+"details": [["Part of", "Posterior junction of auricle and scalp"], ["Contents", "Posterior auricular artery, vein and nerve"]],
+"clinical": "Infection of the ear can spread to the mastoid behind this groove, and the posterior auricular nodes here swell with scalp infection."
+},
+"scapha": {
+"summary": "The curved furrow between the helix and the antihelix along the upper part of the ear.",
+"location": "It runs along the outer margin of the auricle from the crus of the helix, between the helix and the antihelix.",
+"structure": "It is a shallow depression in the elastic cartilage covered by skin, following the curve of the helix.",
+"function": "It helps direct sound waves toward the concha and the ear canal.",
+"details": [["Part of", "Auricle between the helix and the antihelix"], ["Bordered by", "Helix laterally and the antihelix medially"]],
+"clinical": "Skin debris and eczema collect in the scapha, and its thin skin tears easily."
+},
+"tragus": {
+"summary": "The small pointed eminence of cartilage in front of the ear canal that guards its entrance.",
+"location": "It projects backward over the external acoustic meatus, in front of the concha and above the lobule.",
+"structure": "It is a rounded flap of elastic cartilage covered by skin, often bearing a tuft of hair on its inner surface.",
+"function": "It helps collect sounds arriving from behind and protects the entrance of the ear canal.",
+"details": [["Part of", "Anterior auricle over the meatus"], ["Opposite", "Antitragus across the intertragic incisure"]],
+"clinical": "Pressing the tragus is part of the fistula test for labyrinthine disease, and tenderness here suggests infection of the ear canal."
+},
+"triangular-fossa": {
+"summary": "A shallow depression at the upper front of the ear, enclosed by the two crura of the antihelix.",
+"location": "It lies between the anterior and posterior crura of the antihelix, in front of the scapha and above the concha.",
+"structure": "It is a smooth triangular depression of elastic cartilage covered by skin, bounded by the crura and the upper end of the antihelix.",
+"function": "Its shape helps gather sound and direct it into the external acoustic meatus.",
+"details": [["Part of", "Upper auricle"], ["Bordered by", "The crura of the antihelix"]],
+"clinical": "The thin skin over the fossa is damaged by pressure from hearing aids and is a site for minor skin lesions."
+},
+"cavity-of-concha": {
+"summary": "The deep lower hollow of the concha of the ear, immediately in front of the ear canal.",
+"location": "It lies below the crus of the helix, between the tragus in front and the antitragus behind, and leads straight into the external acoustic meatus.",
+"structure": "It is the deepest part of the concha, a bowl of elastic cartilage covered by thin skin with hairs and sebaceous glands near its opening.",
+"function": "It funnels sound into the ear canal and is the main pathway by which sound reaches the tympanic membrane.",
+"details": [["Part of", "Concha of the auricle, below the crus of the helix"], ["Leads to", "External acoustic meatus"]],
+"clinical": "Boils and impacted wax commonly occur in the canal just beyond it, and the hollow is a landmark for otoscopic examination."
+},
+"concha-of-auricle": {
+"summary": "The large shell-like hollow in the centre of the ear that collects sound and channels it into the ear canal.",
+"location": "It lies in the middle of the auricle, surrounded by the tragus, antitragus and antihelix, with the crus of the helix crossing its upper part.",
+"structure": "The crus of the helix divides it into the cymba conchae above and the cavum conchae below, and it is formed by the deepest fold of the auricular cartilage.",
+"function": "It collects sound on its way to the external acoustic meatus and helps determine the direction from which sound arrives.",
+"details": [["Part of", "Central auricle"], ["Divided into", "Cymba conchae above and cavity of concha below by the crus of the helix"]],
+"clinical": "Conchal cartilage is used as a graft in ear and nasal reconstruction, and eczema of the concha is a common cause of itching in the ear."
+},
+"cymba-conchae": {
+"summary": "The upper part of the concha of the ear, a narrow crescent-shaped hollow above the crus of the helix.",
+"location": "It lies between the crus of the helix below and the antihelix and triangular fossa above, at the upper front of the auricle.",
+"structure": "It is a smooth crescentic depression of elastic cartilage covered by skin, smaller than the cavity of concha below it.",
+"function": "It helps funnel sound toward the ear canal, and its floor overlies the upper end of the external acoustic meatus.",
+"details": [["Part of", "Concha of the auricle, above the crus of the helix"], ["Bordered by", "Antihelix and the root of the helix"]],
+"clinical": "The skin here is supplied by the auricular branch of the vagus nerve, and the cymba is used as a site for auricular vagus nerve stimulation."
+},
+"mastoid-region": {
+"summary": "The area of the skull behind the ear over the mastoid process of the temporal bone.",
+"location": "It lies behind and below the auricle, above the angle of the mandible and in front of the occipital region.",
+"structure": "Thin skin covers the sternocleidomastoid and posterior auricular attachments, with the mastoid air cells within the bone beneath.",
+"function": "The region marks the mastoid process and the air cells behind the middle ear, which are examined when ear infection spreads.",
+"details": [["Bony landmarks", "Mastoid process of the temporal bone"], ["Beneath", "Mastoid air cells, sigmoid sinus and the facial nerve"]],
+"clinical": "Tenderness and swelling over the mastoid after middle ear infection suggest mastoiditis, and surgery here risks the facial nerve."
+},
+"occipital-region": {
+"summary": "The back of the head over the occipital bone and the attachment of the neck muscles.",
+"location": "It lies above the nape of the neck and behind the parietal and mastoid regions, centred on the external occipital protuberance.",
+"structure": "The scalp here covers the occipital bone and the attachments of trapezius and occipitalis, with the occipital artery and greater occipital nerve running through it.",
+"function": "It marks the occipital bone and the visual cortex beneath, and the external occipital protuberance is a standard palpable landmark.",
+"details": [["Bony landmarks", "External occipital protuberance and the superior nuchal line"], ["Beneath", "Occipital bone, occipitalis muscle and the occipital lobes of the brain"]],
+"clinical": "A blow to the back of the head may injure the front of the brain by a contrecoup mechanism, and scalp wounds here bleed heavily."
+},
+"parietal-region": {
+"summary": "The side and top of the head over the parietal bone of the skull.",
+"location": "It lies above the temporal region and behind the frontal region, between the vertex and the ear.",
+"structure": "The scalp here is made of skin, dense connective tissue, aponeurosis, loose areolar tissue and pericranium, with the superficial temporal artery crossing it.",
+"function": "It covers the parietal lobes of the brain, and its layers are the classic example of scalp anatomy.",
+"details": [["Bony landmarks", "Parietal eminence and the superior temporal line"], ["Beneath", "Parietal bone and the parietal lobes of the brain"]],
+"clinical": "The loose areolar layer lets blood from torn vessels spread widely under the scalp, and fractures of the parietal bone are the commonest skull fractures."
+},
+"temporal-region": {
+"summary": "The side of the head above the ear, where the temporal muscle fills the temporal fossa.",
+"location": "It lies below the parietal region and in front of the mastoid region, above the zygomatic arch.",
+"structure": "The temporal fascia covers the fan-shaped temporal muscle over the temporal bone, and the superficial temporal artery crosses the skin in front of the ear.",
+"function": "The region marks the temporal muscle that closes the jaw and the middle meningeal artery that runs beneath the bone.",
+"details": [["Bony landmarks", "Temporal line and the zygomatic arch"], ["Beneath", "Temporal muscle, temporal bone and the middle meningeal artery"]],
+"clinical": "A blow to the thin bone here can tear the middle meningeal artery and cause an extradural haematoma, and inflammation of the superficial temporal artery occurs in older patients."
+}
+}

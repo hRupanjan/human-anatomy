@@ -1,0 +1,302 @@
+{
+  "dorsal-intercarpal-ligaments": {
+    "summary": "Transverse fibrous bands across the back of the carpal bones connecting them to each other.",
+    "location": "They lie on the dorsal surface of the carpus, deep to the extensor tendons.",
+    "structure": "They consist of a series of fibrous bands extending transversely across the dorsal surfaces of the carpal bones. They connect the scaphoid, lunate, triquetrum, trapezoid and capitate in a layered arrangement.",
+    "function": "They stabilise the intercarpal joints from behind and help control carpal motion during wrist flexion and extension.",
+    "details": [
+      ["Type", "Dorsal intercarpal ligaments"],
+      ["Connects", "Dorsal surfaces of adjacent carpal bones"],
+      ["Resists", "Excessive movement and dorsal separation of the carpal bones"]
+    ],
+    "clinical": "They are part of the dorsal carpal ligament complex; injury can contribute to carpal instability, especially with scapholunate injury."
+  },
+  "dorsal-scaphotriquetral-ligament": {
+    "summary": "A band of the dorsal intercarpal ligament connecting the scaphoid to the triquetrum across the back of the wrist.",
+    "location": "It lies on the dorsum of the carpus, running from the scaphoid to the triquetrum over the lunate.",
+    "structure": "It is the transverse band of the dorsal intercarpal ligament that connects the dorsal surfaces of the scaphoid and triquetrum. It passes across the dorsal aspect of the lunate and blends with the dorsal capsule.",
+    "function": "It stabilises the proximal carpal row and the midcarpal joint on the dorsal side and resists separation of the scaphoid and triquetrum.",
+    "details": [
+      ["Type", "Dorsal intercarpal ligament"],
+      ["Connects", "Dorsal scaphoid and triquetrum"],
+      ["Resists", "Dorsal separation and instability of the proximal carpal row"]
+    ],
+    "clinical": "It is an important dorsal stabiliser of the carpus and may be injured in scapholunate or perilunate injuries."
+  },
+  "capitohamate-interosseous-ligament": {
+    "summary": "A short strong ligament between the capitate and hamate within the midcarpal joint.",
+    "location": "It lies between the capitate and hamate bones, deep to the dorsal and palmar carpometacarpal and intercarpal ligaments.",
+    "structure": "It consists of short, strong interosseous fibres connecting the contiguous surfaces of the capitate and hamate. It is part of the interosseous intercarpal ligament group.",
+    "function": "It binds the capitate and hamate together and resists separation and shear between them during grip.",
+    "details": [
+      ["Type", "Interosseous intercarpal ligament"],
+      ["Connects", "Capitate and hamate"],
+      ["Resists", "Separation and gliding between capitate and hamate"]
+    ],
+    "clinical": "It contributes to stability of the distal carpal row and is rarely injured in isolation; it may be involved in high-energy carpal injuries."
+  },
+  "lunotriquetral-interosseous-ligament": {
+    "summary": "A C-shaped interosseous ligament connecting the lunate and triquetrum of the proximal carpal row.",
+    "location": "It lies between the lunate and triquetrum, on the ulnar side of the proximal carpal row.",
+    "structure": "It is a C-shaped interosseous ligament with dorsal, proximal and palmar bands joining the adjacent surfaces of the lunate and triquetrum. It is an important stabiliser of the proximal carpal row.",
+    "function": "It holds the lunate and triquetrum together and coordinates their movement with the scaphoid during wrist motion.",
+    "details": [
+      ["Type", "Interosseous intercarpal ligament"],
+      ["Connects", "Lunate and triquetrum"],
+      ["Resists", "Separation and rotational instability between lunate and triquetrum"]
+    ],
+    "clinical": "Its tear causes lunotriquetral instability with ulnar-sided wrist pain and may lead to a volar intercalated segment instability pattern."
+  },
+  "scapholunate-interosseous-ligament": {
+    "summary": "A strong C-shaped ligament between the scaphoid and lunate, a key stabiliser of the proximal carpal row.",
+    "location": "It lies between the scaphoid and lunate at the radioscaphoid and midcarpal level of the wrist.",
+    "structure": "It is a C-shaped ligament with dorsal, proximal and palmar bands connecting the scaphoid and lunate. The dorsal band is the thickest and strongest part.",
+    "function": "It binds the scaphoid and lunate together and coordinates their motion, preventing scapholunate dissociation during wrist movement.",
+    "details": [
+      ["Type", "Interosseous intercarpal ligament"],
+      ["Connects", "Scaphoid and lunate"],
+      ["Resists", "Separation and abnormal rotation of the scaphoid relative to the lunate"]
+    ],
+    "clinical": "It is the most commonly injured interosseous carpal ligament; rupture causes scapholunate dissociation with widening of the scapholunate gap and may progress to wrist arthritis."
+  },
+  "trapeziotrapezoidal-interosseous-ligament": {
+    "summary": "A short ligament between the trapezium and trapezoid in the distal carpal row.",
+    "location": "It lies between the trapezium and trapezoid bones, deep to the dorsal and palmar carpometacarpal ligaments.",
+    "structure": "It consists of short, strong interosseous fibres joining the contiguous surfaces of the trapezium and trapezoid. It is part of the interosseous intercarpal ligament group.",
+    "function": "It binds the trapezium and trapezoid together and stabilises the radial side of the distal carpal row.",
+    "details": [
+      ["Type", "Interosseous intercarpal ligament"],
+      ["Connects", "Trapezium and trapezoid"],
+      ["Resists", "Separation between trapezium and trapezoid"]
+    ],
+    "clinical": "It is a small stabiliser of the distal carpal row and is rarely injured in isolation."
+  },
+  "trapezoideocapitate-interosseous-ligament": {
+    "summary": "A short ligament between the trapezoid and capitate in the distal carpal row.",
+    "location": "It lies between the trapezoid and capitate bones, deep to the dorsal and palmar carpal ligaments.",
+    "structure": "It consists of short interosseous fibres connecting the contiguous surfaces of the trapezoid and capitate. It is part of the interosseous intercarpal ligament group.",
+    "function": "It binds the trapezoid and capitate together and stabilises the central part of the distal carpal row.",
+    "details": [
+      ["Type", "Interosseous intercarpal ligament"],
+      ["Connects", "Trapezoid and capitate"],
+      ["Resists", "Separation between trapezoid and capitate"]
+    ],
+    "clinical": "It is a small intercarpal stabiliser and is rarely injured alone."
+  },
+  "palmar-capitohamate-ligament": {
+    "summary": "A fibrous band on the palm connecting the capitate to the hamate.",
+    "location": "It lies on the palmar surface of the midcarpal and carpometacarpal region, between the capitate and hamate.",
+    "structure": "It is a transverse band passing from the capitate to the hamate on the palmar side of the carpus and blending with the joint capsule and the radiate carpal ligament.",
+    "function": "It stabilises the capitate-hamate articulation on the palmar side and helps maintain the carpal arch.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Palmar capitate and hamate"],
+      ["Resists", "Separation of the capitate and hamate"]
+    ],
+    "clinical": "It is part of the palmar carpal ligament complex and is involved in midcarpal stability."
+  },
+  "palmar-lunotriquetral-ligament": {
+    "summary": "A fibrous band on the palm connecting the lunate to the triquetrum.",
+    "location": "It lies on the palmar surface of the proximal carpal row, between the lunate and triquetrum.",
+    "structure": "It is a band of the palmar intercarpal ligaments passing from the lunate to the triquetrum. It blends with the palmar band of the lunotriquetral interosseous ligament and the joint capsule.",
+    "function": "It reinforces the lunotriquetral joint on the palmar side and resists separation and rotation of the two bones.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Palmar lunate and triquetrum"],
+      ["Resists", "Separation and instability between lunate and triquetrum"]
+    ],
+    "clinical": "It contributes to lunotriquetral stability and may be injured in ulnar-sided wrist sprains or lunotriquetral dissociation."
+  },
+  "palmar-scaphotriquetral-ligament": {
+    "summary": "A fibrous band on the palm linking the scaphoid to the triquetrum across the proximal carpal row.",
+    "location": "It lies on the palmar surface of the carpus, passing from the scaphoid to the triquetrum over the lunate.",
+    "structure": "It is a palmar intercarpal band that runs from the scaphoid to the triquetrum, blending with the palmar capsule and the radiate carpal ligament. It lies superficial to the palmar lunotriquetral and scapholunate ligaments.",
+    "function": "It stabilises the proximal carpal row on the palmar side and resists separation of the scaphoid and triquetrum.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Palmar scaphoid and triquetrum"],
+      ["Resists", "Palmar separation and instability of the proximal carpal row"]
+    ],
+    "clinical": "It forms part of the palmar carpal ligament complex and is a secondary stabiliser in carpal injuries."
+  },
+  "palmar-trapezoideocapitate-ligament": {
+    "summary": "A fibrous band on the palm connecting the trapezoid to the capitate.",
+    "location": "It lies on the palmar surface of the distal carpal row, between the trapezoid and capitate.",
+    "structure": "It is a palmar intercarpal band passing from the trapezoid to the capitate and blending with the joint capsule and the radiate carpal ligament.",
+    "function": "It stabilises the trapezoid-capitate articulation on the palmar side and contributes to the carpal arch.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Palmar trapezoid and capitate"],
+      ["Resists", "Separation of the trapezoid and capitate"]
+    ],
+    "clinical": "It is a small palmar carpal stabiliser and is rarely injured in isolation."
+  },
+  "pisotriquetral-ligament": {
+    "summary": "A fibrous band connecting the pisiform to the triquetrum, reinforcing the pisotriquetral joint.",
+    "location": "It lies on the palmar aspect of the wrist, between the pisiform and the triquetrum.",
+    "structure": "It consists of fibres connecting the pisiform to the triquetrum and blending with the capsule of the pisotriquetral joint and the flexor carpi ulnaris tendon. It is part of the palmar intercarpal ligament group.",
+    "function": "It stabilises the pisiform on the triquetrum and transmits the pull of flexor carpi ulnaris through the sesamoid pisiform.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Pisiform and triquetrum"],
+      ["Resists", "Displacement of the pisiform from the triquetrum"]
+    ],
+    "clinical": "It may be injured in pisotriquetral arthritis or trauma and is assessed in ulnar-sided wrist pain."
+  },
+  "scaphocapitate-ligament": {
+    "summary": "A palmar ligament connecting the scaphoid to the capitate across the midcarpal joint.",
+    "location": "It lies on the palmar aspect of the midcarpal joint, from the waist of the scaphoid to the capitate.",
+    "structure": "It is a palmar intercarpal band passing obliquely from the scaphoid to the capitate, blending with the joint capsule and the radiate carpal ligament.",
+    "function": "It stabilises the midcarpal joint on the palmar side and resists separation of the scaphoid and capitate.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Palmar scaphoid and capitate"],
+      ["Resists", "Midcarpal instability between scaphoid and capitate"]
+    ],
+    "clinical": "It is part of the palmar midcarpal ligament complex and may be injured in carpal instability or perilunate injuries."
+  },
+  "scaphotrapeziotrapezoidal-ligament": {
+    "summary": "A palmar ligament complex joining the scaphoid to the trapezium and trapezoid at the triscaphe joint.",
+    "location": "It lies on the palmar aspect of the wrist, between the distal scaphoid and the trapezium and trapezoid.",
+    "structure": "It is the palmar capsular ligament connecting the scaphoid to the trapezium and trapezoid, reinforcing the scaphotrapeziotrapezoidal joint. It blends with the flexor carpi radialis tendon sheath and the joint capsule.",
+    "function": "It stabilises the scaphotrapeziotrapezoidal joint on the palmar side and contributes to radial-sided carpal stability.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Scaphoid and trapezium or trapezoid"],
+      ["Resists", "Palmar separation at the scaphotrapeziotrapezoidal joint"]
+    ],
+    "clinical": "It is a source of radial-sided wrist pain when injured (scaphotrapeziotrapezoidal arthritis or sprain) and is important in scaphoid kinematics."
+  },
+  "triquetrocapitate-ligament": {
+    "summary": "A palmar ligament connecting the triquetrum to the capitate across the midcarpal joint.",
+    "location": "It lies on the palmar aspect of the carpus, from the triquetrum to the capitate.",
+    "structure": "It is a palmar intercarpal band running from the triquetrum to the capitate and blending with the joint capsule and the radiate carpal ligament.",
+    "function": "It stabilises the midcarpal joint on the palmar side and resists separation of the triquetrum and capitate.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Palmar triquetrum and capitate"],
+      ["Resists", "Midcarpal instability between triquetrum and capitate"]
+    ],
+    "clinical": "It is part of the palmar midcarpal complex and may be injured in perilunate injuries or midcarpal instability."
+  },
+  "triquetrohamate-ligament": {
+    "summary": "A palmar ligament connecting the triquetrum to the hamate at the midcarpal joint.",
+    "location": "It lies on the palmar aspect of the carpus, between the triquetrum and hamate.",
+    "structure": "It is a palmar intercarpal band passing from the triquetrum to the hamate and blending with the joint capsule and the radiate carpal ligament.",
+    "function": "It stabilises the triquetrohamate articulation on the palmar side and helps control midcarpal movement.",
+    "details": [
+      ["Type", "Palmar intercarpal ligament"],
+      ["Connects", "Palmar triquetrum and hamate"],
+      ["Resists", "Separation and instability between triquetrum and hamate"]
+    ],
+    "clinical": "It contributes to midcarpal stability and may be involved in ulnar-sided midcarpal instability."
+  },
+  "pisohamate-ligament": {
+    "summary": "A ligament extending the flexor carpi ulnaris tendon from the pisiform to the hook of the hamate.",
+    "location": "It lies on the ulnar side of the palm, from the pisiform to the hook of the hamate.",
+    "structure": "It is a continuation of the tendon of flexor carpi ulnaris beyond the pisiform and passes to the hook of the hamate. It forms part of the floor of the ulnar canal and gives origin to abductor digiti minimi.",
+    "function": "It transmits the pull of flexor carpi ulnaris to the hamate, stabilises the pisiform and forms the floor of the ulnar canal for the ulnar nerve and artery.",
+    "details": [
+      ["Type", "Pisiform ligament (tendon extension)"],
+      ["Connects", "Pisiform and hook of hamate"],
+      ["Role", "Forms part of the floor of the ulnar canal and origin of abductor digiti minimi"]
+    ],
+    "clinical": "It is a landmark in surgery of the ulnar canal and can be involved in ulnar nerve compression at the wrist."
+  },
+  "pisometacarpal-ligament": {
+    "summary": "A ligament continuing the flexor carpi ulnaris tendon from the pisiform to the base of the fifth metacarpal.",
+    "location": "It lies on the ulnar side of the palm, from the pisiform to the base of the fifth metacarpal.",
+    "structure": "It is a continuation of the flexor carpi ulnaris tendon beyond the pisiform and attaches to the base of the fifth metacarpal. Together with the pisohamate ligament it anchors the pisiform.",
+    "function": "It transmits the pull of flexor carpi ulnaris to the fifth metacarpal, stabilising the pisiform and assisting wrist flexion and ulnar deviation.",
+    "details": [
+      ["Type", "Pisiform ligament (tendon extension)"],
+      ["Connects", "Pisiform and base of fifth metacarpal"],
+      ["Role", "Anchors the pisiform and continues flexor carpi ulnaris pull"]
+    ],
+    "clinical": "It is a structure of the ulnar wrist and may be injured in pisiform or hamate injuries and ulnar-sided wrist pain."
+  },
+  "dorsal-metacarpal-ligaments": {
+    "summary": "Fibrous bands on the back of the hand connecting the bases of adjacent metacarpals.",
+    "location": "They lie on the dorsal surface of the hand between the bases of the metacarpals.",
+    "structure": "They connect the bases of adjacent metacarpal bones with transverse fibres passing from one bone to the next on the dorsal surface. They blend with the joint capsules of the intermetacarpal joints.",
+    "function": "They stabilise the intermetacarpal joints from behind and resist separation of the metacarpal bases.",
+    "details": [
+      ["Type", "Intermetacarpal ligaments"],
+      ["Connects", "Dorsal bases of adjacent metacarpals"],
+      ["Resists", "Separation and movement between metacarpal bases"]
+    ],
+    "clinical": "They are injured in high-energy hand trauma and contribute to stability of the metacarpal base row."
+  },
+  "interosseous-metacarpal-ligaments": {
+    "summary": "Short strong ligaments between the contiguous surfaces of the metacarpal bases.",
+    "location": "They lie between the bases of adjacent metacarpals, deep to the dorsal and palmar metacarpal ligaments.",
+    "structure": "They connect the contiguous surfaces of adjacent metacarpal bases just distal to their collateral articular facets. They are short bands deep to the dorsal and palmar metacarpal ligaments.",
+    "function": "They bind the metacarpal bases together and restrict independent movement between them.",
+    "details": [
+      ["Type", "Interosseous intermetacarpal ligaments"],
+      ["Connects", "Adjacent metacarpal bases"],
+      ["Resists", "Separation and gliding between metacarpal bases"]
+    ],
+    "clinical": "They contribute to stability of the metacarpal bases and may be injured in severe hand trauma or metacarpal base fracture-dislocations."
+  },
+  "palmar-metacarpal-ligaments": {
+    "summary": "Fibrous bands on the palm connecting the bases of adjacent metacarpals.",
+    "location": "They lie on the palmar surface of the hand between the bases of the metacarpals.",
+    "structure": "They pass transversely from one metacarpal base to another and are slightly concave. They blend with the joint capsules and are deeper than the palmar aponeurosis.",
+    "function": "They stabilise the intermetacarpal joints from the palmar side and resist separation of the metacarpal bases.",
+    "details": [
+      ["Type", "Palmar intermetacarpal ligaments"],
+      ["Connects", "Palmar bases of adjacent metacarpals"],
+      ["Resists", "Separation and excessive movement between metacarpal bases"]
+    ],
+    "clinical": "They are part of the palmar ligamentous support of the metacarpal bases and are injured in high-energy hand trauma."
+  },
+  "articular-capsules-of-distal-interphalangeal-joints": {
+    "summary": "The fibrous capsules enclosing the distal interphalangeal joints of the fingers.",
+    "location": "They surround the joints between the middle and distal phalanges of the second to fifth fingers.",
+    "structure": "Each capsule attaches to the margins of the middle and distal phalanges and is strengthened by collateral ligaments at the sides and a palmar ligament below. The extensor tendon covers the dorsal aspect.",
+    "function": "They enclose the synovial cavities and stabilise the joints during finger flexion and extension.",
+    "details": [
+      ["Type", "Synovial joint capsules"],
+      ["Connects", "Middle and distal phalanges of fingers"],
+      ["Resists", "Lateral deviation and hyperextension"]
+    ],
+    "clinical": "They can be affected by osteoarthritis, with Heberden nodes, and are injured in distal phalanx fractures or dislocations."
+  },
+  "articular-capsules-of-proximal-interphalangeal-joints": {
+    "summary": "The fibrous capsules enclosing the proximal interphalangeal joints of the fingers.",
+    "location": "They surround the joints between the proximal and middle phalanges of the second to fifth fingers.",
+    "structure": "Each capsule attaches to the margins of the proximal and middle phalanges and is reinforced by collateral ligaments and a thick palmar plate. The dorsal aspect is covered by the extensor apparatus.",
+    "function": "They enclose the joint cavities and stabilise the joints while allowing flexion and extension of the fingers.",
+    "details": [
+      ["Type", "Synovial joint capsules"],
+      ["Connects", "Proximal and middle phalanges of fingers"],
+      ["Resists", "Lateral deviation and hyperextension"]
+    ],
+    "clinical": "They can be injured in finger dislocations or inflammatory arthritis, and their contracture contributes to proximal interphalangeal joint flexion deformity."
+  },
+  "collateral-interphalangeal-ligaments-of-hand": {
+    "summary": "Fibrous bands on each side of the finger interphalangeal joints that prevent sideways deviation.",
+    "location": "They lie on the medial and lateral aspects of the interphalangeal joints of the fingers, deep to the extensor tendons.",
+    "structure": "They are diagonal fibrous bands attached near the dorsal aspect of the proximal phalanx and to the palmar margin of the distal phalanx. They blend with the joint capsule and the palmar plate.",
+    "function": "They resist varus and valgus stress and prevent sideways deviation of the interphalangeal joints.",
+    "details": [
+      ["Type", "Collateral ligaments of the interphalangeal joints"],
+      ["Connects", "Adjacent phalanges of the fingers"],
+      ["Resists", "Medial and lateral deviation of the interphalangeal joints"]
+    ],
+    "clinical": "They can be torn by forced sideways bending of a finger, and in rheumatoid arthritis they may stretch and contribute to joint deformity."
+  },
+  "palmar-interphalangeal-ligaments": {
+    "summary": "Thick fibrocartilaginous palmar plates on the front of the finger interphalangeal joints.",
+    "location": "They lie on the palmar aspect of the interphalangeal joints of the fingers, deep to the flexor tendons.",
+    "structure": "Each is a fibrocartilaginous plate attached distally to the base of the distal phalanx and proximally to the proximal phalanx, thinner and flexible centrally and reinforced at the sides by check-rein ligaments. It forms a smooth surface for the flexor tendons.",
+    "function": "They support the interphalangeal joints, resist hyperextension and increase the moment of flexor action during grip.",
+    "details": [
+      ["Type", "Palmar ligaments (volar plates)"],
+      ["Connects", "Adjacent phalanges at the interphalangeal joints"],
+      ["Resists", "Hyperextension of the interphalangeal joints"]
+    ],
+    "clinical": "They can tear or avulse in forced hyperextension of a finger, producing a volar plate injury with pain and instability."
+  }
+}

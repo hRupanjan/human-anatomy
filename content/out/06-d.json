@@ -1,0 +1,295 @@
+{
+  "tendon-sheath-of-extensor-hallucis-longus": {
+    "summary": "The synovial sheath around the tendon of extensor hallucis longus as it crosses the front of the ankle to the great toe.",
+    "location": "It lies on the front of the ankle beneath the extensor retinaculum, in line with the tendon that runs to the great toe.",
+    "structure": "It is a synovial sleeve enclosing the tendon of extensor hallucis longus from above the extensor retinaculum to the region of the metatarsophalangeal joint of the great toe.",
+    "function": "It reduces friction on the tendon as it turns across the ankle during dorsiflexion of the foot and extension of the great toe.",
+    "details": [
+      ["Type", "Synovial tendon sheath at the front of the ankle"],
+      ["Contents", "Tendon of extensor hallucis longus"],
+      ["Extends", "From above the extensor retinaculum to the metatarsophalangeal joint of the great toe"]
+    ],
+    "clinical": "Inflammation of the sheath causes pain and swelling on the front and inner side of the ankle, and the tendon is tested by asking the patient to extend the great toe against resistance."
+  },
+  "tendon-sheath-of-extensor-pollicis-longus": {
+    "summary": "The long synovial sheath around the extensor pollicis longus tendon as it loops around the radius on its way to the thumb.",
+    "location": "It runs obliquely from the radial side of the forearm across the back of the wrist to the thumb, within the third dorsal compartment.",
+    "structure": "It is a synovial sleeve enclosing the tendon of extensor pollicis longus from the upper border of the extensor retinaculum to the first carpometacarpal joint, holding the tendon as it turns around Lister's tubercle on the radius.",
+    "function": "It allows the tendon to glide freely so that it can straighten the thumb efficiently around the pulley of the radius.",
+    "details": [
+      ["Type", "Synovial tendon sheath of the third dorsal compartment"],
+      ["Contents", "Tendon of extensor pollicis longus"],
+      ["Extends", "From the upper border of the extensor retinaculum to the first carpometacarpal joint"]
+    ],
+    "clinical": "Rupture of the tendon within this sheath after a fracture of the distal radius leaves the thumb unable to straighten at the tip, and the sheath itself can become thickened and painful."
+  },
+  "tendon-sheath-of-extensors-carpi-radialis": {
+    "summary": "The synovial sheath shared by the tendons of extensor carpi radialis longus and brevis in the second dorsal compartment of the wrist.",
+    "location": "It lies on the back of the radius just above the wrist, beneath the extensor retinaculum.",
+    "structure": "It is a synovial sleeve enclosing the tendons of extensor carpi radialis longus and extensor carpi radialis brevis as they run together in a groove on the back of the radius before separating over the back of the hand.",
+    "function": "It lets the two wrist extensor tendons glide smoothly as the wrist extends and deviates towards the radial side.",
+    "details": [
+      ["Type", "Synovial tendon sheath of the second dorsal compartment"],
+      ["Contents", "Tendons of extensor carpi radialis longus and extensor carpi radialis brevis"],
+      ["Extends", "From above the extensor retinaculum to the level where the tendons separate over the back of the hand"]
+    ],
+    "clinical": "Tenosynovitis of these tendons causes pain and swelling over the radial side of the back of the wrist and is common in racquet sports and other repetitive wrist activities."
+  },
+  "tendon-sheath-of-flexor-carpi-radialis": {
+    "summary": "The synovial sheath around the flexor carpi radialis tendon within the carpal tunnel and the groove in the trapezium.",
+    "location": "It lies on the radial side of the carpal tunnel, enclosing the tendon as it passes to the base of the second metacarpal.",
+    "structure": "It is a synovial sleeve surrounding the tendon of flexor carpi radialis as it runs in its groove between the attachments of the flexor retinaculum to the trapezium, extending from the forearm to the base of the second metacarpal.",
+    "function": "It allows the tendon to glide in its bony groove during flexion and abduction of the wrist.",
+    "details": [
+      ["Type", "Synovial tendon sheath within the carpal tunnel"],
+      ["Contents", "Tendon of flexor carpi radialis"],
+      ["Extends", "From the distal forearm along the groove of the trapezium to the base of the second metacarpal"]
+    ],
+    "clinical": "The tendon is a key landmark at the wrist, and inflammation of its sheath causes pain on the palm side of the wrist that can be mistaken for carpal tunnel syndrome."
+  },
+  "tendon-sheath-of-flexor-digitorum-longus": {
+    "summary": "The synovial sheath around the tendon of flexor digitorum longus behind the medial malleolus and in the sole.",
+    "location": "It lies behind the medial malleolus within the tarsal tunnel and continues into the sole of the foot.",
+    "structure": "It is a synovial sleeve enclosing the tendon of flexor digitorum longus as it passes behind the medial malleolus and turns forward into the foot towards the lesser toes.",
+    "function": "It reduces friction on the tendon as it changes direction at the ankle and helps it glide during flexion of the toes.",
+    "details": [
+      ["Type", "Synovial tendon sheath behind the medial malleolus"],
+      ["Contents", "Tendon of flexor digitorum longus"],
+      ["Extends", "From above the medial malleolus within the tarsal tunnel into the sole of the foot"]
+    ],
+    "clinical": "Tenosynovitis of the tendon behind the medial malleolus causes pain on the inner side of the ankle in runners and dancers."
+  },
+  "tendon-sheath-of-flexor-hallucis-longus": {
+    "summary": "The synovial sheath around the flexor hallucis longus tendon as it passes behind the ankle to the great toe.",
+    "location": "It lies behind the medial malleolus and under the sustentaculum tali of the calcaneus on the tendon's way to the great toe.",
+    "structure": "It is a synovial sleeve enclosing the tendon of flexor hallucis longus from the back of the ankle along the sole to the base of the distal phalanx of the great toe.",
+    "function": "It lubricates the tendon as it turns under the ankle and the sustentaculum tali during push-off in walking and running.",
+    "details": [
+      ["Type", "Synovial tendon sheath behind the medial malleolus"],
+      ["Contents", "Tendon of flexor hallucis longus"],
+      ["Extends", "From the back of the ankle along the sole to the great toe"]
+    ],
+    "clinical": "Inflammation of the tendon and its sheath causes pain along the inner arch and under the ball of the foot and is a well known overuse injury in dancers."
+  },
+  "tendon-sheath-of-flexor-pollicis-longus": {
+    "summary": "The synovial sheath around the flexor pollicis longus tendon from the carpal tunnel along the thumb.",
+    "location": "It lies within the carpal tunnel and continues along the palmar surface of the thumb to the base of the distal phalanx.",
+    "structure": "It is a synovial sleeve enclosing the tendon of flexor pollicis longus from the distal forearm through the carpal tunnel and the fibrous sheath of the thumb to its insertion on the distal phalanx.",
+    "function": "It allows the tendon to glide smoothly as the thumb is flexed.",
+    "details": [
+      ["Type", "Synovial tendon sheath"],
+      ["Contents", "Tendon of flexor pollicis longus"],
+      ["Extends", "From the distal forearm through the carpal tunnel to the base of the distal phalanx of the thumb"]
+    ],
+    "clinical": "Trigger thumb arises when the tendon or its sheath thickens near the metacarpophalangeal joint, so that the thumb catches and locks in flexion."
+  },
+  "tendon-sheath-of-tibialis-anterior": {
+    "summary": "The synovial sheath around the tibialis anterior tendon as it crosses the front of the ankle.",
+    "location": "It lies on the front of the ankle beneath the extensor retinaculum, over the lower end of the tibia and the talus.",
+    "structure": "It is a synovial sleeve enclosing the tendon of tibialis anterior from above the extensor retinaculum to its insertion on the medial cuneiform and first metatarsal.",
+    "function": "It reduces friction on the tendon as it turns sharply at the ankle during dorsiflexion and inversion of the foot.",
+    "details": [
+      ["Type", "Synovial tendon sheath at the front of the ankle"],
+      ["Contents", "Tendon of tibialis anterior"],
+      ["Extends", "From above the extensor retinaculum to the medial cuneiform and first metatarsal"]
+    ],
+    "clinical": "Tenosynovitis of the tendon causes swelling and pain over the front of the ankle and follows unaccustomed walking or running on hills."
+  },
+  "tendon-sheath-of-tibialis-posterior-muscle": {
+    "summary": "The synovial sheath around the tibialis posterior tendon behind the medial malleolus.",
+    "location": "It lies behind the medial malleolus within the tarsal tunnel, enclosing the tendon as it turns under the inner side of the foot.",
+    "structure": "It is a synovial sleeve surrounding the tendon of tibialis posterior from the back of the lower leg to the navicular bone and the cuneiforms, where the tendon inserts.",
+    "function": "It allows the tendon to glide behind the medial malleolus as it supports the arch and inverts the foot.",
+    "details": [
+      ["Type", "Synovial tendon sheath behind the medial malleolus"],
+      ["Contents", "Tendon of tibialis posterior"],
+      ["Extends", "From above the medial malleolus to the navicular bone and the cuneiforms"]
+    ],
+    "clinical": "Tibialis posterior tendon dysfunction is a common cause of an acquired flat foot in adults and is painful along the sheath behind the medial malleolus."
+  },
+  "abdominal-part-of-pectoralis-major-muscle": {
+    "summary": "The lowest part of pectoralis major, arising from the upper abdominal wall and drawing the arm downwards and inwards.",
+    "location": "It forms the lower edge of the chest muscle, extending from the top of the rectus sheath and the lower costal cartilages towards the armpit.",
+    "structure": "It arises from the aponeurosis of the external oblique muscle and the cartilages of the lower true ribs, and its fibres pass upwards and laterally to the lower part of the posterior lamina of the pectoralis major tendon. Its size varies and the part may be absent altogether.",
+    "function": "It draws the arm downwards and inwards and assists medial rotation, helping to fix the arm when pushing or pulling downwards.",
+    "details": [
+      ["Origin", "Aponeurosis of the external oblique muscle and the cartilages of the lower true ribs"],
+      ["Insertion", "Lower part of the posterior lamina of the tendon on the lateral lip of the intertubercular groove of the humerus"],
+      ["Nerve supply", "Medial and lateral pectoral nerves (C5 to T1)"],
+      ["Action", "Adducts and medially rotates the arm and draws it downwards"]
+    ],
+    "clinical": "The part is variable and may be absent, which surgeons take into account when raising pectoralis major flaps for chest wall and breast reconstruction."
+  },
+  "clavicular-head-of-pectoralis-major-muscle": {
+    "summary": "The upper part of pectoralis major, arising from the clavicle and flexing the arm at the shoulder.",
+    "location": "It lies on the upper chest below the collarbone, forming the upper edge of the pectoral muscle towards the deltopectoral groove.",
+    "structure": "It arises from the front of the medial half of the clavicle and its fibres pass obliquely downwards and laterally to the upper part of the anterior lamina of the pectoralis major tendon, usually separated from the rest of the muscle by a slight gap.",
+    "function": "It flexes the arm at the shoulder and assists adduction and medial rotation, acting strongly when the arm is raised from the side.",
+    "details": [
+      ["Origin", "Anterior surface of the medial half of the clavicle"],
+      ["Insertion", "Upper part of the anterior lamina of the tendon on the lateral lip of the intertubercular groove of the humerus"],
+      ["Nerve supply", "Lateral pectoral nerve (C5 to C7)"],
+      ["Action", "Flexes, adducts and medially rotates the arm"]
+    ],
+    "clinical": "Rupture of the pectoralis major tendon in weight training typically avulses its insertion in young men and is repaired surgically in active patients."
+  },
+  "sternocostal-head-of-pectoralis-major-muscle": {
+    "summary": "The main middle part of pectoralis major, arising from the sternum and costal cartilages and adducting the arm.",
+    "location": "It covers the front of the chest over the sternum and upper ribs, between the clavicular part above and the abdominal part below.",
+    "structure": "It arises from the front of the sternum as low as the sixth or seventh costal cartilage and from the cartilages of the true ribs. Its fibres pass horizontally and upwards to the posterior lamina of the tendon, whose lower border forms the anterior axillary fold.",
+    "function": "It adducts and medially rotates the arm and, with the clavicular part, draws the arm across the chest.",
+    "details": [
+      ["Origin", "Anterior surface of the sternum and the cartilages of the true ribs"],
+      ["Insertion", "Posterior lamina of the tendon on the lateral lip of the intertubercular groove of the humerus"],
+      ["Nerve supply", "Medial and lateral pectoral nerves (C5 to T1)"],
+      ["Action", "Adducts and medially rotates the arm and draws it across the chest"]
+    ],
+    "clinical": "Rupture of the tendon from the humerus during heavy bench pressing causes bruising across the chest and loss of the anterior axillary fold."
+  },
+  "anterior-chamber-of-eyeball": {
+    "summary": "The fluid-filled space between the cornea and the iris that nourishes the front of the eye and helps focus light.",
+    "location": "It occupies the front part of the eye behind the cornea and in front of the iris and lens.",
+    "structure": "It is bounded in front by the corneal endothelium and behind by the iris, and it opens around the edge of the pupil into the posterior chamber. It is filled with aqueous humour, which is produced by the ciliary body and drains through the trabecular meshwork at the angle of the chamber.",
+    "function": "It holds the aqueous humour that keeps the cornea and lens nourished and properly shaped, and it helps refract light entering the eye.",
+    "details": [
+      ["Type", "Fluid-filled space within the eyeball"],
+      ["Boundaries", "Cornea in front, iris and pupil behind"],
+      ["Contents", "Aqueous humour"]
+    ],
+    "clinical": "Blockage of the drainage of aqueous humour raises the pressure within the eye in glaucoma, and blood or pus collecting in the chamber after injury or infection is seen on examination as hyphema or hypopyon."
+  },
+  "anterior-corticospinal-tract": {
+    "summary": "A small descending tract from the motor cortex to the spinal cord that controls the muscles of the trunk.",
+    "location": "It lies in the front of the white matter of the spinal cord beside the anterior median fissure and fades out around the middle of the thoracic region.",
+    "structure": "Its fibres arise from the motor cortex of the same side and descend without crossing in the medulla, unlike the fibres of the lateral corticospinal tract. Most cross in the spinal cord at the level where they end and synapse on motor neurons in the anterior horn.",
+    "function": "It supplies voluntary control of the axial muscles of the trunk and assists the postural muscles during movement.",
+    "details": [
+      ["Connections", "Motor cortex to the anterior horn motor neurons of the trunk segments, crossing at the level of supply"],
+      ["Role", "Voluntary control of the axial muscles of the trunk"]
+    ],
+    "clinical": "Because it controls the trunk rather than the limbs, damage to it alone causes little weakness of the hands and feet, in contrast to damage of the much larger lateral corticospinal tract."
+  },
+  "anterior-fasciculus-proprius": {
+    "summary": "A band of short nerve fibres in the front of the spinal cord's white matter that links one segment of the cord with another.",
+    "location": "It lies in the anterior funiculus of the spinal cord, close to the surface in front of the grey matter.",
+    "structure": "It contains ascending and descending fibres arising from cells of the grey matter, mainly of the medial part of the anterior column, together with fibres that cross in the anterior white commissure from the opposite side and re-enter the grey matter after a short course.",
+    "function": "It connects neighbouring spinal segments and helps coordinate reflex activity between the levels of the cord.",
+    "details": [
+      ["Connections", "Grey matter of one spinal segment with the grey matter of other segments, including fibres crossing in the anterior white commissure"],
+      ["Role", "Coordination of reflex activity between spinal segments"]
+    ],
+    "clinical": "In complete spinal cord injury, disruption of these intersegmental fibres contributes to the loss of coordinated reflex activity below the lesion."
+  },
+  "anterior-horn-of-spinal-cord": {
+    "summary": "The front column of grey matter in the spinal cord, where the motor neurons supplying the skeletal muscles lie.",
+    "location": "It lies in the front part of the grey matter throughout the length of the spinal cord, projecting forwards towards the anterior nerve roots.",
+    "structure": "It is broad and rounded on cross-section, with a head in front and a base behind, and contains the cell bodies of alpha and gamma motor neurons grouped so that each group supplies particular muscles. Its covering of white matter is pierced by the fibres of the anterior nerve roots.",
+    "function": "Its motor neurons send their axons out through the anterior roots to the skeletal muscles, forming the final common path for all movement.",
+    "details": [
+      ["Connections", "Receives descending motor tracts and interneurons, and sends motor axons out in the anterior nerve roots"],
+      ["Role", "Final motor output to the skeletal muscles"]
+    ],
+    "clinical": "Its motor neurons are destroyed in poliomyelitis and the spinal muscular atrophies and affected in motor neuron disease, producing weakness and wasting without loss of sensation."
+  },
+  "anterior-segment-of-eyeball": {
+    "summary": "The front third of the eye, containing the cornea, iris, ciliary body and lens and the fluid-filled chambers between them.",
+    "location": "It lies in front of the vitreous body and forms the part of the eye examined at the slit lamp.",
+    "structure": "It includes the cornea, iris, ciliary body and lens and two fluid-filled spaces, the anterior chamber between the cornea and iris and the posterior chamber between the iris and the lens. Aqueous humour circulates through both chambers.",
+    "function": "It focuses light as it enters the eye and, through the ciliary body and lens, adjusts that focus for near and distant vision.",
+    "details": [
+      ["Type", "Front part of the eyeball"],
+      ["Boundaries", "From the cornea in front to the front surface of the vitreous behind"],
+      ["Contents", "Cornea, iris, ciliary body, lens and aqueous humour"]
+    ],
+    "clinical": "Disorders of the anterior segment, including cataract, glaucoma and iritis, make up much of routine eye practice and are examined directly at the slit lamp."
+  },
+  "anterior-spinocerebellar-tract": {
+    "summary": "A tract carrying unconscious information about movement and position of the legs up to the cerebellum, crossing twice on its way.",
+    "location": "It lies in the outer part of the front of the lateral funiculus of the spinal cord, alongside the posterior spinocerebellar tract.",
+    "structure": "Its fibres begin in the grey matter of the lower spinal segments, cross in the anterior white commissure to run up the opposite side of the cord, and enter the cerebellum through the superior cerebellar peduncle, where many of them recross. This double crossing is characteristic of the tract.",
+    "function": "It informs the cerebellum about movement and position of the lower limbs so that muscle activity can be coordinated during walking.",
+    "details": [
+      ["Connections", "Grey matter of the lumbosacral cord to the cerebellum through the superior cerebellar peduncle"],
+      ["Role", "Conveys unconscious proprioceptive information from the lower limbs for coordination of movement"]
+    ],
+    "clinical": "Damage to the tract from tumours or multiple sclerosis in the spinal cord impairs coordination of the legs, which is assessed by watching gait and coordination rather than by testing sensation."
+  },
+  "anterior-spinothalamic-tract": {
+    "summary": "A tract in the front of the spinal cord carrying crude touch and pressure from the opposite side of the body to the thalamus.",
+    "location": "It lies in the front of the white matter of the spinal cord near the anterior median fissure, mixed with fibres of the vestibulospinal tracts.",
+    "structure": "Its first neurons sit in the dorsal root ganglia and pass their signals to second neurons in the grey matter of the cord, whose fibres cross in the anterior white commissure and ascend to the ventral posterolateral nucleus of the thalamus.",
+    "function": "It carries the sensations of crude touch and pressure, while fine touch and vibration travel in the dorsal columns behind it.",
+    "details": [
+      ["Connections", "Dorsal root ganglia through the grey matter of the cord to the ventral posterolateral nucleus of the thalamus"],
+      ["Role", "Conveys crude touch and pressure from the opposite side of the body"]
+    ],
+    "clinical": "Section of the front half of the spinal cord, as in cordotomy carried out for severe pain, divides this tract while sparing fine touch in the dorsal columns."
+  },
+  "auditory-tube": {
+    "summary": "The tube that connects the middle ear to the back of the nose and equalises air pressure across the eardrum.",
+    "location": "It runs from the front wall of the middle ear downwards, forwards and medially to open on the side wall of the nasopharynx behind the inferior nasal concha.",
+    "structure": "Its inner third is bony and its outer two thirds cartilaginous, and it is closed at rest, opening during swallowing and yawning. Muscles attached to its cartilage pull it open, and folds of mucous membrane guard its opening in the nasopharynx.",
+    "function": "It lets air pass into and out of the middle ear so that pressure on the two sides of the eardrum stays equal, and it drains mucus away from the middle ear.",
+    "details": [
+      ["Type", "Bony and fibrocartilaginous tube"],
+      ["Connects", "Middle ear to the nasopharynx"],
+      ["Extends", "From the anterior wall of the tympanic cavity to the lateral wall of the nasopharynx"]
+    ],
+    "clinical": "Blockage of the tube after a cold causes a muffled ear and fluid collecting in the middle ear, and in children its short and horizontal course makes middle ear infection more common."
+  },
+  "central-canal": {
+    "summary": "The narrow cerebrospinal fluid-filled canal running the length of the spinal cord, the remnant of the cavity of the embryonic neural tube.",
+    "location": "It runs through the centre of the spinal cord from the obex at the lower end of the fourth ventricle down to the conus medullaris.",
+    "structure": "It is lined by ciliated ependymal cells continuous with the lining of the brain ventricles and is surrounded by a band of neuroglia, the central gelatinous substance. It lies towards the front of the cord at cervical and thoracic levels and is often partly or wholly closed in adult life.",
+    "function": "It circulates cerebrospinal fluid within the cord and helps nourish and cushion the spinal cord tissue.",
+    "details": [
+      ["Connections", "Continuous above with the fourth ventricle at the obex and lined by the same ependyma as the ventricles"],
+      ["Role", "Circulates cerebrospinal fluid within the spinal cord"]
+    ],
+    "clinical": "The canal can dilate in syringomyelia, forming a fluid-filled syrinx that damages the crossing pain fibres in the front of the cord and produces loss of pain and temperature sensation over the shoulders and arms."
+  },
+  "cornea": {
+    "summary": "The clear front window of the eye that refracts light and protects the structures behind it.",
+    "location": "It forms the front sixth of the eyeball, joining the white sclera at the limbus and covering the iris and pupil.",
+    "structure": "It is a transparent, avascular tissue of five main layers, kept clear by a pump in its innermost layer and nourished by diffusion from the tears and the aqueous humour. Its surface carries many free nerve endings, making it one of the most sensitive tissues in the body.",
+    "function": "It provides most of the eye's focusing power and protects the iris, pupil and lens while letting light pass into the eye.",
+    "details": [
+      ["Blood supply", "None; oxygen and nutrients diffuse from the tears and the aqueous humour"],
+      ["Nerve supply", "Ciliary branches of the ophthalmic nerve, the first division of the trigeminal nerve"]
+    ],
+    "clinical": "Corneal ulceration is painful and can threaten sight, and refractive errors are corrected by reshaping the surface of the cornea with laser surgery."
+  },
+  "cuneate-fasciculus": {
+    "summary": "A tract in the back of the spinal cord carrying fine touch and vibration from the upper limbs and trunk to the brainstem.",
+    "location": "It lies in the back of the spinal cord between the gracile fasciculus and the posterior grey horn, and is present only at cervical levels.",
+    "structure": "It is triangular on cross-section and contains the large ascending fibres of dorsal root neurons from the arms and upper trunk, which ascend without crossing and end in the cuneate nucleus of the medulla.",
+    "function": "It carries fine touch, vibration and conscious proprioception from above the level of about the sixth thoracic segment to the cuneate nucleus, where the pathway continues as the medial lemniscus.",
+    "details": [
+      ["Connections", "Dorsal root ganglia of the upper limbs and trunk to the cuneate nucleus of the medulla"],
+      ["Role", "Carries fine touch, vibration and conscious proprioception from the upper half of the body"]
+    ],
+    "clinical": "Disease of the dorsal columns, as in tabes dorsalis or vitamin B12 deficiency, impairs the sensations carried by this tract and produces unsteadiness and loss of joint position sense in the hands."
+  },
+  "gracile-fasciculus": {
+    "summary": "A tract in the back of the spinal cord carrying fine touch and vibration from the lower half of the body to the brainstem.",
+    "location": "It lies next to the posterior median septum in the back of the spinal cord at all levels and grows larger as it ascends.",
+    "structure": "It is wedge-shaped on cross-section with its base at the surface of the cord and contains the ascending fibres of dorsal root neurons from the legs and lower trunk, which end in the gracile nucleus of the medulla without crossing.",
+    "function": "It carries fine touch, vibration and conscious proprioception from the lower half of the body to the gracile nucleus, where the pathway continues as the medial lemniscus.",
+    "details": [
+      ["Connections", "Dorsal root ganglia of the lower limbs and trunk to the gracile nucleus of the medulla"],
+      ["Role", "Carries fine touch, vibration and conscious proprioception from the lower half of the body"]
+    ],
+    "clinical": "Loss of vibration sense in the feet is an early sign of damage to this tract from vitamin B12 deficiency or tabes dorsalis and is tested with a tuning fork at the ankle."
+  },
+  "inferior-salivatory-nucleus": {
+    "summary": "A small cluster of nerve cells in the brainstem that supplies the parotid gland with its parasympathetic nerve supply.",
+    "location": "It lies in the upper part of the medulla oblongata just below the junction with the pons, near the dorsal motor nucleus of the vagus.",
+    "structure": "It is a group of preganglionic parasympathetic neurons whose fibres leave with the glossopharyngeal nerve and pass through its tympanic branch and the lesser petrosal nerve to the otic ganglion.",
+    "function": "It controls the secretion of the parotid gland and, through the glossopharyngeal nerve, helps regulate salivation.",
+    "details": [
+      ["Connections", "Its preganglionic fibres run in the glossopharyngeal nerve to the otic ganglion, which supplies the parotid gland"],
+      ["Role", "Parasympathetic control of salivation by the parotid gland"]
+    ],
+    "clinical": "Damage to the glossopharyngeal nerve or the otic ganglion reduces parotid secretion and leaves the mouth dry on that side, and the nerve is also tested through the gag reflex."
+  }
+}

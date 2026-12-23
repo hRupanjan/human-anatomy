@@ -1,0 +1,1151 @@
+{
+  "musculocutaneous-nerve": {
+    "summary": "Mixed nerve of the anterior arm that supplies the main elbow flexors, enables biceps-assisted supination and continues as the lateral cutaneous nerve of the forearm."
+  },
+  "deep-branch-of-ulnar-nerve": {
+    "function": "It supplies the hypothenar muscles other than palmaris brevis, as well as the interossei, third and fourth lumbricals, adductor pollicis and usually the deep head of flexor pollicis brevis.",
+    "details": [
+      [
+        "Origin",
+        "Terminal branch of the ulnar nerve at the wrist, root values C8 and T1"
+      ],
+      [
+        "Course",
+        "Passes between the pisiform and hook of hamate and crosses the deep palm with the deep palmar arch"
+      ],
+      [
+        "Motor",
+        "Abductor digiti minimi, flexor digiti minimi brevis, opponens digiti minimi, interossei, third and fourth lumbricals, adductor pollicis and usually the deep head of flexor pollicis brevis"
+      ],
+      [
+        "Sensory",
+        "No cutaneous supply. Gives articular branches to the wrist."
+      ]
+    ],
+    "clinical": "Compression confined to the deep branch, such as near a fracture of the hook of the hamate, can weaken intrinsic hand muscles while sparing skin sensation."
+  },
+  "palmar-branch-of-ulnar-nerve": {
+    "location": "It arises from the ulnar nerve in the distal forearm and becomes superficial near the palmar aspect of the wrist.",
+    "structure": "This small cutaneous branch descends separately from the ulnar nerve's terminal branches and supplies skin over the hypothenar region.",
+    "details": [
+      [
+        "Origin",
+        "Ulnar nerve in the distal forearm, root values C8 and T1"
+      ],
+      [
+        "Course",
+        "Descends towards the ulnar side of the wrist and becomes superficial to reach the skin"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Skin over the ulnar side of the palm, including the hypothenar eminence"
+      ]
+    ]
+  },
+  "ulnar-nerve": {
+    "structure": "It carries fibres chiefly from C8 and T1. In the arm it pierces the medial intermuscular septum and passes behind the medial epicondyle. It enters the forearm between the heads of flexor carpi ulnaris and descends deep to that muscle on flexor digitorum profundus before dividing at the wrist."
+  },
+  "dorsal-branch-of-ulnar-nerve": {
+    "function": "It supplies the dorsoulnar hand and the proximal dorsal skin of the little finger and ulnar half of the ring finger. Palmar digital nerves usually supply the dorsal tips and nail beds.",
+    "details": [
+      [
+        "Origin",
+        "Ulnar nerve about 5 cm proximal to the wrist, root values C8 and T1"
+      ],
+      [
+        "Course",
+        "Passes backwards beneath flexor carpi ulnaris and pierces the deep fascia to run along the ulnar side of the back of the wrist"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Dorsoulnar hand and proximal dorsal skin of the little finger and ulnar half of the ring finger"
+      ]
+    ]
+  },
+  "dorsal-digital-branches-of-ulnar-nerve": {
+    "function": "They carry sensation from the proximal dorsal skin of the little finger and the ulnar half of the ring finger. The palmar digital nerves usually supply the dorsal fingertips and nail beds.",
+    "details": [
+      [
+        "Origin",
+        "Dorsal branch of the ulnar nerve, root values C8 and T1"
+      ],
+      [
+        "Course",
+        "Run along the dorsum of the hand and digits with the dorsal digital arteries"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Proximal dorsal skin of the little finger and ulnar half of the ring finger"
+      ]
+    ]
+  },
+  "superior-lateral-brachial-cutaneous-nerve": {
+    "clinical": "Numbness over the lateral shoulder can indicate axillary nerve injury after shoulder dislocation or fracture of the surgical neck. Sensation can be preserved when the motor branches are affected."
+  },
+  "muscular-branches-of-radial-nerve": {
+    "structure": "The radial nerve supplies all three heads of triceps and anconeus in the arm. Near the elbow it gives branches to brachioradialis and extensor carpi radialis longus, and often a branch to the lateral part of brachialis.",
+    "clinical": "Triceps power is often preserved in humeral shaft fractures because some branches arise proximal to the injury. An axillary lesion can weaken elbow extension as well as wrist and finger extension."
+  },
+  "radial-nerve": {
+    "function": "It supplies triceps, anconeus, brachioradialis and extensor carpi radialis longus, and supplies most remaining forearm extensors through its deep branch. Its cutaneous branches supply the posterior arm and forearm, the dorsoradial hand and the proximal dorsal aspects of the radial digits.",
+    "details": [
+      [
+        "Origin",
+        "Posterior cord of the brachial plexus, root values C5 to T1"
+      ],
+      [
+        "Course",
+        "Runs in the radial groove of the humerus with the profunda brachii artery and pierces the lateral intermuscular septum to enter the anterior compartment"
+      ],
+      [
+        "Motor",
+        "Triceps brachii, anconeus, brachioradialis, extensor carpi radialis longus and most other forearm extensors through its deep branch"
+      ],
+      [
+        "Sensory",
+        "Posterior arm and forearm, dorsoradial hand and predominantly proximal dorsal skin of the lateral three and a half digits"
+      ]
+    ]
+  },
+  "deep-branch-of-radial-nerve": {
+    "structure": "It supplies supinator and commonly extensor carpi radialis brevis before continuing as the posterior interosseous nerve. The arcade of Frohse forms the proximal edge of the superficial part of supinator.",
+    "clinical": "Compression at the arcade of Frohse or injury near a displaced radial head can weaken finger and thumb extension. Wrist extension may deviate radially, and skin sensation is usually preserved."
+  },
+  "posterior-interosseous-nerve-of-forearm": {
+    "location": "It continues from the deep branch of the radial nerve beyond supinator, descends in the posterior forearm and ends in articular branches on the back of the wrist.",
+    "function": "It supplies the long finger and thumb extensors, abductor pollicis longus and extensor carpi ulnaris.",
+    "details": [
+      [
+        "Origin",
+        "Continuation of the deep branch of the radial nerve after supinator, root values C7 and C8"
+      ],
+      [
+        "Course",
+        "Descends along the interosseous membrane and ends on the back of the carpus in a small gangliform enlargement"
+      ],
+      [
+        "Motor",
+        "Extensor digitorum, extensor digiti minimi, extensor carpi ulnaris, abductor pollicis longus, extensor pollicis brevis, extensor pollicis longus and extensor indicis"
+      ],
+      [
+        "Sensory",
+        "No cutaneous supply. Gives proprioceptive and articular branches to the distal radioulnar joint and wrist."
+      ]
+    ],
+    "clinical": "Compression of the deep radial nerve at the arcade of Frohse or injury near a displaced radial head can produce finger and thumb drop with radial deviation on wrist extension and preserved skin sensation."
+  },
+  "dorsal-digital-branches-of-radial-nerve": {
+    "function": "They supply the proximal dorsoradial skin of the thumb, index and middle fingers and the radial half of the ring finger, with some variation. The distal dorsal skin of the fingers is usually supplied by palmar digital nerves.",
+    "details": [
+      [
+        "Origin",
+        "Superficial branch of the radial nerve"
+      ],
+      [
+        "Course",
+        "Run along the dorsum of the digits with the dorsal digital arteries"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Predominantly proximal dorsal skin of the radial three and a half digits"
+      ]
+    ]
+  },
+  "superficial-branch-of-radial-nerve": {
+    "summary": "Cutaneous terminal branch of the radial nerve supplying the dorsoradial hand and predominantly proximal dorsal skin of the radial digits.",
+    "function": "It carries sensation from the radial dorsum of the hand and the proximal dorsal skin of the radial three and a half digits. Palmar digital nerves supply most of the dorsal fingertips.",
+    "details": [
+      [
+        "Origin",
+        "Radial nerve near the lateral side of the elbow"
+      ],
+      [
+        "Course",
+        "Descends along the radial side of the forearm under brachioradialis and becomes subcutaneous in the distal forearm"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Dorsoradial hand and predominantly proximal dorsal skin of the lateral three and a half digits"
+      ]
+    ]
+  },
+  "superior-subscapular-nerve": {
+    "location": "It arises from the posterior cord in the axilla and enters the upper part of subscapularis from its axillary surface.",
+    "details": [
+      [
+        "Origin",
+        "Posterior cord of the brachial plexus, root values C5 and C6"
+      ],
+      [
+        "Course",
+        "Runs a short distance to the axillary surface of the upper part of subscapularis"
+      ],
+      [
+        "Motor",
+        "Upper part of subscapularis"
+      ],
+      [
+        "Sensory",
+        "None"
+      ]
+    ]
+  },
+  "common-palmar-digital-branches-of-median-nerve": {
+    "location": "They arise deep to the palmar aponeurosis after the median nerve leaves the carpal tunnel and head towards the finger clefts.",
+    "function": "They carry sensory fibres for the adjoining sides of the index and middle fingers and of the middle and ring fingers. A branch to the second lumbrical may arise from the nerve to the second cleft.",
+    "details": [
+      [
+        "Origin",
+        "Median nerve in the palm after it leaves the carpal tunnel"
+      ],
+      [
+        "Course",
+        "Run deep to the palmar aponeurosis towards the second and third finger clefts"
+      ],
+      [
+        "Motor",
+        "May give a branch to the second lumbrical"
+      ],
+      [
+        "Sensory",
+        "Adjoining sides of the index, middle and ring fingers through the proper palmar digital nerves"
+      ]
+    ]
+  },
+  "communicating-branch-of-median-nerve-with-ulnar-nerve": {
+    "details": [
+      [
+        "Origin",
+        "Usually runs from an ulnar common palmar digital nerve to a median common palmar digital nerve. Other patterns occur."
+      ],
+      [
+        "Course",
+        "Passes between the common palmar digital nerves in the palm"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Contributes fibres to the palmar digital nerves of the ring finger region"
+      ]
+    ]
+  },
+  "median-nerve": {
+    "details": [
+      [
+        "Origin",
+        "Lateral and medial cords of the brachial plexus, root values C5 to T1"
+      ],
+      [
+        "Course",
+        "Initially lateral to the brachial artery, it usually crosses anterior to it to reach its medial side in the cubital fossa. It enters the palm through the carpal tunnel."
+      ],
+      [
+        "Motor",
+        "Pronators, most forearm flexors, abductor pollicis brevis, opponens pollicis, usually the superficial head of flexor pollicis brevis, and the first two lumbricals"
+      ],
+      [
+        "Sensory",
+        "Palmar skin of the lateral three and a half digits and lateral palm, plus the dorsal fingertips of those digits"
+      ]
+    ]
+  },
+  "roots-of-brachial-plexus": {
+    "location": "They emerge between anterior and middle scalene in the neck and unite into trunks in the supraclavicular region."
+  },
+  "suprascapular-nerve": {
+    "structure": "It carries fibres chiefly from C5 and C6. At the suprascapular notch the nerve usually passes below the superior transverse scapular ligament and the artery above it. The nerve gives muscular branches to supraspinatus and infraspinatus and articular branches to the shoulder joints.",
+    "function": "It supplies supraspinatus for shoulder abduction and infraspinatus for lateral rotation. It also carries sensation from the glenohumeral and acromioclavicular joints."
+  },
+  "anterior-division-of-inferior-trunk-of-brachial-plexus": {
+    "details": [
+      [
+        "Origin",
+        "Inferior trunk of the brachial plexus, root values C8 and T1"
+      ],
+      [
+        "Course",
+        "Passes behind the clavicle into the axilla and continues as the medial cord"
+      ],
+      [
+        "Motor",
+        "Contributes fibres to intrinsic hand muscles and forearm flexors through the ulnar nerve and the medial root of the median nerve"
+      ],
+      [
+        "Sensory",
+        "Contributes fibres to the medial cutaneous nerves of the arm and forearm and to sensory branches of the ulnar and median nerves"
+      ]
+    ]
+  },
+  "posterior-division-of-inferior-trunk-of-brachial-plexus": {
+    "structure": "This division carries fibres from C8 and T1 into the posterior cord. They contribute to the radial nerve and can reach latissimus dorsi through the thoracodorsal nerve."
+  },
+  "middle-trunk-of-brachial-plexus": {
+    "location": "It lies in the supraclavicular part of the plexus in the posterior triangle of the neck, between the superior and inferior trunks.",
+    "details": [
+      [
+        "Origin",
+        "Anterior ramus of C7"
+      ],
+      [
+        "Course",
+        "Runs laterally from the interscalene space and divides behind the clavicle"
+      ],
+      [
+        "Divisions",
+        "Anterior division joins the anterior division of the superior trunk. Posterior division joins the posterior divisions of the superior and inferior trunks."
+      ],
+      [
+        "Supplies",
+        "C7 fibres to the lateral and posterior cords for extensor and flexor muscles of the forearm"
+      ]
+    ]
+  },
+  "anterior-division-of-superior-trunk-of-brachial-plexus": {
+    "summary": "Front division of the superior trunk, carrying C5 and C6 fibres that join the anterior division of the middle trunk to form the lateral cord.",
+    "function": "It carries motor fibres for anterior arm muscles through the musculocutaneous nerve and contributes to the lateral root of the median nerve. It also relays sensory fibres from parts of the lateral forearm and hand."
+  },
+  "superior-trunk-of-brachial-plexus": {
+    "details": [
+      [
+        "Origin",
+        "Union of the anterior rami of C5 and C6"
+      ],
+      [
+        "Course",
+        "Crosses the posterior triangle of the neck and divides behind the clavicle"
+      ],
+      [
+        "Branches",
+        "Nerve to subclavius and suprascapular nerve"
+      ],
+      [
+        "Divisions",
+        "The anterior division joins the anterior division of the middle trunk to form the lateral cord. The posterior division joins those of the other trunks to form the posterior cord."
+      ]
+    ]
+  },
+  "ilio-inguinal-nerve": {
+    "location": "It emerges from the lateral border of psoas major, crosses quadratus lumborum and iliacus and enters the inguinal canal by piercing internal oblique. It leaves the canal through the superficial inguinal ring.",
+    "function": "It supplies lower fibres of internal oblique and transversus abdominis and carries sensation from the upper medial thigh and nearby external genital skin. In males it can contribute to the afferent limb of the cremasteric reflex.",
+    "details": [
+      [
+        "Origin",
+        "Anterior ramus of L1"
+      ],
+      [
+        "Course",
+        "Crosses quadratus lumborum and iliacus, pierces transversus abdominis and internal oblique and exits through the superficial inguinal ring"
+      ],
+      [
+        "Motor",
+        "Lower fibres of internal oblique and transversus abdominis"
+      ],
+      [
+        "Sensory",
+        "Skin of the upper medial thigh, root of the penis and upper scrotum in males, or mons pubis and labia majora in females"
+      ]
+    ]
+  },
+  "iliohypogastric-nerve": {
+    "structure": "It usually carries L1 fibres and may receive a contribution from T12. A lateral cutaneous branch pierces the oblique muscles above the iliac crest, and an anterior cutaneous branch pierces the external oblique aponeurosis above the superficial inguinal ring."
+  },
+  "femoral-branch-of-genitofemoral-nerve": {
+    "location": "It descends on psoas major and passes beneath the inguinal ligament, briefly within the lateral part of the femoral sheath.",
+    "structure": "It carries fibres from L1 and L2 and pierces the anterior wall of the femoral sheath and the fascia lata to reach the skin over the femoral triangle.",
+    "function": "It carries sensation from a small patch of skin on the upper anterior thigh over the femoral triangle.",
+    "details": [
+      [
+        "Origin",
+        "Genitofemoral nerve, root values L1 and L2"
+      ],
+      [
+        "Course",
+        "Passes beneath the inguinal ligament and pierces the femoral sheath and fascia lata"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Skin over the upper part of the femoral triangle"
+      ]
+    ]
+  },
+  "genital-branch-of-genitofemoral-nerve": {
+    "structure": "It carries fibres from L1 and L2. In males it travels with the spermatic cord to the cremaster and scrotal skin. In females it accompanies the round ligament of the uterus and supplies skin of the mons pubis and labia majora.",
+    "details": [
+      [
+        "Origin",
+        "Genitofemoral nerve, root values L1 and L2"
+      ],
+      [
+        "Course",
+        "Passes through the deep inguinal ring and travels in the inguinal canal with the spermatic cord or round ligament of the uterus"
+      ],
+      [
+        "Motor",
+        "Cremaster muscle in males"
+      ],
+      [
+        "Sensory",
+        "Anterior scrotal skin in males, mons pubis and labia majora in females"
+      ]
+    ]
+  },
+  "posterior-branch-of-obturator-nerve": {
+    "summary": "Posterior branch of the obturator nerve that supplies obturator externus and the adductor part of adductor magnus and gives an articular branch to the knee.",
+    "function": "It supplies obturator externus and the adductor part of adductor magnus, and sometimes adductor brevis. Its articular branch carries sensation from the knee.",
+    "details": [
+      [
+        "Origin",
+        "Obturator nerve, root values L2 to L4"
+      ],
+      [
+        "Course",
+        "Pierces obturator externus and passes behind adductor brevis on the anterior surface of adductor magnus"
+      ],
+      [
+        "Motor",
+        "Obturator externus, adductor part of adductor magnus and sometimes adductor brevis"
+      ],
+      [
+        "Sensory",
+        "Articular branch to the knee joint"
+      ]
+    ],
+    "clinical": ""
+  },
+  "medial-crural-cutaneous-branches-of-saphenous-nerve": {
+    "function": "They carry sensation from the anteromedial leg and medial ankle, with variable extension along the medial border of the foot."
+  },
+  "medial-sural-cutaneous-nerve": {
+    "details": [
+      [
+        "Origin",
+        "Tibial nerve in the popliteal fossa, root values S1 and S2"
+      ],
+      [
+        "Course",
+        "Descends between the heads of gastrocnemius and usually joins a sural communicating branch from the common fibular nerve"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Contributes to sensation from the posterior calf and from the lateral ankle and foot through the sural nerve"
+      ]
+    ]
+  },
+  "saphenous-nerve": {
+    "location": "It arises from the posterior division of the femoral nerve and descends through the adductor canal. It leaves the canal by piercing its roof before the femoral vessels pass through the adductor hiatus, then descends along the medial leg.",
+    "structure": "It carries fibres from L3 and L4. It crosses from lateral to medial across the femoral artery, passes beneath sartorius and gives off infrapatellar and medial crural cutaneous branches.",
+    "function": "It supplies skin of the medial knee, anteromedial leg and medial ankle and can extend along the medial border of the foot.",
+    "details": [
+      [
+        "Origin",
+        "Posterior division of the femoral nerve, root values L3 and L4"
+      ],
+      [
+        "Course",
+        "Travels in the adductor canal, leaves through its roof and descends along the medial leg near the great saphenous vein"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Skin of the medial knee, medial leg and ankle, with variable extension along the medial border of the foot"
+      ]
+    ]
+  },
+  "sciatic-nerve": {
+    "details": [
+      [
+        "Origin",
+        "Sacral plexus, root values L4 to S3"
+      ],
+      [
+        "Course",
+        "Leaves the pelvis through the greater sciatic foramen below piriformis and descends in the posterior thigh deep to the long head of biceps femoris"
+      ],
+      [
+        "Motor",
+        "Semitendinosus, semimembranosus, both heads of biceps femoris, hamstring part of adductor magnus and all muscles of the leg and foot through its tibial and common fibular branches"
+      ],
+      [
+        "Sensory",
+        "Skin of most of the leg and foot through its tibial and common fibular branches, with no cutaneous supply to the thigh"
+      ]
+    ]
+  },
+  "common-fibular-nerve": {
+    "structure": "It carries fibres from L4 to S2. Its fibular component supplies the short head of biceps femoris in the thigh, usually before it separates from the tibial component. The common fibular nerve gives cutaneous and articular branches before dividing near the fibular neck.",
+    "clinical": "Its superficial position at the fibular neck makes it vulnerable to fractures, tight casts or prolonged leg crossing. Injury can cause foot drop and a high-stepping gait."
+  },
+  "deep-fibular-nerve": {
+    "clinical": "Compression beneath the ankle extensor retinaculum can cause first web space numbness and weakness of the short toe extensors. A more proximal lesion, such as in anterior compartment syndrome, can also weaken ankle dorsiflexion and long toe extension."
+  },
+  "muscular-branches-of-deep-fibular-nerve": {
+    "clinical": "A lesion in the anterior compartment can cause foot drop and weak toe extension. Compression at the ankle can spare the long dorsiflexors while weakening the short toe extensors."
+  },
+  "superficial-fibular-nerve": {
+    "clinical": "Entrapment where the nerve pierces the deep fascia can cause pain or numbness over the dorsum of the foot. A more proximal injury can also weaken foot eversion."
+  },
+  "common-plantar-digital-branches-of-lateral-plantar-nerve": {
+    "summary": "The common plantar digital branch of the lateral plantar nerve divides to supply the adjoining sides of the fourth and fifth toes.",
+    "location": "It runs forward in the sole from the superficial branch of the lateral plantar nerve towards the fourth interdigital space.",
+    "structure": "It divides into two proper plantar digital nerves for the adjacent sides of the fourth and fifth toes. It may communicate with the third common plantar digital branch of the medial plantar nerve.",
+    "function": "It carries sensation from the adjoining sides of the fourth and fifth toes.",
+    "details": [
+      [
+        "Origin",
+        "Superficial branch of the lateral plantar nerve, root values S1 and S2"
+      ],
+      [
+        "Course",
+        "Passes towards the cleft between the fourth and fifth toes and divides into two proper plantar digital nerves"
+      ],
+      [
+        "Motor",
+        "None"
+      ],
+      [
+        "Sensory",
+        "Skin of the adjoining sides of the fourth and fifth toes"
+      ]
+    ],
+    "clinical": "Damage to this branch can cause numbness on the adjoining sides of the fourth and fifth toes."
+  },
+  "lateral-plantar-nerve": {
+    "details": [
+      [
+        "Origin",
+        "Tibial nerve in the tarsal tunnel, root values S1 and S2"
+      ],
+      [
+        "Course",
+        "Passes obliquely forwards and laterally between flexor digitorum brevis and quadratus plantae, then divides into superficial and deep branches"
+      ],
+      [
+        "Motor",
+        "Quadratus plantae, abductor digiti minimi, flexor digiti minimi brevis, adductor hallucis, the second to fourth lumbricals and the interossei"
+      ],
+      [
+        "Sensory",
+        "Skin of the lateral sole and the lateral one and a half toes"
+      ]
+    ]
+  },
+  "proper-plantar-digital-branches-of-lateral-plantar-nerve": {
+    "summary": "Digital branches supplying the lateral side of the little toe and the adjoining sides of the fourth and fifth toes.",
+    "function": "They carry sensation from the lateral side of the little toe and the adjoining sides of the fourth and fifth toes. The branch to the lateral side of the little toe can also supply nearby intrinsic muscles.",
+    "details": [
+      [
+        "Origin",
+        "Superficial branch of the lateral plantar nerve, directly or via its common plantar digital branch"
+      ],
+      [
+        "Course",
+        "Run along the sides of the fourth and fifth toes in the sole"
+      ],
+      [
+        "Motor",
+        "The branch to the lateral side of the fifth toe can supply flexor digiti minimi brevis and interossei in the fourth intermetatarsal space"
+      ],
+      [
+        "Sensory",
+        "Skin of the lateral side of the fifth toe and the adjoining sides of the fourth and fifth toes"
+      ]
+    ]
+  },
+  "proper-plantar-digital-branches-of-medial-plantar-nerve": {
+    "summary": "Digital branches supplying the plantar skin of the medial three and a half toes and the skin over their dorsal tips.",
+    "location": "They arise directly from the medial plantar nerve or from one of its common plantar digital branches and run along the sides of the medial three and a half toes.",
+    "details": [
+      [
+        "Origin",
+        "Medial plantar nerve directly or via its common plantar digital branches, root values L4 and L5"
+      ],
+      [
+        "Course",
+        "Run along the sides of the medial three and a half toes in the sole"
+      ],
+      [
+        "Motor",
+        "The branch to the medial side of the great toe supplies flexor hallucis brevis"
+      ],
+      [
+        "Sensory",
+        "Plantar skin of the medial three and a half toes and the dorsal aspect of their distal phalanges"
+      ]
+    ]
+  },
+  "intercostal-nerves": {
+    "location": "In each intercostal space the main nerve usually runs in the costal groove below the intercostal vessels, between the internal and innermost intercostal layers. The lower intercostal nerves continue into the abdominal wall between internal oblique and transversus abdominis.",
+    "structure": "These are the anterior rami of T1 to T11. Most give lateral and anterior cutaneous branches. Most of the T1 anterior ramus joins the brachial plexus, and the lateral cutaneous branch of T2 forms the intercostobrachial nerve.",
+    "function": "They supply the intercostal, subcostal and transversus thoracis muscles and, at lower levels, muscles of the abdominal wall. They carry sensation from the trunk wall and its parietal lining, and T2 also supplies part of the upper medial arm.",
+    "details": [
+      [
+        "Origin",
+        "Anterior rami of thoracic spinal nerves T1 to T11"
+      ],
+      [
+        "Course",
+        "Run in the costal grooves below the intercostal vessels. The lower five continue between internal oblique and transversus abdominis."
+      ],
+      [
+        "Motor",
+        "Intercostal, subcostal and transversus thoracis muscles, and muscles of the abdominal wall at lower levels"
+      ],
+      [
+        "Sensory",
+        "Skin and parietal pleura of the thorax, abdominal wall skin and parietal peritoneum at lower levels, and upper medial arm via T2"
+      ]
+    ]
+  },
+  "anterior-semicircular-canal": {
+    "summary": "A vertical bony canal containing the duct that detects head rotation in an oblique plane shared with the opposite posterior canal.",
+    "function": "Hair cells in its duct respond to angular acceleration in the plane of the canal. The anterior canal is paired functionally with the posterior canal of the opposite ear.",
+    "details": [
+      [
+        "Type",
+        "Bony canal of the inner ear containing the anterior semicircular duct"
+      ],
+      [
+        "Openings",
+        "Ampullated end opens into the vestibule. The opposite end joins the posterior canal to form the crus commune."
+      ],
+      [
+        "Nerve supply",
+        "Vestibular nerve through its superior division"
+      ],
+      [
+        "Role",
+        "Detects angular acceleration in an oblique vertical plane"
+      ]
+    ]
+  },
+  "lateral-semicircular-canal": {
+    "location": "It lies in the petrous temporal bone and is tilted above the horizontal when the head is upright. Both ends open separately into the upper vestibule.",
+    "function": "Its duct detects angular acceleration in a near-horizontal plane and helps drive the horizontal vestibulo-ocular reflex."
+  },
+  "posterior-semicircular-canal": {
+    "summary": "A long vertical canal of the inner ear containing the duct that detects head rotation in an oblique plane shared with the opposite anterior canal.",
+    "function": "Hair cells in its duct respond to angular acceleration in the plane of the canal. It works with the anterior canal of the opposite ear to drive vertical and torsional eye movements.",
+    "details": [
+      [
+        "Type",
+        "Bony canal of the inner ear containing the posterior semicircular duct"
+      ],
+      [
+        "Openings",
+        "The ampullated end opens into the vestibule. The other end joins the anterior canal to form the crus commune."
+      ],
+      [
+        "Nerve supply",
+        "Vestibular nerve through its inferior division, by the posterior ampullary nerve"
+      ],
+      [
+        "Role",
+        "Detects angular acceleration in an oblique vertical plane"
+      ]
+    ],
+    "clinical": "It is the most common site of benign paroxysmal positional vertigo. Loose otoconia moving in the duct can cause brief vertigo and torsional upbeating nystagmus when the head changes position."
+  },
+  "vestibule-of-inner-ear": {
+    "location": "It lies in the petrous temporal bone, medial to the tympanic cavity, between the cochlea in front and the semicircular canals behind. The oval window is in its lateral wall.",
+    "details": [
+      [
+        "Type",
+        "Central cavity of the bony labyrinth of the inner ear"
+      ],
+      [
+        "Contents",
+        "Utricle and saccule of the membranous labyrinth"
+      ],
+      [
+        "Openings",
+        "Five openings to the semicircular canals, the oval window laterally and the opening to the scala vestibuli anteriorly"
+      ],
+      [
+        "Nerve supply",
+        "Vestibular nerve (CN VIII) through its superior and inferior divisions"
+      ],
+      [
+        "Role",
+        "Contains the receptors for linear acceleration and head position relative to gravity"
+      ]
+    ]
+  },
+  "lacrimal-gland": {
+    "structure": "The lateral horn of the levator palpebrae superioris aponeurosis divides this compound tubuloacinar gland into orbital and palpebral lobes. Ducts from the orbital lobe pass through the palpebral lobe, and the ducts open into the superolateral conjunctival fornix.",
+    "details": [
+      [
+        "Type",
+        "Compound tubuloacinar serous exocrine gland"
+      ],
+      [
+        "Parts",
+        "Orbital lobe and palpebral lobe"
+      ],
+      [
+        "Blood supply",
+        "Lacrimal artery from the ophthalmic artery"
+      ],
+      [
+        "Nerve supply",
+        "Parasympathetic fibres from the facial nerve via the greater petrosal nerve and pterygopalatine ganglion, then along branches of the trigeminal nerve. Sensory fibres run in the lacrimal nerve."
+      ],
+      [
+        "Ducts",
+        "Multiple ducts open into the superolateral conjunctival fornix"
+      ]
+    ]
+  },
+  "lacrimal-sac": {
+    "function": "It receives tears from the canaliculi and drains them into the nasolacrimal duct. Blinking changes pressure in the lacrimal passages through the action of orbicularis oculi.",
+    "details": [
+      [
+        "Parts",
+        "Closed rounded upper end, body and lower end continuous with the nasolacrimal duct"
+      ],
+      [
+        "Relations",
+        "Medial palpebral ligament lies anteriorly and the lacrimal part of orbicularis oculi crosses its deep surface"
+      ],
+      [
+        "Lining",
+        "Columnar epithelium with mucus-secreting goblet cells"
+      ],
+      [
+        "Role",
+        "Collects tears from the canaliculi and passes them to the nasolacrimal duct"
+      ]
+    ]
+  },
+  "nasolacrimal-duct": {
+    "clinical": "Obstruction of the duct causes watering of the eye. Congenital obstruction at the lower opening often causes persistent tearing or discharge, and a dacryocystocele can form when drainage is blocked at both ends."
+  },
+  "inferior-parathyroid-gland": {
+    "summary": "One of the lower pair of parathyroid glands. It secretes parathyroid hormone, which raises blood calcium when it falls.",
+    "clinical": "During thyroidectomy, loss of blood supply to multiple parathyroid glands can lead to hypocalcaemia with perioral tingling or muscle spasms. A parathyroid adenoma can cause primary hyperparathyroidism."
+  },
+  "superior-parathyroid-gland": {
+    "clinical": "Injury or devascularisation of several parathyroid glands during thyroidectomy can cause hypocalcaemia and tetany. A parathyroid adenoma can cause hypercalcaemia, renal stones and bone loss."
+  },
+  "meso-appendix": {
+    "structure": "It is a triangular double layer of peritoneum containing the appendicular artery and veins, lymphatics, autonomic fibres and variable amounts of fat. Its extent along the appendix varies and can stop short of the tip."
+  },
+  "greater-omentum": {
+    "structure": "It develops as a double sheet of peritoneum folded back on itself, giving four layers that usually fuse in the adult. Its ascending layers attach to the transverse colon and fuse with the transverse mesocolon. The fold contains variable amounts of fat."
+  },
+  "mesocolon": {
+    "details": [
+      [
+        "Parts",
+        "Ascending, transverse, descending and sigmoid mesocolons"
+      ],
+      [
+        "Contents",
+        "Colic branches of the superior and inferior mesenteric arteries and veins, lymph nodes, lymphatics and nerve plexuses"
+      ],
+      [
+        "Attachments",
+        "Posterior abdominal wall along the colon. The transverse and sigmoid mesocolons remain mobile."
+      ],
+      [
+        "Role",
+        "Supports the colon and transmits its blood supply, lymphatics and nerves"
+      ]
+    ]
+  },
+  "accessory-pancreatic-duct": {
+    "summary": "A variable duct in the head of the pancreas that can carry pancreatic juice to the minor duodenal papilla.",
+    "structure": "Also called the duct of Santorini, it derives from the dorsal pancreatic duct. It often communicates with the main pancreatic duct, and its opening at the minor papilla may be patent or closed.",
+    "clinical": "In pancreas divisum most pancreatic juice drains through the dorsal duct and minor papilla. This variant is often asymptomatic but is associated with recurrent pancreatitis in some patients."
+  },
+  "bile-duct": {
+    "structure": "Small intrahepatic ducts converge into the right and left hepatic ducts, which join to form the common hepatic duct. Its union with the cystic duct forms the common bile duct. The common bile duct usually joins the main pancreatic duct at or near the major duodenal papilla."
+  },
+  "epiglottis": {
+    "structure": "A leaf-shaped plate of elastic cartilage is attached to the thyroid cartilage by the thyroepiglottic ligament and to the hyoid by the hyoepiglottic ligament. The aryepiglottic folds run from its sides to the arytenoid region. Its lingual surface and the upper part of its laryngeal surface have stratified squamous epithelium, with respiratory epithelium over much of the lower laryngeal surface.",
+    "function": "It leaves the inlet open during breathing. During swallowing it folds backwards as the larynx rises, helping other laryngeal closures protect the airway."
+  },
+  "liver": {
+    "structure": "It has right, left, caudate and quadrate anatomical lobes and eight functional segments based on the branches of the portal vein, hepatic artery and bile ducts. Hepatocyte plates lie between sinusoids, and bile drains into canaliculi. A fibrous capsule encloses the liver, while peritoneum covers most of its surface apart from the bare area and other attachment sites."
+  },
+  "pancreas": {
+    "summary": "A gland behind the stomach that releases digestive enzymes and bicarbonate into the duodenum and hormones such as insulin and glucagon into the blood.",
+    "location": "Most of the gland lies retroperitoneally behind the stomach and lesser sac. Its head sits in the duodenal curve, its neck crosses the superior mesenteric vessels, and its tail passes in the splenorenal ligament to the splenic hilum.",
+    "function": "Acinar cells release digestive enzymes and inactive precursors such as trypsinogen, and duct cells release bicarbonate. Islet beta cells secrete insulin, alpha cells secrete glucagon and delta cells secrete somatostatin."
+  },
+  "pancreatic-duct": {
+    "summary": "The main pancreatic duct carries pancreatic juice to the duodenum. It usually joins the common bile duct near the major duodenal papilla.",
+    "structure": "The main pancreatic duct receives smaller ducts along its length. It usually joins the common bile duct to form the hepatopancreatic ampulla, but separate openings occur. The accessory duct may communicate with it and may open at the minor papilla.",
+    "details": [
+      [
+        "Origin",
+        "Begins in the tail of the pancreas and runs through the body and head"
+      ],
+      [
+        "Course",
+        "Usually joins the common bile duct near the major duodenal papilla in the second part of the duodenum"
+      ],
+      [
+        "Connections",
+        "Receives interlobular ducts along its length and often communicates with the accessory pancreatic duct"
+      ],
+      [
+        "Role",
+        "Transports exocrine pancreatic juice to the duodenum"
+      ]
+    ]
+  },
+  "uvula-of-palate": {
+    "clinical": "A bifid uvula can occur in isolation or with a submucous cleft palate. Severe swelling from angioedema can threaten the airway."
+  },
+  "vermiform-appendix": {
+    "summary": "A narrow, blind-ended tube arising from the caecum. Its wall contains abundant lymphoid tissue that contributes to gut immunity.",
+    "location": "It arises from the posteromedial wall of the caecum, below the ileocaecal junction. Its base is found where the three taeniae coli meet, and its tip may lie behind the caecum, in the pelvis or near the terminal ileum.",
+    "details": [
+      [
+        "Type",
+        "Blind-ended tubular diverticulum of the caecum"
+      ],
+      [
+        "Blood supply",
+        "Appendicular artery, usually arising from the ileocolic artery or one of its branches and running in the meso-appendix"
+      ],
+      [
+        "Nerve supply",
+        "Sympathetic fibres from the superior mesenteric plexus and parasympathetic fibres from the vagus"
+      ],
+      [
+        "Lymph drainage",
+        "Ileocolic and superior mesenteric lymph nodes"
+      ],
+      [
+        "Role",
+        "Gut-associated lymphoid tissue contributing to immune surveillance"
+      ]
+    ],
+    "clinical": "Appendicitis can follow luminal obstruction. Pain often begins near the umbilicus and localises to the right iliac fossa as the parietal peritoneum becomes inflamed."
+  },
+  "descending-colon": {
+    "location": "It extends from the left colic flexure below the spleen down the left posterior abdominal wall to the pelvic brim, where it becomes the sigmoid colon. It is usually secondarily retroperitoneal, with the left paracolic gutter lateral to it."
+  },
+  "duodenum": {
+    "structure": "It has superior, descending, horizontal and ascending parts. Only the proximal portion of the superior part is usually mobile and intraperitoneal. The major and minor duodenal papillae lie in the descending part, and the submucosa contains mucus-secreting Brunner glands."
+  },
+  "free-taenia": {
+    "clinical": "The free taenia can be followed along the caecum to locate the base of the appendix. Colonic diverticula often form where small vessels penetrate the muscle wall near the taeniae."
+  },
+  "jejunum": {
+    "structure": "It is an intraperitoneal tube with tall villi lined by enterocytes, goblet cells and enteroendocrine cells. Its circular folds are prominent, and its mesentery contains less fat, fewer arterial arcades and longer vasa recta than that of the ileum. Aggregated lymphoid nodules are more characteristic of the ileum."
+  },
+  "mesocolic-taenia": {
+    "structure": "It is a ribbon of longitudinal smooth muscle, one of the three taeniae coli. It follows the mesenteric attachment and is shorter than the colonic wall, helping form the haustra.",
+    "clinical": "Its position marks the attachment of the transverse mesocolon. Colonic diverticula often form where small vessels penetrate the muscle wall near the taeniae."
+  },
+  "omental-taenia": {
+    "clinical": "It marks the attachment of the greater omentum to the transverse colon. Colonic diverticula often form where small vessels penetrate the muscle wall near the taeniae."
+  },
+  "sigmoid-colon": {
+    "location": "It begins at the pelvic brim as the continuation of the descending colon and usually extends to the rectum at S3. The sigmoid mesocolon suspends the loop, whose position relative to the bladder, uterus and small bowel varies.",
+    "structure": "It is a variable intraperitoneal loop with taeniae coli, haustra and omental appendices. The sigmoid mesocolon allows greater movement in the middle of the loop, while its ends are relatively fixed.",
+    "function": "It absorbs water and electrolytes and moves faecal contents into the rectum."
+  },
+  "transverse-colon": {
+    "details": [
+      [
+        "Type",
+        "Part of the large intestine, intraperitoneal and suspended by the transverse mesocolon"
+      ],
+      [
+        "Blood supply",
+        "Mainly the middle colic artery proximally and the left colic artery distally, with links through the marginal artery"
+      ],
+      [
+        "Nerve supply",
+        "Sympathetic fibres via the superior and inferior mesenteric plexuses, with vagal parasympathetic supply proximally and pelvic splanchnic supply distally"
+      ],
+      [
+        "Lymph drainage",
+        "Middle colic and superior mesenteric nodes proximally, and left colic and inferior mesenteric nodes distally"
+      ],
+      [
+        "Role",
+        "Absorbs water and electrolytes and propels faeces toward the descending colon"
+      ]
+    ]
+  },
+  "anterior-lateral-segment-of-liver-vi": {
+    "summary": "Couinaud segment VI is the inferior segment of the right posterior section of the liver, below segment VII.",
+    "location": "It occupies the posteroinferior right liver, beneath segment VII and posterior to segment V, near the right kidney and the right colic flexure.",
+    "details": [
+      [
+        "Segment",
+        "Segment VI of the liver (Couinaud classification)"
+      ],
+      [
+        "Position",
+        "Inferior part of the right posterior section, below segment VII"
+      ],
+      [
+        "Vascular inflow",
+        "Right posterior branch of the portal vein and the corresponding branch of the right hepatic artery"
+      ],
+      [
+        "Biliary drainage",
+        "Right posterior sectoral bile duct"
+      ],
+      [
+        "Venous drainage",
+        "Tributaries of the right hepatic vein, with variable additional drainage into the inferior vena cava"
+      ]
+    ],
+    "clinical": "It can be removed as a distinct anatomical segment during liver resection."
+  },
+  "anterior-medial-segment-of-liver-v": {
+    "summary": "Couinaud segment V is the inferior segment of the right anterior section of the liver. It lies below segment VIII and borders the gallbladder fossa.",
+    "location": "It occupies the inferior part of the right anterior section, below segment VIII and anterior to segment VI. The gallbladder fossa lies along its boundary with segment IVb.",
+    "details": [
+      [
+        "Segment",
+        "Segment V of the liver (Couinaud classification)"
+      ],
+      [
+        "Position",
+        "Inferior part of the right anterior section, below segment VIII"
+      ],
+      [
+        "Vascular inflow",
+        "Right anterior branch of the portal vein and the corresponding branch of the right hepatic artery"
+      ],
+      [
+        "Biliary drainage",
+        "Right anterior sectoral bile duct"
+      ],
+      [
+        "Venous drainage",
+        "Tributaries of the middle and right hepatic veins"
+      ]
+    ]
+  },
+  "left-medial-segment-of-liver-iv": {
+    "summary": "Couinaud segment IV is the medial section of the functional left liver. Its inferior subdivision includes the quadrate lobe.",
+    "location": "It lies between the umbilical fissure on the left and the main portal fissure on the right. IVa is the superior subdivision and IVb the inferior subdivision adjoining the gallbladder fossa and porta hepatis.",
+    "details": [
+      [
+        "Segment",
+        "Segment IV, subdivided into superior IVa and inferior IVb (Couinaud classification)"
+      ],
+      [
+        "Position",
+        "Left medial section between the umbilical and main portal fissures. The quadrate lobe lies in IVb."
+      ],
+      [
+        "Vascular inflow",
+        "Medial branches of the left portal vein and corresponding branches of the left hepatic artery"
+      ],
+      [
+        "Biliary drainage",
+        "Left medial sectoral bile duct"
+      ],
+      [
+        "Venous drainage",
+        "Mainly tributaries of the middle hepatic vein, with variable drainage to the left hepatic vein"
+      ]
+    ]
+  },
+  "posterior-lateral-segment-of-liver-vii": {
+    "summary": "Couinaud segment VII is the superior segment of the right posterior section of the liver, above segment VI.",
+    "clinical": "Its high posterior position beneath the diaphragm and near the bare area can make surgical exposure difficult."
+  },
+  "posterior-medial-segment-of-liver-viii": {
+    "summary": "Couinaud segment VIII is the superior segment of the right anterior section of the liver. It lies above segment V near the hepatic dome.",
+    "location": "It occupies the superior part of the right anterior section, beneath the diaphragm, above segment V and anterior to segment VII.",
+    "details": [
+      [
+        "Segment",
+        "Segment VIII of the liver (Couinaud classification)"
+      ],
+      [
+        "Position",
+        "Superior part of the right anterior section, above segment V"
+      ],
+      [
+        "Vascular inflow",
+        "Right anterior branch of the portal vein and corresponding branch of the right hepatic artery"
+      ],
+      [
+        "Biliary drainage",
+        "Right anterior sectoral bile duct"
+      ],
+      [
+        "Venous drainage",
+        "Tributaries of the middle and right hepatic veins"
+      ]
+    ],
+    "clinical": "Its location high under the diaphragm and between major hepatic veins matters when planning liver resection."
+  },
+  "gingiva": {
+    "details": [
+      [
+        "Type",
+        "Masticatory mucosa, with mostly keratinised or parakeratinised oral epithelium"
+      ],
+      [
+        "Parts",
+        "Marginal, attached and interdental gingiva"
+      ],
+      [
+        "Blood supply",
+        "Superior and inferior alveolar arteries and gingival branches of the labial, buccal and lingual vessels"
+      ],
+      [
+        "Nerve supply",
+        "Maxillary gingiva receives superior alveolar, palatine and nasopalatine branches of V2. Mandibular gingiva receives buccal, mental and lingual branches of V3."
+      ],
+      [
+        "Role",
+        "Protects the periodontium and seals around the necks of the teeth"
+      ]
+    ]
+  },
+  "parotid-duct": {
+    "structure": "The duct is formed by the union of ducts within the parotid gland. It runs superficial to masseter, turns medially through the buccal fat and pierces buccinator before opening into the vestibule."
+  },
+  "parotid-gland": {
+    "structure": "It is a lobulated serous gland enclosed in parotid fascia. The facial nerve divides within the gland, forming a surgical plane between its superficial and deep parts. The retromandibular vein and external carotid artery lie deeper, and the duct emerges from the anterior border.",
+    "details": [
+      [
+        "Type",
+        "Largest salivary gland, paired serous compound tubuloacinar gland"
+      ],
+      [
+        "Structures within the gland",
+        "Facial nerve, retromandibular vein and external carotid artery, from lateral to medial. The artery divides into the superficial temporal and maxillary arteries within the gland."
+      ],
+      [
+        "Blood supply",
+        "Branches of the external carotid artery, including the superficial temporal and posterior auricular arteries"
+      ],
+      [
+        "Nerve supply",
+        "Parasympathetic secretomotor fibres from the glossopharyngeal nerve via the otic ganglion and auriculotemporal nerve"
+      ],
+      [
+        "Duct",
+        "Parotid duct opens into the vestibule opposite the maxillary second molar"
+      ]
+    ],
+    "clinical": "The facial nerve can be injured during parotid surgery. Regenerating salivary nerve fibres can grow into the skin and cause gustatory sweating."
+  },
+  "sublingual-gland": {
+    "structure": "It is a diffuse, predominantly mucous gland. Numerous small ducts of Rivinus open along the sublingual fold. A larger duct of Bartholin, when present, may join the submandibular duct or open separately near the sublingual caruncle.",
+    "details": [
+      [
+        "Type",
+        "Smallest paired major salivary gland, mixed but predominantly mucous and unencapsulated"
+      ],
+      [
+        "Ducts",
+        "Small ducts open along the sublingual fold. A larger duct may join the submandibular duct or open separately."
+      ],
+      [
+        "Blood supply",
+        "Sublingual and submental arteries"
+      ],
+      [
+        "Nerve supply",
+        "Parasympathetic secretomotor fibres from the facial nerve via the chorda tympani and submandibular ganglion, and sensory fibres from the lingual nerve"
+      ],
+      [
+        "Role",
+        "Produces mucous saliva that lubricates the floor of the mouth"
+      ]
+    ]
+  },
+  "submandibular-duct": {
+    "structure": "It is about 5 cm long and lies above the hypoglossal nerve on hyoglossus. The lingual nerve passes around its underside from lateral to medial. It may receive the larger sublingual duct before opening at the sublingual caruncle.",
+    "function": "It drains saliva from the submandibular gland and, when the major sublingual duct joins it, some saliva from the sublingual gland."
+  },
+  "submandibular-gland": {
+    "structure": "It is a mixed branched tubuloacinar gland with predominantly serous acini and a fascial capsule. Its superficial and deep parts meet around the posterior border of mylohyoid. The duct arises from the deep part and runs forward in the floor of the mouth.",
+    "details": [
+      [
+        "Type",
+        "Paired mixed branched tubuloacinar salivary gland, with serous acini predominating"
+      ],
+      [
+        "Parts",
+        "Superficial and deep parts that are continuous around the posterior border of mylohyoid"
+      ],
+      [
+        "Blood supply",
+        "Facial and lingual arteries"
+      ],
+      [
+        "Nerve supply",
+        "Parasympathetic secretomotor fibres from the facial nerve via the chorda tympani and submandibular ganglion, and sensory fibres from the lingual nerve"
+      ],
+      [
+        "Duct",
+        "Submandibular duct drains the gland into the sublingual caruncle"
+      ]
+    ],
+    "clinical": "The submandibular gland is the major salivary gland most commonly affected by stones. Surgical removal risks injury to the marginal mandibular branch of the facial nerve, the lingual nerve and the hypoglossal nerve."
+  },
+  "tongue": {
+    "details": [
+      [
+        "Parts",
+        "Apex, body, root and dorsum, with the terminal sulcus separating oral and pharyngeal regions"
+      ],
+      [
+        "Muscles",
+        "Intrinsic longitudinal, transverse and vertical muscles and extrinsic genioglossus, hyoglossus, styloglossus and palatoglossus"
+      ],
+      [
+        "Motor nerve supply",
+        "Hypoglossal nerve to all muscles except palatoglossus, which is supplied by the vagus"
+      ],
+      [
+        "Sensory supply",
+        "Anterior two thirds: lingual nerve for general sensation and chorda tympani for taste, except at the vallate papillae. Glossopharyngeal nerve supplies the vallate papillae and posterior third, and the vagus supplies the region near the epiglottis."
+      ],
+      [
+        "Blood supply",
+        "Lingual artery with contributions from the facial and ascending pharyngeal arteries"
+      ]
+    ]
+  }
+}

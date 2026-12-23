@@ -1,0 +1,366 @@
+{
+  "oculomotor-nerve-iii": {
+    "summary": "The third cranial nerve, supplying most of the extraocular muscles and carrying parasympathetic fibres to the sphincter pupillae and ciliary muscle. It controls eye movement, pupil constriction and lens accommodation.",
+    "location": "Arises in the midbrain at the level of the superior colliculus and leaves through the interpeduncular fossa. It passes between the posterior cerebral and superior cerebellar arteries, runs in the lateral wall of the cavernous sinus and enters the orbit through the superior orbital fissure.",
+    "structure": "It has somatic motor fibres from the oculomotor nucleus and parasympathetic fibres from the Edinger-Westphal nucleus. In the orbit it divides into a superior division, supplying the superior rectus and levator palpebrae superioris, and an inferior division, supplying the medial rectus, inferior rectus and inferior oblique and carrying parasympathetic fibres to the ciliary ganglion.",
+    "function": "It moves the eye upwards, downwards and inwards, elevates the upper eyelid, constricts the pupil and increases the curvature of the lens for near vision.",
+    "details": [
+      ["Origin", "Oculomotor and Edinger-Westphal nuclei in the midbrain"],
+      ["Course", "Interpeduncular fossa, cavernous sinus, superior orbital fissure"],
+      ["Motor", "Superior, inferior and medial recti, inferior oblique and levator palpebrae superioris"],
+      ["Parasympathetic", "Sphincter pupillae and ciliary muscle through the ciliary ganglion"],
+      ["Sensory", "Proprioceptive fibres from the extraocular muscles"]
+    ],
+    "clinical": "Compression of the oculomotor nerve, for example by a posterior communicating artery aneurysm or uncal herniation, causes a painful third nerve palsy with a dilated fixed pupil and a drooping eyelid, whereas microvascular ischaemic palsy often spares the pupil."
+  },
+  "olfactory-nerve-i": {
+    "summary": "The first cranial nerve, formed by axons of olfactory receptor neurons in the nasal mucosa that pass to the olfactory bulb. It carries the sense of smell.",
+    "location": "In the roof of the nasal cavity and superior nasal septum, where bipolar olfactory receptor neurons lie in the olfactory epithelium. Their axons pass through the cribriform plate of the ethmoid bone to reach the olfactory bulb on the inferior surface of the frontal lobe.",
+    "structure": "It is not a single nerve trunk but a collection of small bundles of unmyelinated axons, the fila olfactoria, joined by Schwann cells and surrounded by meninges as they cross the cribriform plate. The axons synapse in the olfactory bulb, which continues as the olfactory tract to the olfactory cortex.",
+    "function": "It detects odour molecules and carries olfactory information to the olfactory bulb and primary olfactory cortex, with connections to the amygdala and entorhinal cortex for emotional and memory associations.",
+    "details": [
+      ["Origin", "Bipolar olfactory receptor neurons in the olfactory epithelium"],
+      ["Course", "Fila olfactoria through the cribriform plate to the olfactory bulb"],
+      ["Sensory", "Special sense of smell"],
+      ["Motor", "None"],
+      ["Role", "Olfactory perception and limbic associations of smell"]
+    ],
+    "clinical": "Head injury with fracture of the cribriform plate can tear the fila olfactoria and cause anosmia, sometimes with cerebrospinal fluid rhinorrhoea. Olfactory groove meningiomas and Kallmann syndrome also damage or fail to develop the pathway."
+  },
+  "optic-nerve-ii": {
+    "summary": "The second cranial nerve, formed by axons of retinal ganglion cells, carries visual information from the eye to the brain. It is really a tract of the central nervous system and is surrounded by meninges.",
+    "location": "Leaves the back of the eyeball at the optic disc, passes through the optic canal of the sphenoid bone into the middle cranial fossa and runs backwards to the optic chiasm. It lies above the ophthalmic artery and medial to the internal carotid artery near the chiasm.",
+    "structure": "It is a thick myelinated nerve composed of about a million retinal ganglion cell axons, with a covering of dura, arachnoid and pia mater and a subarachnoid space continuous with that of the brain. The central retinal vessels run within it to the retina.",
+    "function": "It carries visual information from the retina to the optic chiasm and serves as the afferent limb of the pupillary light reflex.",
+    "details": [
+      ["Origin", "Retinal ganglion cells of the retina"],
+      ["Course", "Optic canal to the optic chiasm"],
+      ["Sensory", "Special sense of vision and afferent pupillary light reflex"],
+      ["Motor", "None"],
+      ["Relations", "Surrounded by meninges and subarachnoid cerebrospinal fluid"]
+    ],
+    "clinical": "Raised intracranial pressure is transmitted along the subarachnoid space and causes papilloedema. The optic nerve is affected by optic neuritis in multiple sclerosis, by glaucoma at the disc and by trauma or orbital tumours."
+  },
+  "anterior-division-of-mandibular-nerve": {
+    "summary": "The smaller anterior division of the mandibular nerve, lying in the infratemporal fossa. It is mainly motor and supplies the muscles of mastication, while its buccal branch is sensory.",
+    "location": "In the infratemporal fossa, arising from the mandibular division of the trigeminal nerve below the foramen ovale. It passes medial to the lateral pterygoid muscle and divides into its branches near the anterior aspect of the joint.",
+    "structure": "It gives off the masseteric nerve, two deep temporal nerves and the nerve to lateral pterygoid, and continues as the buccal nerve, also called the long buccal nerve. The motor fibres come from the motor root of the trigeminal nerve.",
+    "function": "It supplies the muscles of mastication, including temporalis, masseter and lateral pterygoid, and its buccal branch carries sensation from the cheek and buccal mucosa.",
+    "details": [
+      ["Origin", "Mandibular division of the trigeminal nerve (V3)"],
+      ["Motor", "Masseter, temporalis and lateral pterygoid muscles through its branches"],
+      ["Sensory", "Buccal nerve to the skin and mucosa of the cheek"],
+      ["Course", "Infratemporal fossa, medial to the lateral pterygoid"],
+      ["Role", "Chewing and sensation from the cheek"]
+    ],
+    "clinical": "It is tested clinically by assessing jaw closure and lateral movement of the mandible, and its buccal branch is blocked separately during dental procedures on the lower cheek teeth."
+  },
+  "buccal-nerve": {
+    "summary": "The long buccal nerve is the sensory branch of the anterior division of the mandibular nerve. It supplies the skin and mucosa of the cheek and the buccal gingiva of the lower molar teeth.",
+    "location": "Arises in the infratemporal fossa from the anterior division of the mandibular nerve, passes between the two heads of the lateral pterygoid muscle and descends deep to the tendon of temporalis. It crosses the buccinator muscle and branches in the cheek.",
+    "structure": "It is mainly sensory and should not be confused with the buccal branch of the facial nerve, which is motor to buccinator. Its fibres run close to the buccinator and the buccal fat pad before reaching the mucosa and skin.",
+    "function": "It carries general sensation from the skin of the cheek, the buccal mucosa and the buccal gingiva of the lower molar region, but it does not supply the buccinator muscle.",
+    "details": [
+      ["Origin", "Anterior division of the mandibular nerve (V3)"],
+      ["Course", "Between the heads of lateral pterygoid, deep to temporalis, across buccinator"],
+      ["Sensory", "Skin and mucosa of the cheek and buccal gingiva of lower molars"],
+      ["Motor", "None (the buccinator is supplied by the facial nerve)"],
+      ["Role", "Sensation from the cheek and lower molar gingiva"]
+    ],
+    "clinical": "It is blocked as the long buccal nerve during extractions of lower molars, and it can be injured during third molar surgery or excision of buccal lesions, causing numbness of the cheek."
+  },
+  "inferior-alveolar-nerve": {
+    "summary": "A large sensory branch of the posterior division of the mandibular nerve that runs through the mandibular canal. It supplies the lower teeth and gingiva and ends as the mental and incisive nerves.",
+    "location": "Arises in the infratemporal fossa from the posterior division of V3, runs downwards medial to the lateral pterygoid and enters the mandibular foramen on the medial side of the ramus. It travels forwards in the mandibular canal and divides near the premolars.",
+    "structure": "It gives off dental and interdental branches to the lower molar and premolar teeth and their gingiva, the mylohyoid nerve before entering the canal, and terminates as the mental nerve, which exits at the mental foramen, and the incisive nerve, which continues within the bone.",
+    "function": "It carries general sensation from the lower teeth, their periodontal ligaments and gingiva, and from the lower lip and chin through the mental nerve.",
+    "details": [
+      ["Origin", "Posterior division of the mandibular nerve (V3)"],
+      ["Course", "Infratemporal fossa, mandibular foramen, mandibular canal"],
+      ["Sensory", "Lower teeth and gingiva, lower lip and chin via the mental nerve"],
+      ["Motor", "None; the nerve to mylohyoid arises separately and supplies mylohyoid and anterior digastric"],
+      ["Role", "Sensation from the lower jaw and teeth"]
+    ],
+    "clinical": "It is the main nerve anaesthetised in an inferior alveolar nerve block for lower dental treatment. The nerve is at risk during third molar extraction and mandibular fractures, and injury causes numbness of the lower lip and chin."
+  },
+  "lingual-nerve": {
+    "summary": "A branch of the mandibular nerve that supplies general sensation to the anterior two thirds of the tongue and the floor of the mouth. The chorda tympani joins it and adds taste and parasympathetic fibres.",
+    "location": "Arises in the infratemporal fossa from the posterior division of V3, runs downwards medial to the inferior alveolar nerve and lateral to the medial pterygoid. It passes below the submandibular duct and enters the substance of the tongue.",
+    "structure": "It is a mixed nerve in the sense that it carries general sensory fibres from V3 and, after joining with the chorda tympani in the infratemporal fossa, special sensory and parasympathetic fibres from the facial nerve. It lies close to the mandibular third molar and the submandibular gland and duct.",
+    "function": "It carries touch, pain and temperature from the anterior two thirds of the tongue, the floor of the mouth and the lingual gingiva of the lower teeth, and distributes taste and parasympathetic fibres from the chorda tympani to the tongue and salivary glands.",
+    "details": [
+      ["Origin", "Posterior division of the mandibular nerve (V3)"],
+      ["Course", "Infratemporal fossa, medial to the mandible, floor of the mouth to the tongue"],
+      ["Sensory", "General sensation from the anterior two thirds of the tongue, floor of the mouth and lingual gingiva; taste via the chorda tympani"],
+      ["Motor", "Parasympathetic fibres via the chorda tympani to the submandibular and sublingual glands"],
+      ["Relations", "Lower third molar, submandibular duct and gland"]
+    ],
+    "clinical": "It is at risk during third molar extraction and submandibular surgery, and injury causes numbness and loss of taste on the anterior two thirds of the tongue."
+  },
+  "maxillary-nerve": {
+    "summary": "The second division of the trigeminal nerve, purely sensory, supplying the midface, upper teeth, palate, nasal cavity and maxillary sinus. It leaves the skull through the foramen rotundum.",
+    "location": "Arises from the trigeminal ganglion in the middle cranial fossa, passes through the foramen rotundum into the pterygopalatine fossa, then enters the orbit through the inferior orbital fissure and runs in the infraorbital canal. It exits onto the face through the infraorbital foramen.",
+    "structure": "It gives off meningeal, zygomatic, posterior superior alveolar, palatine, nasopalatine and pharyngeal branches, and continues as the infraorbital nerve, which supplies the lower eyelid, cheek, upper lip and anterior upper teeth through its labial, palpebral and nasal branches.",
+    "function": "It carries sensation from the skin of the midface, lower eyelid, side of the nose and upper lip, the upper teeth and gingiva, the palate, nasal cavity and maxillary sinus.",
+    "details": [
+      ["Origin", "Trigeminal ganglion"],
+      ["Course", "Foramen rotundum, pterygopalatine fossa, inferior orbital fissure, infraorbital canal and foramen"],
+      ["Sensory", "Midface, lower eyelid, upper lip, upper teeth, palate, nasal cavity and maxillary sinus"],
+      ["Motor", "None"],
+      ["Branches", "Meningeal, zygomatic, posterior superior alveolar, palatine, nasopalatine, infraorbital"]
+    ],
+    "clinical": "It is involved in trigeminal neuralgia and can be blocked in the pterygopalatine fossa for maxillary surgery or pain control. Fractures of the orbital floor may injure the infraorbital nerve, causing numbness of the cheek and upper lip."
+  },
+  "meningeal-branch-of-maxillary-nerve": {
+    "summary": "A small sensory branch of the maxillary nerve that supplies the dura mater of the middle cranial fossa. It is also called the middle meningeal nerve.",
+    "location": "Arises from the maxillary nerve in the pterygopalatine fossa or near the foramen rotundum, passes backwards through the foramen rotundum or the floor of the middle cranial fossa. It runs with branches of the middle meningeal artery to reach the dura.",
+    "structure": "It is a fine nerve containing sensory fibres only, given off before the maxillary nerve enters the orbit. Its size and exact origin vary between individuals.",
+    "function": "It carries sensory information, including pain, from the dura mater of the middle cranial fossa, contributing to dural headache and referred facial pain.",
+    "details": [
+      ["Origin", "Maxillary nerve (V2)"],
+      ["Course", "From the pterygopalatine fossa back to the middle cranial fossa dura"],
+      ["Sensory", "Dura mater of the middle cranial fossa"],
+      ["Motor", "None"],
+      ["Role", "Dural sensation and referred pain"]
+    ],
+    "clinical": ""
+  },
+  "mental-nerve": {
+    "summary": "The terminal sensory branch of the inferior alveolar nerve that emerges at the mental foramen. It supplies the skin of the chin and lower lip and the labial gingiva of the anterior lower teeth.",
+    "location": "In the mandible, arising from the inferior alveolar nerve near the premolar region and exiting through the mental foramen on the anterolateral surface of the mandible. It divides into branches that spread over the chin and lower lip.",
+    "structure": "It is a purely sensory nerve with several branches, some passing upwards to the lower lip and others downwards to the chin. It is accompanied by the mental vessels at the foramen.",
+    "function": "It carries touch, pain and temperature sensation from the skin of the chin and lower lip and from the labial gingiva of the lower incisors and canines.",
+    "details": [
+      ["Origin", "Inferior alveolar nerve"],
+      ["Course", "Mandibular canal, mental foramen, chin and lower lip"],
+      ["Sensory", "Skin of the chin and lower lip; labial gingiva of anterior lower teeth"],
+      ["Motor", "None"],
+      ["Role", "Sensation from the lower lip and chin"]
+    ],
+    "clinical": "It is blocked at the mental foramen for procedures on the lower lip and anterior teeth, and it can be injured during implant placement or mandibular surgery, causing numbness of the lower lip and chin."
+  },
+  "motor-root-of-trigeminal-nerve": {
+    "summary": "The smaller motor root of the trigeminal nerve, also called the portio minor, which joins the mandibular division. It supplies the muscles of mastication and several smaller muscles.",
+    "location": "Leaves the pons at the mid-pontine level medial to the sensory root, passes beneath the trigeminal ganglion in Meckel cave and leaves the skull through the foramen ovale. It joins the mandibular nerve just below the skull base.",
+    "structure": "It arises from the motor nucleus of the trigeminal nerve in the pons and contains branchial motor fibres only. It runs with the mandibular division and distributes fibres to the muscles of mastication and to the mylohyoid, anterior belly of digastric, tensor tympani and tensor veli palatini.",
+    "function": "It controls chewing through the temporalis, masseter, medial and lateral pterygoids, assists in opening the mouth and tensing the eardrum and palate, and controls the mylohyoid and anterior digastric.",
+    "details": [
+      ["Origin", "Motor nucleus of the trigeminal nerve in the pons"],
+      ["Course", "Pons, Meckel cave, foramen ovale, joins the mandibular nerve"],
+      ["Motor", "Muscles of mastication, mylohyoid, anterior belly of digastric, tensor tympani, tensor veli palatini"],
+      ["Sensory", "None"],
+      ["Role", "Motor innervation for chewing and related muscles"]
+    ],
+    "clinical": "A lesion of the motor root or motor nucleus causes weakness of jaw closure on the same side, with the jaw deviating towards the weak side on opening. It is spared in most sensory trigeminal neuropathies."
+  },
+  "nerve-to-mylohyoid-muscle": {
+    "summary": "A small motor branch of the inferior alveolar nerve given off just before it enters the mandibular foramen. It supplies the mylohyoid and the anterior belly of the digastric.",
+    "location": "In the infratemporal fossa and medial aspect of the mandible, arising from the inferior alveolar nerve near the mandibular foramen. It runs downwards and forwards in the mylohyoid groove of the mandible and reaches the mylohyoid muscle.",
+    "structure": "It contains branchial motor fibres from the motor root of the trigeminal nerve. It may arise from the mandibular nerve before the inferior alveolar nerve or from the inferior alveolar nerve itself, and its course in the mylohyoid groove varies.",
+    "function": "It supplies the mylohyoid muscle, which elevates the floor of the mouth and hyoid during swallowing, and the anterior belly of the digastric, which helps open the mouth and elevate the hyoid.",
+    "details": [
+      ["Origin", "Inferior alveolar nerve, with fibres from the motor root of the trigeminal nerve"],
+      ["Course", "Downwards in the mylohyoid groove of the mandible"],
+      ["Motor", "Mylohyoid and anterior belly of digastric muscles"],
+      ["Sensory", "None"],
+      ["Role", "Elevation of the floor of the mouth and hyoid, and jaw opening"]
+    ],
+    "clinical": "It is usually spared by an inferior alveolar nerve block given at the mandibular foramen, and it is a landmark during surgery on the medial aspect of the mandible and submandibular region."
+  },
+  "ophthalmic-nerve": {
+    "summary": "The first division of the trigeminal nerve, purely sensory, supplying the forehead, upper eyelid, cornea, nasal dorsum and anterior cranial dura. It passes through the cavernous sinus and superior orbital fissure.",
+    "location": "Arises from the trigeminal ganglion in the middle cranial fossa, runs forwards in the lateral wall of the cavernous sinus below the oculomotor and trochlear nerves, and enters the orbit through the superior orbital fissure. It divides into lacrimal, frontal and nasociliary branches.",
+    "structure": "It is the smallest of the three trigeminal divisions and contains sensory fibres only. The frontal nerve divides into supraorbital and supratrochlear nerves, the nasociliary nerve gives ethmoidal, infratrochlear and long ciliary branches, and the lacrimal nerve supplies the lacrimal gland region.",
+    "function": "It carries sensation from the skin of the forehead and scalp, upper eyelid, cornea and conjunctiva, side of the nose and nasal cavity, and from the dura of the anterior cranial fossa; corneal fibres form the afferent limb of the corneal reflex.",
+    "details": [
+      ["Origin", "Trigeminal ganglion"],
+      ["Course", "Cavernous sinus, superior orbital fissure, orbit"],
+      ["Sensory", "Forehead, scalp, upper eyelid, cornea, nasal dorsum and anterior cranial dura"],
+      ["Motor", "None"],
+      ["Branches", "Lacrimal, frontal (supraorbital, supratrochlear), nasociliary (ethmoidal, infratrochlear, ciliary)"]
+    ],
+    "clinical": "Herpes zoster ophthalmicus affects the ophthalmic division and can threaten vision through corneal involvement. The ophthalmic nerve carries the afferent limb of the corneal reflex, and it is blocked for forehead and ocular surgery."
+  },
+  "posterior-division-of-mandibular-nerve": {
+    "summary": "The larger posterior division of the mandibular nerve, mainly sensory but also supplying the mylohyoid and anterior digastric. It gives rise to the auriculotemporal, lingual and inferior alveolar nerves.",
+    "location": "In the infratemporal fossa, arising from the mandibular nerve below the foramen ovale and passing behind the lateral pterygoid muscle. It divides into its three main branches below the skull base.",
+    "structure": "It is mostly sensory, with a small motor contribution through the nerve to mylohyoid. The auriculotemporal nerve runs backwards around the temporomandibular joint, the lingual nerve runs to the tongue and the inferior alveolar nerve enters the mandibular canal.",
+    "function": "It supplies sensation from the lower teeth, lower lip, chin, anterior two thirds of the tongue, external ear and temple, and motor fibres to mylohyoid and anterior digastric.",
+    "details": [
+      ["Origin", "Mandibular division of the trigeminal nerve (V3)"],
+      ["Branches", "Auriculotemporal, lingual and inferior alveolar nerves"],
+      ["Sensory", "Lower teeth and gingiva, lower lip and chin, anterior tongue, temple and external ear"],
+      ["Motor", "Nerve to mylohyoid supplies mylohyoid and anterior belly of digastric"],
+      ["Role", "Sensation from the lower jaw and temporal region, with limited motor supply"]
+    ],
+    "clinical": "Its branches are involved in dental anaesthesia and in trigeminal neuralgia affecting the mandibular division, and the lingual and inferior alveolar nerves are at risk during third molar surgery."
+  },
+  "trigeminal-nerve-v": {
+    "summary": "The largest cranial nerve, supplying sensation to the face, scalp, cornea, mouth, nose and teeth and motor fibres to the muscles of mastication. Its divisions are ophthalmic, maxillary and mandibular.",
+    "location": "Arises on the lateral surface of the pons as a large sensory root and a smaller motor root, passes into Meckel cave where the trigeminal ganglion lies, and divides into its three divisions. These leave the skull through the superior orbital fissure, foramen rotundum and foramen ovale.",
+    "structure": "The sensory root enters the pons and connects with the principal sensory nucleus, spinal trigeminal nucleus and mesencephalic nucleus, while the motor root arises from the motor nucleus in the pons. The trigeminal ganglion contains the cell bodies of the sensory neurons for the face.",
+    "function": "It carries touch, pain, temperature and proprioception from the face and front of the head, the cornea, mouth, nose, teeth and dura, and controls chewing through the muscles of mastication.",
+    "details": [
+      ["Origin", "Sensory root from the trigeminal ganglion; motor root from the motor nucleus in the pons"],
+      ["Divisions", "Ophthalmic (V1), maxillary (V2) and mandibular (V3) nerves"],
+      ["Sensory", "Face, scalp, cornea, nasal and oral cavities, teeth, anterior tongue and dura"],
+      ["Motor", "Muscles of mastication, mylohyoid, anterior digastric, tensor tympani and tensor veli palatini"],
+      ["Role", "Facial sensation and chewing"]
+    ],
+    "clinical": "Trigeminal neuralgia causes paroxysmal shooting pain in one or more divisions, often from vascular compression at the root entry zone. The corneal reflex tests V1 and the facial nerve, and the jaw jerk tests the motor and sensory connections of the trigeminal nerve."
+  },
+  "sensory-root-of-trigeminal-nerve": {
+    "summary": "The larger lateral root of the trigeminal nerve, also called the portio major, which carries sensation from the face and head into the pons. Its cell bodies lie in the trigeminal ganglion.",
+    "location": "Runs from the trigeminal ganglion in Meckel cave through the prepontine cistern to enter the lateral pons at its mid-level. It lies lateral to the smaller motor root.",
+    "structure": "It is a thick bundle of sensory fibres whose central processes enter the pons and terminate in the principal sensory nucleus for touch, the spinal trigeminal nucleus for pain and temperature, and the mesencephalic nucleus for proprioception. The peripheral processes leave the ganglion in the three trigeminal divisions.",
+    "function": "It carries all general sensation from the face, scalp, cornea, oral and nasal cavities, teeth and most of the dura to the trigeminal sensory nuclei in the brainstem.",
+    "details": [
+      ["Origin", "Trigeminal ganglion (portio major)"],
+      ["Course", "Meckel cave, prepontine cistern, lateral mid-pons"],
+      ["Connections", "Principal sensory, spinal trigeminal and mesencephalic nuclei"],
+      ["Sensory", "Face, scalp, cornea, oral and nasal cavities, teeth and dura"],
+      ["Role", "Afferent input for facial sensation and trigeminal reflexes"]
+    ],
+    "clinical": "Microvascular compression of the sensory root near the pons is a common cause of classical trigeminal neuralgia, and surgical rhizotomy or microvascular decompression targets this root."
+  },
+  "vagus-nerve-x": {
+    "summary": "The tenth cranial nerve, a mixed nerve with wide parasympathetic distribution to the pharynx, larynx, thoracic and abdominal viscera. It is the main nerve of the parasympathetic nervous system.",
+    "location": "Emerges from the medulla oblongata in the retro-olivary sulcus, leaves the skull through the jugular foramen and descends in the carotid sheath between the internal jugular vein and the internal carotid artery. It passes through the neck and mediastinum to the abdomen, giving branches to the pharynx, larynx and viscera.",
+    "structure": "It arises from the dorsal motor vagal nucleus, nucleus ambiguus and solitary nucleus and has superior and inferior sensory ganglia. Its branches include the auricular, pharyngeal, superior laryngeal and recurrent laryngeal nerves, cardiac branches and the anterior and posterior vagal trunks.",
+    "function": "It supplies the muscles of the pharynx and larynx for swallowing and speech, carries parasympathetic fibres to the heart, lungs and gut as far as the splenic flexure, and conveys sensation from these viscera and taste from the epiglottis.",
+    "details": [
+      ["Origin", "Medulla oblongata, retro-olivary sulcus; nuclei dorsalis, ambiguus and solitary"],
+      ["Course", "Jugular foramen, carotid sheath, neck, thorax and abdomen"],
+      ["Motor", "Pharynx and larynx muscles; parasympathetic fibres to thoracic and abdominal viscera"],
+      ["Sensory", "Visceral sensation from the heart, lungs and gut; taste from the epiglottis; auricular branch to the external ear"],
+      ["Role", "Swallowing, phonation, visceral autonomic control and cough reflex"]
+    ],
+    "clinical": "Recurrent laryngeal nerve injury during thyroid or thoracic surgery causes hoarseness and vocal cord palsy. Stimulation of the vagus nerve is used in epilepsy and depression, and excessive vagal activity contributes to vasovagal syncope."
+  },
+  "vestibulocochlear-nerve-viii": {
+    "summary": "The eighth cranial nerve, a special sensory nerve carrying hearing and balance information from the inner ear to the brainstem. It divides into the cochlear and vestibular nerves.",
+    "location": "Leaves the inner ear and passes through the internal acoustic meatus into the posterior cranial fossa, crossing the cerebellopontine angle to enter the pons and medulla at the cerebellopontine angle. It lies close to the facial nerve and the anterior inferior cerebellar artery.",
+    "structure": "It consists of the cochlear nerve from the spiral ganglion of the cochlea and the vestibular nerve from the vestibular ganglion, joined in a common sheath. The cochlear part enters the ventral and dorsal cochlear nuclei, and the vestibular part enters the vestibular nuclei and cerebellum.",
+    "function": "It carries auditory information for hearing and vestibular information for balance and eye movement control, forming the afferent limb of the vestibulo-ocular reflex.",
+    "details": [
+      ["Origin", "Spiral ganglion of the cochlea and vestibular ganglion"],
+      ["Course", "Internal acoustic meatus, cerebellopontine angle, brainstem"],
+      ["Sensory", "Hearing, balance and angular and linear acceleration"],
+      ["Motor", "None"],
+      ["Role", "Special senses of hearing and equilibrium"]
+    ],
+    "clinical": "A vestibular schwannoma arising at the cerebellopontine angle causes progressive unilateral sensorineural hearing loss, tinnitus and imbalance and can compress the facial nerve and cerebellum. Vestibular neuritis and labyrinthitis cause acute vertigo."
+  },
+  "cochlear-nerve": {
+    "summary": "The hearing division of the eighth cranial nerve, carrying auditory impulses from the cochlea to the cochlear nuclei in the brainstem. It is tonotopically organised.",
+    "location": "Arises from the spiral ganglion within the modiolus of the cochlea, passes through the internal acoustic meatus with the vestibular nerve and enters the brainstem at the cerebellopontine angle. It terminates in the ventral and dorsal cochlear nuclei on the lateral aspect of the inferior cerebellar peduncle.",
+    "structure": "It consists of processes of bipolar neurons in the spiral ganglion, with peripheral fibres innervating hair cells of the organ of Corti and central fibres forming the cochlear nerve trunk. Fibres are arranged tonotopically, with high frequencies represented near the base of the cochlea and low frequencies near the apex.",
+    "function": "It conveys sound information from the hair cells of the cochlea to the cochlear nuclei, forming the first stage of the central auditory pathway.",
+    "details": [
+      ["Origin", "Spiral ganglion of the cochlea"],
+      ["Course", "Internal acoustic meatus and cerebellopontine angle to the cochlear nuclei"],
+      ["Sensory", "Hearing"],
+      ["Motor", "None"],
+      ["Role", "Auditory conduction and tonotopic input to the brainstem"]
+    ],
+    "clinical": "Damage to the cochlear nerve causes sensorineural hearing loss and tinnitus, as in vestibular schwannoma or temporal bone fracture. The cochlear nerve is the target of the cochlear implant, which stimulates the spiral ganglion when hair cells are lost."
+  },
+  "vestibular-nerve": {
+    "summary": "The balance division of the eighth cranial nerve, carrying information about head movement and position from the vestibular apparatus to the brainstem and cerebellum. It helps maintain posture and stabilise gaze.",
+    "location": "Arises from the vestibular ganglion in the internal acoustic meatus, passes with the cochlear nerve through the meatus into the cerebellopontine angle and enters the brainstem at the pontomedullary junction. Its fibres end in the vestibular nuclei and pass to the vestibulocerebellum.",
+    "structure": "It consists of central processes of bipolar neurons in the vestibular ganglion, whose peripheral processes supply the semicircular canals, utricle and saccule. It divides into superior and inferior parts supplying different regions of the vestibular apparatus.",
+    "function": "It signals angular acceleration from the semicircular canals and linear acceleration and head position from the otolithic organs, driving the vestibulo-ocular reflex, posture and balance.",
+    "details": [
+      ["Origin", "Vestibular ganglion (Scarpa ganglion)"],
+      ["Course", "Internal acoustic meatus, cerebellopontine angle, vestibular nuclei and cerebellum"],
+      ["Sensory", "Balance, angular and linear acceleration, head position"],
+      ["Motor", "None directly, but drives vestibulo-ocular and postural reflexes"],
+      ["Role", "Equilibrium and gaze stabilisation"]
+    ],
+    "clinical": "Vestibular nerve inflammation causes acute vestibular neuritis with vertigo, nausea and nystagmus, while a vestibular schwannoma can compress the nerve and cause progressive imbalance."
+  },
+  "abducens-nerve-vi": {
+    "summary": "The sixth cranial nerve, a pure motor nerve supplying the lateral rectus muscle. It abducts the eye and has a long intracranial course that makes it vulnerable to pressure.",
+    "location": "Arises from the abducens nucleus in the pons beneath the facial colliculus, exits at the pontomedullary junction and ascends in the prepontine cistern. It passes through the cavernous sinus and enters the orbit through the superior orbital fissure to reach the medial surface of the lateral rectus.",
+    "structure": "It is a slender motor nerve with a long course through the subarachnoid space and over the clivus. It enters the cavernous sinus lateral to the internal carotid artery and lies below the oculomotor and trochlear nerves before entering the orbit.",
+    "function": "It supplies the lateral rectus muscle, which abducts the eye away from the midline and contributes to conjugate horizontal gaze with the contralateral medial rectus.",
+    "details": [
+      ["Origin", "Abducens nucleus in the pons"],
+      ["Course", "Pontomedullary junction, prepontine cistern, cavernous sinus, superior orbital fissure"],
+      ["Motor", "Lateral rectus muscle"],
+      ["Sensory", "Proprioceptive fibres from the lateral rectus"],
+      ["Role", "Abduction of the eye"]
+    ],
+    "clinical": "Abducens palsy causes horizontal diplopia and failure of abduction of the affected eye, and it is a common false localising sign of raised intracranial pressure because of its long course. It can also result from cavernous sinus lesions or brainstem strokes."
+  },
+  "posterior-root-of-posterior-femoral-cutaneous-nerve": {
+    "summary": "A sensory branch of the sacral plexus supplying the skin of the buttock, perineum and posterior thigh. The name posterior root is not standard, as the nerve arises from ventral rami, not a spinal root.",
+    "location": "Arises from the sacral plexus in the pelvis, leaves through the greater sciatic foramen below the piriformis and descends beneath the gluteus maximus and deep to the fascia lata along the posterior thigh. It ends in the popliteal fossa and gives perineal and inferior cluneal branches.",
+    "structure": "It is formed by fibres from the ventral rami of S1, S2 and S3, with contributions that vary. Its branches include inferior cluneal nerves to the buttock, perineal branches and branches to the posterior thigh and popliteal fossa. It is a purely sensory nerve with no motor component.",
+    "function": "It carries sensation from the skin of the lower buttock, the perineum and scrotum or labia, and the posterior surface of the thigh and popliteal fossa.",
+    "details": [
+      ["Origin", "Sacral plexus, ventral rami of S1, S2 and S3"],
+      ["Course", "Greater sciatic foramen below piriformis, posterior thigh, popliteal fossa"],
+      ["Sensory", "Skin of the buttock, perineum, posterior thigh and popliteal fossa"],
+      ["Motor", "None"],
+      ["Role", "Cutaneous sensation of the posterior thigh and perineum"]
+    ],
+    "clinical": "It is at risk during posterior thigh surgery and in deep gluteal entrapment, and its perineal branches are occasionally used in reconstructive surgery. Damage causes numbness over the posterior thigh and part of the perineum."
+  },
+  "pudendal-nerve": {
+    "summary": "The main nerve of the perineum, arising from the sacral plexus and supplying the external genitalia, perineal muscles and external sphincters. It is the principal sensory and motor nerve of the pelvic floor.",
+    "location": "Arises from the ventral rami of S2, S3 and S4 in the pelvis, leaves through the greater sciatic foramen, hooks around the ischial spine and sacrospinous ligament and enters the perineum through the lesser sciatic foramen. It runs in the pudendal canal on the lateral wall of the ischioanal fossa.",
+    "structure": "It passes through the pudendal canal with the internal pudendal vessels and divides into the inferior rectal nerve, the perineal nerve and the dorsal nerve of the penis or clitoris. Its fibres come from the sacral spinal cord segments S2 to S4.",
+    "function": "It supplies the external anal and urethral sphincters, the perineal muscles and the sensation of the perineal skin and external genitalia, contributing to continence, sexual function and the bulbocavernosus reflex.",
+    "details": [
+      ["Origin", "Sacral plexus, ventral rami of S2, S3 and S4"],
+      ["Course", "Greater sciatic foramen, ischial spine, lesser sciatic foramen, pudendal canal"],
+      ["Motor", "External anal and urethral sphincters and perineal muscles"],
+      ["Sensory", "Perineal skin, scrotum or labia, penis or clitoris"],
+      ["Role", "Continence, perineal sensation and sexual function"]
+    ],
+    "clinical": "Pudendal nerve block around the ischial spine provides perineal anaesthesia for childbirth and minor perineal surgery, and entrapment in the pudendal canal causes chronic perineal pain worsened by sitting. Injury can cause faecal or urinary incontinence."
+  },
+  "trochlear-nerve-iv": {
+    "summary": "The fourth cranial nerve, a pure motor nerve supplying the superior oblique muscle. It is the only cranial nerve to leave the dorsal aspect of the brainstem and has the longest intracranial course.",
+    "location": "Arises from the trochlear nucleus in the midbrain at the level of the inferior colliculus, exits the dorsal midbrain and decussates in the superior medullary velum. It winds around the cerebral peduncle, runs in the lateral wall of the cavernous sinus and enters the orbit through the superior orbital fissure.",
+    "structure": "Its fibres cross completely before emerging, so each trochlear nucleus supplies the contralateral superior oblique. It is a slender nerve with a long course through the subarachnoid space, making it susceptible to head injury.",
+    "function": "It supplies the superior oblique muscle, which turns the eye downwards and inwards and rotates the upper part of the eye towards the nose, helping to keep gaze stable when the head tilts.",
+    "details": [
+      ["Origin", "Trochlear nucleus in the midbrain"],
+      ["Course", "Dorsal midbrain, around the cerebral peduncle, cavernous sinus, superior orbital fissure"],
+      ["Motor", "Superior oblique muscle"],
+      ["Sensory", "Proprioceptive fibres from the superior oblique"],
+      ["Role", "Depression and intorsion of the eye"]
+    ],
+    "clinical": "Trochlear nerve palsy causes vertical diplopia that is worse when looking down and in, and patients often tilt the head away from the affected side to reduce double vision. It is the cranial nerve most often injured in blunt head trauma."
+  },
+  "lateral-pectoral-nerve": {
+    "summary": "A motor branch of the lateral cord of the brachial plexus that supplies the pectoralis major muscle. It also communicates with the medial pectoral nerve.",
+    "location": "Arises from the lateral cord of the brachial plexus in the axilla, passes across the axillary artery and vein and pierces the clavipectoral fascia. It enters the deep surface of the pectoralis major, mainly its clavicular and upper sternocostal parts.",
+    "structure": "It contains fibres from the C5, C6 and C7 roots and runs close to the pectoral branch of the thoracoacromial artery. It communicates with the medial pectoral nerve in front of the axillary artery, forming a loop.",
+    "function": "It supplies the pectoralis major, which adducts, flexes and medially rotates the arm at the shoulder, and it helps coordinate with the medial pectoral nerve to the pectoralis minor.",
+    "details": [
+      ["Origin", "Lateral cord of the brachial plexus, roots C5 to C7"],
+      ["Course", "Axilla, pierces clavipectoral fascia, enters pectoralis major"],
+      ["Motor", "Pectoralis major muscle"],
+      ["Sensory", "None"],
+      ["Role", "Shoulder adduction, flexion and medial rotation"]
+    ],
+    "clinical": "It is at risk during axillary surgery and breast procedures, and it is blocked together with the medial pectoral nerve in pectoral nerve blocks for breast surgery."
+  },
+  "lateral-antebrachial-cutaneous-nerve": {
+    "summary": "A sensory nerve arising as the terminal branch of the musculocutaneous nerve, supplying the skin of the lateral forearm. It emerges lateral to the biceps tendon at the elbow.",
+    "location": "Arises from the musculocutaneous nerve in the arm, emerges from beneath the lateral border of the biceps brachii at the elbow and pierces the deep fascia lateral to the biceps tendon. It descends along the radial side of the forearm to the wrist.",
+    "structure": "It contains fibres from the C5 and C6 roots and is a purely sensory nerve. It divides into anterior and posterior branches that supply the skin over the lateral and anterolateral forearm.",
+    "function": "It carries sensation from the skin of the lateral forearm from the elbow down to the base of the thumb.",
+    "details": [
+      ["Origin", "Musculocutaneous nerve, roots C5 and C6"],
+      ["Course", "Lateral to the biceps tendon at the elbow, along the radial side of the forearm"],
+      ["Sensory", "Skin of the lateral forearm to the wrist"],
+      ["Motor", "None"],
+      ["Role", "Cutaneous sensation of the lateral forearm"]
+    ],
+    "clinical": "It can be compressed near the elbow where it pierces the deep fascia, causing pain and numbness over the lateral forearm without motor weakness. It is also at risk during surgery around the cubital fossa and biceps tendon."
+  }
+}

@@ -1,0 +1,202 @@
+{
+ "intermediate-deep-inguinal-node": {
+  "summary": "One of the deep inguinal lymph nodes lying along the femoral vein between the femoral ring and the saphenous opening.",
+  "location": "It lies in the femoral triangle deep to the fascia lata, alongside the femoral vein, between the proximal node at the femoral ring and the distal nodes near the saphenous opening.",
+  "structure": "The deep inguinal nodes are usually few in number and are arranged along the medial side of the femoral vein deep to the fascia lata.",
+  "function": "It receives lymph from the deep structures of the lower limb and from the superficial inguinal nodes, and drains upward into the external iliac nodes.",
+  "details": [["Drains", "Deep lower limb and superficial inguinal nodes"], ["Drains into", "External iliac nodes"]],
+  "clinical": "Enlargement of the deep inguinal nodes may occur with infection or malignancy of the lower limb, perineum or external genitalia."
+ },
+ "left-lobe-of-thymus": {
+  "summary": "The left lobe of the thymus, a primary lymphoid organ in the superior mediastinum where T lymphocytes mature.",
+  "location": "It lies in the superior and anterior mediastinum behind the manubrium and left sternoclavicular region, in front of the great vessels and upper pericardium.",
+  "structure": "The thymus has two lobes joined by connective tissue; each lobe is divided into lobules with an outer cortex and inner medulla and is largest in childhood before fatty involution after puberty.",
+  "function": "It provides the microenvironment for T lymphocyte development and selection, and its cortical and medullary epithelial cells contribute to immune self-tolerance.",
+  "details": [["Blood supply", "Branches of the internal thoracic and inferior thyroid arteries"], ["Nerve supply", "Vagus nerve and sympathetic fibres from the cardiac and stellate ganglia"], ["Lymph drainage", "Anterior mediastinal and parasternal nodes"]],
+  "clinical": "Thymic tumours and thymic hyperplasia are associated with myasthenia gravis, and the left lobe is approached in thymectomy through the neck or sternum."
+ },
+ "mastoid-nodes": {
+  "summary": "Small retroauricular lymph nodes behind the ear over the mastoid insertion of sternocleidomastoid, draining the posterior scalp and back of the auricle.",
+  "location": "They lie just behind the ear on the mastoid part of the temporal bone, on the tendon of sternocleidomastoid beneath the posterior auricular muscle.",
+  "structure": "Usually one or two nodes, also called posterior auricular nodes, lying superficial to the mastoid periosteum.",
+  "function": "They receive lymph from the posterior temporoparietal scalp, the upper cranial surface of the auricle and the back of the external acoustic meatus, and drain to the superior deep cervical nodes.",
+  "details": [["Drains", "Posterior temporoparietal scalp and back of auricle and ear canal"], ["Drains into", "Superior deep cervical nodes"]],
+  "clinical": "They enlarge in rubella and in scalp infections or infestations of the posterior scalp."
+ },
+ "medial-common-iliac-nodes": {
+  "summary": "Lymph nodes along the medial aspect of the common iliac vessels, receiving lymph from the pelvis and lower limb.",
+  "location": "They lie on the medial side of the common iliac artery and vein, below the aortic bifurcation and above the pelvic brim.",
+  "structure": "They belong to the common iliac group, which surrounds the common iliac vessels and connects the external and internal iliac nodes with the lumbar nodes.",
+  "function": "They receive lymph from the external and internal iliac nodes and pass it to the lumbar (para-aortic) nodes.",
+  "details": [["Drains", "External and internal iliac nodes"], ["Drains into", "Lumbar (para-aortic) nodes"]],
+  "clinical": "They are included in pelvic lymphadenectomy for gynaecological, urological and rectal cancers."
+ },
+ "medial-external-iliac-nodes": {
+  "summary": "Lymph nodes on the medial side of the external iliac vessels, draining the lower limb, anterior abdominal wall and pelvic viscera.",
+  "location": "They lie along the medial aspect of the external iliac artery and vein above the inguinal ligament, medial to the psoas muscle.",
+  "structure": "They form part of the external iliac group, which surrounds the external iliac vessels and receives the deep inguinal nodes.",
+  "function": "They receive lymph from the deep inguinal nodes, the lower anterior abdominal wall and pelvic organs, and drain into the common iliac nodes.",
+  "details": [["Drains", "Deep inguinal nodes, lower abdominal wall and pelvic viscera"], ["Drains into", "Common iliac nodes"]],
+  "clinical": "They are removed during pelvic lymph node dissection for prostate, bladder, cervical and endometrial cancer."
+ },
+ "occipital-nodes": {
+  "summary": "Small lymph nodes at the back of the head near the attachment of trapezius, draining the occipital scalp.",
+  "location": "They lie on the back of the head close to the margin of the trapezius and rest on the insertion of semispinalis capitis.",
+  "structure": "Usually one to three nodes lying over the superior nuchal line near the occipital artery.",
+  "function": "They receive lymph from the occipital region of the scalp and pass it to the superior deep cervical nodes.",
+  "details": [["Drains", "Occipital scalp"], ["Drains into", "Superior deep cervical nodes"]],
+  "clinical": "They may enlarge with scalp infections, pediculosis or skin lesions of the occipital region."
+ },
+ "palatine-tonsil": {
+  "summary": "Paired lymphoid masses in the lateral wall of the oropharynx that sample swallowed and inhaled material and form part of Waldeyer's ring.",
+  "location": "Each lies in the tonsillar fossa between the palatoglossal and palatopharyngeal arches, at the junction of the oral cavity and oropharynx.",
+  "structure": "Each tonsil is covered by stratified squamous epithelium that dips into deep crypts, with a fibrous capsule separating it from the pharyngeal wall and trabeculae dividing it into lobules.",
+  "function": "As mucosa-associated lymphoid tissue it initiates immune responses to antigens entering the upper aerodigestive tract; it has no afferent lymphatics and sends efferents to deep cervical nodes.",
+  "details": [["Blood supply", "Mainly the tonsillar branch of the facial artery, with contributions from lingual, ascending palatine, ascending pharyngeal and lesser palatine arteries"], ["Nerve supply", "Tonsillar branches of the glossopharyngeal nerve and lesser palatine nerves"], ["Lymph drainage", "Jugulodigastric and superior deep cervical nodes"]],
+  "clinical": "Tonsillitis causes sore throat, fever and exudate; tonsillectomy risks injury to the glossopharyngeal nerve and to branches of the facial and lingual arteries, and peritonsillar abscess may follow."
+ },
+ "posterior-tibial-node": {
+  "summary": "Deep lymph node or nodes along the posterior tibial vessels in the deep posterior compartment of the leg.",
+  "location": "They lie on the tibialis posterior and flexor digitorum longus muscles beside the posterior tibial vessels in the lower leg.",
+  "structure": "They form a small deep group along the posterior tibial neurovascular bundle, connected with the plantar and popliteal lymphatics.",
+  "function": "They receive lymph from the sole and deep posterior compartment of the leg and drain upward to the popliteal and deep inguinal nodes.",
+  "details": [["Drains", "Sole of foot and deep posterior leg"], ["Drains into", "Popliteal and deep inguinal nodes"]],
+  "clinical": "They are small and rarely palpable, and may be involved in deep infections of the foot or leg."
+ },
+ "postvesical-nodes": {
+  "summary": "Lymph nodes behind the urinary bladder, draining the bladder, prostate and seminal vesicles.",
+  "location": "They lie behind the urinary bladder and in front of the rectum, around the seminal vesicles and prostate in the male pelvis.",
+  "structure": "They belong to the visceral pelvic nodes and lie in the rectovesical pouch region along the pelvic plexus and inferior vesical vessels.",
+  "function": "They receive lymph from the bladder, prostate, seminal vesicles and lower ureter, and drain into the internal iliac nodes.",
+  "details": [["Drains", "Urinary bladder, prostate, seminal vesicles and lower ureter"], ["Drains into", "Internal iliac nodes"]],
+  "clinical": "They are a site of spread in prostate and bladder cancer and are included in extended pelvic lymphadenectomy."
+ },
+ "precaecal-nodes": {
+  "summary": "Lymph nodes in front of the caecum along the ileocolic vessels, draining the caecum, appendix and terminal ileum.",
+  "location": "They lie on the anterior surface of the caecum in the right iliac fossa, along the anterior caecal branches of the ileocolic vessels.",
+  "structure": "They belong to the ileocolic group and connect with retrocaecal and appendicular nodes.",
+  "function": "They receive lymph from the caecum, appendix and terminal ileum and drain toward the ileocolic and superior mesenteric nodes.",
+  "details": [["Drains", "Caecum, appendix and terminal ileum"], ["Drains into", "Ileocolic and superior mesenteric nodes"]],
+  "clinical": "They may enlarge in appendicitis and are removed with the mesoappendix and ileocolic mesentery in right hemicolectomy."
+ },
+ "proximal-deep-inguinal-node": {
+  "summary": "The most proximal deep inguinal lymph node, lying at the femoral ring, draining deep lower limb and perineal tissues.",
+  "location": "It lies at the femoral ring medial to the femoral vein, deep to the inguinal ligament and fascia lata.",
+  "structure": "It is the highest of the deep inguinal nodes, often called the node of Cloquet or Rosenmuller, and sits in the femoral canal.",
+  "function": "It receives lymph from the deep lower limb, the glans penis or clitoris and the anal canal above the pectinate line, and drains into the external iliac nodes.",
+  "details": [["Drains", "Deep lower limb, glans penis or clitoris and upper anal canal"], ["Drains into", "External iliac nodes"]],
+  "clinical": "It is sampled in staging of vulval, penile and anal cancer and may be involved in femoral hernia sacs."
+ },
+ "retro-aortic-nodes": {
+  "summary": "Lumbar lymph nodes behind the abdominal aorta below the cisterna chyli, collecting lymph from preaortic and lateral aortic nodes.",
+  "location": "They lie behind the abdominal aorta on the bodies of the third and fourth lumbar vertebrae, below the cisterna chyli.",
+  "structure": "Also called postaortic nodes, they are part of the lumbar node group and lie on the anterior surface of the lumbar vertebral bodies.",
+  "function": "They receive lymphatic trunks from the lateral and preaortic nodes and their efferents end in the cisterna chyli.",
+  "details": [["Drains", "Lateral aortic and preaortic nodes"], ["Drains into", "Cisterna chyli"]],
+  "clinical": "They lie in the plane of dissection in retroperitoneal lymph node dissection and may be involved in testicular and other retroperitoneal malignancies."
+ },
+ "retrocaecal-nodes": {
+  "summary": "Lymph nodes behind the caecum along the ileocolic vessels, draining the caecum and posterior aspect of the right colon.",
+  "location": "They lie behind the caecum in the retrocaecal recess, along the posterior caecal branches of the ileocolic vessels.",
+  "structure": "They belong to the ileocolic nodal group and are connected with the precaecal and appendicular nodes.",
+  "function": "They receive lymph from the caecum and appendix and drain toward the ileocolic and superior mesenteric nodes.",
+  "details": [["Drains", "Caecum and appendix"], ["Drains into", "Ileocolic and superior mesenteric nodes"]],
+  "clinical": "They may be involved in carcinoma of the caecum and are removed with the right colon in oncological right hemicolectomy."
+ },
+ "retrocaval-nodes": {
+  "summary": "Lumbar lymph nodes lying behind the inferior vena cava, receiving lymph from the posterior abdominal wall and right-sided retroperitoneal tissues.",
+  "location": "They lie behind the inferior vena cava on the right side of the lumbar vertebral column.",
+  "structure": "They belong to the lumbar (latero-aortic) group and are connected with the para-aortic and retro-aortic nodes.",
+  "function": "They receive lymph from the posterior abdominal wall and right lumbar region and drain into the lumbar trunks and cisterna chyli.",
+  "details": [["Drains", "Posterior abdominal wall and right retroperitoneal tissues"], ["Drains into", "Lumbar trunks and cisterna chyli"]],
+  "clinical": "They are difficult to reach surgically and may be involved in retroperitoneal tumours or lymphoma."
+ },
+ "retropharyngeal-nodes": {
+  "summary": "Small lymph nodes in the retropharyngeal space behind the upper pharynx, draining the nasal cavities, nasopharynx and auditory tubes.",
+  "location": "They lie in the buccopharyngeal fascia behind the upper part of the pharynx and in front of the atlas, separated from the atlas by longus capitis.",
+  "structure": "Usually one to three nodes in the retropharyngeal space, which lies between the buccopharyngeal fascia and the prevertebral fascia.",
+  "function": "They receive lymph from the nasal cavities, nasopharynx and auditory tubes and drain into the superior deep cervical nodes.",
+  "details": [["Drains", "Nasal cavities, nasopharynx and auditory tubes"], ["Drains into", "Superior deep cervical nodes"]],
+  "clinical": "They usually disappear by four to five years of age, which is why retropharyngeal abscess is rare in older children but can obstruct the airway in young children."
+ },
+ "right-lobe-of-thymus": {
+  "summary": "The right lobe of the thymus, a primary lymphoid organ in the superior mediastinum where T lymphocytes mature.",
+  "location": "It lies in the superior and anterior mediastinum behind the manubrium and right sternoclavicular region, in front of the great veins and pericardium.",
+  "structure": "The thymus has two lobes joined by connective tissue; each lobe is lobulated into cortex and medulla and undergoes fatty involution after puberty.",
+  "function": "It supports T lymphocyte development, positive and negative selection, and the establishment of central immune tolerance.",
+  "details": [["Blood supply", "Branches of the internal thoracic and inferior thyroid arteries"], ["Nerve supply", "Vagus nerve and sympathetic fibres from the cardiac and stellate ganglia"], ["Lymph drainage", "Anterior mediastinal and parasternal nodes"]],
+  "clinical": "Thymomas and thymic hyperplasia in the right lobe may be associated with myasthenia gravis and are removed during thymectomy."
+ },
+ "spleen": {
+  "summary": "The largest lymphoid organ, a highly vascular filter of the blood that removes aged red cells and mounts immune responses to blood-borne antigens.",
+  "location": "It lies in the left upper quadrant beneath the left hemidiaphragm, protected by the ninth to eleventh ribs and related to the stomach, left kidney and pancreatic tail.",
+  "structure": "It has a fibrous capsule, trabeculae and a hilum; its parenchyma consists of red pulp, which filters blood, and white pulp, which contains lymphoid follicles and periarterial sheaths.",
+  "function": "It removes aged or damaged erythrocytes, recycles iron from haemoglobin, stores platelets and blood, and produces antibodies against encapsulated blood-borne organisms.",
+  "details": [["Blood supply", "Splenic artery, a branch of the coeliac trunk"], ["Nerve supply", "Coeliac plexus (sympathetic fibres)"], ["Lymph drainage", "Splenic and pancreaticosplenic nodes to coeliac nodes"]],
+  "clinical": "Splenic rupture after left lower rib trauma causes intraperitoneal haemorrhage; splenectomy increases the risk of overwhelming infection by encapsulated bacteria, and splenomegaly occurs in portal hypertension and haematological disorders."
+ },
+ "submandibular-nodes": {
+  "summary": "Lymph nodes beneath the body of the mandible on the submandibular gland, draining the medial canthus, cheek, nose, lips, gums and anterior tongue.",
+  "location": "They lie in the submandibular triangle beneath the body of the mandible, resting on the superficial surface of the submandibular gland.",
+  "structure": "Usually three to six nodes on or near the submandibular gland, including a constant middle node on the facial artery as it crosses the mandible.",
+  "function": "They receive lymph from the medial canthus, cheek, side of the nose, upper lip, lateral lower lip, gums and anterior margin of the tongue, as well as from facial and submental nodes, and drain to the superior deep cervical nodes.",
+  "details": [["Drains", "Medial canthus, cheek, nose, lips, gums, anterior tongue; facial and submental nodes"], ["Drains into", "Superior deep cervical nodes"]],
+  "clinical": "They are commonly enlarged in dental and oral infections and are a principal site of metastasis from carcinoma of the lip, tongue and floor of the mouth."
+ },
+ "submental-nodes": {
+  "summary": "Lymph nodes between the anterior bellies of digastric above the hyoid, draining the central lower lip, floor of the mouth and tongue apex.",
+  "location": "They lie between the anterior bellies of digastric and the hyoid bone in the submental triangle.",
+  "structure": "They form a small group in the superficial fascia of the submental triangle, connected with the submandibular and deep cervical nodes.",
+  "function": "They receive lymph from the central part of the lower lip, the floor of the mouth and the apex of the tongue, and drain partly to submandibular nodes and partly to deep cervical nodes.",
+  "details": [["Drains", "Central lower lip, floor of mouth and apex of tongue"], ["Drains into", "Submandibular and deep cervical nodes"]],
+  "clinical": "They are the first nodes involved in spread from carcinoma of the tip of the tongue or anterior floor of the mouth."
+ },
+ "superficial-anterior-cervical-nodes": {
+  "summary": "Superficial lymph nodes along the anterior jugular veins of the neck, draining the skin of the anterior neck.",
+  "location": "They lie in the superficial fascia of the anterior neck along the anterior jugular veins, superficial to the infrahyoid muscles.",
+  "structure": "They form a small superficial group in the anterior triangle, separate from the deep anterior cervical nodes beneath the strap muscles.",
+  "function": "They receive lymph from the skin and superficial tissues of the anterior neck and drain into the deep cervical nodes.",
+  "details": [["Drains", "Skin and superficial tissues of the anterior neck"], ["Drains into", "Deep cervical nodes"]],
+  "clinical": "They may enlarge with skin infections of the anterior neck or with thyroid malignancy extending superficially."
+ },
+ "superficial-popliteal-nodes": {
+  "summary": "Lymph nodes at the upper end of the small saphenous vein in the popliteal fossa, draining the lateral foot and posterolateral leg.",
+  "location": "They lie in the popliteal fossa at the termination of the small saphenous vein, superficial to the popliteal fascia.",
+  "structure": "They are a small group near the saphenopopliteal junction and connect with the deep popliteal nodes.",
+  "function": "They receive lymph from the lateral border of the foot and the posterolateral leg and drain into the deep popliteal nodes on the way to the deep inguinal nodes.",
+  "details": [["Drains", "Lateral border of foot and posterolateral leg"], ["Drains into", "Deep popliteal nodes"]],
+  "clinical": "They are small and rarely palpable except with infection or malignancy of the lateral foot or heel."
+ },
+ "superior-pancreatic-nodes": {
+  "summary": "Lymph nodes along the superior border of the pancreas accompanying the splenic vessels, draining the body and tail of the pancreas.",
+  "location": "They lie along the superior border of the body and tail of the pancreas, following the tortuous course of the splenic artery.",
+  "structure": "They belong to the pancreatic nodal group and connect with the splenic hilar and suprapancreatic nodes.",
+  "function": "They receive lymph from the body and tail of the pancreas and drain into the coeliac and suprapancreatic nodes.",
+  "details": [["Drains", "Body and tail of the pancreas"], ["Drains into", "Coeliac and suprapancreatic nodes"]],
+  "clinical": "They are relevant in staging and resection of tumours of the pancreatic body and tail."
+ },
+ "supraclavicular-nodes": {
+  "summary": "Lymph nodes in the supraclavicular fossa above the clavicle, which receive lymph from the thoracic duct territory and may signal abdominal or thoracic malignancy.",
+  "location": "They lie above the clavicle in the supraclavicular fossa, near the lower part of the deep cervical chain and the subclavian vessels.",
+  "structure": "They belong to the inferior deep cervical group and are closely related to the termination of the thoracic duct on the left and the right lymphatic duct on the right.",
+  "function": "The left group receives lymph from the abdomen, pelvis and left thorax via the thoracic duct, while the right group drains the right thorax and lung; both drain into the deep cervical and jugular trunks.",
+  "details": [["Drains", "Left group: abdomen, pelvis and left thorax; right group: right thorax and lung"], ["Drains into", "Jugular trunk and deep cervical nodes"]],
+  "clinical": "An enlarged hard left supraclavicular node (Virchow's node, Troisier's sign) suggests gastric or other intra-abdominal cancer; right-sided enlargement more often reflects lung or oesophageal malignancy."
+ },
+ "supratrochlear-nodes": {
+  "summary": "One or two lymph nodes above the medial epicondyle beside the basilic vein, draining the ulnar side of the hand and forearm.",
+  "location": "They lie above the medial epicondyle of the humerus, medial to the basilic vein, in the superficial fascia of the distal arm.",
+  "structure": "They are a small superficial group also called epitrochlear or cubital nodes, connected with the deep lymphatics along the basilic vein.",
+  "function": "They receive lymph from the middle, ring and little fingers, the medial part of the hand and the ulnar side of the forearm, and their efferents accompany the basilic vein to the deep axillary nodes.",
+  "details": [["Drains", "Middle, ring and little fingers, medial hand and ulnar forearm"], ["Drains into", "Lateral (humeral) axillary nodes via deep lymphatics"]],
+  "clinical": "They become palpable with infections of the ulnar side of the hand or forearm and are examined in suspected lymphoproliferative or granulomatous disease."
+ },
+ "cruciform-part-of-fibrous-sheath-of-digit-of-hand": {
+  "summary": "The X-shaped fibrous pulleys of the digital flexor sheath that permit folding of the sheath during finger flexion while preventing tendon bowstringing.",
+  "location": "They lie on the palmar aspect of each finger between the annular pulleys, over the proximal phalanx, proximal interphalangeal joint and middle phalanx.",
+  "structure": "The fibrous digital sheath is reinforced by thick annular pulleys and thinner cruciform pulleys that cross obliquely; the cruciform parts are flexible segments of the sheath rather than discrete thick bands.",
+  "function": "They hold the flexor tendons close to the phalanges while allowing the sheath to shorten and fold during flexion, so that tendon excursion is not lost to bowstringing.",
+  "details": [["Type", "Fibrous retinacular pulley of the digital flexor sheath"], ["Location", "Between the annular pulleys of the finger"], ["Resists", "Bowstringing of the flexor tendons during flexion"]],
+  "clinical": "Pulley injuries occur in rock climbers and may cause tendon bowstringing; trigger finger involves thickening of the first annular pulley rather than the cruciform parts."
+ }
+}

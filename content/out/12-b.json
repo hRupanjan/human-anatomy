@@ -1,0 +1,277 @@
+{
+  "anterior-tibial-veins": {
+    "summary": "A pair of deep veins in the front of the leg that return blood from the shin and the ankle to the popliteal vein.",
+    "location": "They run up the front of the leg between the tibia and fibula, lying on the interosseous membrane beside the anterior tibial artery.",
+    "structure": "They begin in front of the ankle as continuations of veins from the dorsal venous arch of the foot and rise as two venae comitantes of the anterior tibial artery. They unite with the posterior tibial veins behind the knee.",
+    "function": "They drain the anterior compartment of the leg and the front of the ankle and knee joints.",
+    "details": [
+      ["Drains", "Anterior compartment of the leg and the ankle and knee joints, received from the dorsal venous arch of the foot"],
+      ["Drains into", "Popliteal vein, joining with the posterior tibial veins behind the knee"]
+    ],
+    "clinical": "Clot forming in these deep veins can break free and travel to the lungs, and they are checked on ultrasound when the leg swells after injury or immobility."
+  },
+  "axillary-vein": {
+    "summary": "The large vein of the armpit that carries blood from the upper limb and the side of the chest toward the heart.",
+    "location": "It runs through the armpit on the medial side of the axillary artery, from the lower border of the teres major muscle to the outer edge of the first rib.",
+    "structure": "It is formed where the basilic vein joins the brachial veins and is joined near its end by the cephalic vein. Other tributaries include the subscapular, circumflex humeral and lateral thoracic veins.",
+    "function": "It drains the whole upper limb together with the shoulder and the side of the chest wall.",
+    "details": [
+      ["Drains", "Upper limb, shoulder region and the lateral chest wall"],
+      ["Drains into", "Subclavian vein, at the outer border of the first rib"]
+    ],
+    "clinical": "It is widely used for placing central venous catheters, and clot or damage to it after shoulder trauma or axillary surgery can cause the arm to swell."
+  },
+  "azygos-vein": {
+    "summary": "The unpaired vein on the right of the spine that drains the chest wall and links the two venae cavae.",
+    "location": "It starts in the lower chest at the level of the twelfth thoracic vertebra, rises through the posterior mediastinum and arches over the root of the right lung before emptying into the superior vena cava.",
+    "structure": "It is formed by the union of the right subcostal vein with the right ascending lumbar vein, and its arch over the right main bronchus is a useful landmark at surgery. It receives the right posterior intercostal veins and, through the hemiazygos and accessory hemiazygos veins, the intercostal drainage of the left side.",
+    "function": "It drains blood from the walls of the thorax and upper abdomen and provides a route between the superior and inferior venae cavae.",
+    "details": [
+      ["Drains", "Posterior thoracic and abdominal walls, the right posterior intercostal veins and, through the hemiazygos system, the left intercostal spaces"],
+      ["Drains into", "Superior vena cava, at the arch over the root of the right lung"]
+    ],
+    "clinical": "When either vena cava is blocked the azygos vein carries the collateral blood back to the heart, and the arch must be identified during surgery on the right side of the chest."
+  },
+  "basilar-venous-plexus": {
+    "summary": "A network of venous channels in the dura over the clivus that links the two inferior petrosal sinuses.",
+    "location": "It lies on the clivus, the sloping bone at the base of the skull between the sella turcica and the foramen magnum.",
+    "structure": "It is made up of several interlacing channels between the layers of the dura mater and connects the inferior petrosal sinuses across the midline. It also communicates with the anterior vertebral venous plexus below.",
+    "function": "It drains the bone and dura of the clivus and links the venous channels of the skull base with the vertebral veins.",
+    "details": [
+      ["Drains", "Dura and bone of the clivus at the base of the skull"],
+      ["Drains into", "Inferior petrosal sinuses on each side, with connections to the vertebral venous plexus"]
+    ],
+    "clinical": "It provides a route for clot to pass between the sinuses of the skull base and the vertebral venous plexus when thrombosis of the dural sinuses spreads downward."
+  },
+  "basilic-vein": {
+    "summary": "A large superficial vein on the medial side of the arm that drains the hand and forearm and joins the deep veins above the elbow.",
+    "location": "It begins on the medial side of the back of the hand and runs up the inner edge of the forearm and the medial side of the biceps toward the armpit.",
+    "structure": "In the forearm it lies in the subcutaneous fat and its course can often be seen through the skin. Around the middle of the arm it pierces the deep fascia and, near the lower border of the teres major, joins the brachial veins to form the axillary vein.",
+    "function": "It drains the medial side of the hand, forearm and upper arm and links with the cephalic vein through the median cubital vein at the elbow.",
+    "details": [
+      ["Drains", "Medial side of the hand, forearm and arm, with the median cubital and other superficial veins"],
+      ["Drains into", "Axillary vein, joining the brachial veins below the teres major muscle"]
+    ],
+    "clinical": "It is a common site for taking blood and for cannulation, and surgeons use it to fashion an arteriovenous fistula in the arm for kidney dialysis."
+  },
+  "brachial-veins": {
+    "summary": "The paired deep veins of the upper arm that travel with the brachial artery and join the basilic vein to form the axillary vein.",
+    "location": "They run up the medial side of the arm beside the brachial artery, from the bend of the elbow to the lower border of the teres major muscle.",
+    "structure": "They are venae comitantes of the brachial artery, beginning where the radial and ulnar veins join and receiving small tributaries from the muscles of the arm. They unite with the basilic vein just below the teres major.",
+    "function": "They drain the deep structures of the upper arm, including the biceps and triceps muscles and the elbow region.",
+    "details": [
+      ["Drains", "Deep structures of the arm including the biceps and triceps, and the elbow region received from the radial and ulnar veins"],
+      ["Drains into", "Axillary vein, joining the basilic vein below the teres major muscle"]
+    ],
+    "clinical": "Clot forming in these deep veins can travel to the lungs, and they are examined on ultrasound when the arm swells after injury or after a drip has been left in place."
+  },
+  "cavernous-sinus": {
+    "summary": "A large dural venous sinus on each side of the pituitary gland, through which the internal carotid artery and several cranial nerves pass.",
+    "location": "It sits lateral to the sella turcica and the sphenoid air sinus, with the temporal lobe and uncus lying lateral to it and the pituitary gland medially.",
+    "structure": "It is a blood-filled cavity whose outer wall carries the oculomotor, trochlear, ophthalmic and maxillary nerves, while the abducens nerve and the internal carotid artery run through the sinus itself. It receives the ophthalmic veins and drains mainly into the petrosal sinuses.",
+    "function": "It collects blood from the eye, orbit and parts of the brain surface and returns it toward the internal jugular vein.",
+    "details": [
+      ["Drains", "Superior and inferior ophthalmic veins, sphenoparietal sinus, superficial middle cerebral veins and emissary veins from the face"],
+      ["Drains into", "Superior and inferior petrosal sinuses and emissary veins through the skull base"]
+    ],
+    "clinical": "Infection from the face or orbit can reach it through connecting veins and cause cavernous sinus thrombosis, and its contents are at risk during surgery at the skull base."
+  },
+  "cephalic-vein": {
+    "summary": "A large superficial vein on the outer side of the arm that drains the hand and forearm and empties into the axillary vein at the shoulder.",
+    "location": "It runs up the anterolateral side of the biceps and passes between the deltoid and pectoralis major muscles in the deltopectoral groove near the shoulder.",
+    "structure": "It begins on the radial side of the dorsal venous network of the hand, communicates with the basilic vein through the median cubital vein at the elbow and pierces the clavipectoral fascia to enter the axillary vein.",
+    "function": "It drains the lateral side of the hand, forearm and arm and links the superficial veins of the limb with the deep veins at the shoulder.",
+    "details": [
+      ["Drains", "Outer side of the hand, forearm and arm and the shoulder region"],
+      ["Drains into", "Axillary vein, in the deltopectoral groove below the clavicle"]
+    ],
+    "clinical": "It is easily seen and felt, so it is widely used for taking blood and for cannulation, and pacemaker leads are often passed along it in the deltopectoral groove."
+  },
+  "circumflex-scapular-vein": {
+    "summary": "A vein that winds around the shoulder blade to drain the muscles on the back of the scapula into the subscapular vein.",
+    "location": "It curves around the lateral border of the scapula with the circumflex scapular artery, passing through the triangular region toward the back of the shoulder blade.",
+    "structure": "It is the companion vein of the circumflex scapular artery, a branch of the subscapular artery, and links with the veins over the scapula and the suprascapular and posterior circumflex humeral veins.",
+    "function": "It drains the infraspinatus and teres muscles and the periosteum on the back of the scapula.",
+    "details": [
+      ["Drains", "Muscles over the back of the scapula and the shoulder joint region"],
+      ["Drains into", "Subscapular vein, and so into the axillary vein"]
+    ],
+    "clinical": "It keeps the scapular bone flap alive when that flap is raised for reconstructive surgery, so its course is mapped before the operation."
+  },
+  "common-facial-vein": {
+    "summary": "A short vein formed where the facial vein meets the anterior division of the retromandibular vein, emptying into the internal jugular vein.",
+    "location": "It lies at the upper part of the neck below the angle of the mandible, crossing in front of the external carotid artery.",
+    "structure": "It runs down to open into the internal jugular vein at a level that varies from person to person, usually below the hyoid bone. A communicating branch often descends along the front edge of the sternocleidomastoid to the anterior jugular vein.",
+    "function": "It drains blood from the face and the deeper parotid region into the internal jugular vein.",
+    "details": [
+      ["Drains", "Face and parotid region, received from the facial vein and the retromandibular vein"],
+      ["Drains into", "Internal jugular vein, below the hyoid bone"]
+    ],
+    "clinical": "It is not present in everyone, and the level at which it enters the internal jugular vein varies, which matters when the vein is exposed at neck surgery."
+  },
+  "common-iliac-vein": {
+    "summary": "A paired vein of the lower abdomen formed where the external and internal iliac veins join, and which together begin the inferior vena cava.",
+    "location": "It starts in front of the sacroiliac joint and runs upward and medially to meet its fellow in front of the body of the fifth lumbar vertebra.",
+    "structure": "The left vein is longer and passes behind the right common iliac artery, while the right vein rises almost vertically behind its artery. Each receives the iliolumbar vein, and the left also receives the median sacral vein.",
+    "function": "It drains the pelvis and the lower limb on its own side of the body.",
+    "details": [
+      ["Drains", "Pelvis and lower limb, received from the external and internal iliac veins and the iliolumbar vein"],
+      ["Drains into", "Inferior vena cava, formed where the two common iliac veins meet at the fifth lumbar vertebra"]
+    ],
+    "clinical": "The right common iliac artery can press the left vein against the fifth lumbar vertebra, narrowing it and encouraging clot to form in the left leg."
+  },
+  "deep-dorsal-vein-of-penis": {
+    "summary": "A midline vein on the back of the penis that drains the erectile tissue and empties into the pelvic venous plexuses.",
+    "location": "It runs backward in the midline beneath the deep fascia of the penis, between the two dorsal arteries, and passes behind the pubic symphysis into the pelvis.",
+    "structure": "It receives blood from the glans penis and the corpora cavernosa and, near the root of the penis, passes between the two parts of the suspensory ligament. Below the pubic symphysis it links with the internal pudendal vein.",
+    "function": "It drains the glans penis and the erectile bodies of the penis.",
+    "details": [
+      ["Drains", "Glans penis, corpora cavernosa and the skin of the penile shaft"],
+      ["Drains into", "Vesical and prostatic venous plexuses, with a connection to the internal pudendal vein below the pubic symphysis"]
+    ],
+    "clinical": "During surgery to remove the prostate, bleeding from this vein and the surrounding plexuses is one of the main sources of blood loss."
+  },
+  "deep-femoral-vein": {
+    "summary": "The main deep vein of the inner thigh, draining the thigh muscles into the femoral vein.",
+    "location": "It runs upward and medially through the thigh beside the deep femoral artery, from the adductor region toward the femoral vein.",
+    "structure": "It receives tributaries from the muscles of the medial and front of the thigh and joins the femoral vein at about the level of the lower part of the ischial tuberosity.",
+    "function": "It drains the deep muscles of the thigh and returns the largest single volume of blood into the femoral vein.",
+    "details": [
+      ["Drains", "Muscles of the thigh and the inner thigh, with perforating and medial femoral circumflex tributaries"],
+      ["Drains into", "Femoral vein, in the upper part of the thigh"]
+    ],
+    "clinical": "Clot forming in this deep vein can break free and travel to the lungs, so swelling of the leg after immobility or surgery is investigated without delay."
+  },
+  "deep-venous-palmar-arch": {
+    "summary": "The deep venous arch of the palm, a pair of veins that travel with the deep arterial arch of the hand.",
+    "location": "It lies deep in the palm across the metacarpal bones, beneath the flexor tendons and close to the deep palmar arterial arch.",
+    "structure": "It is formed by the venae comitantes that accompany the deep palmar arch and receives the palmar metacarpal veins that follow the arterial branches.",
+    "function": "It drains the deep structures of the palm and passes the blood on to the deep veins of the forearm.",
+    "details": [
+      ["Drains", "Deep palm and the palmar metacarpal regions, received from the palmar metacarpal veins"],
+      ["Drains into", "Radial and ulnar veins in the forearm"]
+    ],
+    "clinical": ""
+  },
+  "dorsal-digital-veins-of-foot": {
+    "summary": "Small veins along the backs of the toes that carry blood into the dorsal venous arch of the foot.",
+    "location": "They run along the sides of the toes on the dorsum of the foot and meet in the clefts between the toes.",
+    "structure": "In the clefts they receive the intercapitular veins coming up from the plantar venous arch, then join to form short common digital veins that drain into the dorsal venous arch.",
+    "function": "They drain the skin and superficial structures of the toes and the front of the foot.",
+    "details": [
+      ["Drains", "Toes and the front of the dorsum of the foot, with the intercapitular veins from the sole"],
+      ["Drains into", "Dorsal venous arch of the foot, through short common digital veins"]
+    ],
+    "clinical": "They are easily seen and are used for cannulation in infants, and infection of a toe can track back along them toward the top of the foot."
+  },
+  "dorsal-digital-veins-of-hand": {
+    "summary": "Small veins along the backs of the fingers that drain into the dorsal venous network of the hand.",
+    "location": "They run along the sides of the fingers on their dorsal aspect and meet over the knuckles and the back of the hand.",
+    "structure": "They join over the dorsum of the hand to form the dorsal metacarpal veins, which feed the dorsal venous network. Their arrangement on the fingers varies considerably between people.",
+    "function": "They drain the back of the fingers and hand toward the cephalic and basilic veins.",
+    "details": [
+      ["Drains", "Back of the fingers and the dorsum of the hand"],
+      ["Drains into", "Dorsal venous network of the hand, through the dorsal metacarpal veins"]
+    ],
+    "clinical": "They are common sites for cannulation in children, and infection of a fingertip can track back along them to the hand."
+  },
+  "dorsal-metatarsal-veins": {
+    "summary": "Veins over the metatarsal bones that drain the top of the foot into the dorsal venous arch.",
+    "location": "They lie on the dorsum of the foot over the metatarsals, between the toes and the front of the ankle.",
+    "structure": "They are formed where the dorsal digital veins join and run back over the metatarsals to the dorsal venous arch, also receiving the intercapitular veins from the sole.",
+    "function": "They drain the dorsum of the foot and carry blood from the web spaces toward the arch.",
+    "details": [
+      ["Drains", "Dorsum of the foot over the metatarsal bones and, through the intercapitular veins, the web spaces"],
+      ["Drains into", "Dorsal venous arch of the foot"]
+    ],
+    "clinical": ""
+  },
+  "dorsal-venous-arch-of-foot": {
+    "summary": "A superficial vein across the top of the foot that links the great and small saphenous veins.",
+    "location": "It lies over the metatarsal bones roughly halfway between the ankle joint and the joints at the base of the toes, and is often easy to see and feel through the skin.",
+    "structure": "It is formed by the dorsal digital and dorsal metatarsal veins and ends at each side, where the veins of the big toe and little toe turn into the great and small saphenous veins.",
+    "function": "It collects blood from the top of the foot and passes it to the two main superficial veins of the leg.",
+    "details": [
+      ["Drains", "Dorsum of the foot, received from the dorsal digital and dorsal metatarsal veins"],
+      ["Drains into", "Great saphenous vein on the medial side and small saphenous vein on the lateral side"]
+    ],
+    "clinical": "It is a convenient place to site a drip when the arm veins cannot be used."
+  },
+  "dorsal-venous-network-of-hand": {
+    "summary": "The web of superficial veins on the back of the hand that gives rise to the cephalic and basilic veins.",
+    "location": "It lies in the superficial fascia over the metacarpal bones on the dorsum of the hand.",
+    "structure": "It is formed by the dorsal metacarpal veins and links with the palmar veins at the edges of the hand. At its two sides it continues as the cephalic and basilic veins.",
+    "function": "It drains the back of the hand and the fingers and begins the superficial drainage of the whole upper limb.",
+    "details": [
+      ["Drains", "Dorsum of the hand and fingers, received from the dorsal metacarpal veins"],
+      ["Drains into", "Cephalic vein laterally and basilic vein medially"]
+    ],
+    "clinical": "It is one of the first places clinicians look for a vein when taking blood or starting a drip, and it is easily damaged by burns to the back of the hand."
+  },
+  "external-iliac-vein": {
+    "summary": "The large vein that carries blood from the leg up past the pelvic brim to join the internal iliac vein.",
+    "location": "It begins at the lower margin of the inguinal ligament as a continuation of the femoral vein and runs up along the brim of the lesser pelvis on the medial side of its artery.",
+    "structure": "The ureter crosses it, as does the vas deferens in men and the round ligament and ovarian vessels in women. Its main tributaries are the inferior epigastric and deep circumflex iliac veins.",
+    "function": "It drains the lower limb and the lower part of the abdominal wall into the common iliac vein.",
+    "details": [
+      ["Drains", "Lower limb and lower abdominal wall, received from the femoral, inferior epigastric and deep circumflex iliac veins"],
+      ["Drains into", "Common iliac vein, where it meets the internal iliac vein in front of the sacroiliac joint"]
+    ],
+    "clinical": "An overlying artery can press on it as it crosses into the pelvis and encourage clot, and the vein is at risk during pelvic surgery and when catheters are passed up from the groin."
+  },
+  "external-jugular-vein": {
+    "summary": "The visible superficial vein of the neck that drains the scalp and face and empties into the subclavian vein.",
+    "location": "It begins in the parotid gland at the level of the angle of the mandible and runs down over the sternocleidomastoid to the subclavian triangle above the clavicle.",
+    "structure": "It is formed by the union of the posterior division of the retromandibular vein with the posterior auricular vein and is covered by the platysma muscle and skin. It has two pairs of valves, and the segment between them is often dilated.",
+    "function": "It drains the outside of the skull, the back of the scalp and parts of the face and neck.",
+    "details": [
+      ["Drains", "Outer scalp and ear region and the superficial neck, with the occipital, posterior external jugular, transverse cervical, suprascapular and anterior jugular veins"],
+      ["Drains into", "Subclavian vein, in front of or lateral to the scalenus anterior muscle"]
+    ],
+    "clinical": "It is watched for signs of raised central venous pressure and is often used for emergency venous access when the arm veins cannot be found."
+  },
+  "external-pudendal-veins": {
+    "summary": "Small veins from the outer genital region that drain into the great saphenous vein.",
+    "location": "They run from the skin of the pubic and genital region toward the groin, crossing near the saphenous opening in the fascia lata.",
+    "structure": "There are superficial and deep external pudendal veins, each accompanying its matching artery. They cross the femoral sheath to enter the great saphenous vein.",
+    "function": "They drain the skin and superficial tissues of the genital region and the lower part of the abdominal wall.",
+    "details": [
+      ["Drains", "Skin and superficial tissues of the pubic and genital region"],
+      ["Drains into", "Great saphenous vein, near the saphenous opening"]
+    ],
+    "clinical": "They can become varicose in the groin and may bleed during groin surgery such as hernia repair."
+  },
+  "facial-vein": {
+    "summary": "The main vein of the face, running from beside the nose down to the neck to join the internal jugular drainage.",
+    "location": "It begins at the side of the root of the nose as a continuation of the angular vein and runs obliquely down and back over the masseter, across the body of the mandible and into the upper neck.",
+    "structure": "It lies behind the facial artery and takes a straighter course than that vessel. Its walls are firmer than those of most superficial veins and valves have been described within it.",
+    "function": "It drains the face, the lips and the side of the nose, together with deeper structures of the cheek and mouth.",
+    "details": [
+      ["Drains", "Face, lips, nose and the deeper structures of the cheek and palate, with the deep facial and palatine veins"],
+      ["Drains into", "Common facial vein with the anterior division of the retromandibular vein, or directly into the internal jugular vein"]
+    ],
+    "clinical": "Infection at the side of the nose or on the upper lip can spread back through its connections with the orbit to the cavernous sinus, a rare but serious complication."
+  },
+  "femoral-vein": {
+    "summary": "The deep vein of the thigh that carries blood from the leg up past the groin to become the external iliac vein.",
+    "location": "It runs through the thigh with the femoral artery, from the adductor hiatus behind the knee up to the lower margin of the inguinal ligament.",
+    "structure": "It travels in the femoral sheath on the medial side of the artery, receives the great saphenous vein at the saphenous opening and the deep femoral vein higher up, and contains valves whose number varies between people and between the two sides.",
+    "function": "It drains the whole lower limb and is the main route of venous return from the leg.",
+    "details": [
+      ["Drains", "Lower limb, received from the popliteal, deep femoral, great saphenous and medial and lateral circumflex femoral veins"],
+      ["Drains into", "External iliac vein, at the lower margin of the inguinal ligament"]
+    ],
+    "clinical": "Clot in this deep vein is treated urgently because a piece can travel to the lungs, and the vein is also used to pass catheters into the heart from the groin."
+  },
+  "fibular-veins": {
+    "summary": "The paired deep veins of the outer part of the leg that travel with the fibular artery into the posterior tibial veins.",
+    "location": "They run in the back of the leg between the superficial and deep posterior muscle compartments, close to the fibula and its artery.",
+    "structure": "They are venae comitantes of the fibular artery and drain the lateral and posterior compartments of the leg before joining the posterior tibial veins.",
+    "function": "They return blood from the muscles along the fibula and the back of the leg.",
+    "details": [
+      ["Drains", "Lateral and posterior compartments of the leg, including the muscles beside the fibula"],
+      ["Drains into", "Posterior tibial veins, which then help form the popliteal vein"]
+    ],
+    "clinical": "Clot forming in these deep veins after injury or immobility can travel to the lungs, and they are examined on ultrasound when the calf swells."
+  }
+}

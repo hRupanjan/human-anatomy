@@ -1,0 +1,178 @@
+{
+"posterior-region-of-neck": {
+"summary": "The back of the neck, where the spine, the extensor muscles and the nuchal ligament can be felt through the skin.",
+"location": "It lies behind the cervical spine between the occiput above and the upper back and trapezius ridges below.",
+"structure": "Nuchal fascia covers the trapezius and the deeper extensor muscles, with the spinous processes of the cervical vertebrae palpable in the midline.",
+"function": "As a surface region it marks the cervical vertebrae and the cord behind them, and it is the place to palpate muscle spasm and tenderness.",
+"details": [["Bony landmarks", "External occipital protuberance and the spinous processes of the cervical vertebrae"], ["Beneath", "Cervical spine, nuchal ligament and the extensor muscles of the neck"]],
+"clinical": "Tenderness after whiplash injury is assessed here, and the midline spinous processes are checked for step deformity after cervical trauma."
+},
+"deltopectoral-triangle": {
+"summary": "A small hollow between the deltoid and pectoralis major just below the clavicle, through which the cephalic vein runs.",
+"location": "It lies at the front of the shoulder, bounded by the clavicle above, the deltoid laterally and the pectoralis major medially.",
+"structure": "Its floor is formed by the clavipectoral fascia over the subclavius and pectoralis minor, and the cephalic vein crosses it to join the axillary vein.",
+"function": "As a landmark it shows where the cephalic vein can be found and marks the interval between the two great shoulder muscles.",
+"details": [["Boundaries", "Clavicle above, deltoid laterally, pectoralis major medially"], ["Contents", "Cephalic vein and the deltoid branch of the thoracoacromial artery"]],
+"clinical": "The cephalic vein here is used for central venous access, and the deltopectoral interval is a standard surgical approach to the shoulder joint."
+},
+"epigastric-region": {
+"summary": "The upper central region of the abdomen, between the costal margins and above the umbilical region, overlying the stomach and liver.",
+"location": "It lies below the sternum between the two hypochondriac regions, its lower border marked by the subcostal plane.",
+"structure": "The rectus sheath and linea alba cover it in the midline, with the left and right rectus abdominis muscles either side.",
+"function": "The structures beneath it, including the stomach, left lobe of the liver, pancreas and duodenum, make it a key region for abdominal examination.",
+"details": [["Boundaries", "Costal margins above, subcostal plane below, hypochondriac regions either side"], ["Beneath", "Stomach, left lobe of the liver, pancreas and duodenum"]],
+"clinical": "Pain here is typical of peptic ulcer disease and gastritis, and referred pain from foregut structures is felt in this region."
+},
+"hypochondriac-region": {
+"summary": "The paired upper lateral regions of the abdomen, lying under the costal margins on either side of the epigastrium.",
+"location": "The right hypochondrium lies under the right costal margin and the left under the left costal margin, both above the lumbar regions.",
+"structure": "The oblique and transversus abdominis muscles cover them laterally and the rectus sheath medially, with the lower ribs overlaid on the skin.",
+"function": "Palpation of these regions assesses the liver on the right and the spleen and stomach on the left.",
+"details": [["Boundaries", "Costal margin above, subcostal plane below, epigastrium medially"], ["Beneath", "Liver and gallbladder on the right; spleen and stomach on the left"]],
+"clinical": "An enlarged liver is felt below the right costal margin here, and splenic enlargement is first detected in the left hypochondrium."
+},
+"hypogastric-region": {
+"summary": "The central lower region of the abdomen, below the umbilical region and above the pubic bone.",
+"location": "It lies between the two inguinal regions, roughly halfway between the umbilicus and the pubic symphysis.",
+"structure": "The lower rectus abdominis and the anterior abdominal wall fascia cover it, with the median umbilical ligament in the midline beneath.",
+"function": "It overlies the bladder and, in females, the uterus, making it a landmark for assessing bladder distension and pelvic masses.",
+"details": [["Boundaries", "Umbilical region above, pubic symphysis below, inguinal regions either side"], ["Beneath", "Urinary bladder and, during pregnancy, the uterus"]],
+"clinical": "A distended bladder rises out of the pelvis into this region and can be percussed here, and suprapubic pain is assessed over it."
+},
+"infraclavicular-fossa": {
+"summary": "A visible hollow below the clavicle between the deltoid and pectoralis major, used as a landmark for injections and puncture.",
+"location": "It lies immediately below the middle third of the clavicle, above the third rib and between the deltoid laterally and the midclavicular line medially.",
+"structure": "Its floor is formed by the clavipectoral fascia over the pectoralis minor and the ribcage, with the cephalic vein running at its lateral edge.",
+"function": "The fossa marks the position of the underlying axillary vessels and is used for deltopectoral approaches and intramuscular injections.",
+"details": [["Boundaries", "Clavicle above, deltoid laterally, pectoralis major medially"], ["Beneath", "Clavipectoral fascia, pectoralis minor and the axillary vessels"]],
+"clinical": "A needle placed here risks the axillary vessels and the lung, and an injection that goes too deep or too medial can cause a pneumothorax."
+},
+"infrascapular-region": {
+"summary": "The area of the back below the scapula, over the lower ribs and the serratus anterior.",
+"location": "It lies beneath the inferior angle of the scapula, above the iliac crest and between the vertebral border of the scapula medially and the midaxillary line laterally.",
+"structure": "Trapezius, latissimus dorsi and serratus anterior cover the ribs and intercostal muscles in this region.",
+"function": "As a landmark region it marks the lower ribs and the lower part of the lung, and breath sounds are auscultated over it.",
+"details": [["Bony landmarks", "Inferior angle of the scapula and the lower ribs"], ["Beneath", "Serratus anterior, intercostal muscles and the lower lung"]],
+"clinical": "Fractures of the lower ribs are examined here, and dullness to percussion may indicate fluid collecting at the lung base."
+},
+"inguinal-region": {
+"summary": "The groin, the junctional area between the abdomen and the thigh where the inguinal ligament and femoral vessels lie close to the surface.",
+"location": "It lies on either side of the pubis, between the anterior superior iliac spine laterally and the pubic tubercle medially.",
+"structure": "The inguinal ligament runs between these bony points and forms the roof of the inguinal canal and the femoral triangle, with superficial and deep inguinal lymph nodes in the subcutaneous tissue.",
+"function": "It is the passage between trunk and limb for the femoral vessels and nerve and for the spermatic cord or round ligament.",
+"details": [["Boundaries", "Inguinal ligament above, the thigh below, pubic tubercle medially"], ["Contents", "Femoral vessels and nerve, inguinal lymph nodes and the inguinal canal"]],
+"clinical": "Inguinal hernias pass through this region and the inguinal ligament is a key landmark in their repair, and swollen nodes here are examined for infection and malignancy."
+},
+"interscapular-region": {
+"summary": "The strip of the back between the two scapulae, over the rhomboid and serratus anterior muscles.",
+"location": "It lies on either side of the thoracic spine between the medial borders of the scapulae, from the root of the neck to the lower ribs.",
+"structure": "Trapezius and the rhomboids cover the ribs and intercostal muscles here, and the scapulae can be retracted to expose the thoracic wall beneath.",
+"function": "It is used for auscultating the upper and middle parts of the lungs and for landmarking the position of the scapulae.",
+"details": [["Bony landmarks", "Spinous processes of the thoracic vertebrae and the medial border of the scapula"], ["Beneath", "Rhomboids, serratus anterior and the posterior ribs"]],
+"clinical": "Weakness of the serratus anterior from injury to the long thoracic nerve causes winging of the scapula, which is seen in this region."
+},
+"lateral-region-of-abdomen": {
+"summary": "The flanks of the abdomen between the ribs above and the iliac crest below, overlying the oblique and transversus muscles.",
+"location": "They lie on each side of the abdominal wall between the hypochondriac and lumbar regions above and the inguinal region below.",
+"structure": "The external oblique, internal oblique and transversus abdominis overlap here, and the iliac crest and anterior superior iliac spine mark the lower border.",
+"function": "The flank is the route for ballotting the kidney and for surgical approaches to the retroperitoneum.",
+"details": [["Bony landmarks", "Lower costal margin and the iliac crest"], ["Beneath", "Oblique and transversus muscles, ascending or descending colon and the kidney"]],
+"clinical": "Bruising of the flank after abdominal trauma suggests bleeding behind the peritoneum, as may be seen in pancreatitis, and tenderness here may indicate renal inflammation."
+},
+"lateral-region-of-thorax": {
+"summary": "The side of the chest wall between the axilla above and the costal margin below, overlying the ribs and intercostal muscles.",
+"location": "It lies between the front of the chest and the back, from the level of the armpit down to the upper abdomen on each side.",
+"structure": "Skin and fat cover serratus anterior and the intercostal muscles over the ribs, with the latissimus dorsi marking its posterior border.",
+"function": "It marks the position of the oblique fissure and the middle lobe of the right lung, and breath sounds are auscultated over it.",
+"details": [["Bony landmarks", "Ribs and costal cartilages at the midaxillary line"], ["Beneath", "Serratus anterior, intercostal muscles and the lateral parts of the lungs"]],
+"clinical": "Chest drains are inserted through the chest wall here in a safe triangle to avoid the diaphragm and the long thoracic nerve, and rib fractures are palpated along this wall."
+},
+"lumbar-region": {
+"summary": "The lower back on either side of the lumbar spine, where the erector spinae and the iliac crest can be felt.",
+"location": "It lies between the lower ribs above and the iliac crest below, on each side of the spinous processes of the lumbar vertebrae.",
+"structure": "Thick layers of lumbar fascia cover the erector spinae and quadratus lumborum, with the lumbar vertebrae and their discs in the midline.",
+"function": "It overlies the lumbar spine, the kidneys and the psoas, so it is the region for assessing back pain and for lumbar puncture.",
+"details": [["Bony landmarks", "Spinous processes of the lumbar vertebrae and the iliac crest"], ["Beneath", "Erector spinae, quadratus lumborum and the kidneys"]],
+"clinical": "Lumbar puncture is performed between the spinous processes below the end of the spinal cord, and prolapse of a lumbar disc here causes sciatica."
+},
+"presternal-region": {
+"summary": "The skin over the front of the sternum between the two pectoral regions.",
+"location": "It lies in the midline of the chest between the clavicles above and the xiphoid process below.",
+"structure": "Thin subcutaneous tissue covers the sternum and the attachments of the pectoralis major, with the internal mammary vessels running just lateral to its edges.",
+"function": "The sternum beneath is used for cardiac compressions during resuscitation and for bone marrow sampling.",
+"details": [["Bony landmarks", "Sternal angle and the body of the sternum"], ["Beneath", "Sternum, internal mammary vessels and the pericardium"]],
+"clinical": "Sternal tenderness can follow a sternotomy or direct trauma, and the sternum is a site for bone marrow aspiration."
+},
+"sacral-region": {
+"summary": "The area over the sacrum and coccyx between the two buttocks at the base of the spine.",
+"location": "It lies below the lumbar region in the midline of the lower back, between the posterior superior iliac spines and the natal cleft.",
+"structure": "Skin and subcutaneous tissue overlie the sacrum and its foramina, and the sacral hiatus closes the lower end of the midline.",
+"function": "It marks the sacral vertebrae and nerve roots, and the sacral hiatus is a landmark for caudal epidural injection.",
+"details": [["Bony landmarks", "Sacral promontory above and the sacral hiatus below"], ["Beneath", "Sacrum, sacral nerve roots and the sacroiliac joints"]],
+"clinical": "The sacral skin is a common site of pressure sores in bed-bound patients, and a dimple in the midline may mark an underlying spinal defect."
+},
+"scapular-region": {
+"summary": "The area of the back over and around the scapula, where the bone and the rotator cuff muscles can be felt.",
+"location": "It lies on the upper back between the spine of the scapula above and its inferior angle below, on each side of the thoracic vertebrae.",
+"structure": "Trapezius covers the scapula from above and latissimus dorsi from below, and infraspinatus and teres minor lie directly on the back of the bone.",
+"function": "As a landmark it marks the scapula and the shoulder joint, and it is used to test scapular movement and shoulder disease.",
+"details": [["Bony landmarks", "Spine of the scapula, acromion and the inferior angle"], ["Beneath", "Infraspinatus, teres minor and the scapula"]],
+"clinical": "Rotator cuff tenderness is tested over this region, and pain referred from the diaphragm is felt over the shoulder and upper scapula."
+},
+"triangle-of-auscultation": {
+"summary": "A thin area of muscle over the back of the chest where the wall lies closest to the lung, making breath sounds easier to hear.",
+"location": "It sits beside the medial border of the scapula, below the trapezius and above the latissimus dorsi, roughly level with the sixth and seventh ribs.",
+"structure": "Its floor is formed by the rhomboids and erector spinae over the ribs and intercostal muscles, so it is one of the thinnest parts of the posterior chest wall.",
+"function": "Because less muscle covers the lung here, it is the best place on the back to listen to breath sounds.",
+"details": [["Boundaries", "Trapezius medially, latissimus dorsi inferiorly, medial border of the scapula laterally"], ["Beneath", "Rhomboids, sixth and seventh ribs and the lower lung"]],
+"clinical": "Clinicians ask patients to fold their arms across the chest to rotate the scapulae outward and open this triangle for auscultation."
+},
+"umbilical-region": {
+"summary": "The central region of the abdomen around the umbilicus, one of the nine regions used to describe abdominal anatomy.",
+"location": "It lies roughly halfway between the xiphoid process and the pubic symphysis, between the two lumbar regions.",
+"structure": "The anterior abdominal wall here is formed by the rectus abdominis and its sheath, with the umbilical ring in the centre of the region.",
+"function": "It overlies the duodenum, pancreas, transverse colon and the lower poles of the kidneys, and it is the reference point for the abdominal regions and quadrants.",
+"details": [["Boundaries", "Lumbar regions either side, epigastric region above, hypogastric region below"], ["Beneath", "Duodenum, head of the pancreas, transverse colon and parts of both kidneys"]],
+"clinical": "Pain around the umbilicus can be the first sign of appendicitis before the pain settles in the right iliac fossa, and umbilical hernias occur through the umbilical ring."
+},
+"umbilicus": {
+"summary": "The scar in the centre of the abdomen where the umbilical cord was attached before birth.",
+"location": "It sits on the anterior abdominal wall usually near the disc between the third and fourth lumbar vertebrae, between the two rectus abdominis muscles.",
+"structure": "It is a puckered scar of fibrous tissue containing the obliterated remains of the umbilical vessels and the urachus, surrounded by a dense umbilical ring.",
+"function": "It marks the midline of the abdomen and the site where the umbilical cord joined the foetal circulation.",
+"details": [["Type", "Fibrous scar of the anterior abdominal wall"], ["Beneath", "Obliterated umbilical vessels, urachus and the falciform ligament"]],
+"clinical": "Umbilical hernias protrude through the weak scar, and discharge from the umbilicus in an adult may indicate an unobliterated urachus or vitelline duct."
+},
+"vertebral-region": {
+"summary": "The midline strip of the back over the vertebral column, from the neck to the sacrum.",
+"location": "It runs down the centre of the back between the interscapular and lumbar regions, directly over the spinous processes.",
+"structure": "The spinous processes are palpable through the supraspinous ligament and skin, with the deep back muscles either side of them.",
+"function": "It marks the position of the vertebral column and spinal cord, and is used to count vertebrae and find levels for examination and injection.",
+"details": [["Bony landmarks", "Spinous processes from the cervical to the lumbar vertebrae"], ["Beneath", "Vertebral column, its ligaments and the spinal cord"]],
+"clinical": "Step deformity, tenderness or bruising along this region after trauma suggests a vertebral fracture, and it marks the site for spinal and epidural procedures."
+},
+"anterior-notch-of-auricle": {
+"summary": "The notch at the front of the ear where the helix turns upward away from the side of the head.",
+"location": "It lies at the upper front edge of the auricle, just above the tragus and in front of the crus of the helix.",
+"structure": "It is a small indentation in the cartilage and skin where the helix begins its curved course above the external ear canal.",
+"function": "It marks the point where the auricle becomes continuous with the skin of the temple and where the helix arises.",
+"details": [["Part of", "Anterior border of the auricle"], ["Between", "Crus of the helix above and the tragus below"]],
+"clinical": "The skin here is thin and tightly bound to cartilage, so cuts can expose the cartilage and lead to infection."
+},
+"antihelix": {
+"summary": "The curved ridge of cartilage in the outer ear that runs in front of and parallel to the helix.",
+"location": "It lies between the helix behind and the concha in front, dividing the front of the auricle into the scapha behind and the triangular fossa in front.",
+"structure": "It is a Y-shaped fold of elastic cartilage whose upper and lower crura enclose the triangular fossa, with the fossa antihelica along its course.",
+"function": "Its shape helps collect and direct sound waves into the external acoustic meatus.",
+"details": [["Part of", "Cartilage of the auricle"], ["Bordered by", "Scapha behind and the concha in front"]],
+"clinical": "An underdeveloped or overdeveloped antihelix makes the ear stand out from the head, which is corrected by otoplasty."
+},
+"antitragus": {
+"summary": "A small cartilaginous bump at the lower front of the ear, opposite the tragus and just above the lobule.",
+"location": "It sits below the intertragic notch, above and behind the earlobe, at the lower end of the antihelix.",
+"structure": "It is a rounded eminence of elastic cartilage covered by skin, and the small antitragicus muscle runs from it toward the tragus when present.",
+"function": "It helps shape the lower ear, and its position opposite the tragus narrows the entrance to the ear canal.",
+"details": [["Part of", "Lower auricle, opposite the tragus"], ["Bordered by", "Intertragic incisure above and the lobule below"]],
+"clinical": "The skin over it is tight over cartilage, and trauma here can lead to a painful inflammation of the cartilage."
+}
+}

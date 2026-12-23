@@ -1,0 +1,303 @@
+{
+  "proximal-phalanx-of-third-finger-of-hand": {
+    "summary": "The proximal bone of the middle finger and the longest proximal phalanx of the hand.",
+    "location": "It lies at the base of the third digit, distal to the third metacarpal and proximal to the middle phalanx.",
+    "structure": "It has a concave oval base, a long flattened shaft and a bicondylar head. It is longer than the proximal phalanges of the other fingers.",
+    "function": "It supports the flexor tendon sheath and receives intrinsic muscle insertions, acting as a lever at the metacarpophalangeal and proximal interphalangeal joints.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Third metacarpal, middle phalanx of third finger"],
+      ["Key landmarks", "Base, long shaft, condylar head"]
+    ],
+    "clinical": "Fractures are common in direct and axial trauma; intra-articular extension or rotational deformity may require surgical fixation."
+  },
+  "radius": {
+    "summary": "The lateral long bone of the forearm, having a disc-shaped head that rotates on the capitulum and a broad distal end that forms most of the wrist joint.",
+    "location": "It runs through the lateral side of the forearm from the elbow to the wrist, crossing the ulna during pronation.",
+    "structure": "Proximally the radial head articulates with the capitulum and radial notch of the ulna; the shaft has a radial tuberosity and interosseous crest; distally the expanded end bears the styloid process and the carpal articular surface.",
+    "function": "It rotates around the ulna in pronation and supination and transmits the hand's load to the humerus; it is the main osseous contributor to the radiocarpal joint.",
+    "details": [
+      ["Type", "Long bone"],
+      ["Articulates with", "Humerus, ulna, scaphoid, lunate"],
+      ["Key landmarks", "Radial head, radial tuberosity, styloid process, ulnar notch"]
+    ],
+    "clinical": "Falls on an outstretched hand frequently fracture the distal radius, such as a Colles fracture, while radial head fractures may follow a fall on the elbow."
+  },
+  "scaphoid-bone": {
+    "summary": "The boat-shaped carpal bone at the radial side of the wrist, spanning the proximal and distal carpal rows and prone to non-union after fracture.",
+    "location": "It lies on the radial side of the wrist, distal to the radius and proximal to the trapezium and trapezoid, with the capitate and lunate medially.",
+    "structure": "It has a convex proximal pole, a waist and a distal tubercle projecting palmarly. Its blood supply enters mainly distally, so fractures through the waist can deprive the proximal pole.",
+    "function": "It links the two carpal rows, stabilises the wrist and participates in the radiocarpal and midcarpal joints.",
+    "details": [
+      ["Type", "Carpal bone, short bone"],
+      ["Articulates with", "Radius, lunate, capitate, trapezium, trapezoid"],
+      ["Key landmarks", "Proximal pole, waist, distal tubercle"]
+    ],
+    "clinical": "Tenderness in the anatomical snuffbox after a fall should raise suspicion of scaphoid fracture; non-union or avascular necrosis of the proximal pole can follow."
+  },
+  "second-metacarpal-bone": {
+    "summary": "The metacarpal of the index finger, the longest and most firmly fixed of the metacarpals, articulating with the trapezoid, trapezium and capitate.",
+    "location": "It lies on the radial side of the palm between the carpus and the proximal phalanx of the index finger.",
+    "structure": "Its base has a groove and facets for the trapezoid, trapezium and capitate; its shaft is stout and its head rounded.",
+    "function": "It forms a rigid pillar for pinch and precision grip and gives attachment to first dorsal interosseous and other intrinsic muscles.",
+    "details": [
+      ["Type", "Long bone, metacarpal"],
+      ["Articulates with", "Trapezium, trapezoid, capitate, proximal phalanx of second finger"],
+      ["Key landmarks", "Grooved base, long shaft, rounded head"]
+    ],
+    "clinical": "Its base is strongly fixed by ligaments, so isolated fractures are less common than in the ulnar metacarpals; when they occur, the bone reduces less easily and tolerates little angulation."
+  },
+  "third-metacarpal-bone": {
+    "summary": "The metacarpal of the middle finger, forming the central axial pillar of the hand and articulating principally with the capitate.",
+    "location": "It lies in the centre of the palm between the capitate and the proximal phalanx of the middle finger.",
+    "structure": "Its base has a prominent styloid process posteriorly and articulates mainly with the capitate, with facet contacts to the second and fourth metacarpals.",
+    "function": "It provides the fixed central column about which the hand arches and serves as attachment for interossei and adductor pollicis.",
+    "details": [
+      ["Type", "Long bone, metacarpal"],
+      ["Articulates with", "Capitate, second and fourth metacarpals, proximal phalanx of third finger"],
+      ["Key landmarks", "Base with styloid process, shaft, rounded head"]
+    ],
+    "clinical": "Fractures are usually treated conservatively with rotational alignment checked; significant shortening or angulation in the central column may need fixation."
+  },
+  "trapezium-bone": {
+    "summary": "The saddle-shaped carpal bone at the base of the thumb, forming the first carpometacarpal joint with the first metacarpal.",
+    "location": "It lies at the radial side of the distal carpal row, distal to the scaphoid and proximal to the first metacarpal.",
+    "structure": "It has a saddle-shaped distal facet for the first metacarpal, a facet for the scaphoid proximally, and facets for the trapezoid and second metacarpal on its ulnar side. A tubercle and groove lie palmarly.",
+    "function": "Its saddle articulation allows wide thumb mobility, especially opposition, and the groove transmits the flexor carpi radialis tendon.",
+    "details": [
+      ["Type", "Carpal bone, short bone"],
+      ["Articulates with", "Scaphoid, first and second metacarpals, trapezoid"],
+      ["Key landmarks", "Saddle-shaped facet, tubercle, groove for flexor carpi radialis"]
+    ],
+    "clinical": "Osteoarthritis at the first carpometacarpal joint is common and causes thumb-base pain; fractures through the body or ridge may need surgical treatment."
+  },
+  "trapezoid-bone": {
+    "summary": "The smallest carpal bone of the distal row, wedge-shaped and tightly wedged between the trapezium and the base of the second metacarpal.",
+    "location": "It lies in the radial part of the distal carpal row, distal to the scaphoid, lateral to the capitate and proximal to the second metacarpal.",
+    "structure": "It is a four-sided wedge with a broad dorsal surface and narrow palmar surface. Its distal facet articulates with the second metacarpal, and its proximal facet with the scaphoid.",
+    "function": "It forms part of the rigid carpometacarpal joint of the index finger and stabilises the radial side of the distal carpal row.",
+    "details": [
+      ["Type", "Carpal bone, short bone"],
+      ["Articulates with", "Scaphoid, second metacarpal, trapezium, capitate"],
+      ["Key landmarks", "Wedge-shaped body, dorsal and palmar surfaces"]
+    ],
+    "clinical": "Isolated fractures are rare; it is usually injured in high-energy wrist trauma together with the second metacarpal or other carpals."
+  },
+  "triquetrum-bone": {
+    "summary": "The pyramidal carpal bone on the ulnar side of the proximal row, lying distal to the triangular fibrocartilage and articulating with the hamate.",
+    "location": "It lies on the medial side of the wrist, proximal to the hamate, medial to the lunate and dorsal to the pisiform.",
+    "structure": "It has a pyramidal shape with a flat oval facet for the lunate and a lateral concavity for the hamate; the pisiform attaches to its palmar surface.",
+    "function": "It stabilises the ulnar carpus and transmits forces through the ulnar side of the wrist during deviation.",
+    "details": [
+      ["Type", "Carpal bone, short bone"],
+      ["Articulates with", "Lunate, hamate, pisiform"],
+      ["Key landmarks", "Pyramidal body, lunate facet, pisiform facet"]
+    ],
+    "clinical": "It is the second most commonly fractured carpal bone after the scaphoid; dorsal cortical chip fractures after a fall are often seen on lateral radiographs."
+  },
+  "ulna": {
+    "summary": "The medial long bone of the forearm, with a proximal hook that grips the humerus at the elbow and a small distal head at the wrist.",
+    "location": "It runs along the medial side of the forearm from the elbow to the wrist, lying parallel to the radius.",
+    "structure": "Proximally, the olecranon and coronoid process form the trochlear notch around the humeral trochlea. The shaft tapers distally to a head and ulnar styloid, and the radial notch receives the radial head.",
+    "function": "It is the main stabiliser of the elbow and the pivot for forearm rotation; it does not articulate directly with the carpal bones.",
+    "details": [
+      ["Type", "Long bone"],
+      ["Articulates with", "Humerus, radius"],
+      ["Key landmarks", "Olecranon, coronoid process, trochlear notch, ulnar styloid"]
+    ],
+    "clinical": "A direct blow to the forearm can cause a nightstick fracture; a displaced proximal ulnar fracture with radial head dislocation is a Monteggia fracture."
+  },
+  "arytenoid-cartilage": {
+    "summary": "One of a pair of three-sided laryngeal cartilages on the cricoid lamina that move to open, close and alter the tension of the vocal folds.",
+    "location": "Each lies on the superolateral border of the cricoid lamina at the back of the larynx, medial to the thyrohyoid membrane and posterior to the thyroid cartilage.",
+    "structure": "Each has an apex, a base and two processes: the vocal process anteriorly giving attachment to the vocal ligament, and the muscular process laterally giving attachment to the cricoarytenoid muscles. The apex supports the corniculate cartilage.",
+    "function": "Rotating and sliding on the cricoid joint, it abducts, adducts and tenses the vocal fold and so controls the airway and voice.",
+    "details": [
+      ["Type", "Paired hyaline cartilage with elastic apex"],
+      ["Articulates with", "Cricoid lamina, corniculate cartilage"],
+      ["Key landmarks", "Vocal process, muscular process, apex, base"]
+    ],
+    "clinical": "Arytenoid dislocation after difficult intubation can cause hoarseness and stridor; subluxation may need reduction or voice therapy."
+  },
+  "coccyx": {
+    "summary": "The small triangular bone at the inferior end of the vertebral column, formed by fusion of the coccygeal vertebrae and giving attachment to pelvic floor muscles.",
+    "location": "It lies below the sacrum at the base of the spine, between the buttocks and behind the rectum.",
+    "structure": "Typically four rudimentary coccygeal vertebrae fuse into a curved triangular bone; the first has cornua and transverse processes. The segments vary in number and may remain partly unfused.",
+    "function": "It provides attachment for the coccygeus, levator ani and gluteus maximus muscles and for the anococcygeal ligament, supporting the pelvic floor.",
+    "details": [
+      ["Type", "Irregular bone, fused vertebrae"],
+      ["Articulates with", "Sacrum at the sacrococcygeal joint"],
+      ["Key landmarks", "Apex, base, cornua, transverse processes"]
+    ],
+    "clinical": "Coccydynia follows falls onto the buttocks or childbirth and is usually managed conservatively; coccygectomy is reserved for persistent severe cases."
+  },
+  "corniculate-cartilage": {
+    "summary": "A small conical elastic cartilage sitting on the apex of each arytenoid cartilage at the back of the larynx.",
+    "location": "Each lies on the apex of an arytenoid cartilage, in the posterior wall of the larynx just above the cricoid lamina.",
+    "structure": "They are two small conical nodules of elastic cartilage, sometimes embedded in the aryepiglottic fold and sometimes fused with the arytenoid apex.",
+    "function": "They support the aryepiglottic fold and contribute to the posterior laryngeal wall, helping to maintain the inlet during swallowing.",
+    "details": [
+      ["Type", "Paired elastic cartilage"],
+      ["Articulates with", "Apex of the arytenoid cartilage"],
+      ["Key landmarks", "Conical body, base, apex"]
+    ],
+    "clinical": "They are of minor clinical importance; on laryngoscopy they form the corniculate tubercles in the aryepiglottic folds and can be mistaken for nodules."
+  },
+  "cricoid-cartilage": {
+    "summary": "The signet-ring-shaped cartilage forming the only complete ring around the airway, at the level of the C6 vertebra.",
+    "location": "It lies at the junction of the larynx and trachea, below the thyroid cartilage and above the first tracheal ring, at the level of C6.",
+    "structure": "It has a narrow anterior arch and a broad posterior lamina. Its superior border carries facets for the arytenoid and thyroid cartilages; the lamina gives attachment to the posterior cricoarytenoid muscles.",
+    "function": "It keeps the upper airway open, and its cricothyroid and cricoarytenoid joints permit vocal fold tension and movement.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Articulates with", "Thyroid cartilage, arytenoid cartilages, first tracheal ring"],
+      ["Key landmarks", "Anterior arch, posterior lamina, cricothyroid joint"]
+    ],
+    "clinical": "Prolonged pressure from an overinflated endotracheal tube cuff can injure the cricoid and cause subglottic stenosis; emergency cricothyrotomy is placed through the cricothyroid membrane just above its arch."
+  },
+  "ethmoid-bone": {
+    "summary": "An unpaired midline skull bone between the orbits that forms the roof and lateral walls of the nasal cavity and contributes to the anterior cranial base.",
+    "location": "It lies at the anterior base of the skull, between the two orbits, superior to the nasal cavity and inferior to the frontal bone.",
+    "structure": "It consists of the horizontal cribriform plate with the crista galli, the perpendicular plate forming the upper nasal septum, and the paired ethmoidal labyrinths containing ethmoidal air cells.",
+    "function": "It supports the olfactory bulbs, forms the upper nasal septum and lateral nasal walls, and lightens the skull through its air cells.",
+    "details": [
+      ["Type", "Unpaired irregular bone"],
+      ["Articulates with", "Frontal, sphenoid, nasal, maxilla, lacrimal, palatine, inferior nasal concha, vomer"],
+      ["Key landmarks", "Cribriform plate, crista galli, perpendicular plate, ethmoidal labyrinths"]
+    ],
+    "clinical": "Cribriform plate fractures can tear the olfactory nerve fibres and cause cerebrospinal fluid rhinorrhoea; ethmoidal disease can spread to the orbit."
+  },
+  "frontal-bone": {
+    "summary": "The unpaired forehead bone that forms the forehead, roofs of the orbits and anterior part of the cranial vault, and contains the frontal sinuses.",
+    "location": "It lies at the front and top of the skull, articulating superiorly with the parietal bones, posteriorly with the sphenoid and ethmoid, and inferiorly with facial bones.",
+    "structure": "It consists of a vertical squamous part, paired orbital parts forming the orbital roofs, and a nasal part. The frontal sinuses lie between the tables of the squama above the orbital margins.",
+    "function": "It protects the frontal lobes and orbits, gives attachment to forehead and eye muscles, and its sinuses lighten the skull and add resonance to the voice.",
+    "details": [
+      ["Type", "Flat bone, unpaired cranial bone"],
+      ["Articulates with", "Parietal, sphenoid, ethmoid, nasal, lacrimal, zygomatic, maxilla"],
+      ["Key landmarks", "Glabella, supraorbital notch, orbital plates, frontal sinuses"]
+    ],
+    "clinical": "Frontal bone fractures may involve the anterior cranial fossa or frontal sinus; frontal sinusitis can spread intracranially or into the orbit."
+  },
+  "hyoid-bone": {
+    "summary": "A small U-shaped bone in the anterior neck that gives attachment to tongue and pharyngeal muscles and is the only bone not articulating with another.",
+    "location": "It lies in the anterior midline of the neck at the level of C3, between the mandible above and the thyroid cartilage below.",
+    "structure": "It has a central body, paired greater horns projecting posteriorly and paired lesser horns at the junction with the body. It is suspended by ligaments and muscles without bony articulation.",
+    "function": "It supports the tongue and larynx and moves with swallowing and speech through suprahyoid and infrahyoid muscle action.",
+    "details": [
+      ["Type", "Irregular bone, unpaired"],
+      ["Articulates with", "None"],
+      ["Key landmarks", "Body, greater horns, lesser horns"],
+      ["Attachments", "Suprahyoid, infrahyoid and tongue muscles"]
+    ],
+    "clinical": "Fracture of the hyoid bone may occur after strangulation or direct neck trauma and can cause pain, dysphagia or airway compromise."
+  },
+  "incus": {
+    "summary": "The anvil-shaped middle ear ossicle that lies between the malleus and stapes and transmits vibrations across the middle ear.",
+    "location": "It lies in the epitympanic recess of the middle ear, lateral to the stapes and medial to the malleus.",
+    "structure": "It has a body bearing a saddle-shaped articular facet for the malleus, a short process, and a long process that ends in the lenticular process articulating with the stapes head.",
+    "function": "It transmits and amplifies mechanical vibrations from the malleus to the stapes, contributing to impedance matching.",
+    "details": [
+      ["Type", "Auditory ossicle"],
+      ["Articulates with", "Malleus, stapes"],
+      ["Key landmarks", "Body, short process, long process, lenticular process"]
+    ],
+    "clinical": "The long process is the ossicular part most vulnerable to erosion in chronic otitis media, causing conductive hearing loss that may need ossiculoplasty."
+  },
+  "inferior-nasal-concha-bone": {
+    "summary": "An independent scroll-shaped bone in the lateral nasal wall that increases the nasal surface area and swirls inspired air.",
+    "location": "It lies on the lateral wall of the nasal cavity, below the middle nasal concha of the ethmoid bone and above the hard palate.",
+    "structure": "It is a thin curved bone with a horizontal upper attachment to the maxilla and ethmoid, a medial free margin, and a rough lateral surface. It contains no air cells.",
+    "function": "Its mucosa warms, humidifies and filters inspired air; the space beneath it, the inferior meatus, receives the nasolacrimal duct.",
+    "details": [
+      ["Type", "Irregular facial bone"],
+      ["Articulates with", "Maxilla, lacrimal, ethmoid, palatine"],
+      ["Key landmarks", "Conchal body, inferior meatus, attachment border"]
+    ],
+    "clinical": "Hypertrophy of the inferior concha causes nasal obstruction and may be treated by submucosal resection or turbinate reduction that preserves the mucosa."
+  },
+  "lacrimal-bone": {
+    "summary": "The small thin bone forming part of the medial wall of the orbit and the lateral wall of the nasal cavity, grooved for the nasolacrimal sac.",
+    "location": "It lies at the front of the medial orbital wall, behind the frontal process of the maxilla and in front of the ethmoid bone.",
+    "structure": "It is roughly rectangular and paper-thin, with a vertical posterior lacrimal crest and a groove forming the fossa for the lacrimal sac.",
+    "function": "It supports the lacrimal sac and gives attachment to part of the orbicularis oculi, contributing to the lacrimal drainage mechanism.",
+    "details": [
+      ["Type", "Flat facial bone"],
+      ["Articulates with", "Maxilla, ethmoid, inferior nasal concha, frontal"],
+      ["Key landmarks", "Posterior lacrimal crest, lacrimal groove"]
+    ],
+    "clinical": "Fractures of the medial orbital wall are common in naso-orbito-ethmoid trauma and can injure the lacrimal drainage system, causing epiphora."
+  },
+  "lateral-process-of-nasal-septal-cartilage": {
+    "summary": "A paired triangular plate of nasal cartilage, also called the lateral nasal cartilage, extending from the septal cartilage to form the upper lateral wall of the nose.",
+    "location": "It lies on each side of the upper nose, between the nasal bone above and the major alar cartilage below, attached medially to the nasal septal cartilage.",
+    "structure": "Each plate is thin and triangular, fused medially with the anterior border of the septal cartilage and blending superiorly with the nasal bone and frontal process of the maxilla. Its lower border meets the major alar cartilage.",
+    "function": "It supports the middle third of the external nose and helps keep the internal nasal valve open during inspiration.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects with", "Nasal septal cartilage, nasal bone, maxilla, major alar cartilage"],
+      ["Key landmarks", "Dorsal fusion with the septum, lower free border"]
+    ],
+    "clinical": "The internal nasal valve here is the narrowest part of the nasal airway; collapse or deviation of the lateral cartilage can cause obstruction corrected by spreader grafts."
+  },
+  "major-alar-cartilage": {
+    "summary": "A U-shaped cartilage of the lower nose that shapes the nostril, nasal tip and mobile part of the nasal septum.",
+    "location": "It lies on each side of the nasal tip and nostril, below the lateral nasal cartilage and above the nostril opening.",
+    "structure": "Each cartilage has a medial crus in the lower septum, a lateral crus forming the alar wall, and a dome joining them at the tip. It is separated from the lateral nasal cartilage by fibrous tissue and from the ala by dense connective tissue.",
+    "function": "The lateral crus supports the nostril wall so it resists collapse during inspiration, while the medial crura shape the columella and tip.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Connects with", "Lateral nasal cartilage and opposite major alar cartilage by fibrous tissue"],
+      ["Key landmarks", "Medial crus, lateral crus, dome"]
+    ],
+    "clinical": "The lateral crus is a key graft in rhinoplasty; weakening or avulsion of its support can cause nostril collapse and nasal obstruction."
+  },
+  "malleus": {
+    "summary": "The hammer-shaped middle ear ossicle attached to the tympanic membrane that transfers sound vibrations to the incus.",
+    "location": "It lies in the middle ear, within the epitympanic recess and between the tympanic membrane laterally and the incus medially.",
+    "structure": "It has a head with an articular facet for the incus, a neck, a lateral process, an anterior process and a long manubrium embedded in the tympanic membrane.",
+    "function": "It moves with the tympanic membrane and transmits vibrations through the incudomalleolar joint to the incus, contributing to middle ear impedance matching.",
+    "details": [
+      ["Type", "Auditory ossicle"],
+      ["Articulates with", "Incus, tympanic membrane via the manubrium"],
+      ["Key landmarks", "Head, neck, manubrium, lateral process"]
+    ],
+    "clinical": "Manubrial fractures or dislocation after temporal bone trauma cause conductive hearing loss; the malleus is also a landmark on otoscopy."
+  },
+  "nasal-bone": {
+    "summary": "One of a pair of small oblong bones forming the bridge and upper bony vault of the nose.",
+    "location": "They lie side by side at the upper bridge of the nose between the frontal processes of the maxillae, below the frontal bone.",
+    "structure": "Each is a small quadrilateral plate with a thick narrow superior part and a thin broad inferior part. The two meet at the internasal suture and form the upper border of the piriform aperture.",
+    "function": "They protect the upper nasal cavity and support the bridge of the nose; the internasal and frontonasal sutures are palpable landmarks.",
+    "details": [
+      ["Type", "Flat facial bone"],
+      ["Articulates with", "Frontal bone, maxilla, opposite nasal bone, ethmoid"],
+      ["Key landmarks", "Bridge, internasal suture, piriform aperture margin"]
+    ],
+    "clinical": "Nasal bone fractures are the most common facial fractures and are usually treated closed; naso-orbito-ethmoid injuries may also involve the septum and medial orbits."
+  },
+  "nasal-septal-cartilage": {
+    "summary": "The midline hyaline cartilage plate that forms the anterior part of the nasal septum between the two nasal cavities.",
+    "location": "It lies in the midline of the nose between the perpendicular plate of the ethmoid above, the vomer below and behind, and the maxillary crest inferiorly.",
+    "structure": "It is a quadrilateral plate, thicker near the anterior septal angle and thinner posteriorly. Its anterior border supports the lateral nasal cartilages and is covered by skin and mucosa; its posteroinferior border fits into the groove of the vomer.",
+    "function": "It supports the dorsum and tip of the nose and separates the two nasal cavities, while its mucoperichondrium helps condition inspired air.",
+    "details": [
+      ["Type", "Hyaline cartilage"],
+      ["Articulates with", "Perpendicular plate of ethmoid, vomer, maxilla, lateral nasal cartilages, major alar cartilages"],
+      ["Key landmarks", "Anterior septal angle, posteroinferior border, mucoperichondrium"]
+    ],
+    "clinical": "Deviation or septal haematoma can obstruct the airway; an untreated septal haematoma may cause pressure necrosis and a saddle-nose deformity."
+  },
+  "occipital-bone": {
+    "summary": "The unpaired bone of the back and base of the skull that surrounds the foramen magnum and articulates with the vertebral column.",
+    "location": "It lies at the posterior and inferior part of the cranium, behind the parietal and temporal bones and above the atlas.",
+    "structure": "It has a squamous part behind the foramen magnum, paired lateral parts bearing the occipital condyles, and a basilar part in front. The internal surface has grooves for the dural sinuses.",
+    "function": "It protects the cerebellum and brainstem, transmits the spinal cord through the foramen magnum and supports the head on the atlas.",
+    "details": [
+      ["Type", "Flat cranial bone, unpaired"],
+      ["Articulates with", "Parietal, temporal, sphenoid, atlas"],
+      ["Key landmarks", "Foramen magnum, occipital condyles, external occipital protuberance, basilar part"]
+    ],
+    "clinical": "Occipital condyle fractures may follow high-energy trauma; a skull fracture crossing the groove for the sigmoid sinus can cause an extradural haematoma."
+  }
+}

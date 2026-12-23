@@ -1,0 +1,332 @@
+{
+  "external-anal-sphincter": {
+    "summary": "The external anal sphincter is the voluntary skeletal muscle ring around the anal canal that helps maintain continence and can be contracted to delay defecation.",
+    "location": "It surrounds the lower anal canal below the pelvic floor, deep to the skin of the perianal region and superficial to the internal anal sphincter.",
+    "structure": "It has superficial and deep parts in most descriptions; the superficial part attaches behind to the anococcygeal ligament and in front to the perineal body, while the deep fibres encircle the canal and blend with levator ani.",
+    "function": "It stays in tonic contraction at rest and can be voluntarily tightened to prevent passage of faeces or flatus; it relaxes during defecation.",
+    "details": [
+      ["Origin", "Anococcygeal ligament, perineal body and blending with levator ani."],
+      ["Insertion", "Perineal body and anococcygeal ligament."],
+      ["Nerve supply", "Inferior rectal branch of the pudendal nerve (S2 to S4)."],
+      ["Action", "Closes the anal canal and maintains voluntary continence."]
+    ],
+    "clinical": "Obstetric perineal tears that divide the sphincter cause faecal incontinence if not repaired; the muscle is also assessed by digital examination and endoanal ultrasound before sphincter repair."
+  },
+  "external-intercostal-muscles": {
+    "summary": "The external intercostal muscles are the superficial layer of the intercostal muscles that elevate the ribs and expand the thorax during inspiration.",
+    "location": "They occupy the intercostal spaces between adjacent ribs, superficial to the internal intercostals, with their fibres extending from the tubercles behind to the costochondral junction in front.",
+    "structure": "There are eleven on each side, arising from the lower border of one rib and inserting into the upper border of the rib below; anteriorly the muscle continues to the sternum as the thin external intercostal membrane.",
+    "function": "They elevate the ribs in inspiration and stiffen the chest wall, with the fibres running obliquely downward and laterally.",
+    "details": [
+      ["Origin", "Lower border of the rib above."],
+      ["Insertion", "Upper border of the rib below."],
+      ["Nerve supply", "Anterior rami of thoracic spinal nerves (intercostal nerves)."],
+      ["Action", "Elevates the ribs during inspiration."]
+    ],
+    "clinical": "They are tightened in respiratory distress and are incised or split in thoracotomy and chest drain insertion, where the neurovascular bundle lies in the costal groove just above the lower rib."
+  },
+  "iliococcygeus-muscle": {
+    "summary": "The iliococcygeus is the part of levator ani that arises from the tendinous arch of the obturator fascia and the ischium and inserts into the coccyx and anococcygeal body.",
+    "location": "It forms the posterolateral part of the pelvic diaphragm, behind and lateral to pubococcygeus and in front of coccygeus.",
+    "structure": "It arises from the inner surface of the ischium and the posterior part of the tendinous arch of the obturator fascia and inserts into the coccyx and anococcygeal body; it is thin and may be partly replaced by fibrous tissue.",
+    "function": "It supports the pelvic viscera and forms the levator plate that closes the pelvic outlet.",
+    "details": [
+      ["Origin", "Ischium and posterior part of the tendinous arch of obturator fascia."],
+      ["Insertion", "Coccyx and anococcygeal body."],
+      ["Nerve supply", "Nerve to levator ani (S3 to S4)."],
+      ["Action", "Supports pelvic viscera and raises the pelvic floor."]
+    ],
+    "clinical": "It is one of the muscles repaired or reinforced in pelvic organ prolapse surgery; weakness contributes to prolapse and stress urinary incontinence."
+  },
+  "innermost-intercostal-muscles": {
+    "summary": "The innermost intercostal muscles are the deepest layer of intercostal muscle, lying internal to the intercostal nerves and vessels in the middle of each space.",
+    "location": "They lie on the inner aspect of the thoracic cage, deep to the intercostal vessels and nerves and internal intercostals, and are incomplete in most spaces.",
+    "structure": "Their fibres run in the same direction as the internal intercostals, vertically or obliquely, and are present mainly in the lateral part of the intercostal space; they are continuous with subcostalis and transversus thoracis.",
+    "function": "They assist the internal intercostals in depressing the ribs during forced expiration and stabilise the intercostal space.",
+    "details": [
+      ["Origin", "Inner surface of the rib above."],
+      ["Insertion", "Inner surface of the rib below."],
+      ["Nerve supply", "Intercostal nerves."],
+      ["Action", "Depresses the ribs in forced expiration."]
+    ],
+    "clinical": "They form the plane encountered on the inside of the thoracic wall in video-assisted thoracoscopic surgery, and the intercostal neurovascular bundle lies just superficial to them in the costal groove."
+  },
+  "internal-intercostal-muscles": {
+    "summary": "The internal intercostal muscles form the middle layer of intercostal muscle and depress the ribs in forced expiration, while their intercartilaginous part helps elevate the ribs in inspiration.",
+    "location": "They lie between adjacent ribs deep to the external intercostals and superficial to the innermost intercostals, extending from the sternum to the angles of the ribs, beyond which they continue as the posterior intercostal membrane.",
+    "structure": "There are eleven on each side, arising from the costal groove of the rib above and inserting into the upper border of the rib below, with fibres running obliquely downward and backward at right angles to the external intercostals.",
+    "function": "The interosseous part depresses and retracts the ribs in forced expiration such as coughing, while the intercartilaginous part helps elevate the ribs during inspiration.",
+    "details": [
+      ["Origin", "Costal groove of the rib above."],
+      ["Insertion", "Upper border of the rib below."],
+      ["Nerve supply", "Anterior rami of thoracic spinal nerves (intercostal nerves)."],
+      ["Action", "Depresses the ribs in forced expiration."]
+    ],
+    "clinical": "The intercostal nerve and vessels run in the plane between the internal and innermost intercostals, so a chest drain is placed just above the rib below to avoid them."
+  },
+  "interspinales-colli-muscles": {
+    "summary": "The interspinales colli are short paired muscles between the spinous processes of adjacent cervical vertebrae that extend the neck and stabilise the segments.",
+    "location": "They lie on either side of the midline of the back of the neck, between the spinous processes from the axis to the first thoracic vertebra.",
+    "structure": "They consist of six pairs of short fleshy fascicles connecting the spinous processes of adjacent vertebrae, from the axis and C3 down to C7 and T1.",
+    "function": "They extend the cervical spine and provide segmental stability.",
+    "details": [
+      ["Origin", "Spinous process of the vertebra below."],
+      ["Insertion", "Spinous process of the vertebra above."],
+      ["Nerve supply", "Dorsal rami of cervical spinal nerves."],
+      ["Action", "Extends the cervical spine."]
+    ],
+    "clinical": "They are the most distinct of the interspinales and are divided in some midline cervical spine exposures; spasm contributes to loss of cervical extension."
+  },
+  "interspinales-lumborum-muscles": {
+    "summary": "The interspinales lumborum are four pairs of short muscles between adjacent lumbar spinous processes that extend the lumbar spine and stabilise it.",
+    "location": "They lie between the spinous processes of the lumbar vertebrae on either side of the interspinous ligaments, deep to the multifidus and thoracolumbar fascia.",
+    "structure": "There are four pairs in the intervals between the five lumbar vertebrae, with occasional accessory fascicles between T12 and L1 or between L5 and the sacrum.",
+    "function": "They extend the lumbar spine and stabilise adjacent vertebrae.",
+    "details": [
+      ["Origin", "Spinous process of the vertebra below."],
+      ["Insertion", "Spinous process of the vertebra above."],
+      ["Nerve supply", "Dorsal rami of lumbar spinal nerves."],
+      ["Action", "Extends the lumbar spine."]
+    ],
+    "clinical": "They lie alongside the interspinous ligament and are encountered in posterior lumbar surgery; they are not visible on routine imaging."
+  },
+  "interspinales-thoracis-muscles": {
+    "summary": "The interspinales thoracis are inconstant small muscles between thoracic spinous processes, usually present between T1 and T2 and occasionally at lower levels.",
+    "location": "They lie beside the midline of the upper back between adjacent thoracic spinous processes, deep to the trapezius and rhomboids.",
+    "structure": "They are found between the spinous processes of T1 and T2, sometimes T2 and T3 and T11 and T12, and are often absent at intermediate levels.",
+    "function": "They assist extension of the thoracic spine and stabilise the segments.",
+    "details": [
+      ["Origin", "Spinous process of the vertebra below."],
+      ["Insertion", "Spinous process of the vertebra above."],
+      ["Nerve supply", "Dorsal rami of thoracic spinal nerves."],
+      ["Action", "Extends the thoracic spine."]
+    ],
+    "clinical": "They are often absent, particularly in the mid-thoracic region, so their absence at dissection should not be considered abnormal."
+  },
+  "levatores-breves-costarum": {
+    "summary": "The levatores breves costarum are short fan-shaped muscles from the transverse processes of the thoracic vertebrae to the rib immediately below, elevating the ribs.",
+    "location": "They lie on the back of the thorax deep to erector spinae, running from the transverse processes of C7 to T11 to the rib below.",
+    "structure": "There are twelve pairs, although the lower four often divide; each short fascicle passes obliquely downward and laterally from the tip of a transverse process to the outer surface of the rib below between its tubercle and angle.",
+    "function": "They elevate the ribs and assist inspiration, and also side-bend and rotate the thoracic spine.",
+    "details": [
+      ["Origin", "Transverse processes of the seventh cervical to eleventh thoracic vertebrae."],
+      ["Insertion", "Outer surface of the rib immediately below, between the tubercle and angle."],
+      ["Nerve supply", "Dorsal rami of thoracic spinal nerves."],
+      ["Action", "Elevates the rib and assists inspiration."]
+    ],
+    "clinical": "They lie over the costotransverse joints and are retracted in costotransverse approaches to the thoracic spine; they are not individually assessed in clinical practice."
+  },
+  "levatores-longi-costarum": {
+    "summary": "The levatores longi costarum are the longer fascicles of levatores costarum that pass from a thoracic transverse process to the second rib below, elevating the rib.",
+    "location": "They lie on the back of the thorax deep to erector spinae, alongside the levatores breves, mainly in the lower thoracic region.",
+    "structure": "They arise from the transverse processes of the lower thoracic vertebrae together with the levatores breves and pass downward and laterally to insert into the outer surface of the second rib below their origin.",
+    "function": "They elevate the ribs and assist inspiration and thoracic rotation.",
+    "details": [
+      ["Origin", "Transverse processes of the lower thoracic vertebrae."],
+      ["Insertion", "Outer surface of the rib two levels below."],
+      ["Nerve supply", "Dorsal rami of thoracic spinal nerves."],
+      ["Action", "Elevates the rib and assists inspiration."]
+    ],
+    "clinical": "They are variable in number and are encountered during posterior thoracic exposures over the costotransverse joints."
+  },
+  "pectoralis-minor-muscle": {
+    "summary": "Pectoralis minor is a thin triangular muscle beneath pectoralis major that draws the scapula downward and forward and assists inspiration.",
+    "location": "It lies in the upper front of the chest deep to pectoralis major and clavipectoral fascia, from the third to fifth ribs to the coracoid process.",
+    "structure": "It arises from the upper margins and outer surfaces of the third, fourth and fifth ribs near their cartilages and converges to a flat tendon that inserts on the medial border and upper surface of the coracoid process.",
+    "function": "It draws the scapula downward and forward against the chest wall and elevates the ribs when the scapula is fixed.",
+    "details": [
+      ["Origin", "Upper margins and outer surfaces of ribs 3 to 5 near their costal cartilages."],
+      ["Insertion", "Medial border and upper surface of the coracoid process."],
+      ["Nerve supply", "Medial and lateral pectoral nerves (C6 to C8)."],
+      ["Blood supply", "Pectoral branches of the thoracoacromial artery."],
+      ["Action", "Depresses and protracts the scapula and elevates the ribs."]
+    ],
+    "clinical": "It divides the axillary artery into three parts and classifies axillary lymph nodes into levels 1 to 3; shortening is associated with thoracic outlet syndrome in some patients."
+  },
+  "pubo-analis-muscle": {
+    "summary": "The pubo-analis is the medial part of pubococcygeus in the levator ani complex that runs from the pubis to the anal canal and helps support the pelvic floor.",
+    "location": "It lies in the anterior part of the pelvic floor, medial to pubococcygeus and iliococcygeus, on either side of the anorectal junction.",
+    "structure": "It arises from the body of the pubis and the anterior part of the tendinous arch of levator ani and passes posteriorly to blend with the muscle of the anal canal and the perineal body.",
+    "function": "It supports the anal canal and anorectal junction and helps maintain the anorectal angle together with puborectalis.",
+    "details": [
+      ["Origin", "Body of pubis and anterior tendinous arch of levator ani."],
+      ["Insertion", "Anal canal and perineal body."],
+      ["Nerve supply", "Nerve to levator ani (S3 to S4)."],
+      ["Action", "Supports the anal canal and aids continence."]
+    ],
+    "clinical": "It is one of the levator ani fibres that may be damaged at childbirth, contributing to pelvic floor weakness and faecal incontinence."
+  },
+  "pubococcygeus-muscle": {
+    "summary": "Pubococcygeus is the main anterior part of levator ani, running from the pubis to the coccyx and anococcygeal body and supporting the pelvic viscera and urethra.",
+    "location": "It lies in the anterior part of the pelvic diaphragm, from the body of the pubis backward around the urethra, vagina or prostate and rectum to the coccyx.",
+    "structure": "It arises from the body of the pubis and the anterior part of the tendinous arch of the obturator fascia and inserts into the coccyx and anococcygeal body; its medial fibres form pubovaginalis in females and puboprostaticus in males.",
+    "function": "It supports the pelvic viscera, raises the pelvic floor and helps maintain continence of urine and faeces.",
+    "details": [
+      ["Origin", "Body of pubis and anterior part of the tendinous arch of obturator fascia."],
+      ["Insertion", "Coccyx, anococcygeal body, and medially the urethra, vagina or prostate."],
+      ["Nerve supply", "Nerve to levator ani (S3 to S4)."],
+      ["Action", "Supports pelvic viscera and raises the pelvic floor."]
+    ],
+    "clinical": "Avulsion of pubococcygeus from the pubis is a recognised obstetric injury and is associated with prolapse and urinary incontinence."
+  },
+  "serratus-anterior-muscle": {
+    "summary": "Serratus anterior is a broad muscle of the side of the chest that protracts the scapula and rotates it upward to raise the arm, and holds it against the rib cage.",
+    "location": "It covers the lateral chest wall between the ribs and the medial border of the scapula, deep to pectoralis major and latissimus dorsi.",
+    "structure": "It arises by finger-like slips from the upper eight or nine ribs and inserts along the entire medial border of the scapula from the superior angle to the inferior angle.",
+    "function": "It protracts the scapula around the thorax, rotates it upward to allow abduction above the horizontal and keeps it applied to the chest wall.",
+    "details": [
+      ["Origin", "Upper eight or nine ribs."],
+      ["Insertion", "Medial border of the scapula from superior to inferior angle."],
+      ["Nerve supply", "Long thoracic nerve (C5 to C7)."],
+      ["Blood supply", "Lateral thoracic and thoracodorsal arteries."],
+      ["Action", "Protracts and upwardly rotates the scapula."]
+    ],
+    "clinical": "Injury to the long thoracic nerve, for example during axillary dissection, causes winged scapula with the medial border lifting off the chest wall on pushing forward."
+  },
+  "splenius-capitis-muscle": {
+    "summary": "Splenius capitis is a broad strap muscle of the back of the neck that extends the head and rotates it to the same side.",
+    "location": "It lies deep to trapezius and sternocleidomastoid in the upper neck, forming part of the floor of the posterior triangle, from the nuchal ligament and upper thoracic spines to the mastoid.",
+    "structure": "It arises from the lower half of the nuchal ligament, the spinous process of C7 and the upper three or four thoracic spinous processes and inserts into the mastoid process and the occipital bone below the lateral third of the superior nuchal line.",
+    "function": "It extends the head and neck when both sides contract and rotates and laterally flexes the head to the same side when one side contracts.",
+    "details": [
+      ["Origin", "Lower half of nuchal ligament, spinous processes of C7 to T3 or T4."],
+      ["Insertion", "Mastoid process and adjacent occipital bone below the superior nuchal line."],
+      ["Nerve supply", "Dorsal rami of middle and lower cervical spinal nerves."],
+      ["Action", "Extends the head and rotates it to the same side."]
+    ],
+    "clinical": "It is a common site of neck pain and whiplash injury, and its spasm produces torticollis with rotation toward the affected side."
+  },
+  "splenius-colli-muscle": {
+    "summary": "Splenius colli, or splenius cervicis, is a muscle of the back of the neck that extends the cervical spine and rotates or side-bends it to the same side.",
+    "location": "It lies deep to splenius capitis and trapezius on the back of the neck, running from the upper thoracic spines to the upper cervical transverse processes.",
+    "structure": "It arises by a narrow tendinous band from the spinous processes of T3 to T6 and inserts by tendinous fascicles into the posterior tubercles of the transverse processes of the upper two or three cervical vertebrae.",
+    "function": "It extends the cervical spine and rotates and laterally flexes it to the same side.",
+    "details": [
+      ["Origin", "Spinous processes of T3 to T6."],
+      ["Insertion", "Posterior tubercles of transverse processes of upper two or three cervical vertebrae."],
+      ["Nerve supply", "Dorsal rami of lower cervical spinal nerves."],
+      ["Action", "Extends and rotates the cervical spine to the same side."]
+    ],
+    "clinical": "It is implicated in mechanical neck pain and whiplash, and its trigger points refer pain to the neck and head."
+  },
+  "subclavius-muscle": {
+    "summary": "Subclavius is a small triangular muscle under the clavicle that pulls the clavicle down and stabilises the sternoclavicular joint, cushioning the subclavian vessels.",
+    "location": "It lies horizontally between the first rib and the undersurface of the clavicle, deep to pectoralis major and the clavipectoral fascia.",
+    "structure": "It arises by a short thick tendon from the first rib and its cartilage at their junction and passes upward and laterally to insert into the groove on the undersurface of the clavicle.",
+    "function": "It depresses and stabilises the clavicle during shoulder movements and protects the subclavian vessels and brachial plexus from the clavicle.",
+    "details": [
+      ["Origin", "First rib and its costal cartilage at the junction."],
+      ["Insertion", "Groove on the inferior surface of the clavicle."],
+      ["Nerve supply", "Nerve to subclavius (C5 and C6)."],
+      ["Blood supply", "Clavicular branch of the thoracoacromial artery."],
+      ["Action", "Depresses and stabilises the clavicle."]
+    ],
+    "clinical": "It forms a cushion that reduces subclavian vessel injury in midshaft clavicular fracture, though the vessels and plexus can still be injured; it is divided in some approaches to the clavicle and first rib."
+  },
+  "tendinous-arch-of-levator-ani": {
+    "summary": "The tendinous arch of levator ani is a thickened band of obturator fascia that gives origin to the iliococcygeus and part of the pubococcygeus.",
+    "location": "It runs along the lateral wall of the pelvis from the body of the pubis to the ischial spine, over the obturator internus muscle.",
+    "structure": "It is a thickening of the fascia covering obturator internus, stretching from the posterior aspect of the pubis to the ischial spine, with the anterior part giving origin to pubococcygeus and the posterior part to iliococcygeus.",
+    "function": "It provides a broad origin for the levator ani and marks the boundary between the pelvic cavity above and the ischio-anal fossa below.",
+    "details": [
+      ["Type", "Fascial thickening."],
+      ["Attachments", "Body of pubis anteriorly and ischial spine posteriorly."],
+      ["Gives origin to", "Pubococcygeus and iliococcygeus."],
+      ["Relations", "Overlies obturator internus on the lateral pelvic wall."]
+    ],
+    "clinical": "It is an important landmark in pelvic floor repair and in paravaginal defect repair, and it separates the levator ani from the obturator internus in pelvic surgery."
+  },
+  "teres-major-muscle": {
+    "summary": "Teres major is a thick muscle of the back of the shoulder that adducts, medially rotates and extends the humerus, assisting latissimus dorsi.",
+    "location": "It lies at the inferior part of the back of the shoulder, from the inferior angle of the scapula to the upper humerus, below teres minor and behind latissimus dorsi.",
+    "structure": "It arises from the dorsal surface of the inferior angle and lower part of the lateral border of the scapula and passes upward and laterally to insert into the medial lip of the intertubercular sulcus of the humerus.",
+    "function": "It adducts and medially rotates the humerus, extends it from a flexed position and helps stabilise the humeral head in the glenoid.",
+    "details": [
+      ["Origin", "Dorsal surface of the inferior angle and lower lateral border of the scapula."],
+      ["Insertion", "Medial lip of the intertubercular sulcus of the humerus."],
+      ["Nerve supply", "Lower subscapular nerve (C5 and C6), with a contribution from the thoracodorsal nerve."],
+      ["Blood supply", "Circumflex scapular and thoracodorsal arteries."],
+      ["Action", "Adducts, medially rotates and extends the humerus."]
+    ],
+    "clinical": "Together with teres minor and the humerus it bounds the quadrangular and triangular spaces; isolated tears occur in throwing athletes and cause weakness in internal rotation and adduction."
+  },
+  "transversus-thoracis-muscle": {
+    "summary": "Transversus thoracis is a thin muscle on the inner surface of the anterior chest wall that depresses the costal cartilages in forced expiration and separates the chest wall from the pleura.",
+    "location": "It lies on the inner aspect of the anterior thoracic wall behind the sternum and costal cartilages, deep to the internal thoracic vessels.",
+    "structure": "It arises from the lower third of the posterior surface of the sternum, the xiphoid process and the sternal ends of the lower three or four true rib cartilages, and its fibres diverge upward and laterally to insert into the lower borders and inner surfaces of the costal cartilages of ribs 2 to 6.",
+    "function": "It depresses the ribs and costal cartilages during forced expiration and helps decrease the transverse diameter of the thoracic cage.",
+    "details": [
+      ["Origin", "Posterior surface of the lower sternum, xiphoid process and adjacent costal cartilages."],
+      ["Insertion", "Lower borders and inner surfaces of costal cartilages of ribs 2 to 6."],
+      ["Nerve supply", "Anterior rami of thoracic spinal nerves (intercostal nerves T2 to T6)."],
+      ["Action", "Depresses the ribs in forced expiration."]
+    ],
+    "clinical": "The internal thoracic artery lies just deep to it, so it is a key landmark when harvesting the artery for coronary bypass surgery."
+  },
+  "flexor-retinaculum-of-ankle": {
+    "summary": "The flexor retinaculum of the ankle is a strong fibrous band from the medial malleolus to the calcaneus that forms the roof of the tarsal tunnel.",
+    "location": "It lies on the medial side of the ankle and heel, spanning from the medial malleolus to the calcaneus and covering the tendons and nerves entering the sole.",
+    "structure": "It is a thickened band of deep fascia that converts grooves on the talus, calcaneus and medial malleolus into canals for tibialis posterior, flexor digitorum longus, the posterior tibial vessels and tibial nerve, and flexor hallucis longus.",
+    "function": "It holds the flexor tendons in place behind the medial malleolus and prevents bowstringing during foot movement.",
+    "details": [
+      ["Type", "Retinaculum of deep fascia."],
+      ["Attachments", "Medial malleolus and calcaneus."],
+      ["Contains", "Tendons of tibialis posterior, flexor digitorum longus and flexor hallucis longus, posterior tibial vessels and tibial nerve."],
+      ["Role", "Forms the roof of the tarsal tunnel."]
+    ],
+    "clinical": "Entrapment of the tibial nerve beneath it causes tarsal tunnel syndrome with pain and tingling on the sole, worse on standing and at night; tapping over the nerve elicits Tinel sign."
+  },
+  "iliacus-muscle": {
+    "summary": "Iliacus is a flat triangular muscle filling the iliac fossa that joins psoas major to form iliopsoas and flexes the hip.",
+    "location": "It lines the inner surface of the ilium in the false pelvis, lateral to psoas major, and passes under the inguinal ligament to the lesser trochanter.",
+    "structure": "It arises from the iliac fossa and the region of the anterior inferior iliac spine and joins the tendon of psoas major to insert into the lesser trochanter of the femur.",
+    "function": "It flexes the hip joint and, when the thigh is fixed, bends the trunk forward; it also helps stabilise the hip.",
+    "details": [
+      ["Origin", "Iliac fossa and anterior inferior iliac spine."],
+      ["Insertion", "Lesser trochanter of the femur, blended with psoas major."],
+      ["Nerve supply", "Femoral nerve (L2 to L4)."],
+      ["Blood supply", "Iliac branches of the iliolumbar and deep circumflex iliac arteries."],
+      ["Action", "Flexes the hip and bends the trunk forward."]
+    ],
+    "clinical": "Psoas abscess can track through iliacus fascia to the groin, and iliopsoas compression is a cause of femoral nerve palsy during pelvic surgery or in anticoagulated patients."
+  },
+  "iliotibial-tract": {
+    "summary": "The iliotibial tract is a longitudinal thickening of the fascia lata on the outer thigh that stabilises the knee and gives attachment to tensor fasciae latae and gluteus maximus.",
+    "location": "It runs down the lateral side of the thigh from the iliac tubercle to the lateral condyle of the tibia, over vastus lateralis and the lateral knee.",
+    "structure": "It is a fibrous band of the fascia lata attached above to the iliac crest and below to Gerdy's tubercle on the lateral tibial condyle, receiving insertions of tensor fasciae latae and gluteus maximus and giving a prolongation to the hip joint capsule.",
+    "function": "It braces the knee in extension and partial flexion, controls lateral knee movement during walking and running, and assists hip abduction and stabilisation.",
+    "details": [
+      ["Type", "Thickened band of fascia lata."],
+      ["Attachments", "Iliac tubercle above and lateral condyle of the tibia (Gerdy's tubercle) below."],
+      ["Muscles inserting", "Tensor fasciae latae and gluteus maximus."],
+      ["Action", "Stabilises the knee and hip laterally."]
+    ],
+    "clinical": "Iliotibial band syndrome is an overuse injury of runners and cyclists causing lateral knee pain from friction over the lateral femoral condyle."
+  },
+  "inferior-extensor-retinaculum-of-ankle": {
+    "summary": "The inferior extensor retinaculum is a Y-shaped band on the front of the ankle that holds the extensor tendons and dorsalis pedis vessels in place under the skin.",
+    "location": "It lies on the anterior and lateral aspect of the ankle and tarsus, continuous laterally with the upper surface of the calcaneus.",
+    "structure": "Its stem attaches laterally to the calcaneus and passes medially as a double layer around the tendons of fibularis tertius and extensor digitorum longus; its upper limb attaches to the medial malleolus and its lower limb to the plantar aponeurosis, enclosing tibialis anterior and passing over the other tendons and vessels.",
+    "function": "It prevents bowstringing of the long extensor tendons during dorsiflexion and protects the dorsalis pedis vessels and deep fibular nerve.",
+    "details": [
+      ["Type", "Retinaculum of deep fascia."],
+      ["Attachments", "Calcaneus, medial malleolus and plantar aponeurosis."],
+      ["Contains", "Tendons of tibialis anterior, extensor hallucis longus, extensor digitorum longus and fibularis tertius, dorsalis pedis vessels and deep fibular nerve."],
+      ["Role", "Restrains the extensor tendons on the dorsum of the foot."]
+    ],
+    "clinical": "It is divided in anterior ankle approaches and in compression of the extensor tendons; the dorsalis pedis artery can be palpated just distal to it."
+  },
+  "inferior-fibular-retinaculum": {
+    "summary": "The inferior fibular retinaculum is a fibrous band on the lateral side of the ankle and heel that keeps the tendons of fibularis longus and brevis in place around the lateral malleolus.",
+    "location": "It lies on the lateral surface of the calcaneus below the lateral malleolus, continuous with the inferior extensor retinaculum and the dorsal fascia of the foot.",
+    "structure": "It extends from the inferior extensor retinaculum to the lateral surface of the calcaneus, and a bundle of fibres passes to the fibular trochlea to separate fibularis brevis above from fibularis longus below.",
+    "function": "It holds the fibular tendons against the lateral calcaneus and prevents them from slipping forward during eversion and plantarflexion.",
+    "details": [
+      ["Type", "Retinaculum of deep fascia."],
+      ["Attachments", "Inferior extensor retinaculum and lateral calcaneus."],
+      ["Contains", "Tendons of fibularis brevis and fibularis longus."],
+      ["Role", "Separates and restrains the two fibular tendons."]
+    ],
+    "clinical": "It is one of the retinacula injured in peroneal tendon instability, and it is repaired or reconstructed in chronic lateral ankle instability."
+  }
+}

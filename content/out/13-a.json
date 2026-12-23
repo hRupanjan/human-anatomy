@@ -1,0 +1,302 @@
+{
+ "caecum": {
+  "summary": "The pouch that begins the large intestine, receiving material from the ileum through the ileocaecal valve. It stores and mixes these contents before they pass on into the ascending colon.",
+  "location": "In the right iliac fossa, at the junction of the small and large intestines, below the ileocaecal junction. It lies in front of the iliacus and psoas major and is covered by peritoneum.",
+  "structure": "A blind-ended pouch continuous above with the ascending colon, receiving the ileum on its medial wall. The three taeniae coli converge on its base, and the vermiform appendix arises from its posteromedial aspect.",
+  "function": "Receives chyme from the ileum and holds it while water and salts are absorbed and the contents are mixed. The ileocaecal valve slows the flow from the small intestine and resists reflux.",
+  "details": [
+   ["Blood supply", "Anterior and posterior caecal arteries from the ileocolic branch of the superior mesenteric artery"],
+   ["Nerve supply", "Superior mesenteric plexus, with parasympathetic fibres from the vagus nerve"],
+   ["Lymph drainage", "Ileocaecal lymph nodes, passing to the superior mesenteric nodes"]
+  ],
+  "clinical": "Appendicitis is first felt as vague pain around the umbilicus, before the inflamed appendix irritates the parietal peritoneum and the pain settles in the right iliac fossa."
+ },
+ "ileum": {
+  "summary": "The last part of the small intestine, where bile salts and vitamin B12 are absorbed along with what the jejunum has left behind. Its wall carries abundant lymphoid nodules that sample the gut contents.",
+  "location": "Occupying the right lower abdomen and pelvis, following the jejunum and ending at the ileocaecal junction in the right iliac fossa. It hangs from the mesentery with the jejunum.",
+  "structure": "Narrower in diameter and thinner-walled than the jejunum, with shorter circular folds that fade near its end. In the terminal part the mucosa holds aggregated lymphoid nodules, and the lumen closes at the ileocaecal valve.",
+  "function": "Completes the absorption of nutrients and of bile salts, which are then returned to the liver. The ileocaecal valve meters the residue into the large intestine and resists backflow.",
+  "details": [
+   ["Blood supply", "Arterial arcades and vasa recta from the ileal branches of the superior mesenteric artery"],
+   ["Nerve supply", "Superior mesenteric plexus, with parasympathetic fibres from the vagus nerve"],
+   ["Lymph drainage", "Mesenteric lymph nodes, passing to the superior mesenteric and lumbar nodes"]
+  ],
+  "clinical": "Crohn's disease commonly affects the terminal ileum, and repeated resection of that segment can leave patients short of bile salts and vitamin B12."
+ },
+ "anal-canal": {
+  "summary": "The short terminal segment of the bowel, kept closed by two sphincters until it opens to release faeces. Its lining changes from gut mucosa to skin at the pectinate line.",
+  "location": "Below the pelvic floor, within the anal triangle of the perineum, between the right and left ischioanal fossae. It runs downwards and backwards from the rectum to the anus.",
+  "structure": "About 4 cm long, divided at the pectinate line into an upper zone lined by columnar mucosa and a lower zone of stratified squamous epithelium. Around it lie the internal sphincter of smooth muscle and the external sphincter of skeletal muscle.",
+  "function": "Maintains faecal continence at rest and allows controlled emptying when both sphincters relax. Its lower lining is richly supplied with somatic sensation, which helps the person tell gas from stool.",
+  "details": [
+   ["Blood supply", "Superior rectal artery above the pectinate line and inferior rectal artery below it"],
+   ["Nerve supply", "Autonomic fibres above the pectinate line and somatic sensation from the inferior rectal nerve below it"],
+   ["Lymph drainage", "Internal iliac nodes above the pectinate line and superficial inguinal nodes below it"]
+  ],
+  "clinical": "Haemorrhoids above the pectinate line are painless, while fissures and low haemorrhoids are painful because the lower canal has somatic innervation."
+ },
+ "rectum": {
+  "summary": "Storage chamber at the end of the large intestine, where faeces collect in the dilated ampulla until defecation. It follows the curve of the sacrum and ends where it pierces the pelvic floor.",
+  "location": "In front of the sacrum and coccyx, continuing the sigmoid colon at the level of the third sacral vertebra and ending at the anorectal junction within the pelvic floor.",
+  "structure": "About 12 cm long, following the sacral hollow and widening into the ampulla before its end. Its taeniae coli merge into a complete longitudinal muscle coat, and it has no appendices epiploicae.",
+  "function": "Holds faeces until distension of the ampulla triggers the urge to defecate, then contracts to empty into the anal canal. It also absorbs some water and salts from the stored material.",
+  "details": [
+   ["Blood supply", "Superior rectal artery above and the middle and inferior rectal arteries below"],
+   ["Nerve supply", "Pelvic splanchnic and hypogastric plexuses, with somatic sensation below the pectinate line"],
+   ["Lymph drainage", "Superior rectal nodes along the superior rectal artery and internal iliac nodes"]
+  ],
+  "clinical": "Digital rectal examination allows the prostate or the posterior vaginal wall to be palpated, and rectal tumours are classified partly by their height above the anal verge."
+ },
+ "left-ovarian-artery": {
+  "summary": "Gonadal artery supplying the left ovary and its adjacent uterine tube. It arises from the front of the aorta and descends a long course to the pelvic brim.",
+  "location": "From the abdominal aorta below the renal arteries, it passes behind the peritoneum across the psoas major and crosses the pelvic brim before entering the suspensory ligament of the ovary.",
+  "structure": "A slender vessel that gives small branches to the ureter and, near the ovary, anastomoses with tubal branches of the uterine artery. It travels with the ovarian vein and plexus.",
+  "function": "Supplies the left ovary, supporting follicle development and hormone production, and feeds part of the uterine tube and the adjacent ureter.",
+  "details": [
+   ["Origin", "Front of the abdominal aorta, below the renal arteries"],
+   ["Course", "Descends behind the peritoneum over the psoas major, crosses the pelvic brim and runs in the suspensory ligament of the ovary"],
+   ["Branches", "Ureteric branches, ovarian branches within the ovary and small tubal branches"],
+   ["Supplies", "Left ovary, left uterine tube and the upper ureter"]
+  ],
+  "clinical": "At oophorectomy the artery is secured within the suspensory ligament of the ovary, and its crossing of the pelvic brim is the point at which surgeons identify it to avoid the ureter."
+ },
+ "left-ovarian-vein": {
+  "summary": "Vein that returns blood from the left ovary and uterine tube. It leaves the hilum of the ovary and ascends in the suspensory ligament of the ovary to join the left renal vein.",
+  "location": "Behind the peritoneum on the left, crossing the pelvic brim over the psoas major and ending at the left renal vein rather than directly in the inferior vena cava.",
+  "structure": "A thin, valveless or poorly valved vein lying with the left ovarian artery and plexus. Its entry into the renal vein at a right angle distinguishes it from the right side.",
+  "function": "Returns venous blood from the ovary, the uterine tube and the tissues of the adjacent broad ligament.",
+  "details": [
+   ["Drains", "Left ovary, left uterine tube and the surrounding broad ligament"],
+   ["Drains into", "Left renal vein"]
+  ],
+  "clinical": "Incompetence of its valves allows blood to reflux into the pelvic plexuses, and this left-sided route is a recognised cause of pelvic congestion syndrome."
+ },
+ "right-ovarian-artery": {
+  "summary": "Gonadal artery carrying blood to the right ovary and the adjoining uterine tube. It arises from the aorta and runs a long course down the posterior abdominal wall to the pelvic brim.",
+  "location": "From the front of the abdominal aorta below the renal arteries, descending behind the peritoneum over the right psoas major before entering the suspensory ligament of the ovary.",
+  "structure": "A slender vessel that travels with the right ovarian vein and plexus, giving small branches to the ureter and uterine tube before breaking into branches within the ovary.",
+  "function": "Supplies the right ovary, its developing follicles and corpus luteum, and shares the supply of the right uterine tube with the tubal branch of the uterine artery.",
+  "details": [
+   ["Origin", "Front of the abdominal aorta, below the renal arteries"],
+   ["Course", "Descends behind the peritoneum over the psoas major, crosses the pelvic brim and runs in the suspensory ligament of the ovary"],
+   ["Branches", "Ureteric branches, ovarian branches and small tubal branches"],
+   ["Supplies", "Right ovary, right uterine tube and the upper ureter"]
+  ],
+  "clinical": "The artery lies against the psoas major as it crosses the pelvic brim, where it is identified during ovarian surgery so that it can either be preserved or secured early."
+ },
+ "right-ovarian-vein": {
+  "summary": "Vein returning blood from the right ovary and uterine tube. It ascends in the suspensory ligament of the ovary and drains directly into the inferior vena cava.",
+  "location": "Behind the peritoneum on the right, crossing the pelvic brim over the psoas major and opening into the inferior vena cava below the right renal vein.",
+  "structure": "A thin vein lying with the right ovarian artery and plexus, with valves of variable competence. Its direct opening into the inferior vena cava contrasts with the left vein, which ends in the renal vein.",
+  "function": "Returns venous blood from the right ovary, the uterine tube and the tissues of the adjacent broad ligament.",
+  "details": [
+   ["Drains", "Right ovary, right uterine tube and the surrounding broad ligament"],
+   ["Drains into", "Inferior vena cava"]
+  ],
+  "clinical": "The short direct route on this side means reflux is less likely than on the left, and right-sided pelvic congestion is accordingly less common."
+ },
+ "uterine-artery": {
+  "summary": "Main artery of the uterus, and the vessel that enlarges most in pregnancy. It reaches the organ through the cardinal ligament and anastomoses with the ovarian artery along the uterine tube.",
+  "location": "Arising from the anterior division of the internal iliac artery, it runs medially in the base of the broad ligament, crossing above the ureter before it reaches the cervix.",
+  "structure": "It climbs along the side of the uterus between the layers of the broad ligament, giving cervical and vaginal branches and forming arcuate anastomoses with the opposite side within the uterine wall.",
+  "function": "Supplies the uterus, cervix, vagina, uterine tube and part of the ovary, and grows markedly in pregnancy to carry the greatly increased uterine blood flow.",
+  "details": [
+   ["Origin", "Anterior division of the internal iliac artery, although its origin from that trunk varies"],
+   ["Course", "Passes medially in the cardinal ligament above the ureter, then ascends between the layers of the broad ligament beside the uterus"],
+   ["Branches", "Cervical and vaginal branches, uterine branches to the wall, a tubal branch and an ovarian branch"],
+   ["Supplies", "Uterus, cervix, vagina, uterine tube and part of the ovary"]
+  ],
+  "clinical": "The ureter runs just beneath the artery where it approaches the cervix, so the ureter is at risk when the uterine artery is clamped and ligated during hysterectomy."
+ },
+ "uterine-vein": {
+  "summary": "Vein that drains the uterus and cervix, accompanying the uterine artery within the cardinal ligament. Its plexus communicates with the veins of the ovary and vagina.",
+  "location": "Running laterally from the side of the uterus within the cardinal ligament, alongside the uterine artery, to end in the internal iliac vein.",
+  "structure": "It forms a plexus within the broad ligament, receives vaginal and ovarian tributaries and has valves of variable competence. It mirrors the course of the uterine artery.",
+  "function": "Returns blood from the myometrium, cervix and upper vagina into the pelvic venous drainage.",
+  "details": [
+   ["Drains", "Uterus, cervix, upper vagina and part of the uterine tube, through the uterine venous plexus"],
+   ["Drains into", "Internal iliac vein"]
+  ],
+  "clinical": "At hysterectomy or Caesarean section the uterine veins are the main source of bleeding from the side of the cervix and are secured together with the uterine artery."
+ },
+ "fundus-of-uterus": {
+  "summary": "Dome of the uterus that rises above the openings of the uterine tubes. It is the part that grows out of the pelvis in pregnancy and contracts to deliver the placenta.",
+  "location": "The upper rounded part of the uterus, between and above the entrances of the uterine tubes, lying behind the coils of small intestine and above the bladder.",
+  "structure": "A thick muscular dome of myometrium covered by peritoneum that is continuous with the broad ligament. The wall is at its thickest here and the outer surface is smooth and freely movable.",
+  "function": "Its myometrium contracts strongly during labour to expel the fetus and the placenta, and its peritoneal covering lets it move over the pelvic organs.",
+  "details": [
+   ["Part of", "Body of the uterus, above the level of the tubal openings"],
+   ["Blood supply", "Arcuate branches of the uterine artery, with the ovarian artery"],
+   ["Lymph drainage", "Lumbar (para-aortic) nodes, with a route along the round ligament to the superficial inguinal nodes"]
+  ],
+  "clinical": "The height of the fundus above the pubic symphysis is examined during pregnancy to estimate how the uterus is growing."
+ },
+ "body-of-uterus": {
+  "summary": "Main part of the uterus, between the fundus above and the isthmus below, whose muscular wall carries a pregnancy. Its lining thickens each month and is shed at menstruation.",
+  "location": "Between the urinary bladder in front and the rectum behind, within the broad ligament, above the supravaginal part of the cervix.",
+  "structure": "Its cavity is triangular and flattened from front to back, with the uterine tubes opening at the upper angles and the cavity continuing below into the cervical canal. The wall is formed mainly by the myometrium.",
+  "function": "The myometrium stretches to accommodate the fetus and contracts during labour, while the endometrium prepares each cycle for implantation and is shed at menstruation.",
+  "details": [
+   ["Part of", "Uterus, between the fundus above and the isthmus below"],
+   ["Blood supply", "Arcuate branches of the uterine artery, encircling the myometrium"],
+   ["Nerve supply", "Uterine plexus from the inferior hypogastric plexus"]
+  ],
+  "clinical": "Most uterine fibroids arise in the myometrium of the body and can enlarge the organ enough to be felt through the abdominal wall."
+ },
+ "isthmus-of-uterus": {
+  "summary": "Narrow segment of the uterus between the body and the cervix. In pregnancy it stretches and lengthens to form the lower uterine segment.",
+  "location": "Between the body of the uterus above and the cervix below, at the level of the internal os and behind the base of the bladder.",
+  "structure": "Short and narrow in the non-pregnant uterus, with a wall of myometrium surrounding the narrowest part of the uterine cavity. It thins and widens considerably as pregnancy advances.",
+  "function": "Forms the boundary between the body and the cervix and, in late pregnancy, becomes the lower uterine segment that thins as labour approaches.",
+  "details": [
+   ["Part of", "Uterus, between the body and the cervix"],
+   ["Blood supply", "Branches of the uterine artery"],
+   ["Nerve supply", "Uterine plexus from the inferior hypogastric plexus"]
+  ],
+  "clinical": "The lower uterine segment, formed from the isthmus, is the usual site of the transverse incision at Caesarean section."
+ },
+ "cervix-of-uterus": {
+  "summary": "Lower part of the uterus, projecting into the vagina and forming the upper end of the birth canal. Its narrow canal holds a mucus plug in pregnancy and dilates fully in labour.",
+  "location": "Below the body of the uterus, with a supravaginal part above the vagina and a vaginal part surrounded by the vaginal fornices.",
+  "structure": "It has a supravaginal part continuous with the body of the uterus and a vaginal part that bulges into the upper vagina. The cervical canal runs between the internal os above and the external os below.",
+  "function": "Keeps the uterus closed during pregnancy and produces mucus that changes through the cycle to admit or hinder sperm. Its canal dilates fully in labour to let the fetus pass.",
+  "details": [
+   ["Blood supply", "Cervical branches of the uterine artery, with the vaginal artery"],
+   ["Nerve supply", "Uterine and vaginal plexuses from the inferior hypogastric plexus"],
+   ["Lymph drainage", "Internal iliac and obturator nodes, with some drainage to the external iliac nodes"]
+  ],
+  "clinical": "The squamocolumnar junction on the ectocervix is where cervical intraepithelial neoplasia and carcinoma arise, so it is the tissue sampled at cervical screening."
+ },
+ "internal-os-of-uterus": {
+  "summary": "Narrow upper opening of the cervical canal, where it joins the cavity of the uterine body. It acts as a sphincter-like junction that stays closed through pregnancy.",
+  "location": "At the junction of the body and the cervix of the uterus, level with the isthmus and behind the base of the bladder.",
+  "structure": "A small circular opening in the narrowest part of the cervical canal, surrounded by the fibromuscular tissue of the isthmus. It widens progressively as labour begins.",
+  "function": "Marks the boundary between the uterine cavity and the cervical canal and controls the passage of mucus and, at term, of the fetus.",
+  "details": [
+   ["Part of", "Cervix of the uterus, at its junction with the isthmus"],
+   ["Blood supply", "Cervical branches of the uterine artery"],
+   ["Nerve supply", "Uterine plexus from the inferior hypogastric plexus"]
+  ],
+  "clinical": "Incompetence of the internal os allows painless widening of the cervix in mid-pregnancy and is treated by placing a suture around the cervix."
+ },
+ "external-os-of-uterus": {
+  "summary": "Lower opening of the cervical canal, opening into the vagina. It is where the columnar lining of the canal meets the squamous lining of the ectocervix.",
+  "location": "At the centre of the vaginal part of the cervix, projecting into the upper vagina and surrounded by the vaginal fornices.",
+  "structure": "A small rounded or slit-like opening that is circular before vaginal delivery and often a transverse slit afterwards. It is the lowest end of the cervical canal.",
+  "function": "Allows the passage of menstrual blood and cervical mucus and dilates in labour to let the fetus descend.",
+  "details": [
+   ["Part of", "Cervix of the uterus, where the cervical canal meets the vagina"],
+   ["Blood supply", "Cervical and vaginal branches of the uterine artery"],
+   ["Lymph drainage", "Internal iliac and obturator nodes"]
+  ],
+  "clinical": "It is the opening through which a cervical screening sample is taken and through which the ectocervix is inspected at colposcopy."
+ },
+ "ampulla-of-uterine-tube": {
+  "summary": "Widest part of the uterine tube and the usual site of fertilisation. It lies in the free edge of the broad ligament and receives the egg from the fimbriae.",
+  "location": "Between the infundibulum laterally and the isthmus medially, arching over the ovary within the upper border of the broad ligament.",
+  "structure": "Its lumen is the widest of the tube and its mucosa is thrown into deep longitudinal folds that slow the passage of the egg and sperm. Its muscular wall is thinner than that of the isthmus.",
+  "function": "Provides the usual site of fertilisation and holds the early embryo while it develops on its way to the uterus.",
+  "details": [
+   ["Part of", "Uterine tube, between the infundibulum and the isthmus"],
+   ["Blood supply", "Tubal branch of the uterine artery, with the ovarian artery"],
+   ["Lymph drainage", "Lumbar (para-aortic) lymph nodes"]
+  ],
+  "clinical": "An embryo that implants in the ampulla is the commonest form of ectopic pregnancy, which presents with pain and bleeding and needs urgent treatment."
+ },
+ "isthmus-of-uterine-tube": {
+  "summary": "Narrow straight part of the uterine tube that joins the uterus. Its thick muscular wall propels the embryo towards the uterine cavity.",
+  "location": "Between the ampulla laterally and the uterine wall medially, in the upper margin of the broad ligament close to the uterine horn.",
+  "structure": "The narrowest part of the tube, with a thick muscular wall and a small lumen lined by a folded mucosa. It runs a short straight course before piercing the wall of the uterus.",
+  "function": "Moves the embryo onwards by peristalsis while controlling its pace, and restricts the passage of sperm towards the ampulla.",
+  "details": [
+   ["Part of", "Uterine tube, between the ampulla and the uterine wall"],
+   ["Blood supply", "Tubal branch of the uterine artery"],
+   ["Lymph drainage", "Lumbar (para-aortic) lymph nodes"]
+  ],
+  "clinical": "Tubal sterilisation is usually carried out on this narrow segment, which is the easiest part of the tube to identify and secure."
+ },
+ "infundibulum-of-uterine-tube": {
+  "summary": "Funnel-shaped lateral end of the uterine tube, which catches the egg released from the ovary. Its fringed margin drapes over the ovary at ovulation.",
+  "location": "At the lateral end of the uterine tube, over the pelvic inlet beside the ovary, opening into the peritoneal cavity through the abdominal ostium.",
+  "structure": "A dilated funnel ending in a fringe of fimbriae around the single abdominal ostium. Its ciliated lining is continuous with the peritoneum through that opening.",
+  "function": "Captures the ovum at ovulation and sweeps it into the tube, the ciliated lining and moving fluid carrying the egg towards the uterus.",
+  "details": [
+   ["Part of", "Uterine tube, between the ampulla and the abdominal ostium"],
+   ["Blood supply", "Ovarian artery and the tubal branch of the uterine artery"],
+   ["Lymph drainage", "Lumbar (para-aortic) lymph nodes"]
+  ],
+  "clinical": "Because it opens into the peritoneal cavity, infection can spread from the genital tract to the peritoneum, and an ectopic pregnancy here can rupture into the cavity."
+ },
+ "fimbriae-of-uterine-tube": {
+  "summary": "Finger-like folds at the end of the uterine tube that sweep over the ovary to catch the released egg. The longest of them, the ovarian fimbria, attaches to the ovary.",
+  "location": "Around the abdominal ostium at the lateral end of the uterine tube, hovering over the surface of the ovary within the peritoneal cavity.",
+  "structure": "Delicate fringed folds covered by the ciliated epithelium that lines the tube. Their cilia beat towards the uterus, and their activity changes with the hormonal cycle.",
+  "function": "Sweep over the ovarian surface at ovulation to catch the ovum and guide it into the uterine tube, while the cilia move fluid and egg towards the uterus.",
+  "details": [
+   ["Part of", "Infundibulum of the uterine tube"],
+   ["Blood supply", "Ovarian artery and the tubal branch of the uterine artery"]
+  ],
+  "clinical": "Pelvic infection can leave the fimbriae scarred or stuck to the ovary, a recognised cause of infertility and of tubal ectopic pregnancy."
+ },
+ "ovary": {
+  "summary": "Female gonad: it releases an egg each cycle and secretes oestrogen and progesterone. It lies beside the uterus, tethered by ligaments that carry its vessels and nerves.",
+  "location": "On the lateral pelvic wall in the ovarian fossa, bounded in front by the external iliac vessels and behind by the ureter and internal iliac artery, beside the uterus.",
+  "structure": "An almond-shaped organ with an outer cortex holding the follicles and an inner medulla carrying vessels and nerves, covered by the dense tunica albuginea and a surface layer of germinal epithelium.",
+  "function": "Produces oocytes and the hormones oestrogen and progesterone, which drive the menstrual cycle and maintain early pregnancy.",
+  "details": [
+   ["Blood supply", "Ovarian artery from the aorta, anastomosing with the tubal branch of the uterine artery"],
+   ["Nerve supply", "Ovarian plexus from the aortic plexus, travelling with the ovarian vessels"],
+   ["Lymph drainage", "Lumbar (para-aortic) lymph nodes"]
+  ],
+  "clinical": "Ovarian cysts and tumours often grow quietly until they cause pain, torsion or pressure on neighbouring organs, so pelvic masses are assessed with imaging and blood markers."
+ },
+ "vagina": {
+  "summary": "Elastic muscular canal from the vulva to the cervix that receives the penis at intercourse and forms the passage for birth. It also channels menstrual blood out of the uterus.",
+  "location": "Between the urethra and bladder in front and the rectum behind, sloping downwards and forwards from the cervix to the vestibule of the vulva.",
+  "structure": "A collapsed muscular tube with transverse rugae on its walls and a vault around the cervix formed by the vaginal fornices. Its lining is stratified squamous epithelium kept moist by transudation and cervical mucus.",
+  "function": "Serves as the birth canal and the passage for menstrual flow and distends during intercourse and delivery. Its mildly acidic environment helps resist infection.",
+  "details": [
+   ["Blood supply", "Vaginal branches of the uterine artery and the vaginal artery from the internal iliac artery"],
+   ["Nerve supply", "Vaginal plexus from the inferior hypogastric plexus, with somatic sensation at the lower end from the pudendal nerve"],
+   ["Lymph drainage", "External iliac nodes above and internal iliac nodes in the middle, with superficial inguinal nodes below"]
+  ],
+  "clinical": "Weakness of the supporting walls allows the bladder or rectum to bulge into the vagina, producing a visible or felt bulge on straining during examination."
+ },
+ "cervicovaginal-junction": {
+  "summary": "Boundary where the cervix projects into the vagina and the vaginal wall reflects around it to form the fornices. The two parts differ in their supports and lymph drainage.",
+  "location": "At the upper end of the vagina, where the vaginal part of the cervix meets the vault of the vagina.",
+  "structure": "The vaginal wall attaches around the cervix, leaving recesses called the anterior, posterior and lateral fornices. The posterior fornix is the deepest and lies behind the cervix.",
+  "function": "Marks the junction of the birth canal and the cervical canal, and the fornices let the vagina grip the cervix while stretching during delivery.",
+  "details": [
+   ["Part of", "Upper vagina and vaginal part of the cervix"],
+   ["Blood supply", "Vaginal and cervical branches of the uterine artery"],
+   ["Lymph drainage", "Internal iliac and obturator lymph nodes"]
+  ],
+  "clinical": "The posterior fornix lies just below the rectouterine pouch, so fluid collected there can be sampled through the fornix when a collection is suspected."
+ },
+ "vesico-uterine-pouch": {
+  "summary": "Fold of peritoneum that passes between the bladder and the uterus. It marks the level above which the two organs are separated at surgery.",
+  "location": "Between the urinary bladder in front and the body of the uterus behind, above the level at which the supravaginal cervix lies against the bladder.",
+  "structure": "A shallow peritoneal recess formed where the peritoneum reflects from the anterior wall of the uterus onto the upper surface of the bladder. It is much shallower than the rectouterine pouch behind the uterus.",
+  "function": "Separates the bladder from the uterus and allows the two organs to move independently as the bladder fills and empties.",
+  "details": [
+   ["Type", "Fold of peritoneum forming a shallow pouch"],
+   ["Connects", "Anterior surface of the uterus to the upper surface of the urinary bladder"],
+   ["Relations", "Below it the supravaginal cervix rests against the bladder with no peritoneum between them"]
+  ],
+  "clinical": "At Caesarean section the bladder is pushed downwards from the lower uterine segment, and this pouch defines the upper limit of that dissection."
+ },
+ "round-ligament-of-uterus": {
+  "summary": "Cord that runs from the uterine horn through the inguinal canal to the labium majus and helps hold the uterus tipped forwards. It develops from the gubernaculum.",
+  "location": "From the upper angle of the uterus it passes laterally in the broad ligament, through the deep inguinal ring and the inguinal canal, to end in the labium majus and mons pubis.",
+  "structure": "A fibromuscular cord covered by peritoneum along its pelvic part, carrying its own small artery. Its distal fibres spread into the fatty tissue of the labium majus.",
+  "function": "Helps maintain anteversion of the uterus and draws the fundus forwards as the uterus enlarges.",
+  "details": [
+   ["Type", "Fibromuscular cord, derived from the gubernaculum"],
+   ["Connects", "Uterine horn to the tissue of the labium majus and mons pubis"],
+   ["Resists", "Posterior displacement of the uterine fundus"],
+   ["Blood supply", "A small artery accompanying the ligament, arising from the inferior epigastric artery"]
+  ],
+  "clinical": "Stretching of these ligaments as the uterus grows causes groin pain during pregnancy, and the ligament is divided at hysterectomy near its uterine attachment."
+ }
+}

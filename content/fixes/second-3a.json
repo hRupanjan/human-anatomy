@@ -1,0 +1,118 @@
+{
+ "tonsil-of-cerebellum": {
+  "location": "On the inferior surface of the hemisphere, lateral to the uvula and medial to the biventral lobule, lying above the foramen magnum and behind the medulla oblongata.",
+  "details": [
+   [
+    "Part of",
+    "Posterior lobe of the cerebellum (hemisphere)"
+   ],
+   [
+    "Relations",
+    "Foramen magnum below; medulla oblongata in front; uvula medially; biventral lobule laterally"
+   ],
+   [
+    "Arterial supply",
+    "Branches of the posterior inferior cerebellar artery"
+   ],
+   [
+    "Connections",
+    "Spinocerebellar and pontocerebellar afferents"
+   ],
+   [
+    "Role",
+    "Coordination of posture and limb movement"
+   ]
+  ]
+ },
+ "tuber-of-vermis": {
+  "location": "In the midline of the inferior vermis, behind the pyramis and below the folium. It lies at the posterior aspect of the cerebellum near the horizontal fissure."
+ },
+ "wing-of-central-lobule": {
+  "structure": "It is a narrow band of folia continuous medially with the central lobule. Posteriorly it is separated from the anterior quadrangular lobule by the preculminate fissure, and below it is related to the superior and middle cerebellar peduncles.",
+  "details": [
+   [
+    "Part of",
+    "Anterior lobe of the cerebellum (hemisphere)"
+   ],
+   [
+    "Also called",
+    "Ala lobuli centralis"
+   ],
+   [
+    "Boundaries",
+    "Preculminate fissure behind; central lobule medially"
+   ],
+   [
+    "Connections",
+    "Spinocerebellar and pontocerebellar afferents"
+   ],
+   [
+    "Role",
+    "Sensorimotor integration for posture and gait"
+   ]
+  ]
+ },
+ "amygdaloid-body": {
+  "location": "In the anterior medial temporal lobe, deep to the uncus and part of the parahippocampal gyrus, in front of the hippocampus and at the anterior end of the inferior horn of the lateral ventricle. It lies behind the temporal pole."
+ },
+ "cingulate-gyrus-and-sulcus-middle-posterior-part": {
+  "summary": "The middle posterior segment of the cingulate gyrus and its sulcus, lying above the body of the corpus callosum. It corresponds to the posterior midcingulate cortex, in front of the posterior cingulate cortex.",
+  "location": "On the medial surface of the hemisphere, above the body of the corpus callosum and below the paracentral lobule. It lies between the anterior midcingulate cortex in front and the posterior cingulate cortex behind.",
+  "structure": "It is part of the cingulate gyrus bounded below by the callosal sulcus and above by the cingulate sulcus. Its cortex corresponds mainly to the posterior part of Brodmann area 24, and the caudal cingulate motor area lies within the cingulate sulcus.",
+  "function": "The posterior midcingulate cortex takes part in orienting the body towards sensory stimuli, including painful ones, and in the control of movement through the cingulate motor area.",
+  "details": [
+   [
+    "Part of",
+    "Cingulate gyrus (limbic lobe)"
+   ],
+   [
+    "Cytoarchitecture",
+    "Mainly the posterior part of Brodmann area 24"
+   ],
+   [
+    "Connections",
+    "Primary and supplementary motor cortex, parietal cortex, thalamus and spinal cord"
+   ],
+   [
+    "Arterial supply",
+    "Branches of the anterior cerebral artery"
+   ],
+   [
+    "Role",
+    "Body orientation, response to pain and movement control"
+   ]
+  ],
+  "clinical": "This segment is supplied by the anterior cerebral artery and can be damaged in infarction of its territory, together with the neighbouring paracentral lobule."
+ },
+ "middle-temporal-gyrus": {
+  "location": "On the lateral surface of the temporal lobe, below the superior temporal sulcus and above the inferior temporal sulcus, extending from near the temporal pole back towards the angular gyrus. It lies between the superior and inferior temporal gyri and in front of the occipital lobe."
+ },
+ "nerve-to-mylohyoid-muscle": {
+  "clinical": "Because it leaves the inferior alveolar nerve above the mandibular foramen, it may escape an inferior alveolar nerve block. In some people it carries sensory fibres to the lower teeth, which can leave them incompletely anaesthetised.",
+  "details": [
+   [
+    "Origin",
+    "Inferior alveolar nerve, with fibres from the motor root of the trigeminal nerve"
+   ],
+   [
+    "Course",
+    "Downwards in the mylohyoid groove of the mandible"
+   ],
+   [
+    "Motor",
+    "Mylohyoid and anterior belly of digastric muscles"
+   ],
+   [
+    "Sensory",
+    "Usually none; sometimes a few fibres to the lower teeth or chin"
+   ],
+   [
+    "Role",
+    "Elevation of the floor of the mouth and hyoid, and jaw opening"
+   ]
+  ]
+ },
+ "posterior-division-of-mandibular-nerve": {
+  "location": "In the infratemporal fossa, arising from the mandibular nerve below the foramen ovale and descending deep (medial) to the lateral pterygoid muscle. It divides into its three main branches below the skull base."
+ }
+}

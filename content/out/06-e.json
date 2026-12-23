@@ -1,0 +1,281 @@
+{
+  "intermediolateral-nucleus": {
+    "summary": "A column of nerve cells in the side horn of the spinal cord that gives rise to the sympathetic nerves of the body.",
+    "location": "It lies in the lateral grey column of the spinal cord from the first thoracic to about the third lumbar segment.",
+    "structure": "It is a strip of preganglionic sympathetic neurons at the tip of the lateral horn, in the seventh Rexed lamina, whose axons leave the cord through the anterior nerve roots to reach the sympathetic chain.",
+    "function": "It provides the entire preganglionic sympathetic outflow, controlling the heart, blood vessels, sweat glands and other organs during exercise and stress.",
+    "details": [
+      ["Connections", "Receives descending input from the hypothalamus and brainstem and sends preganglionic fibres through the anterior nerve roots to the sympathetic chain ganglia"],
+      ["Role", "Origin of the preganglionic sympathetic supply of the body"]
+    ],
+    "clinical": "Injury to the cord above the thoracic segments interrupts these neurons and causes loss of sweating and vascular control below the lesion, as in autonomic dysreflexia after spinal cord injury."
+  },
+  "intermediomedial-nucleus": {
+    "summary": "A small group of nerve cells near the central canal of the spinal cord that relays autonomic signals between segments.",
+    "location": "It lies in the medial part of the grey matter between the central canal and the lateral horn, at all levels of the spinal cord.",
+    "structure": "It is a slender column of small neurons medial to the intermediolateral nucleus and close to the central canal, and it is best developed in the thoracic and sacral cord where the autonomic outflow is greatest.",
+    "function": "It relays visceral sensory information and links the autonomic nuclei of neighbouring segments, contributing to the reflex control of internal organs.",
+    "details": [
+      ["Connections", "Links the grey matter around the central canal with the intermediolateral nucleus and the sacral autonomic nucleus"],
+      ["Role", "Relay within the spinal autonomic reflex pathways"]
+    ],
+    "clinical": "Because it is small and lies deep in the cord, isolated damage is rare, but it is affected in extensive disease of the central grey matter such as syringomyelia."
+  },
+  "iris": {
+    "summary": "The coloured muscular ring in the eye that controls the size of the pupil and so the amount of light reaching the retina.",
+    "location": "It lies between the cornea and the lens, attached at its outer edge to the ciliary body and forming the front part of the uvea.",
+    "structure": "It has a front pigmented fibrovascular stroma and a back layer of pigmented epithelium two cells thick. A circular sphincter muscle narrows the pupil and radial dilator fibres widen it, and its pigment blocks light everywhere except through the pupil.",
+    "function": "It adjusts the size of the pupil to control the light entering the eye and improves depth of focus, acting with the ciliary body.",
+    "details": [
+      ["Type", "Pigmented muscular diaphragm of the eye"],
+      ["Blood supply", "Long and short posterior ciliary arteries and the anterior ciliary arteries"],
+      ["Nerve supply", "Parasympathetic fibres in the oculomotor nerve to the sphincter and sympathetic fibres from the superior cervical ganglion to the dilator"]
+    ],
+    "clinical": "Inflammation of the iris in iritis causes a painful red eye with a fixed pupil, and adhesions between the iris and lens can block the drainage of aqueous humour and cause glaucoma."
+  },
+  "lateral-corticospinal-tract": {
+    "summary": "The largest descending motor tract, running from the motor cortex of the brain to the opposite side of the spinal cord to control fine movements of the limbs.",
+    "location": "It lies in the side of the white matter of the spinal cord throughout its length, in front of the posterior column and medial to the posterior spinocerebellar tract.",
+    "structure": "Its fibres arise from the motor cortex and cross in the pyramids of the medulla before descending on the opposite side of the cord, where they end on motor neurons and interneurons in the anterior horn.",
+    "function": "It controls skilled voluntary movement of the limbs and digits on the side of the body opposite to the cortex from which it arose.",
+    "details": [
+      ["Connections", "Motor cortex through the pyramidal decussation to the anterior horn motor neurons of the opposite side"],
+      ["Role", "Fine voluntary movement of the contralateral limbs"]
+    ],
+    "clinical": "A stroke affecting the motor cortex or internal capsule weakens the opposite side of the body, while a cord lesion on one side weakens the same side below the lesion."
+  },
+  "lateral-fasciculus-proprius": {
+    "summary": "A band of short intersegmental nerve fibres in the side of the spinal cord's white matter that link one cord segment with another.",
+    "location": "It lies in the lateral funiculus of the spinal cord, continuous in front with the anterior fasciculus proprius.",
+    "structure": "It is made up of fibres arising from cells of the grey matter that ascend or descend for varying distances before re-entering the grey matter and spreading within it, and some of its fibres continue upwards into the brain.",
+    "function": "It links neighbouring and distant spinal segments and helps coordinate reflexes and posture between the limbs and trunk.",
+    "details": [
+      ["Connections", "Grey matter of one spinal segment with other segments, with some fibres continuing into the brain"],
+      ["Role", "Coordination of reflex activity between spinal segments"]
+    ],
+    "clinical": "These fibres are affected in injuries of the lateral columns of the cord and contribute to the spasticity and disordered reflexes that develop below the lesion."
+  },
+  "lateral-intermediate-substance": {
+    "summary": "The side horn of the spinal cord grey matter, the part that contains the cell bodies of the sympathetic nervous system.",
+    "location": "It projects from the side of the grey matter in the thoracic and upper lumbar spinal cord as a triangular field between the anterior and posterior grey columns.",
+    "structure": "It forms the lateral grey column and contains the intermediolateral nucleus of preganglionic sympathetic neurons at its tip, with the intermediomedial nucleus lying medial to it near the central canal.",
+    "function": "It houses the sympathetic outflow of the spinal cord and links the autonomic centres of the brainstem with the organs they control.",
+    "details": [
+      ["Connections", "Sends preganglionic sympathetic fibres through the anterior roots to the sympathetic chain and receives descending input from the hypothalamus and brainstem"],
+      ["Role", "Site of the sympathetic preganglionic neurons of the spinal cord"]
+    ],
+    "clinical": "Loss of this grey matter in the thoracic cord after injury abolishes sweating and vascular control below the lesion and can trigger autonomic dysreflexia."
+  },
+  "lateral-reticulospinal-tract": {
+    "summary": "A descending tract from the reticular formation of the brainstem that helps control muscle tone and movement of the limbs.",
+    "location": "It descends through the lateral part of the white matter of the spinal cord alongside the other motor tracts.",
+    "structure": "Its fibres arise from the lateral parts of the reticular formation in the pons and medulla and descend to motor neurons and interneurons in the spinal cord, mostly on the same side.",
+    "function": "It influences the tone and activity of the muscles of the limbs and, with the medial reticulospinal tract, contributes to posture and locomotion.",
+    "details": [
+      ["Connections", "Lateral reticular formation of the pons and medulla to the motor neurons and interneurons of the spinal cord"],
+      ["Role", "Modulation of muscle tone and movement of the limbs"]
+    ],
+    "clinical": "Damage to the reticulospinal pathways contributes to the spasticity and disordered muscle tone that follow stroke or spinal cord injury."
+  },
+  "lateral-spinothalamic-tract": {
+    "summary": "The tract in the side of the spinal cord that carries pain and temperature from the opposite side of the body to the brain.",
+    "location": "It lies in the outer part of the lateral funiculus of the spinal cord, just in front of the posterior spinocerebellar tract.",
+    "structure": "Its fibres begin in the dorsal root ganglia and synapse in the posterior horn, where second neurons cross in the anterior white commissure and ascend as the spinal lemniscus through the brainstem to the ventral posterolateral nucleus of the thalamus.",
+    "function": "It carries pain and temperature sensation from the skin and deeper tissues to the thalamus and on to the sensory cortex.",
+    "details": [
+      ["Connections", "Dorsal root ganglia through the posterior horn to the ventral posterolateral nucleus of the thalamus"],
+      ["Role", "Carries pain and temperature sensation from the opposite side of the body"]
+    ],
+    "clinical": "A cord lesion such as syringomyelia interrupts the crossing fibres in front of the central canal and produces loss of pain and temperature with touch preserved, and anterolateral cordotomy divides this tract to relieve severe pain."
+  },
+  "lateral-vestibulospinal-tract": {
+    "summary": "A descending tract from the vestibular nucleus that activates the extensor muscles of the legs to keep the body upright.",
+    "location": "It descends through the front and side of the white matter of the spinal cord from the pons to the lumbar segments.",
+    "structure": "Its fibres arise mainly from the lateral vestibular nucleus, which receives input from the cerebellum and the vestibular nerve, and pass down the same side of the cord to motor neurons supplying the extensor muscles of the legs and the trunk.",
+    "function": "It increases the tone of the antigravity extensor muscles and helps maintain upright balance and posture.",
+    "details": [
+      ["Connections", "Lateral vestibular nucleus to the extensor motor neurons of the lumbar cord and the motor neurons of the trunk"],
+      ["Role", "Maintenance of upright posture and balance through the extensor muscles"]
+    ],
+    "clinical": "Overactivity of the vestibulospinal pathways after brain injury contributes to extensor spasticity, in which the legs stiffen into extension."
+  },
+  "lens": {
+    "summary": "The transparent biconvex body behind the iris that changes shape to focus light sharply on the retina.",
+    "location": "It sits behind the iris and pupil, held by the suspensory ligament from the ciliary body, with aqueous humour in front of it and vitreous body behind.",
+    "structure": "It is a clear biconvex structure enclosed by a smooth capsule, with a layer of epithelium beneath the front of the capsule and lens fibres making up its bulk. It contains no blood vessels, nerves or connective tissue and grows slowly throughout life.",
+    "function": "It changes its curvature during accommodation to bring near or distant objects into focus on the retina and provides about a third of the eye's focusing power.",
+    "details": [
+      ["Type", "Transparent biconvex body of the eye"],
+      ["Blood supply", "None; it is nourished by diffusion from the aqueous humour"],
+      ["Suspension", "Held by the zonular fibres running from the ciliary body to the equator of the lens"]
+    ],
+    "clinical": "Loss of transparency with age forms a cataract, the most common cause of treatable blindness, and the cloudy lens is replaced by an artificial one in cataract surgery."
+  },
+  "medial-reticulospinal-tract": {
+    "summary": "A descending tract from the reticular formation that helps maintain posture and muscle tone of the trunk and proximal limbs.",
+    "location": "It descends through the front of the white matter of the spinal cord, close to the anterior median fissure.",
+    "structure": "Its fibres arise from the medial parts of the reticular formation of the pons and medulla and descend on both sides of the cord to motor neurons and interneurons supplying the trunk and the proximal muscles of the limbs.",
+    "function": "It helps control posture and the tone of the antigravity muscles and works with the vestibulospinal tracts as part of the medial motor system.",
+    "details": [
+      ["Connections", "Medial reticular formation of the pons and medulla to the motor neurons of the trunk and proximal limb muscles"],
+      ["Role", "Postural control and regulation of muscle tone"]
+    ],
+    "clinical": "Together with the vestibulospinal tracts it contributes to the spasticity of the trunk and proximal limbs seen after upper motor neuron injury."
+  },
+  "medial-vestibulospinal-tract": {
+    "summary": "A small descending tract from the vestibular nucleus that steadies the head and neck and links head movement with eye movement.",
+    "location": "It descends within the front part of the white matter of the spinal cord and is confined to the cervical cord and above.",
+    "structure": "Its fibres arise mainly from the medial vestibular nucleus and pass down both sides of the cervical cord to motor neurons, particularly those supplying the neck muscles through the accessory nerve, while other fibres connect with the nuclei of the eye muscles in the pons and midbrain.",
+    "function": "It steadies the head and neck and yokes the eyes together during head movement, keeping vision stable as the head turns.",
+    "details": [
+      ["Connections", "Medial vestibular nucleus to the cervical motor neurons and, through the pontine reticular formation, to the nuclei of the abducens and oculomotor nerves"],
+      ["Role", "Coordinates head position with conjugate eye movement"]
+    ],
+    "clinical": "Disease of the vestibular system or its pathways causes nystagmus and unsteadiness, and the vestibulo-ocular reflex tested at the bedside depends on this pathway."
+  },
+  "nucleus-ambiguus": {
+    "summary": "A column of motor nerve cells in the medulla that supplies the muscles of the palate, throat and larynx used in speaking and swallowing.",
+    "location": "It lies deep in the reticular formation of the upper medulla, just behind the inferior olivary nucleus.",
+    "structure": "It contains large motor neurons whose axons run in the vagus and glossopharyngeal nerves to the muscles of the soft palate, pharynx and larynx, together with a separate group of preganglionic parasympathetic neurons that slow the heart.",
+    "function": "It controls the muscles of the soft palate, pharynx and larynx for speech and swallowing and contributes parasympathetic slowing of the heart.",
+    "details": [
+      ["Connections", "Receives corticobulbar fibres and sends motor axons in the vagus and glossopharyngeal nerves, with preganglionic parasympathetic fibres to the heart"],
+      ["Role", "Motor control of the palate, pharynx and larynx and slowing of the heart"]
+    ],
+    "clinical": "A lesion of the nucleus or its nerves causes a nasal voice, difficulty swallowing and hoarseness, and the uvula deviates away from the side of the lesion."
+  },
+  "nucleus-of-hypoglossal-nerve": {
+    "summary": "The motor nucleus in the medulla that supplies the muscles of the tongue.",
+    "location": "It lies close to the midline in the floor of the fourth ventricle, between the midline and the dorsal motor nucleus of the vagus.",
+    "structure": "It is a motor nucleus whose axons pass forwards through the medulla to leave as the hypoglossal nerve between the pyramid and the olive, and it produces the hypoglossal trigone on the floor of the fourth ventricle.",
+    "function": "It supplies the intrinsic and most of the extrinsic muscles of the tongue, allowing speech, chewing and the movements of swallowing.",
+    "details": [
+      ["Connections", "Receives corticobulbar fibres and sends motor axons through the hypoglossal nerve to the muscles of the tongue"],
+      ["Role", "Voluntary movement of the tongue"]
+    ],
+    "clinical": "Damage to the nucleus or nerve causes wasting and fasciculation of the tongue on that side, and the tongue deviates towards the weak side when it is protruded."
+  },
+  "nucleus-of-solitary-tract": {
+    "summary": "A sensory nucleus in the medulla that receives taste and information from the heart, lungs and gut and shapes the reflexes that control them.",
+    "location": "It forms a vertical column of grey matter in the medulla oblongata, with the solitary tract of nerve fibres running through it.",
+    "structure": "Fibres from the facial, glossopharyngeal and vagus nerves enter the nucleus and run within the solitary tract; taste is received by its upper end and signals from the heart, lungs and gut by its lower end, which projects to the reticular formation, hypothalamus and thalamus.",
+    "function": "It integrates taste and visceral sensation and drives reflexes such as swallowing, coughing, the gag reflex and the control of blood pressure and breathing.",
+    "details": [
+      ["Connections", "Receives fibres of the facial, glossopharyngeal and vagus nerves and projects to the reticular formation, hypothalamus and thalamus"],
+      ["Role", "Central relay for taste and visceral sensation and for autonomic reflexes"]
+    ],
+    "clinical": "Lesions of the nucleus or its nerves impair swallowing and the gag reflex and disturb the reflex control of blood pressure and breathing."
+  },
+  "nucleus-of-trochlear-nerve": {
+    "summary": "The motor nucleus in the midbrain that supplies the superior oblique, the muscle that turns the eye downwards and inwards.",
+    "location": "It lies in the midbrain at the level between the superior and inferior colliculi, embedded in the medial longitudinal fasciculus near the midline.",
+    "structure": "Its axons pass backwards and cross completely in the superior medullary velum before leaving the brainstem on its dorsal surface, the only cranial nerve to do so, and the nerve then winds around the midbrain on its way to the orbit.",
+    "function": "It controls the superior oblique muscle, which turns the eye downwards and inwards and steadies the gaze when looking down.",
+    "details": [
+      ["Connections", "Receives corticobulbar fibres and fibres of the medial longitudinal fasciculus, and sends its axons in the trochlear nerve to the superior oblique muscle"],
+      ["Role", "Movement of the eye downwards and inwards through the superior oblique muscle"]
+    ],
+    "clinical": "Damage to the trochlear nerve causes double vision when looking down or reading, and the patient tilts the head away from the affected side to avoid it."
+  },
+  "nucleus-proprius": {
+    "summary": "A layer of nerve cells in the posterior horn of the spinal cord that relays pain, temperature and touch signals on their way to the brain.",
+    "location": "It lies in the grey matter of the posterior horn of the spinal cord at all levels, just deep to the substantia gelatinosa.",
+    "structure": "It corresponds to the third and fourth Rexed laminae and receives the endings of sensory fibres from the skin and deeper tissues, its cells projecting to deeper laminae, the posterior column nuclei and the brainstem and thalamus.",
+    "function": "It relays and modulates incoming sensory signals, particularly pain and temperature, before they ascend to the brain.",
+    "details": [
+      ["Connections", "Receives dorsal root afferents and projects to deeper spinal laminae, the posterior column nuclei, the midbrain, thalamus and hypothalamus"],
+      ["Role", "Relay and modulation of pain, temperature and touch signals"]
+    ],
+    "clinical": "It is among the first structures affected in disease of the central grey matter of the cord, producing early disturbance of pain and temperature sensation."
+  },
+  "posterior-cochlear-nucleus": {
+    "summary": "The layered part of the cochlear nucleus complex in the brainstem that receives sound signals from the cochlea.",
+    "location": "It lies on the back and side of the brainstem at the junction of the pons and medulla, wrapping around the inferior cerebellar peduncle.",
+    "structure": "It is the dorsal of the two cochlear nuclei, curved over the ventral nucleus and made up of distinct layers, and it receives fibres from the spiral ganglion cells of the cochlea through the cochlear nerve.",
+    "function": "It is the first relay for hearing, processing the signals from the inner ear and passing them on to the higher auditory centres.",
+    "details": [
+      ["Connections", "Receives fibres of the cochlear nerve from the cochlea and projects to the superior olivary complex, the nuclei of the lateral lemniscus and the inferior colliculus"],
+      ["Role", "First central relay and processing station for hearing"]
+    ],
+    "clinical": "Tumours of the cerebellopontine angle, such as acoustic neuroma, press on the cochlear nerve and nucleus and cause progressive hearing loss with unsteadiness."
+  },
+  "posterior-fasciculus-proprius": {
+    "summary": "A band of short nerve fibres in the back of the spinal cord's white matter that link one segment of the cord with another.",
+    "location": "It lies in the posterior part of the white matter of the spinal cord, close to the posterior grey column.",
+    "structure": "Its fibres arise from cells of the posterior grey column and fork into ascending and descending branches that run near the grey matter, giving off collaterals to the grey matter after a variable course.",
+    "function": "It links the sensory segments of the cord with one another and helps coordinate reflexes between the levels of the body.",
+    "details": [
+      ["Connections", "Cells of the posterior grey column with the grey matter of other spinal segments"],
+      ["Role", "Intersegmental coordination of sensory and reflex activity"]
+    ],
+    "clinical": "These short fibres are affected in combined disease of the posterior columns and contribute to the disordered reflexes seen in degenerative conditions of the spinal cord."
+  },
+  "posterior-horn-of-spinal-cord": {
+    "summary": "The back column of grey matter in the spinal cord, where sensory nerve fibres from the body first arrive and are processed.",
+    "location": "It lies in the posterior part of the grey matter throughout the length of the spinal cord, pointing backwards towards the surface.",
+    "structure": "It is divided into six layers, from the marginal nucleus at its tip to the deeper laminae at its base, and includes the substantia gelatinosa and the nucleus proprius. Sensory fibres from the dorsal root ganglia enter and synapse here.",
+    "function": "It receives touch, pain, temperature and proprioceptive signals from the skin, joints and muscles and relays and modulates them before they ascend to the brain.",
+    "details": [
+      ["Connections", "Receives sensory fibres from the dorsal root ganglia and projects to the spinothalamic tracts, the posterior column nuclei and the brainstem"],
+      ["Role", "Processing and relaying of sensory information from the body"]
+    ],
+    "clinical": "Increased excitability of its cells underlies chronic pain states such as neuropathic pain, and procedures that interrupt its pathways can relieve otherwise untreatable pain."
+  },
+  "posterior-nucleus-of-vagus-nerve": {
+    "summary": "A parasympathetic nucleus in the medulla that supplies the heart, lungs and gut through the vagus nerve.",
+    "location": "It lies in the medulla under the floor of the fourth ventricle, lateral to the hypoglossal nucleus and next to the nucleus ambiguus.",
+    "structure": "It contains the cell bodies of preganglionic parasympathetic neurons whose axons run in the vagus nerve to the heart, lungs and gastrointestinal tract down to the left colic flexure.",
+    "function": "It controls the parasympathetic actions of the vagus, slowing the heart, constricting the airways and stimulating the digestive glands and movement of the gut.",
+    "details": [
+      ["Connections", "Receives input from the nucleus of the solitary tract and the hypothalamus and sends preganglionic fibres in the vagus nerve to the thoracic and abdominal organs"],
+      ["Role", "Parasympathetic control of the heart, lungs and gastrointestinal tract"]
+    ],
+    "clinical": "Loss of vagal control after damage to the nerve or its nucleus causes a rapid heart rate and poor digestion, and fibres from this nucleus are among the targets of vagal nerve stimulation therapy."
+  },
+  "posterior-segment-of-eyeball": {
+    "summary": "The back two thirds of the eye, containing the vitreous, retina, choroid and optic nerve, the parts concerned with vision itself.",
+    "location": "It lies behind the lens and the anterior hyaloid membrane and fills the back of the eyeball.",
+    "structure": "It contains the vitreous humour, the retina with its light-sensitive cells, the choroid that nourishes the retina from outside, and the optic nerve leaving the eye at the back. The part seen through an ophthalmoscope is called the fundus.",
+    "function": "It holds the image formed by the front of the eye steady on the retina and carries the visual signals out to the brain through the optic nerve.",
+    "details": [
+      ["Type", "Back part of the eyeball"],
+      ["Boundaries", "From the anterior hyaloid membrane behind the lens to the optic nerve"],
+      ["Contents", "Vitreous humour, retina, choroid and optic nerve"]
+    ],
+    "clinical": "Diseases of the posterior segment such as retinal detachment, macular degeneration and diabetic retinopathy threaten sight and are examined through the dilated pupil with an ophthalmoscope."
+  },
+  "posterior-spinocerebellar-tract": {
+    "summary": "A tract carrying unconscious information about muscle and joint position from the lower half of the body to the cerebellum on the same side.",
+    "location": "It lies at the outer edge of the back of the lateral funiculus of the spinal cord and ascends to the brainstem on the same side.",
+    "structure": "Its second neurons sit in Clarke's column of the thoracic and upper lumbar cord, and their axons ascend without crossing to enter the cerebellum through the inferior cerebellar peduncle.",
+    "function": "It informs the cerebellum about the position and movement of the lower limbs and trunk on the same side so that posture and gait can be coordinated.",
+    "details": [
+      ["Connections", "Dorsal root ganglia through Clarke's column to the cerebellum via the inferior cerebellar peduncle"],
+      ["Role", "Conveys unconscious proprioceptive information from the lower limb and trunk of the same side"]
+    ],
+    "clinical": "Disease affecting the tract, such as a tumour or degeneration of the cord, produces sensory ataxia with an unsteady gait that worsens when the eyes are closed."
+  },
+  "posterolateral-tract": {
+    "summary": "A small tract at the tip of the posterior horn where fine pain and temperature fibres run a few segments before entering the grey matter.",
+    "location": "It lies at the posterolateral edge of the spinal cord beside the point where the dorsal nerve roots enter, and is present at all levels of the cord.",
+    "structure": "It contains fine, largely unmyelinated fibres from the dorsal root ganglia carrying pain and temperature signals, which ascend or descend one or two segments before entering the substantia gelatinosa and nucleus proprius, from where the spinothalamic pathway begins.",
+    "function": "It distributes incoming pain and temperature signals between cord segments before they cross and ascend to the brain.",
+    "details": [
+      ["Connections", "Dorsal root ganglia to the substantia gelatinosa and nucleus proprius of the posterior horn"],
+      ["Role", "Relays pain and temperature fibres between spinal segments before they join the spinothalamic tract"]
+    ],
+    "clinical": "In blockage of the anterior spinal artery this tract and the dorsal columns are spared, so crude pain sensation may be retained while other functions below the lesion are lost."
+  },
+  "retina": {
+    "summary": "The light-sensitive inner lining of the eye that turns the image focused on it into nerve signals for the brain.",
+    "location": "It lines the back of the eyeball from the optic disc to the ora serrata in front, with the choroid outside it and vitreous humour inside.",
+    "structure": "It is made of several layers of neurons supported by a layer of pigmented epithelium, its light-sensitive cells being the rods for dim light and the cones for colour and fine detail. The axons of its ganglion cells gather at the optic disc to form the optic nerve.",
+    "function": "It converts light into nerve impulses and begins the processing of the visual image before it passes along the optic nerve to the brain.",
+    "details": [
+      ["Blood supply", "Central retinal artery, with the outer layers supplied by the choroid"],
+      ["Nerve supply", "Its output runs in the optic nerve, and autonomic fibres reach its blood vessels"],
+      ["Layers", "Rods, cones, bipolar and ganglion cells supported by the retinal pigment epithelium"]
+    ],
+    "clinical": "It is the only part of the central nervous system that can be examined directly, and it is inspected for signs of diabetes, high blood pressure and raised pressure within the skull."
+  }
+}

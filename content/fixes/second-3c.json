@@ -1,0 +1,59 @@
+{
+ "posterior-segmental-bronchus-of-right-lung-bii": {
+  "summary": "The bronchus of the posterior segment of the right upper lobe, which lies behind the anterior segment and below and behind the apical segment."
+ },
+ "fundus-of-uterus": {
+  "location": "The upper rounded part of the uterus, between and above the entrances of the uterine tubes, in contact with coils of small intestine and, when the uterus is anteverted, lying above the bladder."
+ },
+ "posterior-region-of-neck": {
+  "function": "As a surface region it marks the cervical vertebrae and the spinal cord within the vertebral canal, and it is the place to palpate muscle spasm and tenderness."
+ },
+ "inguinal-region": {
+  "details": [
+   [
+    "Boundaries",
+    "Lateral region of the abdomen above, front of the thigh below, pubic region medially"
+   ],
+   [
+    "Contents",
+    "Femoral vessels and nerve, inguinal lymph nodes and the inguinal canal"
+   ]
+  ]
+ },
+ "antihelix": {
+  "clinical": "A poorly folded, underdeveloped antihelix is a common cause of prominent ears, which can be corrected by otoplasty."
+ },
+ "antitragus": {
+  "location": "It sits behind the intertragic notch, directly above the earlobe, at the lower end of the antihelix.",
+  "details": [
+   [
+    "Part of",
+    "Lower auricle, opposite the tragus"
+   ],
+   [
+    "Bordered by",
+    "Intertragic incisure in front and the lobule below"
+   ]
+  ]
+ },
+ "cavity-of-concha": {
+  "summary": "The deep lower hollow of the concha of the ear, which leads into the opening of the ear canal."
+ },
+ "nasolabial-sulcus": {
+  "clinical": "The fold is a common site for skin cancers and is used as a landmark in infraorbital nerve blocks and reconstructive surgery."
+ },
+ "anterior-region-of-leg": {
+  "structure": "The skin lies directly on the subcutaneous medial surface of the tibia, with the anterior compartment muscles and the deep fibular nerve more laterally.",
+  "function": "It marks the anterior compartment that lifts the foot, and the sharp anterior border of the tibia is easily felt through the skin.",
+  "details": [
+   [
+    "Bony landmarks",
+    "Tibial tuberosity, the anterior border and medial surface of the tibia and the front of the ankle"
+   ],
+   [
+    "Beneath",
+    "Tibialis anterior, the extensor muscles and the deep fibular nerve"
+   ]
+  ]
+ }
+}

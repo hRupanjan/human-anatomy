@@ -1,0 +1,161 @@
+{
+ "long-head-of-biceps-femoris": {
+  "summary": "The lateral hamstring muscle, this fusiform head runs from the ischial tuberosity to the head of the fibula and acts to extend the hip and flex the knee.",
+  "location": "It lies in the posterior compartment of the thigh, sharing a common tendon of origin with semitendinosus at the ischial tuberosity. Its tendon forms the lateral boundary of the popliteal fossa, with the common fibular nerve against its medial border.",
+  "structure": "Its fibres form a fusiform belly that passes obliquely downwards and laterally across the sciatic nerve, spreading into an aponeurosis that receives the short head. The condensed tendon inserts mainly on the lateral side of the head of the fibula, with a small slip to the lateral condyle of the tibia, and at its insertion it splits around the fibular collateral ligament.",
+  "function": "It extends the hip joint and flexes the knee joint, and it also rotates the flexed leg laterally.",
+  "details": [
+   ["Origin", "Ischial tuberosity, through a common tendon with semitendinosus, and the lower part of the sacrotuberous ligament"],
+   ["Insertion", "Lateral side of the head of the fibula, with a small slip to the lateral condyle of the tibia"],
+   ["Nerve supply", "Tibial division of the sciatic nerve"],
+   ["Blood supply", "Perforating branches of the deep femoral artery"],
+   ["Action", "Extends the hip, flexes the knee and laterally rotates the leg when the knee is flexed"]
+  ],
+  "clinical": "Its tendon is a common site of hamstring strain in sprinters, and the common fibular nerve lying against its medial border can be injured near the fibular neck, causing foot drop."
+ },
+ "femur": {
+  "summary": "The thigh bone is the longest and largest bone in the body, transmitting body weight from the hip to the knee and giving attachment to most of the muscles of the thigh.",
+  "location": "It extends from the hip joint, where its head sits in the acetabulum of the pelvic bone, to the knee joint, where its condyles meet the tibia and its front surface faces the patella.",
+  "structure": "It is a long bone with a shaft (diaphysis) and two expanded ends (epiphyses). The proximal end bears the head, neck and the greater and lesser trochanters, while the distal end widens into medial and lateral condyles separated by the intercondylar fossa.",
+  "function": "It bears the body's weight in standing and walking and acts as a lever for the muscles of the hip and thigh, transmitting load from the pelvis towards the tibia.",
+  "details": [
+   ["Type", "Long bone"],
+   ["Articulates with", "Acetabulum of the pelvic bone at the hip joint; tibia and patella at the knee joint"],
+   ["Key landmarks", "Head, neck, greater and lesser trochanters, linea aspera, medial and lateral condyles, intercondylar fossa"]
+  ],
+  "clinical": "The neck of the femur is a classic fracture site in older people with osteoporosis. Because the head is supplied by vessels running up the neck, such a fracture can cut off its blood supply and lead to avascular necrosis of the head."
+ },
+ "scaphoid-bone": {
+  "summary": "The largest bone of the proximal carpal row, the scaphoid links the two rows of wrist bones and is the carpal most often fractured in a fall on an outstretched hand.",
+  "location": "It sits on the radial side of the wrist, distal to the radius and lateral to the lunate. Its palmar tubercle forms the radial border of the carpal tunnel.",
+  "structure": "Its long axis runs obliquely downwards, laterally and forwards, and the bone is roughly cashew-shaped. Most of its surface is articular: proximally it meets the radius, medially the lunate, and distally the trapezium, trapezoid and capitate.",
+  "function": "It moves between the proximal and distal carpal rows, helping to transmit load across the wrist and allowing the hand to move on the end of the forearm.",
+  "details": [
+   ["Type", "Short bone, the largest of the proximal row of carpal bones"],
+   ["Articulates with", "Radius, lunate, capitate, trapezium and trapezoid"],
+   ["Key landmarks", "Palmar tubercle, waist (constricted middle part), proximal pole and distal pole"]
+  ],
+  "clinical": "Its blood supply enters mainly in the distal part and flows backwards to the proximal pole, so a fracture through the waist can starve the proximal fragment and lead to non-union or avascular necrosis."
+ },
+ "left-ventricle": {
+  "summary": "The main pumping chamber of the heart, the left ventricle drives oxygenated blood through the aorta to the whole body except the lungs.",
+  "location": "It forms the apex and much of the left border of the heart, lying behind and to the left of the right ventricle and separated from it by the interventricular septum.",
+  "structure": "Its wall is far thicker than that of the right ventricle because it generates the pressure needed for the systemic circulation. Inside, trabeculae carneae line the cavity and papillary muscles anchor the cusps of the mitral valve by way of the chordae tendineae.",
+  "function": "It fills from the left atrium and ejects the blood into the aorta through the aortic valve, maintaining the pressure that drives blood flow around the body.",
+  "details": [
+   ["Blood supply", "Left coronary artery, mainly through its anterior interventricular and circumflex branches"],
+   ["Nerve supply", "Cardiac plexus, carrying sympathetic and parasympathetic fibres"],
+   ["Inflow and outflow", "Inflow from the left atrium through the mitral valve; outflow to the aorta through the aortic valve"]
+  ],
+  "clinical": "Blockage of the anterior interventricular artery threatens the anterior wall and septum, and a myocardial infarction here weakens the pumping muscle and can lead to heart failure."
+ },
+ "median-nerve": {
+  "summary": "One of the five main nerves of the upper limb, it supplies most forearm flexors and the thenar muscles and gives sensation to the thumb, index and middle fingers and half the ring finger.",
+  "location": "It begins in the axilla and runs down the arm beside the brachial artery, crossing in front of the artery to reach its medial side before the elbow. It then passes through the carpal tunnel into the palm.",
+  "structure": "It is formed by two roots from the lateral and medial cords of the brachial plexus. In the forearm it passes between the two heads of pronator teres and then between flexor digitorum superficialis and profundus, and it is the only nerve to pass through the carpal tunnel.",
+  "function": "It supplies the flexor muscles of the forearm apart from flexor carpi ulnaris and the medial half of flexor digitorum profundus, and it controls fine movements of the thumb through the thenar muscles.",
+  "details": [
+   ["Origin", "Roots C5 to T1, formed by the union of contributions from the lateral and medial cords of the brachial plexus"],
+   ["Motor", "Most flexor muscles of the forearm, the thenar muscles and the first and second lumbricals"],
+   ["Sensory", "Skin of the thumb, index and middle fingers and the lateral half of the ring finger, including the fingertips on the palmar aspect"]
+  ],
+  "clinical": "Compression of the nerve within the carpal tunnel causes carpal tunnel syndrome, with tingling and numbness in its area of sensation and, in severe cases, weakness of the thenar muscles."
+ },
+ "popliteal-artery": {
+  "summary": "Running behind the knee as the deepest vessel there, this artery carries blood from the thigh into the leg and supplies the knee joint through its genicular branches.",
+  "location": "It begins where the femoral artery passes through the adductor hiatus and ends at the lower border of the popliteus muscle. Behind it in the popliteal fossa lie the popliteal vein and the tibial nerve.",
+  "structure": "It is the direct continuation of the femoral artery and hugs the joint capsule as it spans the intercondylar fossa. It leaves the fossa by passing under the fibrous arch of soleus, where it divides into its terminal branches.",
+  "function": "It delivers blood to the knee joint and the muscles around it, and through its terminal branches it supplies the whole of the leg and foot.",
+  "details": [
+   ["Origin", "Continuation of the femoral artery at the adductor hiatus"],
+   ["Course", "Descends through the popliteal fossa as its deepest structure, ending at the lower border of the popliteus muscle"],
+   ["Branches", "Superior medial and lateral genicular arteries, middle genicular artery, inferior medial and lateral genicular arteries, sural arteries, and terminal anterior and posterior tibial arteries"],
+   ["Supplies", "Knee joint and its ligaments through the genicular anastomosis, muscles of the thigh and calf, and the leg and foot through its terminal branches"]
+  ],
+  "clinical": "A fracture of the distal femur or a dislocation of the knee can damage the artery where it lies against the bone. Full flexion of the knee may kink the vessel, but the genicular anastomosis maintains flow to the leg."
+ },
+ "anterior-cruciate-ligament": {
+  "summary": "The main restraint of the knee against the tibia sliding forwards on the femur, this ligament also checks internal rotation and gives the joint much of its rotational stability.",
+  "location": "It runs from the medial wall of the lateral femoral condyle, inside the intercondylar notch, to the area in front of the intercondylar eminence of the tibia, deep within the knee joint.",
+  "structure": "It consists of two bundles, anteromedial and posterolateral, named for where they attach on the tibial plateau. Within the intercondylar notch it crosses the posterior cruciate ligament to form an X shape.",
+  "function": "It resists anterior translation and internal rotation of the tibia, preventing the tibia from sliding forward under load and keeping the knee stable during pivoting and sudden changes of direction.",
+  "details": [
+   ["Type", "Intracapsular cruciate ligament of the knee joint"],
+   ["Connects", "Medial wall of the lateral femoral condyle to the tibia in front of the intercondylar eminence"],
+   ["Resists", "Anterior tibial translation and internal rotation of the tibia"]
+  ],
+  "clinical": "It is the knee ligament most often torn, usually during sudden pivoting or rapid deceleration in sport, and knees that keep giving way often need surgical reconstruction."
+ },
+ "spleen": {
+  "summary": "The largest lymphoid organ, the spleen filters the blood, removes old red blood cells and keeps a reserve of blood, while its white pulp mounts immune responses to blood-borne germs.",
+  "location": "It lies in the left hypochondrium under cover of the ninth to eleventh ribs, tucked beneath the left dome of the diaphragm and behind the stomach.",
+  "structure": "Its convex diaphragmatic surface faces upwards and laterally. The visceral surface is divided by a ridge into a gastric part related to the stomach and the tail of the pancreas, and a renal part related to the left kidney, and the organ is held in place by peritoneal ligaments.",
+  "function": "It filters the blood rather than lymph, culling aged or damaged red blood cells and recycling their iron, while its lymphoid tissue responds to microbes carried in the bloodstream.",
+  "details": [
+   ["Blood supply", "Splenic artery, a branch of the coeliac trunk"],
+   ["Nerve supply", "Splenic plexus, carrying sympathetic fibres from the coeliac plexus"],
+   ["Lymph drainage", "Pancreatosplenic lymph nodes along the splenic artery, draining onwards to the coeliac lymph nodes"]
+  ],
+  "clinical": "The spleen becomes enlarged and fragile in infectious mononucleosis, so a blow to the left lower ribs can rupture it and cause severe bleeding that may require its removal."
+ },
+ "lateral-spinothalamic-tract": {
+  "summary": "A bundle of ascending fibres in the white matter of the spinal cord that carries pain and temperature sensation from the opposite side of the body up to the thalamus.",
+  "location": "It lies in the lateral funiculus of the spinal cord, alongside the grey matter of the posterior horn, on the side opposite to the body region it serves.",
+  "structure": "Its fibres come from second-order neurons in the posterior horn that have already received input from pain and temperature receptors. After crossing the midline in the anterior white commissure they ascend through the brainstem as the spinal lemniscus to the thalamus.",
+  "function": "It conveys pain and temperature sense, which is why damage to one side of the cord abolishes these sensations on the opposite side of the body below the injury.",
+  "details": [
+   ["Connections", "Second-order neurons from the posterior horn cross in the anterior white commissure and ascend to the ventral posterolateral nucleus of the thalamus"],
+   ["Role", "Carries pain and temperature sensation from the opposite side of the body to the brain"]
+  ],
+  "clinical": "In Brown-Sequard syndrome, where one half of the spinal cord is damaged, this tract is interrupted and pain and temperature sense are lost on the opposite side of the body slightly below the level of the injury."
+ },
+ "rotatores": {
+  "summary": "The deepest of the small muscles of the back, the rotatores span from the transverse process of one vertebra to the lamina of the vertebra above and help rotate and steady the spine.",
+  "location": "They lie deep to multifidus along the whole length of the vertebral column, one on each side between adjacent vertebrae, and are most prominent in the thoracic region.",
+  "structure": "Each muscle is small and roughly quadrilateral, running obliquely upwards and medially from the transverse process of one vertebra to the lower border of the lamina of the vertebra above, its fibres sometimes reaching the root of the spinous process.",
+  "function": "They assist in rotating and steadying the vertebral column, and their dense supply of proprioceptors suggests a role in postural control and in signalling the position of the spine.",
+  "details": [
+   ["Origin", "Upper surface of the transverse process of the vertebra below"],
+   ["Insertion", "Lower border and lateral surface of the lamina of the vertebra above, sometimes reaching the root of the spinous process"],
+   ["Nerve supply", "Medial branches of the posterior rami of the spinal nerves"],
+   ["Blood supply", "Posterior branches of the segmental arteries"],
+   ["Action", "Assist in rotating the vertebral column and stabilise adjacent vertebrae during movement"]
+  ],
+  "clinical": "Because of their rich proprioceptive supply the rotatores are thought to contribute to the back pain that follows prolonged poor posture, although they are too deep to be tested individually on examination."
+ },
+ "inferior-petrosal-sinus": {
+  "summary": "One of a pair of small dural venous sinuses, each draining blood from the cavernous sinus at the base of the skull into the internal jugular vein.",
+  "location": "It runs in the inferior petrosal sulcus, the groove between the petrous part of the temporal bone and the basilar part of the occipital bone, and passes through the anterior part of the jugular foramen.",
+  "structure": "It begins below and behind the cavernous sinus and slopes downwards and backwards to end in the superior bulb of the internal jugular vein.",
+  "function": "It provides the main venous outlet from the cavernous sinus to the internal jugular vein and also drains veins from the medulla oblongata, pons and cerebellum.",
+  "details": [
+   ["Drains", "Cavernous sinus, together with the internal auditory veins and veins from the medulla oblongata, pons and the under surface of the cerebellum"],
+   ["Drains into", "Superior bulb of the internal jugular vein"]
+  ],
+  "clinical": "Catheter sampling from this sinus is used to measure hormone levels leaving the pituitary region, for example in searching for the source of excess ACTH in Cushing's disease."
+ },
+ "lateral-segmental-artery-of-right-lung": {
+  "summary": "A branch of the right pulmonary artery, this vessel carries deoxygenated blood to the lateral segment of the right middle lobe of the lung, where gas exchange takes place.",
+  "location": "It arises within the hilum of the right lung and runs outwards and forwards towards the lateral part of the right middle lobe, alongside the segmental bronchus of the same name.",
+  "structure": "It is one of the two segmental branches of the middle lobar artery, the other supplying the medial segment. Like other pulmonary arterial branches it accompanies the matching bronchus and divides into smaller vessels within the segment.",
+  "function": "It supplies the lateral segment of the right middle lobe with blood from the right ventricle, so that carbon dioxide can be exchanged for oxygen in the alveoli of that segment.",
+  "details": [
+   ["Origin", "Right pulmonary artery, through its middle lobar branch"],
+   ["Course", "Runs within the hilum and the middle lobe alongside the lateral segmental bronchus to the lateral segment"],
+   ["Supplies", "Lateral segment of the right middle lobe of the lung"]
+  ],
+  "clinical": "In a right middle lobectomy the artery is identified and divided at the hilum, and its occlusion by tumour or embolism cuts off blood flow to the lateral segment."
+ },
+ "anterior-region-of-elbow": {
+  "summary": "The front of the elbow is the area of the cubital fossa, a shallow triangular hollow that contains the biceps tendon, the brachial artery and the median nerve.",
+  "location": "It lies in front of the elbow joint, bounded medially by the lateral border of pronator teres, laterally by the medial border of brachioradialis and below by an imaginary line across the forearm.",
+  "structure": "Its roof is the deep fascia of the forearm strengthened by the bicipital aponeurosis, and its floor is formed by brachialis and supinator. From medial to lateral its contents are the median nerve, the brachial artery and the tendon of biceps brachii.",
+  "function": "Beneath this region lie the brachial artery and the median nerve just in front of the elbow joint, which is why it is the standard place to feel the pulse at the elbow and to palpate the biceps tendon.",
+  "details": [
+   ["Also called", "Cubital fossa"],
+   ["Boundaries", "Medially the lateral border of pronator teres, laterally the medial border of brachioradialis"],
+   ["Key contents", "Median nerve, brachial artery and tendon of biceps brachii, from medial to lateral"]
+  ],
+  "clinical": "Blood is commonly taken and cannulae inserted here, where the brachial artery lies close to the median nerve; the bicipital aponeurosis overlies both and gives some protection from accidental puncture."
+ }
+}

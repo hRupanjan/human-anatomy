@@ -1,0 +1,306 @@
+{
+  "infraspinatus-muscle": {
+    "summary": "A thick triangular rotator cuff muscle that fills the back of the scapula and turns the arm outwards.",
+    "location": "It covers most of the scapula below its spine, its tendon passing to the back of the shoulder joint.",
+    "structure": "It arises from the medial two thirds of the infraspinous fossa and the fascia covering it. Its tendon glides over the lateral border of the spine of the scapula and inserts on the middle facet of the greater tubercle of the humerus, blending with the joint capsule.",
+    "function": "It is the main external rotator of the arm and, with the other rotator cuff muscles, holds the humeral head in the glenoid cavity during movement.",
+    "details": [
+      ["Origin", "Medial two thirds of the infraspinous fossa of the scapula and the overlying fascia"],
+      ["Insertion", "Middle facet of the greater tubercle of the humerus and the back of the shoulder joint capsule"],
+      ["Nerve supply", "Suprascapular nerve (C5, C6)"],
+      ["Action", "Laterally rotates the arm and steadies the shoulder joint"]
+    ],
+    "clinical": "Its tendon is one of the two most commonly torn parts of the rotator cuff, and a tear weakens external rotation against resistance and causes pain over the back of the shoulder."
+  },
+  "subscapularis-muscle": {
+    "summary": "A large triangular muscle filling the front of the scapula that turns the arm inwards and guards the front of the shoulder joint.",
+    "location": "It fills the subscapular fossa on the front of the scapula between the bone and the ribs and reaches the front of the shoulder joint.",
+    "structure": "It arises from most of the subscapular fossa and its fibres pass laterally to a tendon that inserts on the lesser tubercle of the humerus and the front of the joint capsule. A bursa between its tendon and the neck of the scapula often opens into the shoulder joint.",
+    "function": "It medially rotates the arm and, when the arm is raised, draws the humerus forwards and downwards while reinforcing the front of the joint capsule.",
+    "details": [
+      ["Origin", "Medial two thirds of the subscapular fossa of the scapula"],
+      ["Insertion", "Lesser tubercle of the humerus and the front of the shoulder joint capsule"],
+      ["Nerve supply", "Upper and lower subscapular nerves (C5, C6)"],
+      ["Action", "Medially rotates the arm and steadies the front of the shoulder joint"]
+    ],
+    "clinical": "Tears weaken internal rotation and are examined with the lift-off and bear hug tests, and its bursa communicates with the shoulder joint and can fill when the joint is diseased."
+  },
+  "supraspinatus-muscle": {
+    "summary": "A rotator cuff muscle above the scapular spine that starts abduction of the arm and holds the humeral head in its socket.",
+    "location": "It fills the supraspinous fossa above the spine of the scapula, its tendon passing beneath the acromion to the top of the humerus.",
+    "structure": "It arises from the supraspinous fossa and the fascia above it, and its tendon runs laterally beneath the acromion and the subacromial bursa to insert on the superior facet of the greater tubercle of the humerus.",
+    "function": "It initiates abduction of the arm and pulls the humeral head medially against the glenoid, after which the deltoid takes over the movement beyond roughly the first fifteen degrees.",
+    "details": [
+      ["Origin", "Supraspinous fossa of the scapula"],
+      ["Insertion", "Superior facet of the greater tubercle of the humerus"],
+      ["Nerve supply", "Suprascapular nerve (C5, C6)"],
+      ["Action", "Initiates abduction of the arm and steadies the humeral head"]
+    ],
+    "clinical": "Its tendon is the most commonly torn part of the rotator cuff, and rupture weakens the start of abduction and narrows the gap between the humeral head and the acromion on radiographs."
+  },
+  "teres-minor-muscle": {
+    "summary": "A narrow rotator cuff muscle from the outer edge of the scapula that turns the arm outwards and steadies the humeral head.",
+    "location": "It runs from the upper lateral border of the scapula obliquely upwards and outwards to the back of the shoulder joint, just below infraspinatus.",
+    "structure": "It arises from the upper two thirds of the dorsal surface of the axillary border of the scapula and from aponeuroses that separate it from infraspinatus and teres major. Its upper fibres end in a tendon on the lowest facet of the greater tubercle, while the lower fibres attach to the humerus just below it.",
+    "function": "It laterally rotates the arm and steadies the humeral head, preventing it from sliding upwards as the deltoid abducts the arm.",
+    "details": [
+      ["Origin", "Upper two thirds of the dorsal surface of the axillary border of the scapula"],
+      ["Insertion", "Lowest facet of the greater tubercle of the humerus and the back of the shoulder joint capsule"],
+      ["Nerve supply", "Axillary nerve (C5, C6)"],
+      ["Action", "Laterally rotates the arm and steadies the humeral head during abduction"]
+    ],
+    "clinical": "Injury to the posterior branch of the axillary nerve, for instance after shoulder dislocation, wastes this muscle and weakens external rotation, an injury that is easily overlooked."
+  },
+  "antebrachial-fascia": {
+    "summary": "The deep fascia of the forearm, a tough sleeve around the forearm muscles that continues into the retinacula at the wrist.",
+    "location": "It surrounds the whole forearm between the elbow and the wrist, continuous above with the brachial fascia and below with the fascia of the hand.",
+    "structure": "It is attached behind to the olecranon and the dorsal border of the ulna and sends septa between the individual muscles and between the superficial and deep layers. At the wrist it thickens into the palmar and dorsal carpal ligaments.",
+    "function": "It binds the forearm muscles together, gives origin to some of their fibres, and forms the compartments through which the tendons pass at the wrist.",
+    "details": [
+      ["Type", "Dense membranous deep fascia of the forearm"],
+      ["Connects", "Continuous with the brachial fascia above and the carpal ligaments and palmar aponeurosis below"],
+      ["Resists", "Bulging of the forearm muscles during contraction and bowstringing of the tendons at the wrist"]
+    ],
+    "clinical": "Like other deep fascial sleeves it cannot expand, so bleeding or swelling within it raises the pressure in forearm compartment syndrome, which is a surgical emergency."
+  },
+  "brachial-fascia": {
+    "summary": "The deep fascia of the arm, a thin sheath around the arm muscles that sends strong septa to the humerus.",
+    "location": "It surrounds the upper arm from the shoulder to the elbow, continuous above with the fascia of the deltoid and pectoralis major.",
+    "structure": "It is thin over biceps brachii and thicker over triceps and the epicondyles, and is reinforced by expansions from pectoralis major, latissimus dorsi and deltoid. On either side it sends a strong intermuscular septum to the corresponding supracondylar ridge and epicondyle of the humerus.",
+    "function": "It encloses the arm muscles, separating the anterior and posterior compartments and giving attachment to some of their fibres.",
+    "details": [
+      ["Type", "Deep fascia of the arm"],
+      ["Connects", "Continuous with the deltoid and pectoral fascia above and the antebrachial fascia at the elbow"],
+      ["Resists", "Bulging of the arm muscles and helps confine bleeding within the compartment"]
+    ],
+    "clinical": "Swelling within the fascial sleeve raises pressure in the arm compartments, and the medial and lateral intermuscular septa are used as landmarks in operations on the humerus."
+  },
+  "crural-fascia": {
+    "summary": "The deep fascia of the leg, a dense sleeve around the leg muscles that is continuous with the fascia lata at the knee.",
+    "location": "It surrounds the leg from the knee to the ankle and is attached around the knee to the patella, the patellar ligament, the tibia and the head of the fibula.",
+    "structure": "It is thick and dense in front over tibialis anterior and thinner behind over the calf muscles, and it sends anterior and posterior peroneal septa around the fibular muscles. Behind it thickens into the popliteal fascia and below it continues into the retinacula at the ankle.",
+    "function": "It binds the leg muscles into their compartments and assists the muscle pump that returns blood from the leg during walking.",
+    "details": [
+      ["Type", "Dense deep fascia of the leg"],
+      ["Connects", "Continuous with the fascia lata above and the retinacula around the ankle below"],
+      ["Resists", "Bulging of the leg muscles and helps return venous blood from the foot"]
+    ],
+    "clinical": "The leg is a common site of compartment syndrome after injury or overuse, and the fascia is split surgically to relieve the raised pressure within it."
+  },
+  "deltoid-fascia": {
+    "summary": "A thin sheet of deep fascia covering the deltoid muscle and blending with the fascia of the shoulder and arm.",
+    "location": "It lies over the outer surface of the shoulder, covering the deltoid from the acromion down towards the deltoid tuberosity.",
+    "structure": "It invests the deltoid closely and is continuous above with the fascia over the acromion and below with the brachial fascia, sending thin septa between the fibre groups of the muscle.",
+    "function": "It binds the deltoid fibres together and gives a smooth gliding surface beneath the skin over the rounded contour of the shoulder.",
+    "details": [
+      ["Type", "Thin deep fascia covering a muscle"],
+      ["Connects", "Continuous with the brachial fascia below and the fascia over the acromion above"],
+      ["Resists", "Separation of the deltoid fibres during contraction"]
+    ],
+    "clinical": "Operations on the shoulder reach the joint through deltoid-splitting incisions that divide the muscle and its fascia in the line of the fibres, and repair of a detached deltoid depends on closing this layer."
+  },
+  "fascia-lata": {
+    "summary": "The deep fascia of the thigh, a tough stocking that encloses the thigh muscles and thickens on the outer side into the iliotibial tract.",
+    "location": "It wraps the whole thigh from the pelvis to the knee, attached above to the iliac crest, the inguinal ligament and the pelvic bones and below around the knee.",
+    "structure": "It is thickest on the outer side of the thigh, where the tendon of gluteus maximus and the fibres of tensor fasciae latae merge with it to form the iliotibial tract, and thin over the adductor muscles behind. It splits to enclose gluteus maximus and reunites below the muscle.",
+    "function": "It binds the thigh muscles into their compartments and, through the iliotibial tract, steadies the knee and pelvis during walking and running.",
+    "details": [
+      ["Type", "Dense deep fascia of the thigh"],
+      ["Connects", "Attached above to the iliac crest, inguinal ligament and pelvic bones, and continuous with the crural fascia below the knee"],
+      ["Resists", "Bulging of the thigh muscles and lateral instability of the knee during stance"]
+    ],
+    "clinical": "The iliotibial tract within it is the structure involved in iliotibial band syndrome in runners, and the fascia lata is a standard source of fascial grafts in reconstructive surgery."
+  },
+  "investing-abdominal-fascia": {
+    "summary": "A thin layer of deep fascia that invests the muscles of the abdominal wall and blends with the fascia of the trunk and groin.",
+    "location": "It lies over the front and sides of the abdomen between the subcutaneous fat and the muscles of the abdominal wall, continuous above with the fascia of the thorax and below with the fascia lata.",
+    "structure": "It covers the outer surfaces of the abdominal wall muscles, sends septa between the muscle layers and blends in the midline with the sheath of rectus abdominis and laterally with the fascia over the iliac crest.",
+    "function": "It binds the layers of the abdominal wall together and supports the wall as the muscles raise the pressure inside the abdomen during coughing and straining.",
+    "details": [
+      ["Type", "Thin deep fascia of the abdominal wall"],
+      ["Connects", "Continuous with the fascia of the thorax, the rectus sheath and the fascia lata at the groin"],
+      ["Resists", "Separation of the abdominal muscle layers and bulging of the wall"]
+    ],
+    "clinical": "The fascial layers are the planes closed in abdominal surgery, and weakness in them allows incisional hernias to form at the site of a previous operation."
+  },
+  "masseteric-fascia": {
+    "summary": "A strong sheet of deep cervical fascia that covers the masseter muscle and joins the parotid fascia behind.",
+    "location": "It lies over the side of the face covering the masseter, from the lower border of the zygomatic arch above to the lower border of the mandible below.",
+    "structure": "It is a strong layer derived from the deep cervical fascia, attached above to the lower border of the zygomatic arch and firmly connected to the masseter beneath it. Behind it invests the parotid gland and continues as the parotid fascia.",
+    "function": "It binds the masseter and forms the firm lateral wall through which the muscle acts on the mandible during chewing.",
+    "details": [
+      ["Type", "Strong layer of the deep cervical fascia"],
+      ["Connects", "Lower border of the zygomatic arch to the parotid fascia and the fascia over the mandible"],
+      ["Resists", "Bulging of the masseter during clenching of the teeth"]
+    ],
+    "clinical": "The parotid duct pierces the fascia as it crosses the masseter, so wounds and operations in this region can damage the duct and produce a salivary fistula."
+  },
+  "pectoral-fascia": {
+    "summary": "A thin sheet of fascia covering pectoralis major that forms the floor of the armpit and holds it up like a sling.",
+    "location": "It covers the front of the chest over pectoralis major, from the sternum and clavicle inwards and above to the armpit laterally.",
+    "structure": "It is attached medially to the front of the sternum and above to the clavicle, and laterally it becomes continuous with the fascia of the shoulder, axilla and thorax. As it leaves the lower edge of pectoralis major it sends a layer upwards that splits to enclose pectoralis minor and joins the coracoclavicular fascia.",
+    "function": "It covers and binds the pectoral muscles, and its suspensory layer pulls the skin and fascia of the armpit floor upwards, producing the hollow seen when the arm is raised.",
+    "details": [
+      ["Type", "Thin lamina of deep fascia over a muscle"],
+      ["Connects", "Sternum and clavicle medially and above to the fascia of the axilla, shoulder and thorax laterally"],
+      ["Resists", "Separation of the pectoral fibres and downward sagging of the axillary skin"]
+    ],
+    "clinical": "Its suspensory layer is disturbed in mastectomy and axillary node clearance, and disruption of the axillary fascia contributes to lymphoedema of the arm after such operations."
+  },
+  "popliteal-fascia": {
+    "summary": "The fascia forming the roof of the back of the knee, thickened by transverse fibres and pierced by the small saphenous vein.",
+    "location": "It spans the back of the knee over the popliteal fossa, continuous above with the fascia lata and below with the crural fascia.",
+    "structure": "It is strengthened by transverse fibres and covers the vessels and nerves of the popliteal fossa. The small saphenous vein pierces it on its way from the back of the calf to the deep veins.",
+    "function": "It encloses the contents of the popliteal fossa and helps compress the popliteal vein as the knee moves, aiding the return of blood from the leg.",
+    "details": [
+      ["Type", "Deep fascia over the popliteal fossa"],
+      ["Connects", "Continuous with the fascia lata above and the crural fascia below"],
+      ["Resists", "Bulging of the popliteal contents during movement of the knee"]
+    ],
+    "clinical": "Popliteal cysts bulge through or beneath this fascia and are felt as a swelling in the back of the knee, and the small saphenous vein is identified where it pierces the fascia."
+  },
+  "superficial-investing-cervical-fascia": {
+    "summary": "The fatty superficial layer of fascia beneath the skin of the neck, containing the platysma and the superficial nerves and vessels.",
+    "location": "It lies just beneath the skin of the neck between the dermis and the deep cervical fascia, extending from the jaw to the chest.",
+    "structure": "It is a thin sheet of subcutaneous connective tissue with a variable amount of fat, enclosing the platysma muscle, the cutaneous nerves of the neck and the superficial blood and lymphatic vessels.",
+    "function": "It allows the skin of the neck to glide over the deeper structures and carries the platysma and the superficial vessels and nerves within it.",
+    "details": [
+      ["Type", "Superficial fascia containing fat and the platysma muscle"],
+      ["Connects", "Loose connective tissue between the skin of the neck and the deep cervical fascia"],
+      ["Resists", "Traction on the skin during movement of the head and jaw"]
+    ],
+    "clinical": "Platysma and this layer are divided in the superficial plane of neck dissection, and the cutaneous nerves running in it are at risk, leaving numbness of the neck skin after surgery."
+  },
+  "superficial-layer-of-temporal-fascia": {
+    "summary": "The outer of the two layers of temporal fascia, attaching to the outer border of the zygomatic arch above the temporalis muscle.",
+    "location": "It covers the side of the head above the zygomatic arch, over the temporalis muscle and beneath the galea and the muscles of the scalp.",
+    "structure": "Above, the temporal fascia is a single layer attached to the superior temporal line, but near the zygomatic arch it splits into two layers that attach to the lateral and medial borders of the arch. The superficial layer is the outer of these and covers the superficial fibres of temporalis.",
+    "function": "It covers the temporalis muscle and gives attachment to its superficial fibres, transmitting the pull of the muscle towards the zygomatic arch.",
+    "details": [
+      ["Type", "Strong fibrous fascia, one of two layers"],
+      ["Connects", "The superior temporal line above to the lateral border of the zygomatic arch below"],
+      ["Resists", "Bulging of the temporalis during clenching of the teeth"]
+    ],
+    "clinical": "The superficial temporal vessels and the auriculotemporal nerve cross this fascia from below upwards and are at risk in incisions over the temple and in operations on the zygomatic arch."
+  },
+  "common-flexor-tendon-sheath": {
+    "summary": "The large synovial sheath that wraps the flexor tendons of the fingers within the carpal tunnel and continues along the little finger.",
+    "location": "It lies within the carpal tunnel at the wrist, extending proximally into the distal forearm and distally into the palm.",
+    "structure": "It is a double-layered synovial sleeve enclosing the tendons of flexor digitorum superficialis and flexor digitorum profundus, and it usually continues as the digital sheath of the little finger and sometimes that of the ring finger.",
+    "function": "It lubricates the flexor tendons as they glide through the carpal tunnel, reducing friction as the fingers bend.",
+    "details": [
+      ["Type", "Synovial tendon sheath (common flexor sheath)"],
+      ["Contents", "Tendons of flexor digitorum superficialis and flexor digitorum profundus"],
+      ["Extends", "From the distal forearm through the carpal tunnel into the palm, continuing along the little finger"]
+    ],
+    "clinical": "Infection of the sheath in pyogenic flexor tenosynovitis can spread rapidly from the little finger into the carpal tunnel and forearm and needs urgent drainage."
+  },
+  "common-tendon-sheath-of-fibularis-muscles": {
+    "summary": "A synovial sheath behind the lateral malleolus that wraps the tendons of fibularis longus and brevis together.",
+    "location": "It lies behind the lateral malleolus of the fibula where the two fibular tendons run in their groove under the peroneal retinacula.",
+    "structure": "It is a synovial sleeve enclosing the tendons of fibularis longus and fibularis brevis as they pass behind the lateral malleolus, extending from above the malleolus to the point where the two tendons separate on the outer side of the foot.",
+    "function": "It lets the two tendons glide smoothly behind the lateral malleolus during movements of the foot and ankle.",
+    "details": [
+      ["Type", "Synovial tendon sheath"],
+      ["Contents", "Tendons of fibularis longus and fibularis brevis"],
+      ["Extends", "From above the lateral malleolus to the level where the tendons separate in the foot"]
+    ],
+    "clinical": "Tenosynovitis of the fibular tendons behind the lateral malleolus causes swelling and pain on the outer side of the ankle, and the sheath can be injected under ultrasound guidance."
+  },
+  "intertubercular-tendon-sheath": {
+    "summary": "The synovial sheath around the tendon of the long head of biceps as it runs through the groove on the front of the humerus.",
+    "location": "It lies in the intertubercular groove of the humerus between the greater and lesser tubercles, continuous with the cavity of the shoulder joint.",
+    "structure": "It is a tubular synovial sheath that encloses the tendon of the long head of biceps brachii from the shoulder joint cavity down the intertubercular groove, allowing the tendon to move during rotation of the arm.",
+    "function": "It lubricates the biceps tendon where it turns in the groove during movements of the shoulder.",
+    "details": [
+      ["Type", "Synovial tendon sheath"],
+      ["Contents", "Tendon of the long head of biceps brachii"],
+      ["Extends", "From the upper end of the intertubercular groove into the cavity of the shoulder joint"]
+    ],
+    "clinical": "Inflammation of the sheath accompanies biceps tendinopathy and rotator cuff disease and causes pain in the front of the shoulder that eases when the sheath is injected."
+  },
+  "plantar-tendon-sheath-of-fibularis-longus-muscle": {
+    "summary": "A synovial sheath around the tendon of fibularis longus as it hooks under the cuboid bone across the sole.",
+    "location": "It lies on the outer side of the sole where the tendon of fibularis longus turns under the cuboid and crosses towards the base of the first metatarsal.",
+    "structure": "It is a synovial sleeve enclosing the tendon within its osseofibrous tunnel beneath the cuboid and lateral cuneiform, on its way to the medial cuneiform and the base of the first metatarsal.",
+    "function": "It reduces friction on the tendon as it changes direction under the cuboid, and the tendon it protects supports the arch of the foot during walking.",
+    "details": [
+      ["Type", "Synovial tendon sheath"],
+      ["Contents", "Tendon of fibularis longus"],
+      ["Extends", "From the cuboid bone across the sole to the base of the first metatarsal"]
+    ],
+    "clinical": "Inflammation of the tendon within the sheath causes pain under the outer border of the foot in runners, and weakness of the tendon contributes to a flattened arch."
+  },
+  "synovial-sheaths-of-digits-of-hand": {
+    "summary": "The synovial sleeves around the flexor tendons in each finger that let the tendons glide as the fingers bend.",
+    "location": "They run along the palmar surface of the fingers from the palm to the bases of the distal phalanges, inside the fibrous digital sheaths.",
+    "structure": "Each finger has a double-layered synovial sheath around the tendons of flexor digitorum superficialis and profundus within the fibrous digital sheath, and the sheath of the little finger, often with that of the ring finger, continues into the common flexor sheath of the wrist.",
+    "function": "They lubricate the flexor tendons in the fingers, allowing smooth gliding as the fingers grip and straighten.",
+    "details": [
+      ["Type", "Synovial tendon sheaths of the digits"],
+      ["Contents", "Tendons of flexor digitorum superficialis and flexor digitorum profundus in each finger"],
+      ["Extends", "From the palm along each finger to the base of the distal phalanx"]
+    ],
+    "clinical": "Infection of a digital sheath can spread along the finger to the palm and, in the little finger, into the common flexor sheath, so pyogenic flexor tenosynovitis needs urgent treatment."
+  },
+  "tendon-sheath-abd-pollicis-longus-ext-pollicis-brevis": {
+    "summary": "The synovial sheath shared by the tendons of abductor pollicis longus and extensor pollicis brevis at the radial styloid.",
+    "location": "It lies on the outer side of the wrist over the radial styloid, where the two tendons pass together in the first dorsal compartment.",
+    "structure": "It is a synovial sleeve enclosing the tendons of abductor pollicis longus and extensor pollicis brevis as they cross the lower end of the radius, held down by the extensor retinaculum.",
+    "function": "It lets the two thumb tendons glide over the radial styloid during movements of the thumb and wrist.",
+    "details": [
+      ["Type", "Synovial tendon sheath of the first dorsal compartment of the wrist"],
+      ["Contents", "Tendons of abductor pollicis longus and extensor pollicis brevis"],
+      ["Extends", "Over the radial styloid within the first dorsal compartment beneath the extensor retinaculum"]
+    ],
+    "clinical": "Thickening of this sheath and its tendons is de Quervain's tenosynovitis, which is tender over the radial styloid and painful when the wrist is deviated towards the ulnar side."
+  },
+  "tendon-sheath-of-extensor-carpi-ulnaris": {
+    "summary": "The synovial sheath around the tendon of extensor carpi ulnaris as it passes behind the distal radioulnar joint.",
+    "location": "It lies on the back of the ulnar side of the wrist in the sixth dorsal compartment, behind the head of the ulna.",
+    "structure": "It is a synovial sleeve enclosing the tendon of extensor carpi ulnaris between the two limbs of its groove behind the distal radioulnar joint, beneath the extensor retinaculum.",
+    "function": "It allows the tendon to glide smoothly as the wrist extends and moves towards the ulnar side.",
+    "details": [
+      ["Type", "Synovial tendon sheath of the sixth dorsal compartment"],
+      ["Contents", "Tendon of extensor carpi ulnaris"],
+      ["Extends", "From above the head of the ulna to the base of the fifth metacarpal"]
+    ],
+    "clinical": "Inflammation of the sheath causes pain on the ulnar side of the wrist that is worsened by resisted extension and adduction of the wrist."
+  },
+  "tendon-sheath-of-extensor-digiti-minimi-manus": {
+    "summary": "The synovial sheath around the tendon of extensor digiti minimi in the fifth dorsal compartment of the wrist.",
+    "location": "It lies on the back of the wrist over the distal radioulnar joint, beneath the extensor retinaculum.",
+    "structure": "It is a synovial sleeve enclosing the slender tendon of extensor digiti minimi as it runs in the fifth compartment, continuing distally over the back of the hand towards the little finger.",
+    "function": "It allows the tendon to glide during extension of the little finger and the wrist.",
+    "details": [
+      ["Type", "Synovial tendon sheath of the fifth dorsal compartment"],
+      ["Contents", "Tendon of extensor digiti minimi"],
+      ["Extends", "From above the distal radioulnar joint to the back of the hand"]
+    ],
+    "clinical": "Tenosynovitis in this compartment is a recognised cause of pain on the back of the wrist, and variations in the compartment can limit movement of the little finger."
+  },
+  "tendon-sheath-of-extensor-digitorum-and-extensor-indicis": {
+    "summary": "The synovial sheath shared by the tendons of extensor digitorum and extensor indicis in the fourth dorsal compartment of the wrist.",
+    "location": "It lies across the back of the wrist beneath the extensor retinaculum, over the lower end of the radius.",
+    "structure": "It is a synovial sleeve enclosing the four tendons of extensor digitorum together with the tendon of extensor indicis as they pass in the fourth compartment before spreading over the back of the hand.",
+    "function": "It lets the extensor tendons glide freely across the wrist as the fingers and wrist extend.",
+    "details": [
+      ["Type", "Synovial tendon sheath of the fourth dorsal compartment"],
+      ["Contents", "Tendons of extensor digitorum and extensor indicis"],
+      ["Extends", "From above the wrist to the proximal ends of the extensor tendons on the back of the hand"]
+    ],
+    "clinical": "Rheumatoid synovitis within this sheath can erode the extensor tendons and lead to rupture, and the tendons within it are tested when examining wrist drop."
+  },
+  "tendon-sheath-of-extensor-digitorum-longus": {
+    "summary": "The synovial sheath around the tendons of extensor digitorum longus on the front of the ankle.",
+    "location": "It lies in front of the ankle beneath the extensor retinaculum, where the tendons pass to the lesser toes.",
+    "structure": "It is a synovial sleeve enclosing the four tendons of extensor digitorum longus as they cross the front of the ankle on their way to the dorsum of the foot and the lesser toes.",
+    "function": "It reduces friction on the tendons as they turn across the ankle during dorsiflexion and extension of the toes.",
+    "details": [
+      ["Type", "Synovial tendon sheath of the front of the ankle"],
+      ["Contents", "Tendons of extensor digitorum longus"],
+      ["Extends", "From above the extensor retinaculum at the front of the ankle to the dorsum of the foot"]
+    ],
+    "clinical": "Tenosynovitis of these tendons causes swelling and pain at the front of the ankle in runners and walkers and is tender along the sheath beneath the retinaculum."
+  }
+}

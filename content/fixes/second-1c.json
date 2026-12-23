@@ -1,0 +1,57 @@
+{
+ "articular-disc-of-acromioclavicular-joint": {
+  "details": [
+   [
+    "Type",
+    "Fibrocartilage disc (inconstant)"
+   ],
+   [
+    "Connects",
+    "Interposed between the clavicle and acromion and attached at the joint margin"
+   ],
+   [
+    "Resists",
+    "Compressive load across the acromioclavicular joint"
+   ]
+  ]
+ },
+ "nucleus-pulposus-l3-l4": {
+  "structure": "The nucleus is a large gel mass contained by the anulus fibrosus and endplates, and it is thicker than those of the thoracic discs. The L4 nerve root descends behind the disc and leaves through the intervertebral foramen one level below."
+ },
+ "fibular-node": {
+  "summary": "A small and inconstant deep lymph node of the leg, lying along the fibular artery and draining nearby deep tissues.",
+  "location": "It lies deep in the back of the leg beside the fibular artery, near the fibula.",
+  "structure": "It is a small node in the fat around the fibular vessels and is present inconsistently between individuals. It receives deep lymphatics that accompany the fibular vessels.",
+  "function": "It filters lymph from the deep tissues around the fibular vessels and passes it towards the popliteal nodes.",
+  "details": [
+   [
+    "Drains",
+    "Deep tissues of the leg along the fibular vessels"
+   ],
+   [
+    "Drains into",
+    "Popliteal nodes and then the deep inguinal nodes"
+   ]
+  ],
+  "clinical": "The node is often absent and lies too deep to be felt on routine examination."
+ },
+ "intermediate-lacunar-node": {
+  "summary": "An inconstant small node of the external iliac group, lying between the medial and lateral lacunar nodes in the vascular space behind the inguinal ligament.",
+  "location": "It lies in the middle of the vascular space behind the inguinal ligament, beside the external iliac vessels as they become the femoral vessels.",
+  "structure": "A small node in the fat around the vessels, between the medial lacunar node at the femoral ring and the lateral lacunar node on the lateral side of the vessels. It is often absent.",
+  "clinical": "Enlargement of the lacunar nodes may accompany spread from cancers of the vulva or lower limb and is considered when the disease is staged."
+ },
+ "lateral-lacunar-node": {
+  "summary": "The outermost of the lacunar nodes, a small node of the external iliac group on the lateral side of the vessels behind the inguinal ligament.",
+  "location": "It lies in the lateral part of the vascular space behind the inguinal ligament, on the lateral side of the external iliac artery as it becomes the femoral artery.",
+  "structure": "A small node in the fat beside the artery. The medial lacunar node lies on the other side of the vessels, at the femoral ring. It varies in number and may be absent.",
+  "clinical": "Enlargement of the lacunar nodes may accompany spread from vulval or lower limb cancer and is considered when the disease is staged."
+ },
+ "medial-lacunar-node": {
+  "summary": "The innermost of the lacunar nodes, lying in the femoral canal against the lacunar ligament at the medial edge of the femoral ring.",
+  "structure": "A small node in the fat of the femoral canal, medial to the femoral vein and to the intermediate and lateral lacunar nodes. It is inconsistent in number and is sometimes absent."
+ },
+ "node-of-arch-of-azygos-vein": {
+  "location": "It lies on the right side of the mediastinum at the arch of the azygos vein, above the root of the right lung and to the right of the lower trachea."
+ }
+}

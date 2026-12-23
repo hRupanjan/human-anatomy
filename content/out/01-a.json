@@ -1,0 +1,312 @@
+{
+  "anterior-cells-of-ethmoid-bone": {
+    "summary": "Thin-walled mucosal air cells in the anterior ethmoidal labyrinth that condition inspired air and drain into the middle nasal meatus.",
+    "location": "They lie within the ethmoid bone between the upper nasal cavity medially and the orbit laterally, above the middle nasal concha.",
+    "structure": "These small variable cavities cluster around the ethmoidal infundibulum and uncinate process. They are separated from the orbit by the thin lamina papyracea.",
+    "function": "Their respiratory epithelium warms and humidifies inspired air, and their secretions pass through the ethmoidal infundibulum into the middle meatus.",
+    "details": [
+      ["Type", "Paranasal air cells"],
+      ["Location", "Anterior ethmoidal labyrinth"],
+      ["Drains into", "Ethmoidal infundibulum and middle nasal meatus"],
+      ["Relations", "Medial to the lamina papyracea and orbit"]
+    ],
+    "clinical": "Infection can spread through the fragile lamina papyracea to cause orbital cellulitis, and these cells are a common target in functional endoscopic sinus surgery."
+  },
+  "middle-cells-of-ethmoid-bone": {
+    "summary": "Thin-walled air cells in the middle part of the ethmoidal labyrinth that drain onto or near the ethmoidal bulla in the middle nasal meatus.",
+    "location": "They occupy the middle region of the ethmoidal labyrinth, between the nasal cavity medially and the orbit laterally, above the middle nasal concha.",
+    "structure": "They form a variable cluster of small cavities around the ethmoidal bulla, a rounded prominence on the lateral wall of the middle meatus. Their thin walls may extend towards the orbit.",
+    "function": "They produce mucus that drains into the middle meatus, helping to humidify and protect the upper airway.",
+    "details": [
+      ["Type", "Paranasal air cells"],
+      ["Location", "Middle ethmoidal labyrinth"],
+      ["Drains into", "Middle nasal meatus at the ethmoidal bulla"],
+      ["Relations", "Medial to the lamina papyracea"]
+    ],
+    "clinical": "Inflammation here is part of ethmoidal sinusitis and often coexists with anterior ethmoidal disease; the bulla is a key landmark during endoscopic sinus surgery."
+  },
+  "posterior-cells-of-ethmoid-bone": {
+    "summary": "Air cells in the posterior ethmoidal labyrinth that open into the superior nasal meatus and lie close to the optic canal.",
+    "location": "They sit in the posterior ethmoid bone, behind the middle ethmoidal cells and between the upper nasal cavity and the orbital apex.",
+    "structure": "These thin-walled cavities are fewer and often larger than the anterior group. They are separated from the optic nerve and optic canal by a thin bony wall, with the sphenoid sinus behind them.",
+    "function": "Their secretions drain into the superior meatus, and their mucosa contributes to warming and humidifying inspired air.",
+    "details": [
+      ["Type", "Paranasal air cells"],
+      ["Location", "Posterior ethmoidal labyrinth"],
+      ["Drains into", "Superior nasal meatus"],
+      ["Relations", "Adjacent to the optic canal and sphenoid sinus"]
+    ],
+    "clinical": "Because of the thin wall next to the optic canal, posterior ethmoidal infection or endoscopic surgery carries a risk of optic nerve injury and visual loss."
+  },
+  "capitate-bone": {
+    "summary": "The largest carpal bone, occupying the centre of the wrist and forming the main osseous support of the third carpometacarpal joint.",
+    "location": "It lies in the distal carpal row, centrally between the scaphoid and lunate proximally and the third metacarpal distally, with the trapezoid laterally and hamate medially.",
+    "structure": "It has a rounded proximal head received by the scaphoid and lunate, a constricted neck, and a body whose distal facet articulates chiefly with the third metacarpal. Smaller facets meet the second and fourth metacarpals, trapezoid and hamate.",
+    "function": "It transmits forces along the central column of the hand and contributes to the midcarpal and carpometacarpal joints.",
+    "details": [
+      ["Type", "Carpal bone, short bone"],
+      ["Articulates with", "Scaphoid, lunate, trapezoid, hamate, second to fourth metacarpals"],
+      ["Key landmarks", "Head, neck, body, palmar and dorsal surfaces"]
+    ],
+    "clinical": "Fractures are uncommon and usually accompany scaphoid or other carpal injuries; the bone is reduced or fixed to restore the central carpal column."
+  },
+  "distal-phalanx-of-fifth-finger-of-hand": {
+    "summary": "The terminal bone of the little finger, with a broad distal tuft that supports the nail bed and fingertip pulp.",
+    "location": "It lies at the tip of the fifth digit of the hand, distal to the middle phalanx of the little finger.",
+    "structure": "It is the smallest distal phalanx of the hand and has a flattened body, an expanded horseshoe-shaped distal tuberosity, and a base with a facet for the middle phalanx. It has no articular surface distally.",
+    "function": "It supports the nail and pulp and gives attachment to the flexor digitorum profundus tendon and the dorsal apparatus at its base.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Middle phalanx of fifth finger"],
+      ["Key landmarks", "Distal tuberosity, base, shaft"],
+      ["Attachments", "Flexor digitorum profundus tendon and extensor expansion at the base"]
+    ],
+    "clinical": "Crushed fingertip injuries often cause tuft fractures, which are usually treated conservatively when the nail bed and soft tissues are intact."
+  },
+  "distal-phalanx-of-first-finger-of-hand": {
+    "summary": "The terminal bone of the thumb, short and stout, supporting the nail and the sensory pulp of the thumb tip.",
+    "location": "It lies at the tip of the first digit of the hand, distal to the proximal phalanx of the thumb.",
+    "structure": "Unlike the other digits, the thumb has no middle phalanx, so this bone articulates directly with the proximal phalanx. It has a broad base, short body and wide distal tuberosity.",
+    "function": "Its basal attachments include flexor pollicis longus and extensor pollicis longus, while the tuft anchors the nail bed and pulp septa.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal phalanx of thumb"],
+      ["Key landmarks", "Distal tuberosity, broad base, shaft"],
+      ["Attachments", "Flexor pollicis longus and extensor pollicis longus tendons"]
+    ],
+    "clinical": "Tuft fractures follow crush injuries to the thumb tip and may be associated with nail bed laceration or flexor pollicis longus avulsion at the base."
+  },
+  "distal-phalanx-of-fourth-finger-of-hand": {
+    "summary": "The terminal bone of the ring finger, whose tuft supports the nail bed and fingertip pulp.",
+    "location": "It lies at the tip of the fourth digit of the hand, distal to the middle phalanx of the ring finger.",
+    "structure": "It has a flattened shaft, a broad distal tuberosity and a base that meets the middle phalanx at the distal interphalangeal joint. Its size is intermediate between the distal phalanges of the little and middle fingers.",
+    "function": "It supports the nail apparatus and pulp and receives flexor digitorum profundus and the extensor expansion at its base.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Middle phalanx of fourth finger"],
+      ["Key landmarks", "Distal tuberosity, base, shaft"]
+    ],
+    "clinical": "Tuft fractures are common in crush injuries of the ring finger and are often associated with subungual haematoma or nail bed injury."
+  },
+  "distal-phalanx-of-second-finger-of-hand": {
+    "summary": "The terminal bone of the index finger, with a robust tuft that supports the nail bed and tactile pulp.",
+    "location": "It lies at the tip of the second digit of the hand, distal to the middle phalanx of the index finger.",
+    "structure": "It has a wide base, short flattened body and an expanded distal tuberosity. The base articulates with the middle phalanx and provides attachment for flexor digitorum profundus and the terminal extensor tendon.",
+    "function": "It stabilises the fingertip pulp during pinch and supports the nail.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Middle phalanx of second finger"],
+      ["Key landmarks", "Distal tuberosity, base, shaft"]
+    ],
+    "clinical": "It is frequently injured in crush and cutting injuries of the index fingertip; displaced base fractures or tendon avulsions may need surgical fixation."
+  },
+  "distal-phalanx-of-third-finger-of-hand": {
+    "summary": "The terminal bone of the middle finger, the largest distal phalanx of the hand, supporting the nail and fingertip pulp.",
+    "location": "It lies at the tip of the third digit of the hand, distal to the middle phalanx of the middle finger.",
+    "structure": "It has a broad base, stout flattened shaft and well-developed distal tuberosity; its base articulates with the middle phalanx at the distal interphalangeal joint.",
+    "function": "It anchors flexor digitorum profundus and the extensor expansion and supports the nail bed during gripping.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Middle phalanx of third finger"],
+      ["Key landmarks", "Distal tuberosity, base, shaft"]
+    ],
+    "clinical": "Crush injuries frequently fracture the tuft, and malunion can disturb the nail bed and fingertip contour."
+  },
+  "fifth-metacarpal-bone": {
+    "summary": "The most ulnar metacarpal, whose head forms the knuckle of the little finger and whose neck is commonly fractured.",
+    "location": "It lies on the medial side of the hand, between the hamate proximally and the proximal phalanx of the little finger distally.",
+    "structure": "Its base articulates with the hamate and slightly with the fourth metacarpal; its slender shaft has a dorsal ridge for the interossei; its head is rounded and bears collateral ligament tubercles. The bone is semi-independent and mobile at its carpometacarpal joint.",
+    "function": "It moves with the hamate to deepen the palm during grip and forms the ulnar border of the metacarpal arch.",
+    "details": [
+      ["Type", "Long bone, metacarpal"],
+      ["Articulates with", "Hamate, fourth metacarpal, proximal phalanx of fifth finger"],
+      ["Key landmarks", "Head, neck, shaft, base"]
+    ],
+    "clinical": "A fracture of the neck with palmar displacement of the head is a boxer's fracture, usually treated with protective splinting and early range of motion."
+  },
+  "first-metacarpal-bone": {
+    "summary": "The metacarpal of the thumb, shorter and stouter than the others and highly mobile at its saddle-shaped base.",
+    "location": "It lies on the lateral side of the hand, between the trapezium and the proximal phalanx of the thumb.",
+    "structure": "Its base has a concave-convex saddle facet for the trapezium. The shaft is short and broad, and the head is flattened and wider than those of the other metacarpals.",
+    "function": "It allows thumb opposition, abduction, adduction and circumduction at the first carpometacarpal joint, and gives attachment to opponens pollicis and the thenar and adductor muscles.",
+    "details": [
+      ["Type", "Long bone, metacarpal"],
+      ["Articulates with", "Trapezium, proximal phalanx of thumb"],
+      ["Key landmarks", "Saddle-shaped base, short shaft, broad head"]
+    ],
+    "clinical": "Fracture of its base with the shaft displaced proximally is a Bennett fracture, while comminuted base injuries are Rolando fractures; both often require fixation."
+  },
+  "fourth-metacarpal-bone": {
+    "summary": "The metacarpal of the ring finger, articulating with the hamate and capitate and allowing some mobility at the carpometacarpal joint.",
+    "location": "It lies in the ulnar half of the hand, between the hamate and capitate proximally and the proximal phalanx of the ring finger distally.",
+    "structure": "Its base meets the hamate and has facets for the capitate and adjacent third and fifth metacarpals. Its shaft is slender and its head rounded.",
+    "function": "It contributes to the palmar arch and permits moderate flexion at its carpometacarpal joint, more than the index metacarpal but less than the fifth.",
+    "details": [
+      ["Type", "Long bone, metacarpal"],
+      ["Articulates with", "Hamate, capitate, third and fifth metacarpals, proximal phalanx of fourth finger"],
+      ["Key landmarks", "Head, neck, shaft, base"]
+    ],
+    "clinical": "Fractures of the fourth metacarpal shaft are common after direct trauma; angulation is less tolerated than in the fifth because mobility is lower."
+  },
+  "hamate-bone": {
+    "summary": "The wedge-shaped medial carpal bone whose hook forms the medial boundary of the carpal tunnel and whose body articulates with the fourth and fifth metacarpals.",
+    "location": "It lies at the medial side of the distal carpal row, proximal to the fourth and fifth metacarpals and lateral to the pisiform and triquetrum.",
+    "structure": "Its body has a narrow proximal apex articulating with the lunate and a broad distal base with two facets for the fourth and fifth metacarpals. The curved hook projects palmarly and laterally, forming the lateral wall of Guyon's canal and the medial wall of the carpal tunnel.",
+    "function": "It stabilises the ulnar side of the wrist and gives attachment to the flexor retinaculum, hypothenar muscles and flexor digiti minimi brevis.",
+    "details": [
+      ["Type", "Carpal bone, short bone"],
+      ["Articulates with", "Triquetrum, lunate, capitate, fourth and fifth metacarpals"],
+      ["Key landmarks", "Hook of hamate, body, facets"]
+    ],
+    "clinical": "The hook can fracture from a fall or from a bat or club pressing into the palm, risking injury to the ulnar nerve or artery in Guyon's canal."
+  },
+  "hip-bone": {
+    "summary": "The large irregular bone of the pelvic girdle, formed by fusion of the ilium, ischium and pubis, joining the axial skeleton to the lower limb.",
+    "location": "It lies on each side of the pelvis, articulating with the sacrum at the sacroiliac joint medially and the femur at the acetabulum laterally.",
+    "structure": "The three parts meet at the acetabulum: the ilium forms the upper wing and iliac crest, the ischium forms the posteroinferior part and ischial tuberosity, and the pubis forms the anteromedial part and obturator foramen margin. They fuse by adolescence.",
+    "function": "It protects pelvic viscera, supports body weight and provides attachment for trunk and lower limb muscles.",
+    "details": [
+      ["Type", "Irregular bone"],
+      ["Articulates with", "Sacrum, opposite hip bone at pubic symphysis, femur"],
+      ["Key landmarks", "Acetabulum, iliac crest, obturator foramen, ischial tuberosity"]
+    ],
+    "clinical": "Pelvic fractures may disrupt the pelvic ring and cause haemorrhage, while avulsion fractures at the iliac crest or ischial tuberosity occur in athletes."
+  },
+  "humerus": {
+    "summary": "The long bone of the arm, connecting the scapula at the shoulder to the radius and ulna at the elbow.",
+    "location": "It runs through the arm from the shoulder joint proximally to the elbow distally.",
+    "structure": "Proximally a rounded head articulates with the glenoid cavity, with greater and lesser tubercles separated by the intertubercular sulcus. The shaft bears the deltoid tuberosity, and the distal end has the trochlea, capitulum, epicondyles and olecranon fossa.",
+    "function": "It transmits forces through the upper limb and serves as the lever and attachment site for shoulder and arm muscles.",
+    "details": [
+      ["Type", "Long bone"],
+      ["Articulates with", "Scapula, radius, ulna"],
+      ["Key landmarks", "Head, tubercles, deltoid tuberosity, epicondyles, trochlea, capitulum"]
+    ],
+    "clinical": "Fracture of the surgical neck can injure the axillary nerve, and fracture of the shaft can injure the radial nerve; supracondylar fractures risk brachial artery injury."
+  },
+  "lunate-bone": {
+    "summary": "A crescentic carpal bone at the centre of the proximal row, articulating with the radius and the capitate and commonly dislocated.",
+    "location": "It lies in the proximal carpal row between the scaphoid and triquetrum, immediately distal to the radius and proximal to the capitate.",
+    "structure": "It is crescent-shaped in profile, with a smooth convex proximal surface for the radius and a deep distal concavity receiving the head of the capitate. Its palmar surface is broad and rough for ligament attachment.",
+    "function": "It helps transmit axial loads from the capitate to the radius and contributes to the radiocarpal and midcarpal joints.",
+    "details": [
+      ["Type", "Carpal bone, short bone"],
+      ["Articulates with", "Radius, scaphoid, triquetrum, capitate"],
+      ["Key landmarks", "Crescentic body, proximal surface, distal concavity"]
+    ],
+    "clinical": "It is the most commonly dislocated carpal bone, often displacing palmarly after a fall on an extended wrist, and it can develop Kienbock disease."
+  },
+  "middle-phalanx-of-fifth-finger-of-hand": {
+    "summary": "The small intermediate bone of the little finger, lying between its proximal and distal phalanges.",
+    "location": "It lies in the middle of the fifth digit, between the proximal phalanx and the distal phalanx of the little finger.",
+    "structure": "It is the shortest middle phalanx and has a broad base, short tapering shaft and a head that articulates with the distal phalanx. Unlike the thumb, the little finger has a middle phalanx.",
+    "function": "It provides lever arms for flexor digitorum superficialis, which inserts on its shaft, and the extensor apparatus.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal and distal phalanges of fifth finger"],
+      ["Key landmarks", "Base, shaft, head"],
+      ["Attachments", "Flexor digitorum superficialis and extensor expansion"]
+    ],
+    "clinical": "Fractures are often stable and treated with splinting, but rotation must be corrected because even slight malrotation is noticeable in the little finger."
+  },
+  "middle-phalanx-of-fourth-finger-of-hand": {
+    "summary": "The intermediate bone of the ring finger, between the proximal and distal phalanges and carrying the insertion of flexor digitorum superficialis.",
+    "location": "It lies in the middle of the fourth digit, between the proximal phalanx and the distal phalanx of the ring finger.",
+    "structure": "It has a base with two facets for the proximal phalanx, a tapering shaft and a bicondylar head. It is longer than the middle phalanx of the little finger but shorter than that of the middle finger.",
+    "function": "It acts as a lever for flexion at the proximal interphalangeal joint and transmits extension through the extensor apparatus.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal and distal phalanges of fourth finger"],
+      ["Key landmarks", "Base, shaft, head"],
+      ["Attachments", "Flexor digitorum superficialis and extensor expansion"]
+    ],
+    "clinical": "Proximal interphalangeal fractures may angulate or rotate; unstable or intra-articular fractures may need pin fixation."
+  },
+  "middle-phalanx-of-second-finger-of-hand": {
+    "summary": "The intermediate bone of the index finger, longer than those of the fourth and fifth digits and inserted by flexor digitorum superficialis.",
+    "location": "It lies in the middle of the second digit, between the proximal and distal phalanges of the index finger.",
+    "structure": "It has a broad base, flattened shaft with palmar ridges for the flexor tendon sheath, and a bilobed head. It is longer than the middle phalanges of the ring and little fingers.",
+    "function": "It flexes the proximal interphalangeal joint through flexor digitorum superficialis and supports the extensor apparatus.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal and distal phalanges of second finger"],
+      ["Key landmarks", "Base, shaft, bicondylar head"],
+      ["Attachments", "Flexor digitorum superficialis and extensor expansion"]
+    ],
+    "clinical": "It is injured in direct blows and ball sports, producing shaft or intra-articular fractures that require assessment of tendon function and rotation."
+  },
+  "middle-phalanx-of-third-finger-of-hand": {
+    "summary": "The intermediate bone of the middle finger and the longest middle phalanx of the hand.",
+    "location": "It lies in the middle of the third digit, between the proximal and distal phalanges of the middle finger.",
+    "structure": "It has a wide base, stout shaft and bicondylar head. It is longer than the middle phalanges of the index, ring and little fingers.",
+    "function": "It gives insertion to flexor digitorum superficialis and transmits extensor force to the distal interphalangeal joint.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Proximal and distal phalanges of third finger"],
+      ["Key landmarks", "Base, shaft, condylar head"],
+      ["Attachments", "Flexor digitorum superficialis and extensor expansion"]
+    ],
+    "clinical": "It is frequently injured by direct blows and axial loading, producing shaft or intra-articular fractures that need careful assessment of rotation."
+  },
+  "pisiform-bone": {
+    "summary": "A small pea-shaped bone on the palmar surface of the wrist that lies within the flexor carpi ulnaris tendon and ossifies later than every other carpal bone.",
+    "location": "It sits on the palmar surface of the triquetrum on the medial side of the wrist, proximal to the hook of the hamate and lateral to the ulnar nerve in Guyon's canal.",
+    "structure": "It is a rounded sesamoid bone developed in the tendon of flexor carpi ulnaris. Its dorsal surface has a flat facet for the triquetrum.",
+    "function": "It acts as a sesamoid for flexor carpi ulnaris, increasing its leverage, and gives attachment to the flexor retinaculum and abductor digiti minimi.",
+    "details": [
+      ["Type", "Carpal bone, sesamoid bone"],
+      ["Articulates with", "Triquetrum"],
+      ["Key landmarks", "Palmar pea-shaped body, dorsal facet"],
+      ["Attachments", "Flexor carpi ulnaris, flexor retinaculum, abductor digiti minimi"]
+    ],
+    "clinical": "It can fracture from a fall on the heel of the hand or be mistaken for a ganglion, and it may compress the ulnar nerve in Guyon's canal."
+  },
+  "proximal-phalanx-of-fifth-finger-of-hand": {
+    "summary": "The first bone of the little finger, articulating with the fifth metacarpal and the middle phalanx of the little finger.",
+    "location": "It lies at the base of the fifth digit, distal to the fifth metacarpal and proximal to the middle phalanx.",
+    "structure": "It is the shortest proximal phalanx of the hand. Its concave base meets the rounded fifth metacarpal head, its shaft is flattened, and its head has two condyles.",
+    "function": "It gives attachment to the intrinsic hand muscles and flexor tendons and forms the bony lever of the proximal interphalangeal joint.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Fifth metacarpal, middle phalanx of fifth finger"],
+      ["Key landmarks", "Base, shaft, condylar head"]
+    ],
+    "clinical": "Proximal phalangeal fractures are common after crush or athletic injury; displacement or rotation often requires reduction and splinting."
+  },
+  "proximal-phalanx-of-first-finger-of-hand": {
+    "summary": "The single proximal bone of the thumb, articulating with the first metacarpal and the distal phalanx.",
+    "location": "It lies at the base of the thumb, distal to the first metacarpal and proximal to the distal phalanx.",
+    "structure": "It is the shortest and stoutest proximal phalanx of the hand, with a broad concave base and a wide head. The thumb has no middle phalanx.",
+    "function": "It provides attachment for intrinsic thumb muscles and the extensor and flexor tendons and acts as the main lever of the thumb.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "First metacarpal, distal phalanx of thumb"],
+      ["Key landmarks", "Broad base, stout shaft, condylar head"]
+    ],
+    "clinical": "Fractures are often stable because of thick soft tissue; ulnar collateral ligament injury at the thumb metacarpophalangeal joint is more common than bony injury."
+  },
+  "proximal-phalanx-of-fourth-finger-of-hand": {
+    "summary": "The proximal bone of the ring finger, between the fourth metacarpal and the middle phalanx.",
+    "location": "It lies at the base of the fourth digit, distal to the fourth metacarpal and proximal to the middle phalanx.",
+    "structure": "It has a concave base for the fourth metacarpal head, a slightly curved shaft and a head with two condyles. It is shorter than the proximal phalanges of the index and middle fingers but longer than that of the little finger.",
+    "function": "It receives intrinsic muscle attachments and supports the flexor tendon sheath and extensor hood.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Fourth metacarpal, middle phalanx of fourth finger"],
+      ["Key landmarks", "Base, shaft, condylar head"]
+    ],
+    "clinical": "Fractures with angulation or rotation can disturb grip and tendon gliding, so rotational alignment is checked carefully."
+  },
+  "proximal-phalanx-of-second-finger-of-hand": {
+    "summary": "The proximal bone of the index finger, between the second metacarpal and the middle phalanx.",
+    "location": "It lies at the base of the second digit, distal to the second metacarpal and proximal to the middle phalanx.",
+    "structure": "It has a broad base, stout shaft and bicondylar head. Its shaft is second in length only to that of the middle finger proximal phalanx.",
+    "function": "It receives intrinsic muscle attachments and supports the flexor tendon sheath and extensor hood.",
+    "details": [
+      ["Type", "Long bone, phalanx"],
+      ["Articulates with", "Second metacarpal, middle phalanx of second finger"],
+      ["Key landmarks", "Base, shaft, condylar head"]
+    ],
+    "clinical": "It is often fractured in falls or sports injury; shortening and rotation are assessed before and after reduction."
+  }
+}

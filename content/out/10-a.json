@@ -1,0 +1,303 @@
+{
+  "medial-malleolus": {
+    "summary": "The downward projection on the medial side of the distal tibia that forms the inner prominence of the ankle and grips the talus inside the ankle mortise.",
+    "location": "It lies at the medial end of the distal tibia, subcutaneously on the medial side of the ankle, just below the medial collateral ligament of the ankle joint.",
+    "structure": "Its medial surface is subcutaneous and convex, while its lateral surface is smooth and articulates with the talus. The posterior border bears a groove, the malleolar sulcus, for the tendons of tibialis posterior and flexor digitorum longus, and the deltoid ligament attaches to its borders.",
+    "function": "It grips the medial side of the talus and, with the lateral malleolus and the tibial plafond, completes the ankle mortise. Its subcutaneous position makes it a visible and palpable landmark for the ankle joint.",
+    "details": [
+      ["Type", "Bony process of the distal tibia"],
+      ["Articulates with", "Talus (lateral articular surface)"],
+      ["Key landmarks", "Malleolar sulcus; attachment of the deltoid ligament"],
+      ["Passing anteriorly", "Great saphenous vein"]
+    ],
+    "clinical": "It is commonly fractured in ankle injuries, alone or together with the lateral malleolus in a bimalleolar fracture, and its posterior border guides surgery around the tarsal tunnel."
+  },
+  "medial-retromalleolar-region": {
+    "summary": "The surface region immediately behind the medial malleolus, overlying the tarsal tunnel through which tendons and the tibial neurovascular bundle pass into the sole.",
+    "location": "It lies on the medial side of the ankle, just posterior and inferior to the medial malleolus and anterior to the medial border of the calcaneal tendon.",
+    "structure": "The region is roofed by the flexor retinaculum, which stretches from the medial malleolus to the calcaneus and holds the tendons in a fibrous canal. Beneath it, from anteromedial to posterolateral, lie the tendons of tibialis posterior, flexor digitorum longus and flexor hallucis longus, with the posterior tibial artery, its veins and the tibial nerve between the middle pair.",
+    "function": "It transmits the long flexor tendons and the posterior tibial vessels and tibial nerve from the back of the leg into the sole of the foot. The region is the surface window for palpating the posterior tibial pulse.",
+    "details": [
+      ["Boundaries", "Between the medial malleolus anteriorly and the calcaneal tendon posteriorly"],
+      ["Roof", "Flexor retinaculum"],
+      ["Contents", "Tibialis posterior tendon, flexor digitorum longus tendon, posterior tibial vessels, tibial nerve, flexor hallucis longus tendon"]
+    ],
+    "clinical": "Tarsal tunnel syndrome results from compression of the tibial nerve beneath the flexor retinaculum here, causing burning pain and tingling in the sole; the posterior tibial pulse is also felt in this region."
+  },
+  "carotid-triangle": {
+    "summary": "A paired triangle of the anterior neck bounded by the sternocleidomastoid, omohyoid and digastric muscles, through which the carotid vessels pass and which is the main surgical corridor to the carotid bifurcation.",
+    "location": "It sits in the upper anterior neck, deep to platysma, between the anterior border of sternocleidomastoid behind and the superior belly of omohyoid below.",
+    "structure": "Its posterior boundary is the anterior border of sternocleidomastoid, its anteroinferior boundary the superior belly of omohyoid and its superior boundary the posterior belly of digastric. The floor is formed by thyrohyoid, hyoglossus and the middle and inferior pharyngeal constrictors, and it contains the common carotid bifurcation, internal jugular vein, vagus and hypoglossal nerves.",
+    "function": "It conducts the common carotid artery to its bifurcation and gives access to its branches, and the skin over it is used to feel the carotid pulse.",
+    "details": [
+      ["Boundaries", "Anterior border of sternocleidomastoid, superior belly of omohyoid, posterior belly of digastric"],
+      ["Floor", "Thyrohyoid, hyoglossus, middle and inferior pharyngeal constrictors"],
+      ["Contents", "Common, internal and external carotid arteries, internal jugular vein, vagus and hypoglossal nerves, ansa cervicalis"]
+    ],
+    "clinical": "Carotid endarterectomy is performed through this triangle, where the bifurcation, carotid sinus and hypoglossal nerve are identified; a carotid bruit is heard by placing the stethoscope over it."
+  },
+  "muscular-triangle": {
+    "summary": "The lower midline triangle of the anterior neck, containing the infrahyoid strap muscles, larynx, trachea and thyroid gland, and overlying the common carotid sheath.",
+    "location": "It occupies the lower anterior neck between the midline, the anterior border of sternocleidomastoid and the superior belly of omohyoid.",
+    "structure": "It is bounded in front by the median line of the neck from hyoid to sternum, behind by the anterior border of sternocleidomastoid and above by the superior belly of omohyoid. Its floor is formed by sternohyoid and sternothyroid, which conceal the lower common carotid artery; the thyroid gland, trachea, oesophagus and lower larynx lie medially.",
+    "function": "It gives surface access to the thyroid gland, trachea and lower larynx, and its midline is relatively avascular for airway procedures.",
+    "details": [
+      ["Boundaries", "Midline of neck from hyoid to sternum, anterior border of sternocleidomastoid, superior belly of omohyoid"],
+      ["Muscular floor", "Sternohyoid and sternothyroid"],
+      ["Contents", "Common carotid sheath, thyroid gland, trachea, oesophagus, lower larynx"]
+    ],
+    "clinical": "Emergency cricothyrotomy and tracheostomy are sited in the midline of this triangle, and thyroidectomy uses its avascular midline plane to reach the gland."
+  },
+  "submandibular-triangle": {
+    "summary": "The paired triangle beneath the body of the mandible that houses the submandibular gland and lymph nodes along with the facial vessels and hypoglossal nerve.",
+    "location": "It lies in the upper anterolateral neck, immediately below the body of the mandible, between the anterior and posterior bellies of digastric.",
+    "structure": "It is bounded above by the lower border of the mandible, anteriorly by the anterior belly of digastric and inferiorly by the posterior belly of digastric. Its floor is mylohyoid anteriorly and hyoglossus posteriorly, and the stylomandibular ligament separates it from the parotid region behind.",
+    "function": "It contains the submandibular salivary gland, its lymph nodes, the facial artery and vein and the hypoglossal nerve, and allows the gland to be examined by bimanual palpation.",
+    "details": [
+      ["Boundaries", "Lower border of mandible, anterior belly of digastric, posterior belly of digastric"],
+      ["Floor", "Mylohyoid and hyoglossus"],
+      ["Contents", "Submandibular gland and nodes, facial artery and vein, hypoglossal nerve, parts of the carotid vessels"]
+    ],
+    "clinical": "Submandibular gland excision and drainage of a submandibular abscess are carried out here, with care taken to preserve the marginal mandibular branch of the facial nerve and the hypoglossal nerve."
+  },
+  "submental-triangle": {
+    "summary": "The small unpaired midline triangle below the chin, between the anterior bellies of digastric, which contains the submental lymph nodes that drain the front of the mouth and tongue.",
+    "location": "It lies at the front of the neck in the midline, immediately below the chin and above the body of the hyoid bone.",
+    "structure": "Its sides are formed by the anterior bellies of the digastric muscles and its base by the body of the hyoid, with mylohyoid forming the floor. It contains submental lymph nodes, the small submental veins and the commencement of the anterior jugular veins.",
+    "function": "It receives lymph from the tip of the tongue, floor of the mouth and lower lip, so its nodes enlarge early in infection or cancer of those areas.",
+    "details": [
+      ["Boundaries", "Anterior bellies of digastric laterally, body of hyoid below, midline above"],
+      ["Floor", "Mylohyoid"],
+      ["Contents", "Submental lymph nodes and veins, origin of anterior jugular veins"]
+    ],
+    "clinical": "The submental lymph nodes are palpated here when staging cancers of the lower lip, floor of mouth or tip of tongue, and the region is the route for submental intubation in maxillofacial surgery."
+  },
+  "greater-supraclavicular-fossa": {
+    "summary": "The lower part of the lateral neck above the clavicle, lateral to the sternocleidomastoid, overlying the trunks of the brachial plexus and the subclavian vessels.",
+    "location": "It lies in the lateral neck, bounded below by the clavicle and medially by the posterior border of the sternocleidomastoid.",
+    "structure": "It forms the greater part of the posterior triangle of the neck and includes the omoclavicular (subclavian) triangle and the occipital triangle. Beneath it pass the trunks of the brachial plexus, the subclavian artery and the supraclavicular lymph nodes.",
+    "function": "It is the surface window to the brachial plexus and subclavian vessels for examination and regional anaesthesia of the upper limb.",
+    "details": [
+      ["Boundaries", "Clavicle below, posterior border of sternocleidomastoid medially"],
+      ["Contents", "Brachial plexus trunks, subclavian artery, supraclavicular lymph nodes"],
+      ["Divisions", "Omoclavicular triangle and occipital triangle"]
+    ],
+    "clinical": "Enlarged supraclavicular lymph nodes here may signal cancer spread from the lung, breast or abdomen, and the fossa is the site for supraclavicular brachial plexus blockade."
+  },
+  "lateral-region-of-neck": {
+    "summary": "The lateral part of the neck, corresponding to the posterior triangle, that lies behind the sternocleidomastoid and contains the brachial plexus, accessory nerve and subclavian vessels.",
+    "location": "It lies on the side of the neck between the posterior border of the sternocleidomastoid in front, the trapezius behind and the clavicle below.",
+    "structure": "It includes the greater supraclavicular fossa, the omoclavicular triangle and the occipital triangle, and is roofed by the investing layer of deep cervical fascia. The spinal accessory nerve crosses its roof, while the brachial plexus trunks, subclavian vessels and lymph nodes lie below.",
+    "function": "It gives passage to the nerves and vessels of the shoulder and upper limb between neck and axilla and is inspected for swellings in the posterior triangle.",
+    "details": [
+      ["Boundaries", "Posterior border of sternocleidomastoid, trapezius, clavicle"],
+      ["Subdivisions", "Greater supraclavicular fossa, omoclavicular triangle, occipital triangle"],
+      ["Deep structures", "Brachial plexus, subclavian vessels, accessory nerve, posterior cervical lymph nodes"]
+    ],
+    "clinical": "The accessory nerve runs superficially across the occipital triangle and is at risk during neck dissection or lymph node biopsy, with injury causing shoulder droop and weakness of trapezius."
+  },
+  "lesser-supraclavicular-fossa": {
+    "summary": "The small depression between the sternal and clavicular heads of sternocleidomastoid, just above the clavicle, which overlies the internal jugular vein.",
+    "location": "It sits at the base of the neck, between the two inferior heads of sternocleidomastoid and immediately above the medial end of the clavicle.",
+    "structure": "The gap between the sternal head medially and the clavicular head laterally leads down toward the sternoclavicular joint and the confluence of the internal jugular and subclavian veins. The internal jugular vein lies directly deep to the fossa.",
+    "function": "It marks the surface position of the internal jugular vein and the venous angle, guiding cannulation of the central veins.",
+    "details": [
+      ["Boundaries", "Sternal and clavicular heads of sternocleidomastoid"],
+      ["Deep structures", "Internal jugular vein, venous angle"],
+      ["Landmark", "Medial end of clavicle, sternoclavicular joint"]
+    ],
+    "clinical": "It is the standard surface landmark for internal jugular vein cannulation, the needle being directed toward the ipsilateral nipple deep to the fossa."
+  },
+  "sternocleidomastoid-region": {
+    "summary": "The surface region of the neck overlying the sternocleidomastoid muscle, running obliquely from the mastoid process to the sternum and clavicle and covering the carotid sheath.",
+    "location": "It extends diagonally across the side of the neck from the mastoid process behind the ear to the front of the manubrium and medial clavicle.",
+    "structure": "Its principal content is the sternocleidomastoid muscle, with its sternal and clavicular heads, crossed superficially by the external jugular vein and great auricular nerve. Deep to the muscle lie the carotid sheath and the accessory nerve in its upper part.",
+    "function": "It forms the boundary between anterior and lateral neck triangles, and its two heads provide the landmark for the internal jugular vein.",
+    "details": [
+      ["Boundaries", "Mastoid process and superior nuchal line above, manubrium and clavicle below"],
+      ["Contents", "Sternocleidomastoid muscle, external jugular vein, great auricular nerve"],
+      ["Deep relations", "Carotid sheath, accessory nerve"]
+    ],
+    "clinical": "Fibrosis or shortening of the muscle causes congenital torticollis with the head tilted toward the affected side, and the muscle is used as a landmark for internal jugular vein puncture and neck dissection."
+  },
+  "urogenital-region": {
+    "summary": "The anterior part of the perineum, containing the external genitalia and urethra and closed by the perineal membrane, and separated from the anal region behind by the interischial line.",
+    "location": "It lies between the thighs below the pelvic outlet, in front of a line joining the ischial tuberosities and behind the pubic symphysis.",
+    "structure": "The urogenital triangle is bounded by the pubic rami and ischial rami and closed by the perineal membrane, which separates a superficial pouch of skin and muscles from a deep pouch containing the external urethral sphincter. In the male it contains the root of the penis and the urethra, and in the female the clitoris, urethra and vestibule.",
+    "function": "It supports the urethra and external genitalia and gives attachment to the muscles that control urinary and sexual function.",
+    "details": [
+      ["Boundaries", "Pubic symphysis, ischiopubic rami, interischial line"],
+      ["Floor", "Perineal membrane"],
+      ["Contents", "Urethra, external genitalia, superficial and deep perineal pouches"]
+    ],
+    "clinical": "Obstetric perineal tears and episiotomy involve its posterior border, and the perineal membrane is a key landmark during urethral surgery."
+  },
+  "anal-region": {
+    "summary": "The posterior part of the perineum around the anal canal, containing the external anal sphincter and flanked by the fat-filled ischioanal fossae.",
+    "location": "It occupies the back of the perineum between the ischial tuberosities, behind the urogenital region and in front of the coccyx.",
+    "structure": "The anal aperture is surrounded by the external anal sphincter, with the internal sphincter and anal columns deeper. On each side lies the ischioanal fossa, which is packed with fat and traversed by the inferior rectal vessels and nerves.",
+    "function": "It maintains faecal continence through the anal sphincters and allows the anal canal to distend during defecation.",
+    "details": [
+      ["Boundaries", "Ischial tuberosities and sacrotuberous ligaments laterally, interischial line in front, coccyx behind"],
+      ["Contents", "Anal canal, internal and external anal sphincters, ischioanal fossae"],
+      ["Nerve supply", "Inferior rectal branches of the pudendal nerve"]
+    ],
+    "clinical": "Anal fissures, haemorrhoids and perianal abscesses occur here, and an abscess in the ischioanal fossa can track to the opposite side as a horseshoe abscess."
+  },
+  "inframammary-region": {
+    "summary": "The strip of the pectoral region at the lower border of the breast, centred on the inframammary fold where the breast meets the chest wall.",
+    "location": "It lies on the front of the chest immediately below the mammary region, over the fifth and sixth ribs and costal cartilages.",
+    "structure": "The skin here is tethered to the deep fascia to form the inframammary fold, which marks the inferior limit of the breast. Beneath the skin lie the lower fibres of pectoralis major, the serratus anterior and the upper rectus sheath.",
+    "function": "It defines the lower edge of the breast and acts as a landmark for positioning the breast on the chest wall.",
+    "details": [
+      ["Boundaries", "Inferior edge of the mammary region to the costal margin"],
+      ["Deep structures", "Pectoralis major, serratus anterior, upper rectus sheath"],
+      ["Landmark", "Inframammary fold"]
+    ],
+    "clinical": "The inframammary fold is the reference crease for breast surgery and mammography, and it is the site where inflammatory breast cancer may show skin oedema and a thickened fold."
+  },
+  "mammary-region": {
+    "summary": "The region of the breast on the front of the chest, containing the mammary gland, its ducts and supporting fat, and extending from the second to the sixth rib.",
+    "location": "It lies on the upper anterior chest over pectoralis major and serratus anterior, between the lateral border of the sternum and the midaxillary line.",
+    "structure": "The breast consists of 15 to 20 lobes of glandular tissue that drain by lactiferous ducts to the nipple, embedded in fat and fibrous tissue with suspensory ligaments. A tail of tissue extends toward the axilla, and the nipple and areola lie near its centre.",
+    "function": "In females it produces milk under hormonal control for feeding, while its axillary drainage and subcutaneous tissue are clinically important in both sexes.",
+    "details": [
+      ["Boundaries", "Second to sixth ribs, lateral sternal border to midaxillary line"],
+      ["Contents", "Mammary gland, lactiferous ducts, fat, suspensory ligaments, nipple and areola"],
+      ["Lymph drainage", "Mainly to axillary lymph nodes, with some to parasternal nodes"]
+    ],
+    "clinical": "Breast carcinoma arises most often in the upper outer quadrant, and its spread to axillary nodes is assessed from this region; skin dimpling or nipple retraction are key signs."
+  },
+  "pectoral-region": {
+    "summary": "The anterior chest wall region over the pectoralis major and minor muscles, extending from the clavicle to the costal margin and forming the front of the axilla.",
+    "location": "It covers the upper front of the thorax between the clavicle above and the lower costal margin below, from the sternum to the shoulder.",
+    "structure": "The pectoralis major forms the bulk of the region, with pectoralis minor and subclavius deep to it and the clavipectoral fascia surrounding the neurovascular structures. The region continues laterally into the axilla and is covered by skin and fascia.",
+    "function": "The muscles of the region adduct and medially rotate the arm and protract the shoulder, and pectoralis major assists in forced inspiration.",
+    "details": [
+      ["Boundaries", "Clavicle, sternum, costal margin, deltopectoral groove"],
+      ["Muscles", "Pectoralis major, pectoralis minor, subclavius"],
+      ["Deep structures", "Clavipectoral fascia, pectoral nerves, branches of thoracoacromial vessels"]
+    ],
+    "clinical": "Pectoralis major is used as a myocutaneous flap in reconstructive surgery, and its absence or weakness after nerve injury alters shoulder adduction."
+  },
+  "anterior-region-of-forearm": {
+    "summary": "The front of the forearm, between the lateral and medial borders, that contains the flexor and pronator muscles and the main neurovascular bundles of the forearm.",
+    "location": "It lies on the anterior aspect of the forearm between the radial (lateral) and ulnar (medial) borders, from the elbow to the wrist.",
+    "structure": "The region is organised into superficial and deep flexor layers, with pronator teres, flexor carpi radialis, palmaris longus and flexor carpi ulnaris acting on the elbow, wrist and digits. The radial and ulnar arteries and the median, ulnar and radial nerves travel between these layers.",
+    "function": "Its muscles flex and pronate the forearm, wrist and fingers, and the region is the surface site for feeling the radial and ulnar pulses.",
+    "details": [
+      ["Boundaries", "Lateral and medial borders of the forearm, elbow to wrist"],
+      ["Muscles", "Superficial and deep flexors and pronators of the forearm"],
+      ["Neurovascular structures", "Radial and ulnar arteries, median, ulnar and radial nerves"]
+    ],
+    "clinical": "The flexor compartment is subject to compartment syndrome after forearm fractures, and the median nerve passes through the carpal tunnel at its distal end."
+  },
+  "lateral-border-of-forearm": {
+    "summary": "The radial margin of the forearm, running from the lateral epicondyle to the radial styloid and forming the lateral limit of the anterior and posterior forearm regions.",
+    "location": "It runs along the outer side of the forearm from the lateral epicondyle of the humerus down to the radial styloid process.",
+    "structure": "The border is largely formed by the brachioradialis muscle in the upper part and by the subcutaneous shaft of the radius in the lower part. The radial artery and the superficial branch of the radial nerve travel close to it.",
+    "function": "It separates the flexor region from the extensor region and is the surface landmark for radial-sided forearm injuries.",
+    "details": [
+      ["Boundaries", "Lateral epicondyle to radial styloid"],
+      ["Muscles", "Brachioradialis above, extensor carpi radialis longus and brevis"],
+      ["Neurovascular relation", "Radial artery and superficial radial nerve"]
+    ],
+    "clinical": "The radial artery pulse at the wrist is felt along its distal part, and tenderness over it after a fall suggests a fracture of the distal radius."
+  },
+  "medial-border-of-forearm": {
+    "summary": "The ulnar margin of the forearm, running from the medial epicondyle to the ulnar head and styloid and separating the flexor and extensor regions along the subcutaneous ulna.",
+    "location": "It extends along the inner side of the forearm from the medial epicondyle of the humerus to the head and styloid of the ulna.",
+    "structure": "The upper part borders the flexor carpi ulnaris and the lower part follows the subcutaneous posterior border of the ulna. The ulnar artery and ulnar nerve lie just anterior to the border in the distal forearm.",
+    "function": "It marks the ulnar boundary of the forearm regions and is a reliable guide to the underlying ulna.",
+    "details": [
+      ["Boundaries", "Medial epicondyle to ulnar styloid"],
+      ["Muscles", "Flexor carpi ulnaris"],
+      ["Neurovascular relation", "Ulnar artery and ulnar nerve just anterior to the distal border"]
+    ],
+    "clinical": "The ulnar artery pulse is felt just lateral to the tendon of flexor carpi ulnaris near this border, and the subcutaneous ulna is exposed in a direct blow injury."
+  },
+  "posterior-region-of-forearm": {
+    "summary": "The back of the forearm, containing the extensor and supinator muscles and the posterior interosseous nerve, extending from the elbow to the wrist.",
+    "location": "It covers the posterior aspect of the forearm between the lateral and medial borders, from the elbow to the wrist.",
+    "structure": "It is divided into superficial and deep extensor layers, including extensor digitorum, extensor carpi radialis and ulnaris, and the supinator and abductor pollicis longus. The posterior interosseous nerve and artery run deeply between these layers, and the extensors pass under the extensor retinaculum at the wrist.",
+    "function": "Its muscles extend and supinate the wrist, fingers and thumb, allowing the hand to let go and to be positioned in space.",
+    "details": [
+      ["Boundaries", "Lateral and medial borders of forearm, elbow to wrist"],
+      ["Muscles", "Superficial and deep extensors and supinator"],
+      ["Nerve supply", "Posterior interosseous branch of the radial nerve"]
+    ],
+    "clinical": "Injury to the posterior interosseous nerve causes weakness of finger and thumb extension without sensory loss, and extensor tenosynovitis is common over the back of the wrist."
+  },
+  "posterior-region-of-arm": {
+    "summary": "The back of the upper arm over the triceps brachii, containing the radial nerve and deep brachial artery in the spiral groove of the humerus.",
+    "location": "It lies behind the upper arm between the shoulder and the elbow, over the posterior compartment.",
+    "structure": "The triceps brachii occupies the region with its long, lateral and medial heads, and the radial nerve and deep brachial vessels wind in the spiral groove against the humerus. The region is bounded below by the olecranon.",
+    "function": "The triceps extends the elbow against resistance, and the region gives the site for examining triceps tone and the triceps reflex.",
+    "details": [
+      ["Boundaries", "Shoulder to olecranon, between medial and lateral intermuscular septa"],
+      ["Muscles", "Triceps brachii"],
+      ["Neurovascular structures", "Radial nerve and deep brachial artery in the radial groove"]
+    ],
+    "clinical": "A midshaft fracture of the humerus may damage the radial nerve in the spiral groove, causing wrist drop with weakness of triceps distal to the injury."
+  },
+  "anterior-region-of-arm": {
+    "summary": "The front of the upper arm, containing the biceps brachii, brachialis and coracobrachialis, together with the brachial artery and median nerve.",
+    "location": "It lies on the anterior aspect of the upper arm between the shoulder and the elbow, from the axilla to the cubital fossa.",
+    "structure": "The region holds the three flexor muscles, with biceps brachii superficially, brachialis deep to it and coracobrachialis superomedially. The brachial artery and median nerve pass down it, with the median nerve initially lateral then medial to the artery, while the ulnar nerve passes off medially.",
+    "function": "Its muscles flex the elbow and supinate the forearm, and the biceps tendon is the inner guide to the cubital fossa.",
+    "details": [
+      ["Boundaries", "Anterior axillary fold to elbow, medial and lateral bicipital grooves"],
+      ["Muscles", "Biceps brachii, brachialis, coracobrachialis"],
+      ["Neurovascular structures", "Brachial artery, median nerve, musculocutaneous nerve"]
+    ],
+    "clinical": "The brachial pulse and blood pressure cuff are applied in its lower part, and rupture of the long head of biceps produces a popeye bulge that changes its contour."
+  },
+  "lateral-bicipital-groove": {
+    "summary": "The shallow vertical skin groove lateral to the biceps brachii on the front of the arm, overlying the radial nerve, brachioradialis and cephalic vein.",
+    "location": "It runs down the outer side of the front of the upper arm, lateral to the biceps brachii, toward the lateral aspect of the cubital fossa.",
+    "structure": "The groove lies between the lateral border of biceps brachii medially and brachioradialis and the deltoid insertion laterally. The cephalic vein travels along it superficially, with the deep brachial artery and radial nerve deeper.",
+    "function": "It is a surface landmark for locating the cephalic vein and for separating the anterior from the posterior compartment of the arm.",
+    "details": [
+      ["Boundaries", "Lateral border of biceps brachii, brachioradialis and deltoid insertion"],
+      ["Contents", "Cephalic vein superficially, radial and deep brachial vessels, radial nerve deeply"],
+      ["Landmark", "Leads distally to the lateral side of the cubital fossa"]
+    ],
+    "clinical": "The cephalic vein in this groove is often used for cutdown or cannulation, and the groove is the surgical plane used in anterolateral approaches to the humerus."
+  },
+  "medial-bicipital-groove": {
+    "summary": "The groove on the front of the arm between biceps brachii and triceps, over which the brachial pulse is felt and the median nerve and brachial vessels run.",
+    "location": "It lies along the medial side of the upper arm, between the medial border of biceps brachii and the triceps, from the axilla to the cubital fossa.",
+    "structure": "The groove is bounded laterally by biceps brachii and posteromedially by triceps, with the brachial fascia forming its roof. The brachial artery, median nerve and basilic vein run in it, and the ulnar nerve passes behind the medial epicondyle near its lower end.",
+    "function": "It is the standard surface site for feeling the brachial pulse and placing the stethoscope over the brachial artery during blood pressure measurement.",
+    "details": [
+      ["Boundaries", "Medial border of biceps brachii, triceps"],
+      ["Contents", "Brachial artery, median nerve, basilic vein"],
+      ["Landmark", "Leads distally to the medial side of the cubital fossa"]
+    ],
+    "clinical": "Brachial pulse palpation for cardiopulmonary resuscitation and blood pressure measurement is performed here, and the groove guides surgical exposure of the brachial artery."
+  },
+  "anterior-region-of-wrist": {
+    "summary": "The palmar surface of the wrist, containing the flexor retinaculum, carpal tunnel and radial artery, and transmitting the long flexor tendons into the hand.",
+    "location": "It lies on the front of the wrist between the distal forearm and the palm, bounded laterally by the radial and medially by the ulnar borders.",
+    "structure": "The flexor retinaculum bridges the carpal arch to form the carpal tunnel, through which pass the median nerve and the nine flexor tendons of the digits. Superficial to it lie the tendons of flexor carpi radialis and palmaris longus, with the radial artery lateral and ulnar nerve medial.",
+    "function": "It allows the flexor tendons to glide into the hand without bowstringing and is the surface site for the radial pulse and the carpal tunnel.",
+    "details": [
+      ["Boundaries", "Distal forearm above, palm below, radial and ulnar borders"],
+      ["Roof", "Flexor retinaculum and palmar carpal ligament"],
+      ["Contents", "Median nerve, flexor tendons, radial artery laterally"]
+    ],
+    "clinical": "Carpal tunnel syndrome produces numbness in the radial three and a half digits and wasting of the thenar eminence, while the radial artery pulse is felt laterally here."
+  },
+  "posterior-region-of-wrist": {
+    "summary": "The back of the wrist, where the extensor tendons run beneath the extensor retinaculum and the anatomical snuffbox marks the radial artery and scaphoid.",
+    "location": "It lies on the dorsal aspect of the wrist between the distal radius and ulna and the bones of the hand.",
+    "structure": "The extensor retinaculum forms fibrous compartments that hold the extensor tendons in place, including those of extensor digitorum and the thumb. The anatomical snuffbox is a small depression on its radial side bounded by the tendons of abductor pollicis longus and extensor pollicis longus.",
+    "function": "It keeps the extensor tendons from bowstringing at the wrist and is a surface landmark for the scaphoid and the radial artery.",
+    "details": [
+      ["Boundaries", "Distal radius and ulna above, carpal bones and metacarpal bases below"],
+      ["Roof", "Extensor retinaculum forming six compartments"],
+      ["Landmarks", "Anatomical snuffbox, extensor tendons, dorsal carpal tubercle"]
+    ],
+    "clinical": "Tenderness in the anatomical snuffbox suggests a scaphoid fracture, and dorsal wrist ganglion cysts are a common swelling in this region."
+  }
+}

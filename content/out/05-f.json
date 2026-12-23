@@ -1,0 +1,350 @@
+{
+  "adductor-brevis": {
+    "summary": "Adductor brevis is a triangular muscle of the medial thigh that adducts and flexes the hip and lies deep to pectineus and adductor longus.",
+    "location": "It lies in the upper medial thigh deep to pectineus and adductor longus, superficial to adductor magnus and lateral to gracilis.",
+    "structure": "It arises by a narrow origin from the outer surfaces of the body and inferior ramus of the pubis between gracilis and obturator externus, and widens to insert into the upper part of the linea aspera lateral to pectineus and above adductor longus.",
+    "function": "It adducts and flexes the hip and helps stabilise the pelvis during standing and walking.",
+    "details": [
+      ["Origin", "Body of the pubis and inferior pubic ramus between gracilis and obturator externus."],
+      ["Insertion", "Upper part of the linea aspera, lateral to pectineus and above adductor longus."],
+      ["Nerve supply", "Anterior and posterior branches of the obturator nerve (L2 to L4)."],
+      ["Blood supply", "Obturator and deep femoral arteries."],
+      ["Action", "Adducts and flexes the hip."]
+    ],
+    "clinical": "It is divided between the anterior and posterior branches of the obturator nerve, making it a useful landmark for obturator nerve blocks; it is also one of the muscles released in adductor spasticity surgery."
+  },
+  "adductor-longus": {
+    "summary": "Adductor longus is a fan-shaped muscle of the medial thigh that adducts and laterally rotates the hip and forms the medial wall of the femoral triangle.",
+    "location": "It lies in the upper medial thigh from the body of the pubis to the middle of the linea aspera, medial to pectineus and lateral to gracilis.",
+    "structure": "It arises from the body of the pubis just below the pubic crest and lateral to the pubic symphysis, and inserts into the middle third of the medial lip of the linea aspera.",
+    "function": "It adducts and laterally rotates the thigh and can produce some flexion of the hip.",
+    "details": [
+      ["Origin", "Body of the pubis inferior to the pubic crest and lateral to the pubic symphysis."],
+      ["Insertion", "Middle third of the medial lip of the linea aspera."],
+      ["Nerve supply", "Obturator nerve (L2 to L4), usually its anterior division."],
+      ["Blood supply", "Deep femoral and obturator arteries."],
+      ["Action", "Adducts and laterally rotates the thigh and flexes the hip."]
+    ],
+    "clinical": "It is the most commonly injured adductor in athletes with groin pain, and its tendon is a landmark for palpating the femoral artery and for adductor tenotomy in cerebral palsy."
+  },
+  "adductor-magnus": {
+    "summary": "Adductor magnus is the largest muscle of the medial thigh, with an adductor part that adducts and flexes the hip and a hamstring part that extends it.",
+    "location": "It lies on the medial and posterior side of the thigh deep to adductor longus and brevis, from the ischiopubic ramus and ischial tuberosity to the linea aspera and adductor tubercle.",
+    "structure": "Its pubofemoral part arises from the ischiopubic ramus and inserts into the linea aspera and medial supracondylar line, while its ischiocondylar part arises from the ischial tuberosity and inserts into the adductor tubercle on the medial condyle; the gap between the parts is the adductor hiatus.",
+    "function": "The adductor part adducts and flexes the hip, while the hamstring part extends the hip and stabilises the knee.",
+    "details": [
+      ["Origin", "Inferior pubic ramus, ischial ramus and ischial tuberosity."],
+      ["Insertion", "Linea aspera, medial supracondylar line and adductor tubercle of the femur."],
+      ["Nerve supply", "Obturator nerve for the adductor part and tibial part of the sciatic nerve for the hamstring part."],
+      ["Blood supply", "Deep femoral and medial circumflex femoral arteries."],
+      ["Action", "Adducts and flexes the hip, and extends the hip through the hamstring part."]
+    ],
+    "clinical": "Its tendinous opening, the adductor hiatus, transmits the femoral vessels into the popliteal fossa and is a landmark in vascular surgery; the muscle is also a common site of myotendinous strain in athletes."
+  },
+  "adductor-minimus": {
+    "summary": "Adductor minimus is the small flat upper lateral part of adductor magnus that adducts and laterally rotates the femur.",
+    "location": "It lies at the upper medial thigh as the most superior and lateral portion of adductor magnus, between the inferior pubic ramus and the linea aspera.",
+    "structure": "It arises from the inferior ramus of the pubis and inserts into the medial lip of the linea aspera and the back of the femur, crossing the proximal part of the rest of adductor magnus.",
+    "function": "It adducts and laterally rotates the femur and assists hip flexion.",
+    "details": [
+      ["Origin", "Inferior ramus of the pubis."],
+      ["Insertion", "Medial lip of the linea aspera on the posterior femur."],
+      ["Nerve supply", "Obturator nerve, with a contribution from the tibial part of the sciatic nerve."],
+      ["Blood supply", "Obturator and deep femoral arteries."],
+      ["Action", "Adducts and laterally rotates the femur."]
+    ],
+    "clinical": "It is often regarded as part of adductor magnus rather than a separate muscle, and is encountered in adductor release surgery and in approaches to the proximal femur."
+  },
+  "pectineus-muscle": {
+    "summary": "Pectineus is a flat quadrangular muscle of the upper medial thigh that flexes and adducts the hip and forms part of the floor of the femoral triangle.",
+    "location": "It lies at the top of the medial thigh from the pectineal line of the pubis to the pectineal line of the femur, medial to psoas major and lateral to adductor longus.",
+    "structure": "It arises from the pectineal line of the pubis and a little bone in front of it between the iliopectineal eminence and pubic tubercle, and passes downward, backward and laterally to insert into the pectineal line of the femur from the lesser trochanter to the linea aspera.",
+    "function": "It flexes and adducts the hip, with the flexion being its main action.",
+    "details": [
+      ["Origin", "Pectineal line of the pubis and adjacent bone."],
+      ["Insertion", "Pectineal line of the femur from the lesser trochanter to the linea aspera."],
+      ["Nerve supply", "Femoral nerve (L2 and L3), with an occasional accessory obturator contribution."],
+      ["Blood supply", "Medial circumflex femoral and obturator arteries."],
+      ["Action", "Flexes and adducts the hip."]
+    ],
+    "clinical": "It forms the medial part of the floor of the femoral triangle, so it is separated from the femoral vessels by fascia; it is sometimes released in groin pain related to hip adductor tightness."
+  },
+  "abductor-digiti-minimi-of-foot": {
+    "summary": "Abductor digiti minimi of the foot lies along the outer border of the sole and abducts and flexes the little toe at its metatarsophalangeal joint.",
+    "location": "It runs along the lateral border of the sole from the calcaneus to the fifth toe, covered by the lateral part of the plantar aponeurosis and skin.",
+    "structure": "It arises by a broad origin from the lateral and medial processes of the calcaneal tuberosity, the under surface of the calcaneus and the plantar aponeurosis, and its tendon glides over the base of the fifth metatarsal to insert with flexor digiti minimi into the lateral side of the base of the first phalanx of the fifth toe.",
+    "function": "It abducts and flexes the fifth toe at the metatarsophalangeal joint and helps maintain the lateral longitudinal arch.",
+    "details": [
+      ["Origin", "Lateral and medial processes of the calcaneal tuberosity, under surface of the calcaneus and plantar aponeurosis."],
+      ["Insertion", "Lateral side of the base of the first phalanx of the fifth toe."],
+      ["Nerve supply", "Lateral plantar nerve (S2, S3)."],
+      ["Blood supply", "Lateral plantar artery."],
+      ["Action", "Abducts and flexes the fifth toe."]
+    ],
+    "clinical": "It is often the site of insertional pain or small accessory ossicles at the base of the fifth metatarsal, and it is commonly injured or stretched in chronic lateral ankle instability."
+  },
+  "abductor-hallucis": {
+    "summary": "Abductor hallucis is the most medial intrinsic muscle of the sole and abducts and flexes the great toe at the metatarsophalangeal joint.",
+    "location": "It lies along the medial border of the sole from the calcaneus to the first metatarsophalangeal joint, forming the medial prominence of the instep.",
+    "structure": "It arises from the medial process of the calcaneal tuberosity, the flexor retinaculum and the plantar aponeurosis, and its tendon joins the medial head of flexor hallucis brevis to insert into the medial side of the base of the first proximal phalanx and its sesamoid.",
+    "function": "It abducts and flexes the great toe and supports the medial longitudinal arch.",
+    "details": [
+      ["Origin", "Medial process of the calcaneal tuberosity, flexor retinaculum and plantar aponeurosis."],
+      ["Insertion", "Medial side of the base of the first proximal phalanx of the great toe and related sesamoid."],
+      ["Nerve supply", "Medial plantar nerve (S1, S2)."],
+      ["Blood supply", "Medial plantar artery."],
+      ["Action", "Abducts and flexes the great toe."]
+    ],
+    "clinical": "It forms the distal roof of the tarsal tunnel, and hypertrophy or entrapment of the medial plantar nerve between its deep surface and the muscle is a cause of medial foot pain in athletes."
+  },
+  "dorsal-interossei-muscles-of-foot": {
+    "summary": "The four dorsal interossei of the foot are bipennate muscles between the metatarsals that abduct the toes away from the second toe and flex the metatarsophalangeal joints.",
+    "location": "They lie in the fourth layer of the sole between the metatarsal bones, deep to the long extensor tendons and dorsal to the plantar interossei.",
+    "structure": "Each arises by two heads from the sides of adjacent metatarsals and passes to a central tendon that inserts into the bases of the proximal phalanges of the second to fourth toes and the extensor expansions; the first inserts medially on the second toe and the others laterally on the second, third and fourth toes.",
+    "function": "They abduct the toes at the metatarsophalangeal joints, with the second toe as the midline, and flex the metatarsophalangeal joints.",
+    "details": [
+      ["Origin", "Sides of adjacent metatarsal bones."],
+      ["Insertion", "Bases of the proximal phalanges of toes 2 to 4 and the extensor expansions."],
+      ["Nerve supply", "Lateral plantar nerve (S2, S3), mainly its deep branch."],
+      ["Blood supply", "Dorsal and plantar metatarsal arteries."],
+      ["Action", "Abduct the toes and flex the metatarsophalangeal joints."]
+    ],
+    "clinical": "They help maintain the transverse and longitudinal arches and control toe position during vigorous activity; they are small and rarely injured in isolation."
+  },
+  "extensor-digitorum-brevis": {
+    "summary": "Extensor digitorum brevis is a muscle on the upper surface of the foot that extends the first four toes and assists extension of the second to fourth toes.",
+    "location": "It lies on the dorsolateral aspect of the foot deep to the long extensor tendons, over the sinus tarsi and cuboid.",
+    "structure": "It arises from the forepart of the upper and lateral surface of the calcaneus, the interosseous talocalcaneal ligament and the stem of the inferior extensor retinaculum, and ends in four tendons; the medial part, extensor hallucis brevis, goes to the great toe and the other three join the extensor digitorum longus tendons.",
+    "function": "It extends the first four toes at the metatarsophalangeal joints and assists extension of the second to fourth toes at the interphalangeal joints.",
+    "details": [
+      ["Origin", "Upper and lateral surface of the calcaneus, interosseous talocalcaneal ligament and stem of the inferior extensor retinaculum."],
+      ["Insertion", "Proximal phalanx of the great toe and lateral sides of the extensor digitorum longus tendons for toes 2 to 4."],
+      ["Nerve supply", "Lateral terminal branch of the deep fibular nerve (L4, L5)."],
+      ["Blood supply", "Dorsalis pedis artery."],
+      ["Action", "Extends the first four toes."]
+    ],
+    "clinical": "It is the only muscle belly on the dorsum of the foot and can be mistaken for a soft tissue mass; its lateral part is checked on examination for L5 nerve function."
+  },
+  "extensor-hallucis-brevis": {
+    "summary": "Extensor hallucis brevis is the medial part of extensor digitorum brevis that extends the great toe at the metatarsophalangeal joint.",
+    "location": "It lies on the dorsomedial aspect of the foot deep to the extensor hallucis longus tendon, over the medial tarsal bones.",
+    "structure": "It arises from the calcaneus and stem of the inferior extensor retinaculum as part of extensor digitorum brevis, and its tendon crosses the dorsalis pedis artery to insert into the dorsal surface of the base of the proximal phalanx of the great toe.",
+    "function": "It extends the great toe at the metatarsophalangeal joint.",
+    "details": [
+      ["Origin", "Anterior and lateral surface of the calcaneus and stem of the inferior extensor retinaculum."],
+      ["Insertion", "Dorsal surface of the base of the proximal phalanx of the great toe."],
+      ["Nerve supply", "Lateral terminal branch of the deep fibular nerve (L5, S1)."],
+      ["Blood supply", "Dorsalis pedis artery."],
+      ["Action", "Extends the great toe at the metatarsophalangeal joint."]
+    ],
+    "clinical": "It is often regarded as part of extensor digitorum brevis rather than a separate muscle; its tendon crosses the dorsalis pedis pulse and is used as an anatomical landmark on the dorsum of the foot."
+  },
+  "flexor-digiti-minimi-of-foot": {
+    "summary": "Flexor digiti minimi of the foot is a small intrinsic muscle on the lateral sole that flexes the little toe at the metatarsophalangeal joint.",
+    "location": "It lies on the lateral border of the sole beneath the fifth metatarsal, medial to abductor digiti minimi.",
+    "structure": "It arises from the base of the fifth metatarsal and the sheath of fibularis longus and inserts on the lateral side of the base of the first phalanx of the fifth toe.",
+    "function": "It flexes the little toe at the metatarsophalangeal joint and helps maintain the lateral longitudinal arch.",
+    "details": [
+      ["Origin", "Base of the fifth metatarsal and sheath of fibularis longus."],
+      ["Insertion", "Lateral side of the base of the first phalanx of the fifth toe."],
+      ["Nerve supply", "Lateral plantar nerve (S2, S3)."],
+      ["Blood supply", "Lateral plantar artery."],
+      ["Action", "Flexes the little toe at the metatarsophalangeal joint."]
+    ],
+    "clinical": "It is one of the hypothenar muscles of the foot; deeper fibres have been described as a separate opponens digiti quinti, and the muscle is not a usual source of specific pathology."
+  },
+  "flexor-digitorum-brevis": {
+    "summary": "Flexor digitorum brevis is the central muscle of the first layer of the sole that flexes the middle phalanges of the four lesser toes.",
+    "location": "It lies in the middle of the sole just deep to the central part of the plantar aponeurosis, over the second layer of foot muscles.",
+    "structure": "It arises from the medial process of the calcaneal tuberosity, the central plantar aponeurosis and adjacent septa, and divides into four tendons that split around the flexor digitorum longus tendons and insert into the sides of the middle phalanges of the second to fifth toes.",
+    "function": "It flexes the proximal interphalangeal joints of the lesser toes and helps support the longitudinal arch.",
+    "details": [
+      ["Origin", "Medial process of the calcaneal tuberosity, central plantar aponeurosis and intermuscular septa."],
+      ["Insertion", "Sides of the middle phalanges of the second to fifth toes."],
+      ["Nerve supply", "Medial plantar nerve (S1, S2)."],
+      ["Blood supply", "Medial and lateral plantar arteries."],
+      ["Action", "Flexes the lesser toes and supports the longitudinal arch."]
+    ],
+    "clinical": "It is analogous to flexor digitorum superficialis in the hand; its tendon to the fifth toe may be absent or replaced by a small variant muscle."
+  },
+  "lateral-head-of-flexor-hallucis-brevis": {
+    "summary": "The lateral head of flexor hallucis brevis is one of two bellies of the short great toe flexor that inserts with a sesamoid into the lateral side of the proximal phalanx.",
+    "location": "It lies in the medial forefoot on the lateral side of the first metatarsophalangeal joint, lateral to the medial head and deep to the tendon of flexor hallucis longus.",
+    "structure": "It arises from the lateral side of the cuboid and lateral cuneiform and passes forward to insert into the lateral side of the base of the first phalanx of the great toe, with a sesamoid bone in its tendon, blending with the adductor hallucis.",
+    "function": "It flexes the great toe at the metatarsophalangeal joint and supports the first metatarsal head.",
+    "details": [
+      ["Origin", "Lateral side of the cuboid and lateral cuneiform."],
+      ["Insertion", "Lateral side of the base of the first phalanx of the great toe with a sesamoid bone."],
+      ["Nerve supply", "Lateral plantar nerve (S2, S3)."],
+      ["Blood supply", "Lateral plantar artery."],
+      ["Action", "Flexes the great toe at the metatarsophalangeal joint."]
+    ],
+    "clinical": "The sesamoid in its tendon can develop sesamoiditis or stress fracture, and the head is involved in hallux valgus deformity as the metatarsal head shifts medially."
+  },
+  "lumbrical-muscles-of-foot": {
+    "summary": "The four lumbrical muscles of the foot are small muscles attached to the tendons of flexor digitorum longus that flex the toes and extend their interphalangeal joints.",
+    "location": "They lie in the sole of the foot in the second layer, between and alongside the tendons of flexor digitorum longus.",
+    "structure": "They arise from the tendons of flexor digitorum longus, the first unipennate and the others bipennate, and insert into the extensor expansions of the second to fifth toes.",
+    "function": "They flex the metatarsophalangeal joints and extend the interphalangeal joints of the lesser toes.",
+    "details": [
+      ["Origin", "Tendons of flexor digitorum longus."],
+      ["Insertion", "Extensor expansions of the second to fifth toes."],
+      ["Nerve supply", "First lumbrical by the medial plantar nerve; remaining three by the lateral plantar nerve."],
+      ["Action", "Flex the metatarsophalangeal joints and extend the interphalangeal joints."]
+    ],
+    "clinical": "They are the foot counterpart of the lumbrical muscles of the hand and are assessed in claw toe deformity, where imbalance between intrinsic and long muscles contributes to toe curling."
+  },
+  "medial-head-of-flexor-hallucis-brevis": {
+    "summary": "The medial head of flexor hallucis brevis is the medial belly of the short great toe flexor, blending with abductor hallucis and inserting with a sesamoid into the medial proximal phalanx.",
+    "location": "It lies in the medial forefoot on the medial side of the first metatarsophalangeal joint, medial to the lateral head and deep to the tendon of flexor hallucis longus.",
+    "structure": "It arises from the medial side of the plantar surface of the cuneiforms and the tibialis posterior tendon and passes forward to insert into the medial side of the base of the first phalanx of the great toe with a sesamoid bone, blending with abductor hallucis.",
+    "function": "It flexes the great toe at the metatarsophalangeal joint and supports the medial side of the first metatarsal head.",
+    "details": [
+      ["Origin", "Medial side of the plantar surface of the cuneiforms and tibialis posterior tendon."],
+      ["Insertion", "Medial side of the base of the first phalanx of the great toe with a sesamoid bone."],
+      ["Nerve supply", "Medial plantar nerve (S1, S2)."],
+      ["Blood supply", "Medial plantar artery."],
+      ["Action", "Flexes the great toe at the metatarsophalangeal joint."]
+    ],
+    "clinical": "Its sesamoid can become inflamed or fractured in runners, and the medial head is affected by hallux valgus and by sesamoiditis under the first metatarsal head."
+  },
+  "oblique-head-of-adductor-hallucis": {
+    "summary": "The oblique head of adductor hallucis is a thick oblique muscle of the sole that adducts the great toe and joins the lateral head of flexor hallucis brevis.",
+    "location": "It lies in the central sole beneath the first to fourth metatarsals, crossing obliquely from the lateral tarsus toward the great toe.",
+    "structure": "It arises from the bases of the second, third and fourth metatarsals and the sheath of fibularis longus, and inserts with the lateral head of flexor hallucis brevis into the lateral side of the base of the first phalanx of the great toe.",
+    "function": "It adducts the great toe, assists in flexing it at the metatarsophalangeal joint and supports the transverse arch.",
+    "details": [
+      ["Origin", "Bases of the second, third and fourth metatarsals and sheath of fibularis longus."],
+      ["Insertion", "Lateral side of the base of the first phalanx of the great toe, with the lateral head of flexor hallucis brevis."],
+      ["Nerve supply", "Deep branch of the lateral plantar nerve (S2, S3)."],
+      ["Blood supply", "Plantar metatarsal arteries."],
+      ["Action", "Adducts and flexes the great toe."]
+    ],
+    "clinical": "It is one of the intrinsic muscles affected in hallux valgus, where the balance between adductor and abductor forces contributes to the deformity."
+  },
+  "opponens-digiti-minimi-muscle-of-foot": {
+    "summary": "The opponens digiti minimi of the foot is an inconstant muscle slip described in the lateral sole that may draw the fifth metatarsal medially, but it is not a constant human muscle.",
+    "location": "When present it lies on the lateral side of the sole deep to flexor digiti minimi, near the base and shaft of the fifth metatarsal.",
+    "structure": "It is usually described as the deeper fibres of flexor digiti minimi of the foot that insert into the lateral part of the distal half of the fifth metatarsal rather than into the phalanx, and is absent or fused with that muscle in many people.",
+    "function": "It is thought to oppose the little toe by drawing the fifth metatarsal medially and flexing its base.",
+    "details": [
+      ["Origin", "Base of the fifth metatarsal and sheath of fibularis longus, with flexor digiti minimi."],
+      ["Insertion", "Lateral part of the distal half of the fifth metatarsal when present."],
+      ["Nerve supply", "Lateral plantar nerve (S2, S3)."],
+      ["Action", "Draws the fifth metatarsal medially when present."]
+    ],
+    "clinical": "It is an anatomical variant rather than a constant muscle, so it is not a target of surgery and is rarely identified separately on imaging."
+  },
+  "plantar-interossei-muscles": {
+    "summary": "The plantar interossei are three unipennate muscles of the sole that adduct the third to fifth toes toward the second toe and flex their metatarsophalangeal joints.",
+    "location": "They lie in the fourth layer of the sole between the metatarsal bones, on the medial sides of the third to fifth metatarsals.",
+    "structure": "They arise from the medial aspects of the third, fourth and fifth metatarsals and pass along the toes to insert into the bases of the proximal phalanges of the third, fourth and fifth toes and the extensor expansions.",
+    "function": "They adduct the third to fifth toes toward the second toe, flex the metatarsophalangeal joints and support the transverse arch.",
+    "details": [
+      ["Origin", "Medial aspects of the third, fourth and fifth metatarsals."],
+      ["Insertion", "Medial sides of the bases of the proximal phalanges of the third to fifth toes."],
+      ["Nerve supply", "Lateral plantar nerve (S2, S3)."],
+      ["Blood supply", "Plantar metatarsal arteries."],
+      ["Action", "Adduct the third to fifth toes and flex the metatarsophalangeal joints."]
+    ],
+    "clinical": "Together with the dorsal interossei they stabilise the toes during gait; imbalance in their action is part of claw toe deformity."
+  },
+  "quadratus-plantae-muscle": {
+    "summary": "Quadratus plantae is a two-headed muscle of the second layer of the sole that straightens the pull of flexor digitorum longus and flexes the lesser toes.",
+    "location": "It lies in the sole between the calcaneus and the tendons of flexor digitorum longus, deep to the first layer muscles and separated from them by the lateral plantar vessels and nerve.",
+    "structure": "It arises by a medial muscular head from the medial surface of the calcaneus and a lateral tendinous head from the lateral border of the calcaneus and long plantar ligament, and inserts into the lateral margin of the flexor digitorum longus tendon.",
+    "function": "It corrects the oblique pull of flexor digitorum longus so that the toes flex straight and assists flexion of the second to fifth toes.",
+    "details": [
+      ["Origin", "Medial surface and lateral border of the calcaneus and long plantar ligament."],
+      ["Insertion", "Lateral margin of the tendon of flexor digitorum longus."],
+      ["Nerve supply", "Lateral plantar nerve (S1, S2)."],
+      ["Blood supply", "Lateral plantar artery."],
+      ["Action", "Assists flexion of the lesser toes and straightens their pull."]
+    ],
+    "clinical": "It is one of the few foot muscles with no homologue in the hand; its lateral head may be absent, and it is not a common site of specific injury."
+  },
+  "transverse-head-of-adductor-hallucis": {
+    "summary": "The transverse head of adductor hallucis is a narrow flat fascicle across the forefoot that adducts the great toe and helps support the transverse arch.",
+    "location": "It lies in the distal sole deep to the tendons to the toes, across the metatarsophalangeal joints of the third to fifth toes.",
+    "structure": "It arises from the plantar metatarsophalangeal ligaments of the third, fourth and fifth toes and from the superficial transverse metatarsal ligament, and inserts into the lateral side of the base of the first phalanx of the great toe blending with the oblique head.",
+    "function": "It adducts the great toe and pulls the metatarsal heads together to support the transverse arch.",
+    "details": [
+      ["Origin", "Plantar metatarsophalangeal ligaments of toes 3 to 5 and superficial transverse metatarsal ligament."],
+      ["Insertion", "Lateral side of the base of the first phalanx of the great toe."],
+      ["Nerve supply", "Deep branch of the lateral plantar nerve (S2, S3)."],
+      ["Blood supply", "Plantar metatarsal arteries."],
+      ["Action", "Adducts the great toe and supports the transverse arch."]
+    ],
+    "clinical": "It contributes to the pull that worsens hallux valgus when the balance of intrinsic muscles is lost, and it is released in some forefoot reconstructive procedures."
+  },
+  "calcaneal-tendon": {
+    "summary": "The calcaneal tendon, or Achilles tendon, is the thickest tendon in the body, connecting gastrocnemius, soleus and plantaris to the calcaneus to plantarflex the ankle.",
+    "location": "It lies at the back of the lower leg from the mid calf to the calcaneal tuberosity, covered by skin and fascia and with the small saphenous vein and sural nerve nearby.",
+    "structure": "It begins near the middle of the calf from the gastrocnemius and soleus aponeuroses, receives muscle fibres from soleus almost to its lower end, and inserts into the middle part of the back of the calcaneus; its narrowest part is about 4 cm above the insertion and a bursa lies between it and the upper calcaneus.",
+    "function": "It transmits the pull of the calf muscles to plantarflex the ankle in walking, running and jumping, and the gastrocnemius part also flexes the knee.",
+    "details": [
+      ["Origin", "Aponeuroses of gastrocnemius, soleus and plantaris."],
+      ["Insertion", "Middle part of the posterior surface of the calcaneus."],
+      ["Nerve supply", "Tibial nerve (S1, S2) via the calf muscles."],
+      ["Blood supply", "Recurrent branch of the posterior tibial artery and branches from surrounding muscles."],
+      ["Action", "Plantarflexes the ankle."]
+    ],
+    "clinical": "The tendon ruptures typically 2 to 6 cm above its insertion in middle-aged sports people, producing a palpable gap and a positive Thompson squeeze test; it is also a site of tendinopathy and xanthomas."
+  },
+  "flexor-digitorum-longus": {
+    "summary": "Flexor digitorum longus is a deep posterior compartment muscle of the leg that flexes the second to fifth toes and assists plantarflexion and inversion of the foot.",
+    "location": "It lies on the tibial side of the deep posterior compartment of the leg, medial to tibialis posterior and flexor hallucis longus, with its tendon passing behind the medial malleolus into the sole.",
+    "structure": "It arises from the posterior surface of the tibia below the soleal line and from the fascia over tibialis posterior, and its tendon passes through the tarsal tunnel, crosses the flexor hallucis longus tendon in the sole and divides into four tendons for the second to fifth toes.",
+    "function": "It flexes the distal interphalangeal joints of the lesser toes, assists plantarflexion and inversion of the foot and helps support the longitudinal arch.",
+    "details": [
+      ["Origin", "Posterior surface of the tibia below the soleal line and fascia over tibialis posterior."],
+      ["Insertion", "Bases of the distal phalanges of the second to fifth toes."],
+      ["Nerve supply", "Tibial nerve (S1, S2)."],
+      ["Blood supply", "Posterior tibial artery."],
+      ["Action", "Flexes the lesser toes and plantarflexes and inverts the foot."]
+    ],
+    "clinical": "Its tendon is at risk in tarsal tunnel syndrome, and the knot of Henry refers to its crossing with the flexor hallucis longus tendon in the sole."
+  },
+  "flexor-hallucis-longus": {
+    "summary": "Flexor hallucis longus is a deep posterior compartment muscle of the leg that flexes the great toe and is important for push-off in walking and running.",
+    "location": "It lies on the fibular side of the deep posterior compartment of the leg, lateral to tibialis posterior and flexor digitorum longus, with its tendon passing behind the medial malleolus and under the sustentaculum tali.",
+    "structure": "It arises from the inferior two thirds of the posterior fibula, the interosseous membrane and adjacent septa, and its tendon runs through the tarsal tunnel, in a groove on the talus and under the sustentaculum tali, to insert into the base of the distal phalanx of the great toe.",
+    "function": "It flexes the great toe at the interphalangeal and metatarsophalangeal joints and plantarflexes the ankle, supporting the medial longitudinal arch.",
+    "details": [
+      ["Origin", "Inferior two thirds of the posterior surface of the fibula, interosseous membrane and adjacent septa."],
+      ["Insertion", "Base of the distal phalanx of the great toe."],
+      ["Nerve supply", "Tibial nerve (S1, S2)."],
+      ["Blood supply", "Fibular and posterior tibial arteries."],
+      ["Action", "Flexes the great toe and plantarflexes the ankle."]
+    ],
+    "clinical": "It is prone to stenosing tenosynovitis in ballet dancers and runners, and its tendon can be injured in posterior ankle fractures or during posterior ankle arthroscopy."
+  },
+  "lateral-head-of-gastrocnemius": {
+    "summary": "The lateral head of gastrocnemius is the outer belly of the calf muscle that arises from the lateral femoral condyle and plantarflexes the ankle and flexes the knee.",
+    "location": "It lies superficially at the upper back of the leg on the lateral side, below the lateral hamstrings and lateral to the medial head, with plantaris and soleus deep to it.",
+    "structure": "It arises from the lateral condyle of the femur and the adjacent supracondylar line, and its belly joins the medial head and soleus aponeurosis to form the calcaneal tendon; a fabella is present in its tendon in some people.",
+    "function": "It plantarflexes the ankle and flexes the knee, and is active in running and jumping.",
+    "details": [
+      ["Origin", "Lateral condyle of the femur and adjacent supracondylar line."],
+      ["Insertion", "Calcaneal tendon to the calcaneus."],
+      ["Nerve supply", "Tibial nerve (S1, S2)."],
+      ["Blood supply", "Lateral sural and posterior tibial arteries."],
+      ["Action", "Plantarflexes the ankle and flexes the knee."]
+    ],
+    "clinical": "The lateral head may contain a fabella, a sesamoid bone that can be mistaken for a loose body on knee radiographs; calf strains often involve the medial head more than the lateral."
+  },
+  "medial-head-of-gastrocnemius": {
+    "summary": "The medial head of gastrocnemius is the inner belly of the calf that arises from the medial femoral condyle and plantarflexes the ankle and flexes the knee.",
+    "location": "It lies superficially at the upper back of the leg on the medial side, medial to the lateral head and superficial to soleus, forming the medial contour of the calf.",
+    "structure": "It arises from the medial condyle of the femur and the adjacent popliteal surface, and its belly joins the lateral head and soleus aponeurosis to form the calcaneal tendon.",
+    "function": "It plantarflexes the ankle and flexes the knee, and is active in walking, running and jumping.",
+    "details": [
+      ["Origin", "Medial condyle of the femur and adjacent popliteal surface."],
+      ["Insertion", "Calcaneal tendon to the calcaneus."],
+      ["Nerve supply", "Tibial nerve (S1, S2)."],
+      ["Blood supply", "Medial sural and posterior tibial arteries."],
+      ["Action", "Plantarflexes the ankle and flexes the knee."]
+    ],
+    "clinical": "It is the more commonly torn head in tennis leg, where the medial musculotendinous junction is injured during sudden dorsiflexion of the ankle with the knee extended."
+  }
+}

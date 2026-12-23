@@ -1,0 +1,30 @@
+{
+  "superior-gluteal-artery": {
+    "summary": "Largest branch of the internal iliac artery that leaves the pelvis above piriformis and supplies the gluteal region.",
+    "location": "Pelvis and gluteal region, passing backward between the lumbosacral trunk and first sacral nerve and leaving the pelvis through the greater sciatic foramen above piriformis.",
+    "structure": "Arises as the continuation and largest branch of the posterior division of the internal iliac artery. It runs backward between the lumbosacral trunk and first sacral nerve, exits through the greater sciatic foramen above piriformis and divides into superficial and deep branches, also giving nutrient and muscular branches to the ilium and piriformis.",
+    "function": "Supplies gluteus medius, gluteus minimus, tensor fasciae latae, piriformis, the hip joint and the skin of the upper buttock.",
+    "details": [
+      ["Origin", "Posterior division of the internal iliac artery"],
+      ["Course", "Leaves the pelvis through the greater sciatic foramen above piriformis"],
+      ["Branches", "Superficial and deep branches, a nutrient artery to the ilium and muscular branches"],
+      ["Anastomoses", "Lateral circumflex femoral and inferior gluteal arteries"],
+      ["Supplies", "Gluteus medius, gluteus minimus, tensor fasciae latae, piriformis and hip joint"]
+    ],
+    "clinical": "It is at risk in pelvic fractures and during posterior or lateral approaches to the hip, where injury can cause severe gluteal haemorrhage, and damage to its deep branch can weaken the hip abductors."
+  },
+  "superior-labial-artery": {
+    "summary": "Branch of the facial artery that runs in the upper lip and supplies the lip, nose and anterior nasal septum.",
+    "location": "Upper lip and side of the nose, arising from the facial artery near the angle of the mouth and running medially between orbicularis oris and the mucous membrane.",
+    "structure": "Arises from the facial artery near the corner of the mouth and follows the edge of the upper lip between the mucous membrane and orbicularis oris. It anastomoses with its fellow across the midline and gives alar and septal branches to the nose.",
+    "function": "Supplies the labial glands, mucous membrane and muscles of the upper lip, the ala and septum of the nose and contributes to the vascular plexus of the anterior nasal septum.",
+    "details": [
+      ["Origin", "Facial artery"],
+      ["Course", "Runs medially in the upper lip between orbicularis oris and the mucosa"],
+      ["Branches", "Alar and septal branches"],
+      ["Anastomoses", "Opposite superior labial artery and septal branches of the sphenopalatine and ethmoidal arteries"],
+      ["Supplies", "Upper lip, labial glands, mucosa, ala and anterior nasal septum"]
+    ],
+    "clinical": "Its septal branch contributes to Kiesselbach's plexus and is a source of anterior epistaxis, and the artery is divided in lip split incisions and lip reconstruction."
+  }
+}

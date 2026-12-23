@@ -1,0 +1,302 @@
+{
+  "intervertebral-disc-c2-c3": {
+    "summary": "The first disc below the axis, sitting between the second and third cervical vertebrae where the neck begins its wide rotation and flexion.",
+    "location": "It lies between the bodies of C2 and C3 in the upper neck, below the dens of the axis, behind the pharynx and in front of the spinal cord.",
+    "structure": "Like all intervertebral discs it has a laminated outer anulus fibrosus around a gel-like central nucleus pulposus. It is thinner than the discs of the lower back and is capped by cartilaginous endplates.",
+    "function": "It absorbs compressive load in the neck and permits the gliding movements of flexion, extension and rotation between C2 and C3.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the second and third cervical vertebrae"],
+      ["Resists", "Compression and shear between C2 and C3"]
+    ],
+    "clinical": "Herniation at this level is uncommon; when a posterolateral bulge develops it can press on the C3 nerve root and cause pain in the neck and over the shoulder."
+  },
+  "intervertebral-disc-c3-c4": {
+    "summary": "The disc joining the third and fourth cervical vertebrae, cushioning the upper neck while it bends and turns.",
+    "location": "It lies between the bodies of C3 and C4 in the upper cervical spine, behind the pharynx and in front of the spinal cord.",
+    "structure": "Its anulus fibrosus encloses the nucleus pulposus between cartilaginous endplates. Small uncovertebral joints beside the body at this level help guide and limit its movement.",
+    "function": "It transmits load and allows flexion, extension and rotation between C3 and C4 as part of the mobility of the neck.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the third and fourth cervical vertebrae"],
+      ["Resists", "Compression and shear between C3 and C4"]
+    ],
+    "clinical": "Disc herniation here is rare compared with the lower cervical levels; a posterolateral bulge may affect the C4 nerve root with pain over the top of the shoulder."
+  },
+  "intervertebral-disc-c4-c5": {
+    "summary": "The disc between the fourth and fifth cervical vertebrae, a mobile segment whose wear and herniation affect the C5 nerve root.",
+    "location": "It lies at the mid-cervical level between the bodies of C4 and C5, behind the pharynx and oesophagus and in front of the spinal cord.",
+    "structure": "Its nucleus pulposus is held by a laminated anulus fibrosus between the vertebral endplates, and the uncovertebral joint of this level shapes its movement. The C5 nerve root passes through the intervertebral foramen just lateral to the disc.",
+    "function": "It absorbs load and allows the neck to bend, extend and turn at this level.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the fourth and fifth cervical vertebrae"],
+      ["Resists", "Compression and shear between C4 and C5"]
+    ],
+    "clinical": "A posterolateral herniation at this level presses on the C5 nerve root, giving shoulder pain and weakness of shoulder abduction with numbness along the outer arm."
+  },
+  "intervertebral-disc-c5-c6": {
+    "summary": "The disc between the fifth and sixth cervical vertebrae, the most mobile segment in the neck and the one most often to herniate.",
+    "location": "It sits between the bodies of C5 and C6 in the lower half of the neck, behind the oesophagus and in front of the spinal cord.",
+    "structure": "Its anulus fibrosus surrounds the nucleus pulposus between cartilaginous endplates, and the uncovertebral joints guide its movement. The C6 nerve root exits through the intervertebral foramen just lateral to the disc.",
+    "function": "It carries load and allows flexion, extension and rotation between C5 and C6, a segment that bears a large share of the movement of the neck.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the fifth and sixth cervical vertebrae"],
+      ["Resists", "Compression and shear between C5 and C6"]
+    ],
+    "clinical": "Herniation at C5-C6 is the commonest in the neck and typically compresses the C6 nerve root, giving numbness of the thumb, weak wrist extension and a reduced biceps reflex."
+  },
+  "intervertebral-disc-c6-c7": {
+    "summary": "The disc between the sixth and seventh cervical vertebrae, a very mobile segment and the second most common site of cervical disc herniation.",
+    "location": "It lies between the bodies of C6 and C7 at the base of the neck, behind the trachea and oesophagus and in front of the spinal cord.",
+    "structure": "Its anulus fibrosus encloses the nucleus pulposus between the vertebral endplates, and the uncovertebral joints at this level guide its motion. The C7 nerve root exits just lateral to it.",
+    "function": "It cushions load between C6 and C7 and permits flexion, extension and rotation of the lower neck.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the sixth and seventh cervical vertebrae"],
+      ["Resists", "Compression and shear between C6 and C7"]
+    ],
+    "clinical": "A posterolateral herniation here usually presses on the C7 nerve root, weakening extension of the elbow and fingers and reducing the triceps reflex."
+  },
+  "intervertebral-disc-c7-t1": {
+    "summary": "The disc between the seventh cervical and first thoracic vertebrae, at the transition from the mobile neck to the rib-bearing spine.",
+    "location": "It lies at the cervicothoracic junction behind the top of the sternum and the first rib, in front of the spinal cord.",
+    "structure": "It is smaller and flatter than the discs immediately above it, and the first rib and the muscles that anchor it restrain its movement. The C8 nerve root passes through the foramen beside the disc.",
+    "function": "It cushions load at the cervicothoracic junction and allows the small movements that let the head and neck tip onto the upper back.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the seventh cervical and first thoracic vertebrae"],
+      ["Resists", "Compression and shear between C7 and T1"]
+    ],
+    "clinical": "Herniation here is uncommon; a posterolateral bulge can press on the C8 nerve root and weaken grip and the small muscles of the hand."
+  },
+  "intervertebral-disc-l1-l2": {
+    "summary": "The disc between the first and second lumbar vertebrae, at the top of the mobile lower back and level with the usual end of the spinal cord.",
+    "location": "It lies between the bodies of L1 and L2 just below the rib cage, forming the front wall of the spinal canal at the level where the conus medullaris usually ends.",
+    "structure": "Its nucleus is relatively large and its anulus thick, suited to the heavy loads of the lumbar spine. The nerve roots below this level run in the canal as the cauda equina rather than as spinal cord.",
+    "function": "It absorbs compression and shear as the trunk bends and lifts at the top of the lumbar spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the first and second lumbar vertebrae"],
+      ["Resists", "Compression and shear between L1 and L2"]
+    ],
+    "clinical": "Herniation here is less common than at the lower lumbar levels; a posterolateral bulge usually affects the L2 nerve root, while a large central herniation can threaten the cauda equina."
+  },
+  "intervertebral-disc-l2-l3": {
+    "summary": "The disc between the second and third lumbar vertebrae, a thick mobile segment carrying load through the upper lumbar spine.",
+    "location": "It lies between the bodies of L2 and L3 in the upper lumbar spine, behind the great vessels and in front of the cauda equina within the spinal canal.",
+    "structure": "Its nucleus pulposus is large and water rich, enclosed by a thick laminated anulus fibrosus. The disc is thicker than those of the thoracic spine and carries proportionally greater load.",
+    "function": "It bears the weight transmitted through the lumbar spine and allows flexion, extension and a small amount of rotation.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the second and third lumbar vertebrae"],
+      ["Resists", "Compression and shear between L2 and L3"]
+    ],
+    "clinical": "A posterolateral herniation at this level usually affects the L3 nerve root, giving pain into the front of the thigh and weakness of knee extension."
+  },
+  "intervertebral-disc-l3-l4": {
+    "summary": "The disc between the third and fourth lumbar vertebrae, where herniation classically presses on the L4 nerve root.",
+    "location": "It lies between the bodies of L3 and L4 across the middle of the lumbar spine, in front of the cauda equina and behind the abdominal great vessels.",
+    "structure": "It is one of the thicker lumbar discs, with a broad anulus fibrosus around a gel-like nucleus. The L4 nerve root passes below the disc in the lateral recess and intervertebral foramen.",
+    "function": "It absorbs load and permits flexion, extension and rotation between L3 and L4 during lifting and bending.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the third and fourth lumbar vertebrae"],
+      ["Resists", "Compression and shear between L3 and L4"]
+    ],
+    "clinical": "A posterolateral herniation here typically compresses the L4 nerve root, weakening knee extension and reducing the knee jerk, with pain down the front of the thigh."
+  },
+  "intervertebral-disc-l4-l5": {
+    "summary": "The disc between the fourth and fifth lumbar vertebrae, the most common site of lumbar disc herniation and a frequent cause of back and leg pain.",
+    "location": "It lies between the bodies of L4 and L5 at the bottom of the mobile lumbar spine, in front of the cauda equina and just above the lumbosacral junction.",
+    "structure": "It is thick and wedge shaped, helping to maintain the lumbar lordosis, with a broad anulus fibrosus around a large nucleus. The L5 nerve root passes below it in the lateral recess and foramen.",
+    "function": "It carries heavy compressive load and allows flexion, extension and rotation of the lower lumbar spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the fourth and fifth lumbar vertebrae"],
+      ["Resists", "Compression and shear between L4 and L5"]
+    ],
+    "clinical": "Herniation here is the most frequent in the lumbar spine and usually compresses the L5 nerve root, causing numbness of the top of the foot and weakness of dorsiflexion of the big toe and ankle."
+  },
+  "intervertebral-disc-l5-s1": {
+    "summary": "The disc between the fifth lumbar vertebra and the sacrum, the lowest disc in the spine, heavily loaded and a common site of herniation.",
+    "location": "It sits at the lumbosacral junction, sloping forwards with the sacral base, in front of the cauda equina and behind the pelvic brim.",
+    "structure": "It is thick and strongly wedge shaped to match the slope of the sacral base, with a large nucleus within a laminated anulus. It forms the lower end of the lumbar lordosis.",
+    "function": "It transfers the weight of the trunk onto the pelvis and absorbs the shear force generated by the lumbosacral angle.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Body of the fifth lumbar vertebra to the base of the sacrum"],
+      ["Resists", "Compression and shear at the lumbosacral junction"]
+    ],
+    "clinical": "Herniation here commonly compresses the S1 nerve root, causing numbness of the sole and outer side of the foot, a weak ankle jerk and pain down the back of the leg."
+  },
+  "intervertebral-disc-t1-t2": {
+    "summary": "The disc between the first and second thoracic vertebrae, where the mobile neck meets the rib-bound thoracic spine.",
+    "location": "It lies at the top of the thoracic spine behind the manubrium, in front of the spinal cord and between the attachments of the first two ribs.",
+    "structure": "It is thinner than the discs of the neck and lower back, and its movement is checked by the ribs and their joints with the vertebrae. The T1 nerve root passes through the foramen at its side.",
+    "function": "It absorbs load and allows the small flexion and rotational movements available at the top of the thoracic spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the first and second thoracic vertebrae"],
+      ["Resists", "Compression and shear between T1 and T2"]
+    ],
+    "clinical": "Herniation at this level is rare; when it occurs it can press on the T1 nerve root or the spinal cord and cause pain and weakness along the medial side of the arm."
+  },
+  "intervertebral-disc-t10-t11": {
+    "summary": "The disc between the tenth and eleventh thoracic vertebrae, in the lower thoracic spine where herniation is most likely to be dangerous.",
+    "location": "It lies in the lower thoracic spine behind the lower ribs, in front of the thoracic spinal cord.",
+    "structure": "Like the other thoracic discs it is thinner than those of the neck and lower back and its movement is limited by the rib cage. The lowest ribs attach less firmly than those above and give this segment slightly more mobility.",
+    "function": "It absorbs load and allows the limited flexion and rotation of the lower thoracic spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the tenth and eleventh thoracic vertebrae"],
+      ["Resists", "Compression and shear between T10 and T11"]
+    ],
+    "clinical": "Thoracic herniations are uncommon but cluster in the lower thoracic levels, and one here can compress the spinal cord and may need surgical decompression."
+  },
+  "intervertebral-disc-t11-t12": {
+    "summary": "The disc between the eleventh and twelfth thoracic vertebrae, at the mobile lower end of the thoracic spine just above the thoracolumbar junction.",
+    "location": "It lies in the lower thoracic spine behind the floating ribs, in front of the spinal cord near the lower end of the thoracic canal.",
+    "structure": "It is more mobile than the discs of the mid-thoracic spine because the eleventh and twelfth ribs do not bind it as the upper ribs do. Its nucleus sits within a laminated anulus between the vertebral endplates.",
+    "function": "It absorbs load and allows more flexion and rotation than the discs higher in the thoracic spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the eleventh and twelfth thoracic vertebrae"],
+      ["Resists", "Compression and shear between T11 and T12"]
+    ],
+    "clinical": "A herniation here can compress the lower thoracic cord or the conus medullaris, so leg weakness or bowel and bladder disturbance after back pain at this level needs urgent imaging."
+  },
+  "intervertebral-disc-t12-l1": {
+    "summary": "The disc between the twelfth thoracic and first lumbar vertebrae, where the rigid rib-bearing spine meets the mobile lower back.",
+    "location": "It lies at the thoracolumbar junction behind the last ribs, in front of the lower end of the thoracic spinal canal.",
+    "structure": "It is transitional in form, thicker and more mobile than the thoracic discs above it. The twelfth thoracic and first lumbar vertebrae differ in shape, and the disc must transfer load between the two regions.",
+    "function": "It absorbs the bending and twisting forces that concentrate where the thoracic spine joins the lumbar spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Body of the twelfth thoracic vertebra to the body of the first lumbar vertebra"],
+      ["Resists", "Compression and shear at the thoracolumbar junction"]
+    ],
+    "clinical": "This level is a common site of thoracolumbar fracture dislocation, and disc herniation here can compress the conus medullaris, which requires urgent imaging and assessment."
+  },
+  "intervertebral-disc-t2-t3": {
+    "summary": "The disc between the second and third thoracic vertebrae, a small mobile joint in the upper thoracic spine.",
+    "location": "It lies in the upper thoracic spine behind the second rib and the upper sternum, in front of the thoracic spinal cord.",
+    "structure": "It is thin and its movement is limited by the ribs and the costotransverse joints at this level. Its nucleus pulposus sits within a laminated anulus fibrosus between the endplates.",
+    "function": "It absorbs load and permits the small flexion and rotational movements of the upper thoracic spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the second and third thoracic vertebrae"],
+      ["Resists", "Compression and shear between T2 and T3"]
+    ],
+    "clinical": "Herniation here is rare, but a bulge at this level can compress the thoracic spinal cord and cause myelopathic symptoms such as leg weakness or unsteadiness."
+  },
+  "intervertebral-disc-t3-t4": {
+    "summary": "The disc between the third and fourth thoracic vertebrae, a shallow mobile segment in the upper thoracic spine.",
+    "location": "It lies behind the third rib in the upper thoracic spine, in front of the thoracic spinal cord and beneath the scapular region.",
+    "structure": "Like its neighbours it consists of an anulus fibrosus around a central nucleus, and it is thinner than cervical and lumbar discs. The ribs and their ligaments limit how far it can move.",
+    "function": "It cushions load and allows the limited flexion and rotation of the upper thoracic spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the third and fourth thoracic vertebrae"],
+      ["Resists", "Compression and shear between T3 and T4"]
+    ],
+    "clinical": "Herniation is rare at this level; when a posterolateral bulge develops it may compress a thoracic nerve root and produce a band of pain around the chest wall."
+  },
+  "intervertebral-disc-t4-t5": {
+    "summary": "The disc between the fourth and fifth thoracic vertebrae, lying at the level of the sternal angle in the middle of the thoracic spine.",
+    "location": "It lies behind the body of the sternum at the level of the sternal angle, in front of the thoracic spinal cord and between the fourth and fifth ribs.",
+    "structure": "It is a thin disc whose nucleus is enclosed by a laminated anulus, and the rib cage limits its movement to small degrees of flexion and rotation.",
+    "function": "It absorbs load and allows the small movements of the mid-thoracic spine while the rib cage protects the thoracic organs.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the fourth and fifth thoracic vertebrae"],
+      ["Resists", "Compression and shear between T4 and T5"]
+    ],
+    "clinical": "Disc herniation is uncommon in the mid-thoracic spine, but a herniation here can press on the thoracic spinal cord and cause progressive leg weakness."
+  },
+  "intervertebral-disc-t5-t6": {
+    "summary": "The disc between the fifth and sixth thoracic vertebrae, a mid-thoracic segment whose movements are restrained by the rib cage.",
+    "location": "It lies in the middle of the thoracic spine behind the body of the sternum, in front of the spinal cord between the fifth and sixth ribs.",
+    "structure": "It has an outer anulus fibrosus and a central nucleus pulposus and is thinner than the discs of the neck and lower back. The costotransverse joints at this level limit rotation.",
+    "function": "It bears load and allows the small flexion and rotational movements of the mid-thoracic spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the fifth and sixth thoracic vertebrae"],
+      ["Resists", "Compression and shear between T5 and T6"]
+    ],
+    "clinical": "Thoracic discs degenerate less often than lumbar discs, but a herniation at this level can compress the cord and is often only diagnosed once myelopathic signs appear."
+  },
+  "intervertebral-disc-t6-t7": {
+    "summary": "The disc between the sixth and seventh thoracic vertebrae, near the middle of the rib-bearing spine.",
+    "location": "It lies behind the lower sternum between the sixth and seventh ribs, in front of the thoracic spinal cord.",
+    "structure": "Its anulus fibrosus surrounds a small nucleus pulposus between the vertebral endplates. The discs at this level are shallower than those above and below the thoracic spine relative to the size of the spinal canal.",
+    "function": "It absorbs compressive load and permits the limited flexion, extension and rotation of the mid-thoracic spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the sixth and seventh thoracic vertebrae"],
+      ["Resists", "Compression and shear between T6 and T7"]
+    ],
+    "clinical": "A posterolateral herniation here may press on a thoracic nerve root and give a band of pain around the chest or upper abdomen, which can be mistaken for pain from the internal organs."
+  },
+  "intervertebral-disc-t7-t8": {
+    "summary": "The disc between the seventh and eighth thoracic vertebrae, in the lower half of the thoracic spine where most thoracic herniations occur.",
+    "location": "It lies in the mid to lower thoracic spine behind the lower ribs, in front of the thoracic spinal cord.",
+    "structure": "It is a thin disc with a laminated anulus around its nucleus, and the ribs and their ligaments restrict its movement. The spinal canal is relatively narrow behind it compared with the lumbar spine.",
+    "function": "It transfers load through the thoracic spine and allows its small flexion and rotational movements.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the seventh and eighth thoracic vertebrae"],
+      ["Resists", "Compression and shear between T7 and T8"]
+    ],
+    "clinical": "When a thoracic disc herniates it most often does so in the lower thoracic spine, and compression of the cord at this level can cause spastic weakness of the legs."
+  },
+  "intervertebral-disc-t8-t9": {
+    "summary": "The disc between the eighth and ninth thoracic vertebrae, in the lower thoracic spine where herniations cluster.",
+    "location": "It lies in the lower thoracic spine behind the costal margin, in front of the thoracic spinal cord as it approaches the conus.",
+    "structure": "Its anulus fibrosus encloses a small nucleus between the vertebral endplates, and its movement is limited by the rib cage. The spinal cord lies close behind it in this region.",
+    "function": "It absorbs load and permits the limited flexion and rotation of the lower thoracic spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the eighth and ninth thoracic vertebrae"],
+      ["Resists", "Compression and shear between T8 and T9"]
+    ],
+    "clinical": "A herniation here is rare but can compress the thoracic spinal cord, and surgery is often considered early because the cord tolerates compression badly."
+  },
+  "intervertebral-disc-t9-t10": {
+    "summary": "The disc between the ninth and tenth thoracic vertebrae, near the lower end of the thoracic spine where herniation threatens the cord.",
+    "location": "It lies in the lower thoracic spine behind the ninth and tenth ribs, in front of the thoracic spinal cord and above the lumbar enlargement region.",
+    "structure": "It is thin like the other thoracic discs but sits at a level where the rib cage gives slightly more movement. The nucleus is held within the laminated anulus between the endplates.",
+    "function": "It cushions load and allows the small flexion and rotational movements of the lower thoracic spine.",
+    "details": [
+      ["Type", "Secondary cartilaginous joint (symphysis)"],
+      ["Connects", "Bodies of the ninth and tenth thoracic vertebrae"],
+      ["Resists", "Compression and shear between T9 and T10"]
+    ],
+    "clinical": "Herniation at this level can compress the lower thoracic cord, producing leg weakness or a sensory level on the trunk, and needs urgent imaging if such signs appear."
+  },
+  "nucleus-pulposus-c2-c3": {
+    "summary": "The gel-like core of the disc between the second and third cervical vertebrae, a remnant of the notochord that cushions load and keeps the vertebrae apart.",
+    "location": "It sits at the centre of the intervertebral disc between C2 and C3, behind the vertebral bodies and in front of the spinal cord.",
+    "structure": "The nucleus is a water-rich proteoglycan gel containing sparse collagen fibres and cells. The anulus fibrosus and the cartilaginous endplates contain it, and it gradually loses water with age.",
+    "function": "It spreads compressive load evenly across the disc and absorbs the shocks of head and neck movement.",
+    "details": [
+      ["Position", "Centre of the disc between C2 and C3"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "If the anulus fibrosus tears, this nucleus can bulge posterolaterally and press on the C3 nerve root, though herniation at this level is uncommon."
+  },
+  "nucleus-pulposus-c3-c4": {
+    "summary": "The gel core of the disc between the third and fourth cervical vertebrae, transmitting pressure evenly across the joint as the neck moves.",
+    "location": "It lies deep in the disc between C3 and C4, behind the body of the third cervical vertebra and in front of the spinal cord.",
+    "structure": "It is a soft gel of proteoglycans and water held within the anulus fibrosus and between the cartilaginous endplates. Like the other nuclei it is a remnant of the embryonic notochord and becomes drier with age.",
+    "function": "It absorbs compression and distributes load across the disc during flexion, extension and rotation of the neck.",
+    "details": [
+      ["Position", "Centre of the disc between C3 and C4"],
+      ["Composition", "Water-rich proteoglycan gel with sparse collagen fibres"],
+      ["Resists", "Axial compression transmitted through the disc"]
+    ],
+    "clinical": "Tearing of the anulus can allow this nucleus to herniate and press on the C4 nerve root with pain over the shoulder, but the level is affected far less often than C5-C6 and C6-C7."
+  }
+}

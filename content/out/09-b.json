@@ -1,0 +1,194 @@
+{
+"apical-segmental-bronchus-of-right-lung-bi": {
+"summary": "The bronchus of the apical segment of the right upper lobe, the most superior airway in the right lung.",
+"location": "It is a branch of the right superior lobar bronchus and turns sharply upward into the apex of the right lung above the hilum.",
+"structure": "A third-order bronchus with cartilage in its wall, it divides into subsegmental branches that spread through the cone-shaped apical segment.",
+"function": "It ventilates the apical segment, the lung tissue that reaches highest into the root of the neck.",
+"details": [["Type", "Segmental (tertiary) bronchus, B I"], ["Supplies", "Apical segment of the right superior lobe"]],
+"clinical": "Its segment is a classic site of reactivation tuberculosis and of scarring left by old apical infection."
+},
+"apicoposterior-segmental-bronchus-of-left-lung-bi-bii": {
+"summary": "The left upper lobe bronchus serving the combined apical and posterior segments, the usual arrangement on the left where these two share a trunk.",
+"location": "It rises from the left superior lobar bronchus into the upper and back part of the left upper lobe, above and behind the anterior segmental bronchus.",
+"structure": "On the left the apical and posterior bronchi typically join into one stem before dividing again, unlike the right lung where B I and B II arise separately.",
+"function": "It ventilates the apicoposterior segment, which fills the apex and posterior part of the left upper lobe.",
+"details": [["Type", "Segmental (tertiary) bronchus, B I and B II when fused"], ["Supplies", "Apicoposterior segment of the left superior lobe"]],
+"clinical": "This segment is a common site of reactivation tuberculosis, and mucus plugging here collapses the back of the left upper lobe."
+},
+"inferior-lingular-segmental-bronchus-of-left-lung-bv": {
+"summary": "The lower of the two lingular bronchi, sending air to the inferior lingular segment of the left upper lobe.",
+"location": "It branches from the lingular division of the left superior lobar bronchus below the superior lingular bronchus and runs downward and forward beside the left cardiac border.",
+"structure": "It is a slender third-order bronchus that divides within the tongue-like lingula, the left lung's counterpart of the right middle lobe.",
+"function": "It ventilates the inferior lingular segment, the part of the left upper lobe that lies over the heart.",
+"details": [["Type", "Segmental (tertiary) bronchus, B V"], ["Supplies", "Inferior lingular segment of the left superior lobe"]],
+"clinical": "Obstruction of the lingular bronchi collapses the lingula, which then shadows the left heart border on a chest radiograph."
+},
+"intermediate-bronchus": {
+"summary": "The short continuation of the right main bronchus between the upper lobe branch and the origins of the middle and lower lobar bronchi.",
+"location": "It lies within the right hilum, with the right pulmonary artery crossing in front of it and the pulmonary veins below.",
+"structure": "It is a few centimetres long and keeps the calibre and cartilage support of the main bronchus before splitting into the middle and inferior lobar bronchi.",
+"function": "It channels all the air destined for the middle and inferior lobes of the right lung.",
+"details": [["Type", "Extrapulmonary continuation of the right main bronchus"], ["Gives rise to", "Right middle lobar bronchus and right inferior lobar bronchus"]],
+"clinical": "A mass in the right hilum compresses it and collapses the middle and inferior lobes together, and it is easily reached at bronchoscopy."
+},
+"lateral-basal-segmental-bronchus-of-left-lung-bix": {
+"summary": "The bronchus of the lateral basal segment of the left lower lobe, the segment between the anterior and posterior basal segments.",
+"location": "It comes off the outer side of the basal stem of the left inferior lobar bronchus and passes laterally into the outer part of the left lung base.",
+"structure": "It is one of the basal segmental bronchi of the left inferior lobe and divides into subsegmental branches within the lateral part of the base.",
+"function": "It ventilates the lateral basal segment, which forms the outer part of the left lung base above the diaphragm.",
+"details": [["Type", "Segmental (tertiary) bronchus, B IX"], ["Supplies", "Lateral basal segment of the left inferior lobe"]],
+"clinical": "Inhaled material and secretions settle in the basal segments it supplies in patients who are bed-bound and breathing shallowly."
+},
+"lateral-basal-segmental-bronchus-of-right-lung-bix": {
+"summary": "The bronchus of the lateral basal segment of the right lower lobe, positioned between the anterior and posterior basal segments.",
+"location": "It arises from the outer side of the basal stem of the right inferior lobar bronchus and passes laterally into the outer part of the right lung base.",
+"structure": "It is one of the four basal segmental bronchi of the right inferior lobe and divides within the lateral basal segment.",
+"function": "It ventilates the lateral basal segment, the small outer part of the right lung base.",
+"details": [["Type", "Segmental (tertiary) bronchus, B IX"], ["Supplies", "Lateral basal segment of the right inferior lobe"]],
+"clinical": "Segmental collapse here follows mucus plugging after abdominal surgery, when breathing is shallow and coughing is painful."
+},
+"lateral-segmental-bronchus-of-right-lung-biv": {
+"summary": "The larger of the two middle lobe bronchi, sending air to the lateral segment at the outer front of the right lung base.",
+"location": "It branches from the right middle lobar bronchus and runs laterally and forward into the wedge of the middle lobe between the two fissures.",
+"structure": "It is a third-order bronchus with a slightly wider lumen than its medial neighbour and divides into subsegmental branches within the lateral segment.",
+"function": "It ventilates the lateral segment, which forms the outer half of the middle lobe.",
+"details": [["Type", "Segmental (tertiary) bronchus, B IV"], ["Supplies", "Lateral segment of the right middle lobe"]],
+"clinical": "Collapse of the middle lobe from obstruction here obscures the right heart border on a chest radiograph."
+},
+"left-inferior-lobar-bronchus": {
+"summary": "The lobar bronchus that carries air to the left lower lobe, dividing into the superior segmental bronchus and the basal stem.",
+"location": "It continues downward from the left main bronchus below the origin of the left superior lobar bronchus and enters the root of the left lower lobe.",
+"structure": "Its first branch is the superior segmental bronchus, and the trunk then continues as the basal stem that gives off the basal segmental bronchi.",
+"function": "It supplies every segment of the left inferior lobe, the part of the left lung below the oblique fissure.",
+"details": [["Type", "Lobar (secondary) bronchus"], ["Supplies", "Left inferior lobe"]],
+"clinical": "Compression by hilar lymph nodes collapses the left inferior lobe, and the bronchus is a standard landmark during removal of the lower lobe."
+},
+"left-main-bronchus": {
+"summary": "The left primary bronchus, longer, narrower and more horizontal than the right, carrying air from the trachea to the left lung.",
+"location": "It passes under the aortic arch, behind the left pulmonary artery and in front of the oesophagus and descending aorta before entering the left hilum.",
+"structure": "It runs a longer and more oblique course than the right main bronchus and ends by dividing into the left superior and inferior lobar bronchi.",
+"function": "It conducts inhaled air to all parts of the left lung and takes no part in gas exchange.",
+"details": [["Type", "Main (primary) bronchus"], ["Gives rise to", "Left superior lobar bronchus and left inferior lobar bronchus"]],
+"clinical": "Inhaled foreign bodies enter it less often than the right main bronchus, but an aortic aneurysm or enlarged hilar nodes can compress it."
+},
+"left-superior-lobar-bronchus": {
+"summary": "The lobar bronchus of the left upper lobe, dividing into the apicoposterior, anterior and lingular segmental bronchi.",
+"location": "It arises from the left main bronchus opposite the upper part of the left hilum and runs forward and upward into the left superior lobe.",
+"structure": "Unlike the right upper lobe bronchus it arises below the left pulmonary artery, and it gives an upper division for the apicoposterior and anterior segments and a lower lingular division.",
+"function": "It supplies the whole left superior lobe, including the lingula.",
+"details": [["Type", "Lobar (secondary) bronchus"], ["Supplies", "Left superior lobe"]],
+"clinical": "Tumours of the left upper lobe often obstruct this bronchus, collapsing the whole lobe and drawing the mediastinum toward the affected side."
+},
+"medial-basal-segmental-bronchus-of-left-lung-bvii": {
+"summary": "The bronchus to the medial basal segment of the left lower lobe, which is small or fused with the anterior basal on many left lungs.",
+"location": "It arises from the front of the basal stem of the left inferior lobar bronchus and passes medially toward the mediastinal surface behind the heart.",
+"structure": "On the left this bronchus is frequently absent as a separate branch, the medial basal territory then being supplied by the anteromedial basal bronchus.",
+"function": "Where it is present, it ventilates the medial basal segment on the inner aspect of the left lung base.",
+"details": [["Type", "Segmental (tertiary) bronchus, B VII"], ["Supplies", "Medial basal segment of the left inferior lobe"]],
+"clinical": "Its frequent fusion with the anterior basal bronchus matters when planning segmental resection of the left lower lobe."
+},
+"medial-basal-segmental-bronchus-of-right-lung-bvii": {
+"summary": "The bronchus of the medial basal segment of the right lower lobe, the lowest and most medial of the basal segments, and unlike its left-sided counterpart a constant branch.",
+"location": "It descends from the front of the basal stem of the right inferior lobar bronchus toward the medial part of the lung base beside the heart.",
+"structure": "It is a short third-order bronchus supplying the cardiac basal segment, which in most people does not reach the outer surface of the lobe.",
+"function": "It ventilates the medial basal segment on the inner aspect of the right lung base.",
+"details": [["Type", "Segmental (tertiary) bronchus, B VII"], ["Supplies", "Medial basal segment of the right inferior lobe"]],
+"clinical": "Collapse of this segment is easily missed on a frontal chest radiograph because it hides behind the heart."
+},
+"medial-segmental-bronchus-of-right-lung-bv": {
+"summary": "The smaller of the two middle lobe bronchi, supplying the medial segment against the right heart border.",
+"location": "It leaves the right middle lobar bronchus and runs forward and medially into the medial segment of the middle lobe.",
+"structure": "A short third-order bronchus, it gives subsegmental branches within the wedge of tissue between the right atrium and the anterior chest wall.",
+"function": "It ventilates the medial segment, which forms the inner half of the middle lobe.",
+"details": [["Type", "Segmental (tertiary) bronchus, B V"], ["Supplies", "Medial segment of the right middle lobe"]],
+"clinical": "Collapse of its segment silhouettes the right heart border on a chest radiograph."
+},
+"middle-lobar-bronchus": {
+"summary": "The lobar bronchus of the right middle lobe, dividing into the medial and lateral segmental bronchi.",
+"location": "It comes off the front of the bronchus intermedius in the right hilum and passes downward and forward into the middle lobe.",
+"structure": "It is a short bronchus of similar calibre to the inferior lobar bronchus, and lymph nodes lie close to its narrow origin.",
+"function": "It carries air to the two segments of the middle lobe, the smallest lobe of the right lung.",
+"details": [["Type", "Lobar (secondary) bronchus"], ["Supplies", "Right middle lobe"]],
+"clinical": "Its narrow origin is easily obstructed by enlarged lymph nodes or tumour, producing middle lobe collapse and recurrent infection."
+},
+"posterior-basal-segmental-bronchus-of-left-lung-bx": {
+"summary": "The bronchus of the posterior basal segment of the left lower lobe, supplying the back of the left lung base.",
+"location": "It is the lowest branch of the left basal stem and passes backward and downward into the posterior part of the left lung base.",
+"structure": "It runs with the segmental vessels along the posterobasal part of the lobe and divides into subsegmental bronchi there.",
+"function": "It ventilates the posterior basal segment, which lies against the back of the diaphragm and the lower ribs.",
+"details": [["Type", "Segmental (tertiary) bronchus, B X"], ["Supplies", "Posterior basal segment of the left inferior lobe"]],
+"clinical": "Secretions pool in this segment in patients lying flat, making it a common site of aspiration and of pneumonia after surgery."
+},
+"posterior-basal-segmental-bronchus-of-right-lung-bx": {
+"summary": "The bronchus of the posterior basal segment of the right lower lobe, supplying the back of the right lung base.",
+"location": "It descends from the back of the basal stem of the right inferior lobar bronchus into the posterior basal segment above the diaphragm, and is usually the lowest of the four basal bronchi.",
+"structure": "A third-order bronchus with cartilage support, it divides within the posterior basal segment, which sits against the lower posterior chest wall.",
+"function": "It ventilates the posterior basal segment, the lowest posterior part of the right lung.",
+"details": [["Type", "Segmental (tertiary) bronchus, B X"], ["Supplies", "Posterior basal segment of the right inferior lobe"]],
+"clinical": "Lying flat after surgery pools secretions in its segment, a frequent site of aspiration pneumonia."
+},
+"posterior-segmental-bronchus-of-right-lung-bii": {
+"summary": "The bronchus of the posterior segment of the right upper lobe, which reaches back toward the midaxillary line behind the apical segment.",
+"location": "It leaves the upper division of the right superior lobar bronchus together with the apical bronchus and passes backward into the posterior segment.",
+"structure": "With B I it forms the upper division of the right upper lobe bronchus before dividing into subsegmental branches within the posterior segment.",
+"function": "It ventilates the posterior segment of the right upper lobe, which overlies the upper posterior chest wall.",
+"details": [["Type", "Segmental (tertiary) bronchus, B II"], ["Supplies", "Posterior segment of the right superior lobe"]],
+"clinical": "This segment is one of the classic sites of reactivation tuberculosis in adults."
+},
+"right-inferior-lobar-bronchus": {
+"summary": "The lobar bronchus supplying the right lower lobe, dividing into the superior segmental bronchus and the basal stem.",
+"location": "It continues downward from the bronchus intermedius below the origin of the middle lobar bronchus and enters the root of the right lower lobe.",
+"structure": "Its first branch is the superior segmental bronchus, and the trunk then continues as the basal stem giving the four basal segmental bronchi.",
+"function": "It supplies every segment of the right inferior lobe, the largest lobe of the right lung.",
+"details": [["Type", "Lobar (secondary) bronchus"], ["Supplies", "Right inferior lobe"]],
+"clinical": "Obstruction of this bronchus collapses the whole right lower lobe and draws the right hilum downward."
+},
+"right-main-bronchus": {
+"summary": "The right primary bronchus, shorter, wider and more vertical than the left, so inhaled objects tend to enter it.",
+"location": "It descends from the carina behind the right pulmonary artery, with the azygos vein arching over it before it enters the right hilum.",
+"structure": "It soon gives off the superior lobar bronchus above the pulmonary artery and then continues as the bronchus intermedius.",
+"function": "It conducts inhaled air to the three lobes of the right lung.",
+"details": [["Type", "Main (primary) bronchus"], ["Gives rise to", "Right superior lobar bronchus and the bronchus intermedius"]],
+"clinical": "Inhaled foreign bodies and endotracheal tubes pushed too far commonly end up in the right main bronchus because of its vertical course."
+},
+"right-superior-lobar-bronchus": {
+"summary": "The lobar bronchus of the right upper lobe, the only secondary bronchus with its own descriptive name, the eparterial bronchus, because it arises above the pulmonary artery.",
+"location": "It leaves the right main bronchus above the right pulmonary artery and runs upward and laterally into the right upper lobe.",
+"structure": "It divides into apical, posterior and anterior segmental bronchi, usually through an upper and a lower division.",
+"function": "It ventilates the whole right superior lobe, the part of the right lung above the horizontal fissure.",
+"details": [["Type", "Lobar (secondary) bronchus, the eparterial bronchus"], ["Supplies", "Right superior lobe"]],
+"clinical": "Its position above the pulmonary artery makes it easy to identify at surgery and bronchoscopy, and tumours here obstruct the whole upper lobe."
+},
+"superior-lingular-segmental-bronchus-of-left-lung-biv": {
+"summary": "The upper of the two lingular bronchi, sending air to the superior lingular segment of the left upper lobe.",
+"location": "It arises from the lingular division of the left superior lobar bronchus and passes forward and downward into the upper part of the lingula.",
+"structure": "It is a slender third-order bronchus, and the segment it supplies reaches back along the oblique fissure to the boundary of the inferior lobe.",
+"function": "It ventilates the superior lingular segment, which lies over the left heart border.",
+"details": [["Type", "Segmental (tertiary) bronchus, B IV"], ["Supplies", "Superior lingular segment of the left superior lobe"]],
+"clinical": "Lingular collapse from obstruction of this bronchus silhouettes the left heart border on a chest radiograph."
+},
+"superior-segmental-bronchus-of-left-lung-bvi": {
+"summary": "The bronchus of the superior segment of the left lower lobe, the first branch of the left inferior lobar bronchus.",
+"location": "It leaves the left inferior lobar bronchus just below the left superior lobar bronchus and passes backward into the upper part of the left lower lobe.",
+"structure": "It runs above the basal stem and divides within the superior segment, which sits behind the oblique fissure at the top of the lower lobe.",
+"function": "It ventilates the superior segment, the uppermost part of the left lung below the fissure.",
+"details": [["Type", "Segmental (tertiary) bronchus, B VI"], ["Supplies", "Superior segment of the left inferior lobe"]],
+"clinical": "This segment is a classic site for aspirated material to settle in a patient lying on their back, and abscesses can form there."
+},
+"superior-segmental-bronchus-of-right-lung-bvi": {
+"summary": "The bronchus of the superior segment of the right lower lobe, the first branch of the right inferior lobar bronchus.",
+"location": "It arises just below the middle lobar bronchus at the top of the right inferior lobar bronchus and turns backward into the upper part of the right lower lobe.",
+"structure": "It is the largest branch of the right inferior lobar bronchus and divides within the superior segment, which fills the top of the lower lobe behind the oblique fissure.",
+"function": "It ventilates the superior segment, the uppermost part of the right lung below the fissures.",
+"details": [["Type", "Segmental (tertiary) bronchus, B VI"], ["Supplies", "Superior segment of the right inferior lobe"]],
+"clinical": "In supine patients aspirated material commonly lodges in this segment, and an abscess there may need drainage."
+},
+"trachea": {
+"summary": "The cartilaginous windpipe that carries air between the larynx and the main bronchi, held open by C-shaped rings of cartilage.",
+"location": "It runs down the midline of the neck from the cricoid cartilage to the carina, in front of the oesophagus and behind the sternum in the upper chest.",
+"structure": "Rings of hyaline cartilage, open behind against the oesophagus, are bridged by the trachealis muscle and lined by ciliated pseudostratified epithelium with mucus-secreting goblet cells.",
+"function": "It warms, humidifies and filters inspired air and traps particles in mucus that the cilia sweep upward toward the pharynx.",
+"details": [["Blood supply", "Inferior thyroid and bronchial arteries"], ["Nerve supply", "Vagus nerve and the sympathetic trunk"], ["Lymph drainage", "Pretracheal and paratracheal nodes, then the deep cervical nodes"]],
+"clinical": "Obstruction by a foreign body or swelling is life-threatening, and a tracheostomy below the thyroid isthmus provides a surgical airway."
+}
+}

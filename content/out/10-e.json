@@ -1,0 +1,310 @@
+{
+  "superior-basal-vein-of-right-lung": {
+    "summary": "One of the two basal veins of the right lower lobe, which drains the upper basal segments and joins the inferior basal vein to form the common basal vein.",
+    "location": "It runs in the basal part of the right lower lobe above the inferior basal vein, toward the right inferior pulmonary vein.",
+    "structure": "It collects blood from the basal segments of the right lower lobe and passes medially to unite with the inferior basal vein. The union forms the common basal vein, which opens into the right inferior pulmonary vein.",
+    "function": "It returns oxygenated blood from the basal segments of the right lower lobe toward the left atrium.",
+    "details": [
+      ["Drains", "Basal segments of the right lower lobe"],
+      ["Drains into", "Right inferior pulmonary vein, via the common basal vein"]
+    ],
+    "clinical": "The basal veins lie close to the right inferior pulmonary vein in the lower hilum and are divided individually during right lower lobectomy."
+  },
+  "superior-vein-of-right-lung": {
+    "summary": "The vein that drains the superior segment of the right lower lobe and joins the common basal vein to form the right inferior pulmonary vein.",
+    "location": "It runs from the superior segment of the right lower lobe medially to the right inferior pulmonary vein.",
+    "structure": "It collects blood from the superior segment of the right lower lobe and passes below the right main or intermediate bronchus. It opens into the right inferior pulmonary vein together with the common basal vein.",
+    "function": "It returns oxygenated blood from the superior segment of the right lower lobe to the left atrium.",
+    "details": [
+      ["Drains", "Superior segment of the right lower lobe"],
+      ["Drains into", "Right inferior pulmonary vein"]
+    ],
+    "clinical": "It is a landmark in the upper part of the right lower lobe hilum and is divided with the basal veins during right lower lobectomy."
+  },
+  "anterior-vein-of-right-lung": {
+    "summary": "The segmental vein that drains the anterior segment of the right upper lobe and empties into the right superior pulmonary vein.",
+    "location": "It runs in the anterior part of the right upper lobe medially toward the right superior pulmonary vein.",
+    "structure": "It receives blood from the anterior segment of the right upper lobe and travels with the anterior segmental bronchus. It joins the apical and posterior veins or opens directly into the right superior pulmonary vein.",
+    "function": "It returns oxygenated blood from the anterior segment of the right upper lobe to the left atrium.",
+    "details": [
+      ["Drains", "Anterior segment of the right upper lobe"],
+      ["Drains into", "Right superior pulmonary vein"]
+    ],
+    "clinical": "It is one of the segmental veins that may be encircled during right superior pulmonary vein isolation and is divided during right upper lobectomy."
+  },
+  "apical-vein-of-right-lung": {
+    "summary": "The segmental vein that drains the apical segment of the right upper lobe and opens into the right superior pulmonary vein.",
+    "location": "It runs from the apex of the right upper lobe medially to the right superior pulmonary vein.",
+    "structure": "It collects blood from the apical segment of the right upper lobe and follows the apical segmental bronchus toward the hilum. It is the uppermost tributary of the right superior pulmonary vein.",
+    "function": "It returns oxygenated blood from the apical segment of the right upper lobe to the left atrium.",
+    "details": [
+      ["Drains", "Apical segment of the right upper lobe"],
+      ["Drains into", "Right superior pulmonary vein"]
+    ],
+    "clinical": "The apical vein is thin-walled and is the highest tributary divided during right upper lobectomy, close to the apical artery and bronchus."
+  },
+  "lateral-vein-of-right-lung": {
+    "summary": "The segmental vein that drains the lateral segment of the right middle lobe and opens into the right superior pulmonary vein.",
+    "location": "It runs medially from the lateral segment of the right middle lobe toward the right superior pulmonary vein.",
+    "structure": "It receives blood from the lateral segment of the right middle lobe and accompanies the lateral segmental bronchus. It usually joins the medial middle lobe vein before opening into the right superior pulmonary vein.",
+    "function": "It returns oxygenated blood from the lateral segment of the right middle lobe to the left atrium.",
+    "details": [
+      ["Drains", "Lateral segment of the right middle lobe"],
+      ["Drains into", "Right superior pulmonary vein"]
+    ],
+    "clinical": "Middle lobe veins join the right superior pulmonary vein close to the upper lobe tributaries, so they must be identified during right middle or upper lobectomy."
+  },
+  "medial-vein-of-right-lung": {
+    "summary": "The segmental vein that drains the medial segment of the right middle lobe and empties into the right superior pulmonary vein.",
+    "location": "It runs medially from the medial segment of the right middle lobe toward the right superior pulmonary vein.",
+    "structure": "It collects blood from the medial segment of the right middle lobe and travels with the medial segmental bronchus. It joins the lateral middle lobe vein or opens separately into the right superior pulmonary vein.",
+    "function": "It returns oxygenated blood from the medial segment of the right middle lobe to the left atrium.",
+    "details": [
+      ["Drains", "Medial segment of the right middle lobe"],
+      ["Drains into", "Right superior pulmonary vein"]
+    ],
+    "clinical": "The medial middle lobe vein lies close to the right heart border and is divided during middle lobectomy; its tributaries drain the segment that silhouettes the right heart on chest radiography."
+  },
+  "posterior-vein-of-right-lung": {
+    "summary": "The segmental vein that drains the posterior segment of the right upper lobe and opens into the right superior pulmonary vein.",
+    "location": "It runs from the posterior part of the right upper lobe medially to the right superior pulmonary vein.",
+    "structure": "It receives blood from the posterior segment of the right upper lobe and follows the posterior segmental bronchus toward the hilum. It is closely related to the apical vein above and the anterior vein below at the right superior pulmonary vein.",
+    "function": "It returns oxygenated blood from the posterior segment of the right upper lobe to the left atrium.",
+    "details": [
+      ["Drains", "Posterior segment of the right upper lobe"],
+      ["Drains into", "Right superior pulmonary vein"]
+    ],
+    "clinical": "The posterior vein is one of the tributaries encircled during right superior pulmonary vein isolation for atrial fibrillation and is divided during right upper lobectomy."
+  },
+  "right-superior-pulmonary-vein": {
+    "summary": "The pulmonary vein that drains the right upper and middle lobes into the left atrium, formed by the apical, posterior, anterior, lateral and medial veins.",
+    "location": "It runs medially from the right hilum to the upper part of the left atrium, lying in front of the right pulmonary artery.",
+    "structure": "It is formed by the apical, posterior and anterior veins of the right upper lobe and the lateral and medial veins of the right middle lobe. It passes in front of the right pulmonary artery and opens into the left atrium without a valve.",
+    "function": "It returns oxygenated blood from the right upper and middle lobes to the left atrium.",
+    "details": [
+      ["Drains", "Right upper lobe and right middle lobe"],
+      ["Drains into", "Left atrium"],
+      ["Tributaries", "Apical, posterior, anterior, lateral and medial veins"]
+    ],
+    "clinical": "The right superior pulmonary vein is one of the targets of antral isolation in atrial fibrillation ablation, and its upper tributaries are divided during right upper lobectomy."
+  },
+  "anterior-circumflex-humeral-artery": {
+    "summary": "A small branch of the third part of the axillary artery that winds around the front of the surgical neck of the humerus and supplies the humeral head and shoulder joint.",
+    "location": "It arises from the axillary artery in the lower axilla and passes laterally across the anterior aspect of the surgical neck of the humerus.",
+    "structure": "It runs deep to coracobrachialis and the short head of biceps brachii and gives an ascending branch that enters the humerus as the arcuate artery. Its other branches wind around the surgical neck to anastomose with the posterior circumflex humeral and thoracoacromial arteries.",
+    "function": "It supplies the head and neck of the humerus, the shoulder joint and the adjacent muscles, and contributes to the collateral circulation around the shoulder.",
+    "details": [
+      ["Origin", "Third part of the axillary artery"],
+      ["Course", "Laterally around the anterior surgical neck of the humerus under coracobrachialis and biceps"],
+      ["Branches", "Ascending branch to the humeral head, muscular and articular branches"],
+      ["Supplies", "Humeral head and neck, shoulder joint, coracobrachialis and biceps"]
+    ],
+    "clinical": "Its ascending branch is important for blood supply to the humeral head, which can be disrupted in fractures of the surgical neck or shoulder dislocation."
+  },
+  "anterior-communicating-artery": {
+    "summary": "A short artery that joins the two anterior cerebral arteries across the midline at the front of the circle of Willis and is a common site of intracranial aneurysm.",
+    "location": "It lies above the optic chiasm and pituitary region, connecting the left and right anterior cerebral arteries in the longitudinal fissure.",
+    "structure": "It is a small vessel, usually a few millimetres long, linking the right and left anterior cerebral arteries at the commencement of the longitudinal fissure. It gives off small anteromedial perforating branches to the optic chiasm, hypothalamus and adjacent structures.",
+    "function": "It forms the anterior link of the cerebral arterial circle, equalising pressure and providing collateral flow between the two internal carotid territories.",
+    "details": [
+      ["Origin", "Branches from both anterior cerebral arteries"],
+      ["Course", "Transversely between the anterior cerebral arteries above the optic chiasm"],
+      ["Branches", "Small anteromedial perforating branches"],
+      ["Supplies", "Contributes to the circle of Willis and perforates the adjacent hypothalamus and chiasm"]
+    ],
+    "clinical": "The anterior communicating artery is the most common site of berry aneurysm in the circle of Willis, and rupture causes subarachnoid haemorrhage with possible visual field loss or frontal lobe changes."
+  },
+  "anterior-spinal-artery": {
+    "summary": "The single midline artery formed by branches of the two vertebral arteries that runs down the anterior surface of the spinal cord and supplies its anterior two thirds.",
+    "location": "It descends in front of the medulla and then along the anterior median fissure of the spinal cord inside the pia mater.",
+    "structure": "It arises as paired branches from the vertebral arteries near the foramen magnum that unite at the lower medulla into a single trunk. It is reinforced along its course by anterior segmental medullary arteries from the vertebral, ascending cervical, intercostal, lumbar and sacral arteries, including the artery of Adamkiewicz.",
+    "function": "It supplies the anterior two thirds of the spinal cord, including the anterior horns, corticospinal tracts and spinothalamic tracts, and also supplies the medulla and cauda equina roots.",
+    "details": [
+      ["Origin", "Union of branches from both vertebral arteries near the foramen magnum"],
+      ["Course", "Anterior median fissure of the medulla and spinal cord in the pia mater"],
+      ["Supplies", "Anterior two thirds of the spinal cord: anterior horns, corticospinal and spinothalamic tracts"],
+      ["Reinforcement", "Anterior segmental medullary arteries, including the artery of Adamkiewicz"]
+    ],
+    "clinical": "Occlusion causes anterior spinal artery syndrome with bilateral weakness and loss of pain and temperature below the lesion while proprioception is preserved; it is a risk during thoracic aortic surgery."
+  },
+  "anterior-tibial-artery": {
+    "summary": "The artery of the anterior compartment of the leg, arising from the popliteal artery and descending to the ankle where it continues as the dorsalis pedis artery.",
+    "location": "It begins at the lower border of popliteus, passes forward through the opening above the interosseous membrane and descends in the anterior compartment to the ankle.",
+    "structure": "It arises from the popliteal artery behind the tibia and passes between the tibia and fibula above the interosseous membrane. It descends on the interosseous membrane between tibialis anterior medially and extensor digitorum longus and extensor hallucis longus laterally, accompanied by the deep fibular nerve, and becomes the dorsalis pedis at the ankle joint.",
+    "function": "It supplies the muscles of the anterior compartment of the leg, the tibia and fibula, the ankle joint and the structures of the dorsum of the foot.",
+    "details": [
+      ["Origin", "Popliteal artery at the lower border of popliteus"],
+      ["Course", "Through the upper interosseous membrane, then down the anterior compartment to the ankle"],
+      ["Branches", "Posterior and anterior tibial recurrent, muscular, anterior medial and lateral malleolar, dorsalis pedis"],
+      ["Supplies", "Anterior compartment of the leg and dorsum of the foot"]
+    ],
+    "clinical": "Its territory can be compromised by anterior compartment syndrome after tibial fracture, and its distal pulse is felt at the ankle before it continues as the dorsalis pedis artery."
+  },
+  "arcuate-artery": {
+    "summary": "The branch of the dorsalis pedis artery that runs laterally across the bases of the metatarsals and gives off the second, third and fourth dorsal metatarsal arteries.",
+    "location": "It arises on the dorsum of the foot near the tarsometatarsal junctions and runs laterally across the bases of the metatarsals deep to the extensor tendons.",
+    "structure": "It arises from the dorsalis pedis artery over the tarsal bones and passes laterally over the bases of the second to fourth metatarsals. It anastomoses with the lateral tarsal artery and the perforating branch of the fibular artery, and gives off the second, third and fourth dorsal metatarsal arteries.",
+    "function": "It supplies the dorsal structures of the midfoot, the tarsal and metatarsal joints and the adjacent muscles, and feeds the dorsal metatarsal arteries to the toes.",
+    "details": [
+      ["Origin", "Dorsalis pedis artery"],
+      ["Course", "Laterally across the bases of the metatarsals deep to the extensor tendons"],
+      ["Branches", "Second, third and fourth dorsal metatarsal arteries"],
+      ["Supplies", "Dorsum of the foot, tarsal joints, interossei and toes"]
+    ],
+    "clinical": "The arcuate artery is a landmark on the dorsum of the foot during surgery for metatarsal fractures, and its anastomoses with the lateral tarsal and fibular arteries support the dorsal foot if the dorsalis pedis is diseased."
+  },
+  "axillary-artery": {
+    "summary": "The continuation of the subclavian artery through the axilla, divided into three parts by the pectoralis minor muscle and continuing as the brachial artery at the lower border of teres major.",
+    "location": "It runs through the axilla from the lateral border of the first rib to the lower border of teres major, deep to pectoralis minor.",
+    "structure": "It is described in three parts: the first above pectoralis minor gives the superior thoracic artery, the second behind it gives the thoracoacromial and lateral thoracic arteries, and the third below it gives the subscapular and anterior and posterior circumflex humeral arteries. It is surrounded by the cords of the brachial plexus, with the axillary vein lying medial to it.",
+    "function": "It supplies the shoulder, axilla, lateral thorax and muscles of the upper limb, and its branches form collateral networks around the scapula and shoulder.",
+    "details": [
+      ["Origin", "Subclavian artery at the lateral border of the first rib"],
+      ["Course", "Through the axilla deep to pectoralis minor, ending at the lower border of teres major"],
+      ["Branches", "Superior thoracic, thoracoacromial, lateral thoracic, subscapular, anterior and posterior circumflex humeral arteries"],
+      ["Supplies", "Shoulder, axilla, lateral chest wall and upper limb"]
+    ],
+    "clinical": "The axillary artery can be injured in anterior shoulder dislocation or by a proximal humeral fracture, and it is exposed during axillary lymph node dissection and used for arterial cannulation or bypass."
+  },
+  "brachial-artery": {
+    "summary": "The main artery of the upper arm, continuing from the axillary artery and dividing in the cubital fossa into the radial and ulnar arteries.",
+    "location": "It runs down the anterior compartment of the arm from the lower border of teres major to the neck of the radius in the cubital fossa.",
+    "structure": "It begins at the lower border of teres major and descends medial to biceps brachii, lying on the brachialis and then on the front of the elbow. It gives the deep brachial artery, superior and inferior ulnar collateral arteries, humeral nutrient and muscular branches before dividing into the radial and ulnar arteries at the radial neck.",
+    "function": "It supplies the muscles of the arm and the humerus, and its collateral branches form the anastomosis around the elbow that maintains forearm perfusion when the elbow is flexed.",
+    "details": [
+      ["Origin", "Continuation of the axillary artery at the lower border of teres major"],
+      ["Course", "Down the medial side of the arm, then anterior to the elbow, ending at the radial neck"],
+      ["Branches", "Deep brachial artery, superior and inferior ulnar collateral arteries, humeral nutrient, muscular branches"],
+      ["Supplies", "Upper arm muscles, humerus, elbow joint and proximal forearm"]
+    ],
+    "clinical": "The brachial pulse is felt medial to the biceps tendon in the cubital fossa for blood pressure measurement, and supracondylar fractures of the humerus can injure the artery and cause Volkmann contracture."
+  },
+  "calcaneal-branches-of-fibular-artery": {
+    "summary": "Small branches of the fibular artery that pass behind the lateral malleolus to supply the lateral aspect of the heel, the calcaneus and the lateral heel pad.",
+    "location": "They arise from the fibular artery above the ankle and pass posteroinferiorly to the lateral side of the heel.",
+    "structure": "The branches pass behind the lateral malleolus and over the lateral surface of the calcaneus, deep to the skin and fat pad. They anastomose with the lateral malleolar and lateral tarsal arteries and with calcaneal branches of the posterior tibial artery.",
+    "function": "They supply the skin, subcutaneous fat pad, calcaneus and lateral heel structures and contribute to the vascular network around the ankle.",
+    "details": [
+      ["Origin", "Fibular artery"],
+      ["Course", "Behind the lateral malleolus to the lateral surface of the calcaneus"],
+      ["Supplies", "Lateral heel skin, fat pad, calcaneus and lateral ankle tissues"]
+    ],
+    "clinical": "The calcaneal branches of the fibular artery are important for perfusion of the lateral heel and are used in local fasciocutaneous flaps to cover heel and ankle defects."
+  },
+  "calcaneal-branches-of-posterior-tibial-artery": {
+    "summary": "The medial calcaneal branches of the posterior tibial artery that pierce the flexor retinaculum to supply the skin and fat pad of the heel.",
+    "location": "They arise in the lower tarsal tunnel behind the medial malleolus and pass to the medial and plantar aspects of the heel.",
+    "structure": "These branches arise from the posterior tibial artery before or near its division into the medial and lateral plantar arteries. They pierce the flexor retinaculum and ramify in the medial and plantar heel pad, anastomosing with the lateral calcaneal and plantar arteries.",
+    "function": "They supply the weight-bearing heel skin, the calcaneal fat pad and the calcaneus, contributing to the rich vascularity of the heel.",
+    "details": [
+      ["Origin", "Posterior tibial artery"],
+      ["Course", "Through the flexor retinaculum to the medial and plantar heel"],
+      ["Supplies", "Heel skin, calcaneal fat pad and calcaneus"]
+    ],
+    "clinical": "The heel pad depends on these branches, so heel pressure sores and calcaneal fractures can be complicated by poor healing; they are also involved in medial heel flaps."
+  },
+  "circumflex-scapular-artery": {
+    "summary": "A branch of the subscapular artery that curves around the lateral border of the scapula through the triangular space to supply the back of the scapula and join the scapular anastomosis.",
+    "location": "It arises from the subscapular artery in the axilla and winds around the axillary border of the scapula behind teres minor into the infraspinous fossa.",
+    "structure": "It passes through the triangular space bounded by teres minor above, teres major below and the long head of triceps laterally. It curves around the scapular border under cover of teres minor and divides into branches on the subscapular and infraspinous fossae.",
+    "function": "It supplies the subscapularis, infraspinatus and adjacent muscles and bone, and forms an important anastomosis with the suprascapular and dorsal scapular arteries.",
+    "details": [
+      ["Origin", "Subscapular artery"],
+      ["Course", "Through the triangular space around the lateral border of the scapula to the infraspinous fossa"],
+      ["Branches", "Infrascapular branch and branches along the axillary border of the scapula"],
+      ["Supplies", "Subscapularis, infraspinatus, teres muscles and scapula"]
+    ],
+    "clinical": "The circumflex scapular artery is the basis of the scapular and parascapular free flaps, and its anastomoses provide collateral flow to the arm if the axillary or subclavian artery is obstructed."
+  },
+  "common-interosseous-artery": {
+    "summary": "A short trunk arising from the ulnar artery in the upper forearm that divides into the anterior and posterior interosseous arteries to supply the deep forearm.",
+    "location": "It arises from the ulnar artery just below the radial tuberosity and passes medially toward the upper border of the interosseous membrane.",
+    "structure": "It is a short vessel that runs toward the interosseous membrane between the radius and ulna and ends by dividing into the anterior and posterior interosseous arteries. It also gives off the interosseous recurrent artery before its division.",
+    "function": "It supplies the deep muscles of the anterior and posterior compartments of the forearm through its branches and contributes to the arterial anastomoses around the elbow and wrist.",
+    "details": [
+      ["Origin", "Ulnar artery"],
+      ["Course", "Short trunk in the upper forearm toward the interosseous membrane"],
+      ["Branches", "Anterior interosseous artery, posterior interosseous artery, interosseous recurrent artery"],
+      ["Supplies", "Deep muscles of the forearm and the radius and ulna"]
+    ],
+    "clinical": "The common interosseous artery lies close to the median nerve and the anterior interosseous nerve, and its branches are at risk in forearm compartment syndrome or deep forearm lacerations."
+  },
+  "common-palmar-digital-arteries": {
+    "summary": "The three arteries arising from the superficial palmar arch that run toward the interdigital clefts and divide into the proper palmar digital arteries of the fingers.",
+    "location": "They run in the palm along the second, third and fourth intermetacarpal spaces toward the webs between the fingers.",
+    "structure": "They usually arise from the convexity of the superficial palmar arch and pass distally over the lumbricals, receiving branches from the palmar metacarpal arteries of the deep arch. Each divides at the web into two proper palmar digital arteries for the sides of adjacent fingers.",
+    "function": "They supply the fingers and adjacent palm, including the lumbricals and skin, and connect the superficial and deep palmar arterial systems.",
+    "details": [
+      ["Origin", "Superficial palmar arch"],
+      ["Course", "Along the second, third and fourth intermetacarpal spaces toward the webs"],
+      ["Branches", "Proper palmar digital arteries"],
+      ["Supplies", "Fingers, interdigital skin and lumbrical muscles"]
+    ],
+    "clinical": "The common palmar digital arteries are at risk in palmar lacerations and deep space infections, and their patency is assessed clinically when hand perfusion is threatened."
+  },
+  "common-plantar-digital-arteries": {
+    "summary": "The arteries of the sole that run forward in the intermetatarsal spaces and divide into the proper plantar digital arteries of the toes.",
+    "location": "They run in the sole between the metatarsal heads toward the clefts between the toes.",
+    "structure": "The common plantar digital arteries arise from the plantar metatarsal arteries of the deep plantar arch and pass distally between the metatarsal heads. Each divides at the web into two proper plantar digital arteries to the adjacent sides of the toes and communicates with the dorsal digital arteries.",
+    "function": "They supply the toes and adjacent sole, including the interossei and lumbricals, and link the plantar and dorsal arterial systems of the foot.",
+    "details": [
+      ["Origin", "Plantar metatarsal arteries of the deep plantar arch"],
+      ["Course", "Along the intermetatarsal spaces toward the toe clefts"],
+      ["Branches", "Proper plantar digital arteries to the toes"],
+      ["Supplies", "Toes and adjacent sole"]
+    ],
+    "clinical": "They are vulnerable in forefoot trauma and diabetic peripheral vascular disease, and the digital arteries may be compromised in toe amputations or Morton neuroma surgery."
+  },
+  "costocervical-trunk": {
+    "summary": "A short branch of the subclavian artery that divides into the deep cervical artery and the supreme intercostal artery to supply the deep neck and upper intercostal spaces.",
+    "location": "It arises from the second part of the subclavian artery behind the scalenus anterior and passes backward above the pleura and the neck of the first rib.",
+    "structure": "It arises from the posterior aspect of the second part of the subclavian artery, more medial on the left and behind the scalenus anterior on the right. It passes backward over the pleural cupula and divides into the deep cervical artery and the supreme intercostal artery, which supplies the first and second intercostal spaces.",
+    "function": "It supplies the deep muscles of the neck, the upper intercostal spaces and the upper thoracic spinal cord and vertebrae.",
+    "details": [
+      ["Origin", "Second part of the subclavian artery"],
+      ["Course", "Backward above the pleura and first rib"],
+      ["Branches", "Deep cervical artery and supreme intercostal artery"],
+      ["Supplies", "Deep cervical muscles, first and second intercostal spaces, upper spinal canal structures"]
+    ],
+    "clinical": "The costocervical trunk can enlarge as a collateral route in coarctation of the aorta or subclavian obstruction, and its supreme intercostal branch is encountered in upper thoracic sympathectomy or thoracic outlet surgery."
+  },
+  "deep-brachial-artery": {
+    "summary": "The large branch of the brachial artery that accompanies the radial nerve in the spiral groove of the humerus and supplies the triceps and posterior arm.",
+    "location": "It arises from the posterolateral aspect of the brachial artery just below teres major and passes backward between the heads of triceps into the radial groove.",
+    "structure": "It winds around the humerus in the radial groove with the radial nerve, deep to the lateral head of triceps. It pierces the lateral intermuscular septum and ends by anastomosing with the radial recurrent artery, giving off deltoid, nutrient, muscular, radial collateral and middle collateral branches.",
+    "function": "It supplies the triceps brachii, the humerus and the elbow joint, and its collateral branches contribute to the anastomosis around the elbow.",
+    "details": [
+      ["Origin", "Brachial artery, posterolateral aspect just below teres major"],
+      ["Course", "Backward between the heads of triceps, then in the radial groove with the radial nerve"],
+      ["Branches", "Deltoid, humeral nutrient, muscular, radial collateral and middle collateral arteries"],
+      ["Supplies", "Triceps brachii, humerus and elbow joint"]
+    ],
+    "clinical": "The deep brachial artery and radial nerve are both at risk in midshaft fractures of the humerus, and the artery is a landmark in posterior approaches to the humeral shaft."
+  },
+  "deep-branch-of-transverse-cervical-artery": {
+    "summary": "The deep branch of the transverse cervical artery, often called the dorsal scapular artery, which runs down the medial border of the scapula deep to the rhomboid muscles.",
+    "location": "It passes laterally and inferiorly along the medial border of the scapula, deep to levator scapulae and the rhomboids.",
+    "structure": "It arises from the transverse cervical artery, a branch of the thyrocervical trunk, and passes backward between the trunks of the brachial plexus above the first rib. It descends along the medial border of the scapula with the dorsal scapular nerve and anastomoses with the suprascapular and circumflex scapular arteries.",
+    "function": "It supplies the rhomboid muscles, levator scapulae, trapezius and the scapular region, and contributes to the scapular collateral circulation.",
+    "details": [
+      ["Origin", "Transverse cervical artery (sometimes directly from the subclavian artery)"],
+      ["Course", "Laterally above the first rib, then down the medial border of the scapula deep to rhomboids"],
+      ["Branches", "Muscular branches and branches to the scapula"],
+      ["Supplies", "Rhomboids, levator scapulae, trapezius and scapular region"]
+    ],
+    "clinical": "The deep branch is at risk during posterior triangle lymph node biopsy and scapular surgery, and its anastomoses provide collateral blood to the upper limb in proximal subclavian disease."
+  },
+  "deep-cervical-artery": {
+    "summary": "A branch of the costocervical trunk that passes backward into the posterior neck and ascends between the deep cervical muscles to supply them.",
+    "location": "It arises from the costocervical trunk, passes backward between the transverse process of C7 and the neck of the first rib, and ascends in the posterior neck.",
+    "structure": "It courses backward above the eighth cervical nerve and between the seventh cervical transverse process and the first rib. It ascends between semispinalis capitis and semispinalis cervicis as far as the axis, supplying the adjacent muscles and anastomosing with the occipital and vertebral arteries, and gives a spinal branch through the C7-T1 intervertebral foramen.",
+    "function": "It supplies the deep muscles of the back of the neck and the upper spinal cord and vertebrae, forming part of the collateral network of the neck.",
+    "details": [
+      ["Origin", "Costocervical trunk (occasionally from the subclavian artery directly)"],
+      ["Course", "Backward between C7 transverse process and first rib, ascending in the posterior neck"],
+      ["Branches", "Muscular branches and a spinal branch at C7-T1"],
+      ["Supplies", "Deep posterior cervical muscles, vertebrae and upper spinal cord"]
+    ],
+    "clinical": "The deep cervical artery can enlarge as a collateral channel in vertebral artery or proximal subclavian disease, and it lies in the operative field of posterior cervical spine surgery."
+  }
+}

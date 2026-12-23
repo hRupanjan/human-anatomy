@@ -1,0 +1,277 @@
+{
+  "left-brachiocephalic-vein": {
+    "summary": "The long vein of the upper left chest that joins its fellow to form the superior vena cava.",
+    "location": "It begins at the junction of the left internal jugular and left subclavian veins behind the sternoclavicular joint and runs down and to the right across the upper chest.",
+    "structure": "It is longer than the right brachiocephalic vein and passes behind the manubrium to meet its fellow. It receives the left internal thoracic, inferior thyroid, vertebral and left superior intercostal veins.",
+    "function": "It drains the left side of the head, neck and upper limb into the superior vena cava.",
+    "details": [
+      ["Drains", "Left side of the head, neck and upper limb, with the left internal thoracic, inferior thyroid, vertebral and left superior intercostal veins"],
+      ["Drains into", "Superior vena cava, formed where the two brachiocephalic veins meet behind the manubrium"]
+    ],
+    "clinical": "It is a route for central venous catheters passed up from the left side of the neck or arm, and clot within it obstructs blood flow from the whole left upper body."
+  },
+  "left-gastro-omental-vein": {
+    "summary": "A vein along the greater curvature of the stomach that drains the stomach and omentum into the splenic vein.",
+    "location": "It runs from right to left along the greater curvature of the stomach, within the layers of the greater omentum.",
+    "structure": "It receives branches from the front and back of the stomach and from the greater omentum and ends at the beginning of the splenic vein behind the pancreas. Along the curvature it links with the right gastro-omental vein.",
+    "function": "It drains the greater curvature of the stomach and the greater omentum toward the portal system.",
+    "details": [
+      ["Drains", "Greater curvature of the stomach and the greater omentum"],
+      ["Drains into", "Splenic vein, at its commencement"]
+    ],
+    "clinical": "When the pressure in the portal system rises, the veins it drains along the stomach wall swell and can bleed heavily."
+  },
+  "left-renal-vein": {
+    "summary": "The long vein that drains the left kidney, crossing in front of the aorta to reach the inferior vena cava.",
+    "location": "It runs from the hilum of the left kidney to the inferior vena cava, crossing in front of the abdominal aorta just below the origin of the superior mesenteric artery.",
+    "structure": "Because the vena cava lies to the right, the left renal vein is much longer than the right and receives the left suprarenal and gonadal veins and usually the left inferior phrenic vein. In some people it passes behind the aorta instead of in front of it.",
+    "function": "It drains the left kidney and ureter and, through its tributaries, the left suprarenal gland and gonad.",
+    "details": [
+      ["Drains", "Left kidney and ureter, with the left suprarenal, gonadal and inferior phrenic veins"],
+      ["Drains into", "Inferior vena cava, crossing in front of the aorta"]
+    ],
+    "clinical": "It can be squeezed between the aorta and the superior mesenteric artery, which hinders drainage from the left kidney and causes loin pain and blood in the urine."
+  },
+  "left-subclavian-vein": {
+    "summary": "The large vein of the left upper chest that drains the left arm and receives the thoracic duct.",
+    "location": "It runs from the outer border of the first rib to the inner border of the scalenus anterior muscle, then joins the left internal jugular vein behind the sternoclavicular joint.",
+    "structure": "It is the continuation of the axillary vein and lies in front of the scalenus anterior, with the subclavian artery behind that muscle. At its end, the venous angle, the thoracic duct opens into it.",
+    "function": "It drains the left upper limb and the left side of the head and neck, and receives the lymph and absorbed fats carried by the thoracic duct.",
+    "details": [
+      ["Drains", "Left upper limb and the left side of the head and neck, with the thoracic duct entering at its termination"],
+      ["Drains into", "Left brachiocephalic vein, at the venous angle behind the sternoclavicular joint"]
+    ],
+    "clinical": "Central lines are placed here with a risk of puncturing the lung or the artery beside it, and the thoracic duct can be injured at its junction during surgery at the base of the neck."
+  },
+  "left-subcostal-vein": {
+    "summary": "The vein of the lowest space on the left chest wall, draining the loin and the abdominal wall around the twelfth rib.",
+    "location": "It runs along the lower border of the twelfth rib on the left, behind the kidney and in front of the quadratus lumborum muscle.",
+    "structure": "It accompanies the left subcostal artery and links above with the lowest posterior intercostal veins and below with the left ascending lumbar vein.",
+    "function": "It drains the skin and muscles of the lower back and the abdominal wall around the twelfth rib.",
+    "details": [
+      ["Drains", "Lower back and abdominal wall around the twelfth rib, with the lowest intercostal region"],
+      ["Drains into", "Left ascending lumbar vein or the hemiazygos vein"]
+    ],
+    "clinical": "It is at risk during operations on the loin and the posterior abdominal wall, where bleeding from it can be difficult to see."
+  },
+  "left-superior-intercostal-vein": {
+    "summary": "A vein on the upper left chest wall that drains the upper intercostal spaces into the left brachiocephalic vein.",
+    "location": "It arches across the upper ribs and the side of the vertebral column on the left, behind the aortic arch and above the root of the left lung.",
+    "structure": "It is formed by the second, third and sometimes the fourth posterior intercostal veins and runs forward over the ribs to the left brachiocephalic vein. Below, it links with the accessory hemiazygos vein.",
+    "function": "It drains the upper left intercostal spaces.",
+    "details": [
+      ["Drains", "Left posterior intercostal veins of the upper thorax, usually the second to fourth spaces"],
+      ["Drains into", "Left brachiocephalic vein"]
+    ],
+    "clinical": "It enlarges to carry collateral blood when the superior vena cava is blocked, and it can bleed during surgery around the aortic arch."
+  },
+  "left-testicular-vein": {
+    "summary": "The vein that drains the left testis, running up the back of the abdomen to the left renal vein.",
+    "location": "It ascends from the left side of the scrotum through the inguinal canal and up the posterior abdominal wall in front of the psoas muscle to the left renal vein.",
+    "structure": "It passes behind the sigmoid colon and lower ureter and is longer than the right testicular vein because it drains into the renal vein at a right angle rather than straight into the vena cava. Its valves are often imperfect.",
+    "function": "It drains the left testis and epididymis.",
+    "details": [
+      ["Drains", "Left testis and epididymis, received from the pampiniform plexus"],
+      ["Drains into", "Left renal vein, entering at a right angle"]
+    ],
+    "clinical": "Because of its course and its right-angle entry into the renal vein, swellings of the pampiniform plexus called varicoceles are much more common on the left side."
+  },
+  "lingual-vein": {
+    "summary": "The main vein of the tongue, draining it and the floor of the mouth into the internal jugular vein.",
+    "location": "It runs from the underside of the tongue backward toward the hyoid bone, deep to the hyoglossus muscle with the lingual artery.",
+    "structure": "It begins in veins on the dorsum and sides of the tongue and in the sublingual region and passes back between the hyoglossus and mylohyoid muscles. It usually empties into the internal jugular vein, sometimes through the common facial vein.",
+    "function": "It drains the tongue, the floor of the mouth and the sublingual gland.",
+    "details": [
+      ["Drains", "Tongue, floor of the mouth and sublingual gland, with the dorsal lingual and deep lingual veins"],
+      ["Drains into", "Internal jugular vein, directly or through the common facial vein"]
+    ],
+    "clinical": "Bleeding from the tongue after injury or tongue surgery is controlled by securing this vein, and infection of the floor of the mouth can spread along it."
+  },
+  "lumbar-veins": {
+    "summary": "The veins of the posterior abdominal wall, the lumbar equivalent of the posterior intercostal veins.",
+    "location": "They run along the inside of the posterior abdominal wall behind the psoas muscle, one pair accompanying each lumbar artery.",
+    "structure": "Each lumbar vein lies above its companion artery and all lie behind the sympathetic trunk. The upper pair usually joins the ascending lumbar vein while the lower pair drains into the inferior vena cava.",
+    "function": "They drain the muscles of the back and abdominal wall and the veins around the lumbar spinal cord.",
+    "details": [
+      ["Drains", "Posterior abdominal wall muscles, the lumbar vertebral segments and the spinal canal veins"],
+      ["Drains into", "Inferior vena cava and the ascending lumbar veins"]
+    ],
+    "clinical": "A catheter aimed at the inferior vena cava can slip into one of these veins and need repositioning, and they can bleed during lumbar spine surgery."
+  },
+  "maxillary-veins": {
+    "summary": "The veins of the deep face that collect blood from the pterygoid plexus and join the superficial temporal vein to form the retromandibular vein.",
+    "location": "They run back from the infratemporal fossa, between the neck of the mandible and the sphenomandibular ligament, into the parotid gland.",
+    "structure": "They form a short trunk beside the first part of the maxillary artery and are joined by emissary veins from inside the skull. They unite with the superficial temporal vein just behind the ramus of the mandible.",
+    "function": "They drain the deep face, the muscles of mastication and the palate, with connections that reach the meninges.",
+    "details": [
+      ["Drains", "Deep face and infratemporal fossa, received from the pterygoid venous plexus and emissary veins from the skull"],
+      ["Drains into", "Retromandibular vein, joining the superficial temporal vein in the parotid region"]
+    ],
+    "clinical": "Through its emissary connections, infection from the teeth or face can reach the veins inside the skull, and the plexus around it can bleed during jaw surgery."
+  },
+  "medial-circumflex-femoral-veins": {
+    "summary": "Companion veins of the medial circumflex femoral artery that drain the inner side of the upper thigh and the hip joint.",
+    "location": "They wind around the inner side of the femoral neck, deep to the adductor muscles close to the hip joint.",
+    "structure": "They accompany the branches of the medial circumflex femoral artery and link above with the gluteal veins and below with the veins of the adductor region.",
+    "function": "They drain the adductor muscles, the upper femur and the hip joint.",
+    "details": [
+      ["Drains", "Inner side of the upper thigh, the adductor muscles and the hip joint region"],
+      ["Drains into", "Deep femoral vein and the femoral vein"]
+    ],
+    "clinical": "They travel with the artery that supplies the femoral head, so fracture or dislocation of the hip can threaten that blood supply and lead to death of the femoral head."
+  },
+  "medial-plantar-veins": {
+    "summary": "The companion veins of the medial plantar artery that drain the inner side of the sole into the plantar venous arch.",
+    "location": "They run along the inner part of the sole, from the base of the big toe back toward the heel, beside the medial plantar artery.",
+    "structure": "They are venae comitantes that join the lateral plantar veins behind the medial malleolus to form the posterior tibial veins, and they receive digital and metatarsal veins from the inner toes.",
+    "function": "They drain the medial side of the sole and the inner toes.",
+    "details": [
+      ["Drains", "Medial side of the sole and the inner toes, with the plantar digital and metatarsal veins"],
+      ["Drains into", "Plantar venous arch, and so into the posterior tibial veins"]
+    ],
+    "clinical": "After injury or immobility, clot can form in these deep veins of the sole and travel to the lungs, so swelling of the foot or calf after a foot injury is taken seriously."
+  },
+  "median-antebrachial-vein": {
+    "summary": "A superficial vein up the front of the forearm that drains the palm and empties into the basilic or median cubital vein.",
+    "location": "It runs up the front of the forearm on the ulnar side of the midline, lying in the superficial fascia under the skin.",
+    "structure": "It begins in the venous plexus on the palm and ascends to end in the basilic vein or the median cubital vein. In some people it divides below the elbow, one branch joining the basilic and the other the cephalic vein.",
+    "function": "It drains the palm and the front of the forearm.",
+    "details": [
+      ["Drains", "Palm and the front of the forearm, received from the palmar venous plexus"],
+      ["Drains into", "Basilic vein or the median cubital vein at the elbow"]
+    ],
+    "clinical": "It is a common site for taking blood and for cannulation, although its course varies and it is sometimes doubled."
+  },
+  "median-cubital-vein": {
+    "summary": "The superficial vein across the bend of the elbow that links the cephalic and basilic veins.",
+    "location": "It runs obliquely across the cubital fossa in front of the bicipital aponeurosis, over the brachial artery and the median nerve.",
+    "structure": "It connects the cephalic and basilic veins and swells when pressure is applied to the veins upstream. Its pattern varies, most often forming an H with the two larger veins but sometimes an M.",
+    "function": "It carries blood between the two main superficial veins of the arm and drains the front of the elbow.",
+    "details": [
+      ["Drains", "Cubital fossa and the front of the elbow region"],
+      ["Drains into", "Basilic and cephalic veins, linking them across the bend of the elbow"]
+    ],
+    "clinical": "It is the vein most often used for taking blood and for cannulation because it is wide, lies close to the skin and stays still when the needle goes in."
+  },
+  "middle-colic-vein": {
+    "summary": "The vein that drains the transverse colon into the superior mesenteric vein.",
+    "location": "It runs in the transverse mesocolon with the middle colic artery, from the colon back toward the head of the pancreas.",
+    "structure": "It drains the transverse colon and opens into the superior mesenteric vein behind the neck of the pancreas, among tributaries from the jejunum and ileum.",
+    "function": "It returns blood from the middle of the large intestine to the portal system.",
+    "details": [
+      ["Drains", "Transverse colon"],
+      ["Drains into", "Superior mesenteric vein, behind the neck of the pancreas"]
+    ],
+    "clinical": "It must be identified and either preserved or tied deliberately during surgery on the transverse and right colon, and its course is checked on scans beforehand."
+  },
+  "musculophrenic-veins": {
+    "summary": "Companion veins of the musculophrenic artery that drain the lower chest wall and the diaphragm.",
+    "location": "They run along the costal margin at the lower edge of the chest, one on each side, with the musculophrenic artery.",
+    "structure": "They accompany the terminal part of the internal thoracic artery as it turns outward along the lower ribs and receive the lower anterior intercostal veins. They link with the superior phrenic and lateral thoracic veins.",
+    "function": "They drain the lower intercostal spaces, the diaphragm and the upper part of the abdominal wall near the ribs.",
+    "details": [
+      ["Drains", "Lower intercostal spaces, the diaphragm and the costal margin region"],
+      ["Drains into", "Internal thoracic vein"]
+    ],
+    "clinical": "They form part of the collateral route between the upper and lower body when a vena cava is blocked and can bleed during surgery on the lower chest wall."
+  },
+  "occipital-sinus": {
+    "summary": "A small midline dural sinus at the back of the head that drains the falx cerebelli toward the internal jugular vein.",
+    "location": "It runs along the attached lower edge of the falx cerebelli, over the internal occipital protuberance and the back of the tentorium.",
+    "structure": "It is a short channel that begins near the confluence of sinuses and passes downward toward the jugular region, linking with the marginal sinus at the foramen magnum and the vertebral veins.",
+    "function": "It drains the back of the skull base and the falx cerebelli.",
+    "details": [
+      ["Drains", "Falx cerebelli and the posterior part of the skull base, with connections to the confluence of sinuses"],
+      ["Drains into", "Internal jugular vein or the marginal sinus near the foramen magnum"]
+    ],
+    "clinical": "It can bleed during surgery at the back of the skull base and may be involved when clotting spreads through the dural sinuses."
+  },
+  "occipital-vein": {
+    "summary": "A vein of the back of the scalp that drains the skin over the occipital bone toward the deep veins of the neck.",
+    "location": "It begins as a network over the external occipital protuberance and the superior nuchal line at the back of the head.",
+    "structure": "It pierces the attachment of the trapezius and dips into the suboccipital venous plexus, joining the deep cervical and vertebral veins. Sometimes it follows the occipital artery into the internal jugular vein, or joins the posterior auricular vein.",
+    "function": "It drains the skin and muscles at the back of the scalp and around the back of the ear.",
+    "details": [
+      ["Drains", "Back of the scalp over the occipital bone and the suboccipital region"],
+      ["Drains into", "Deep cervical and vertebral veins through the suboccipital plexus, or the internal jugular or external jugular vein"]
+    ],
+    "clinical": "Its emissary connection with the sigmoid sinus means that infection behind the ear can spread to the veins inside the skull."
+  },
+  "palmar-digital-veins": {
+    "summary": "The small veins along the front of the fingers that drain the fingertips and palm.",
+    "location": "They run along the sides of the fingers on the palm side, from the tips back toward the palm.",
+    "structure": "They form plexuses on the palmar surfaces of the fingers and link across the webs with the dorsal digital veins. A proper set near the fingertips and a more proximal common set are usually described.",
+    "function": "They drain the fingers and the front of the hand.",
+    "details": [
+      ["Drains", "Palmar surfaces of the fingers and the web spaces"],
+      ["Drains into", "Palmar venous plexus and the superficial and deep venous arches of the hand"]
+    ],
+    "clinical": "Infection of a fingertip can track back along them, and they are easily compressed when a finger is bandaged or splinted too tightly."
+  },
+  "perforating-veins": {
+    "summary": "Veins that pass through the deep fascia to connect the superficial veins of a limb with the deep veins beside the arteries.",
+    "location": "They occur along the length of the lower limb and the arm, being more numerous in the leg below the knee than in the thigh.",
+    "structure": "Each pierces the deep fascia around a muscle to join a superficial vein to a deep vein. They contain valves that stop blood passing back from the deep to the superficial veins when the muscles contract.",
+    "function": "They drain the skin and superficial tissues into the deep veins and help push blood upward when the muscles work.",
+    "details": [
+      ["Drains", "Superficial veins of the limb and the skin and subcutaneous tissues"],
+      ["Drains into", "Deep veins beside the arteries, such as the tibial, femoral and brachial veins"]
+    ],
+    "clinical": "When their valves fail, blood is forced back into the superficial veins and varicose veins develop, and these vessels are closed during varicose vein surgery."
+  },
+  "plantar-digital-veins": {
+    "summary": "Small veins on the underside of the toes that drain the sole toward the plantar metatarsal veins.",
+    "location": "They run along the plantar surfaces of the toes from the tips back toward the webs.",
+    "structure": "They arise from plexuses on the undersides of the toes and send intercapitular veins through the clefts to the dorsal digital veins. Behind the toes they unite to form four plantar metatarsal veins.",
+    "function": "They drain the undersides of the toes and the front of the sole.",
+    "details": [
+      ["Drains", "Plantar surfaces of the toes and the front of the sole"],
+      ["Drains into", "Plantar metatarsal veins, and through intercapitular veins to the dorsal digital veins"]
+    ],
+    "clinical": "Ulcers and infections on the toes of people with diabetes can spread along these veins, so even small toe lesions are treated early."
+  },
+  "plantar-metatarsal-veins": {
+    "summary": "Veins in the spaces between the metatarsal bones that drain the sole into the plantar venous arch.",
+    "location": "They run backward through the metatarsal spaces on the underside of the foot, between the toes and the heel.",
+    "structure": "They collect blood from the plantar digital veins and link with the veins on the top of the foot through perforating branches. They unite to form the deep plantar venous arch beside the plantar arterial arch.",
+    "function": "They drain the sole and the deeper structures at the front of the foot.",
+    "details": [
+      ["Drains", "Sole of the foot and the plantar digital veins of the toes"],
+      ["Drains into", "Plantar venous arch, with connections to the veins on the dorsum of the foot"]
+    ],
+    "clinical": "Infection of the sole can pass along them to the top of the foot, which matters when deep foot infections in people with diabetes are being treated."
+  },
+  "plantar-venous-arch": {
+    "summary": "The deep venous arch across the sole that collects blood from the toes and passes it to the posterior tibial veins.",
+    "location": "It lies deep in the sole beside the plantar arterial arch, across the bases of the metatarsal bones.",
+    "structure": "It is formed by the four plantar metatarsal veins and gives off the medial and lateral plantar veins, which run back and unite behind the medial malleolus to form the posterior tibial veins.",
+    "function": "It drains the deep structures of the sole and links the front of the foot with the deep veins of the leg.",
+    "details": [
+      ["Drains", "Sole of the foot, received from the plantar metatarsal veins"],
+      ["Drains into", "Posterior tibial veins, through the medial and lateral plantar veins"]
+    ],
+    "clinical": "A deep puncture wound of the sole can bleed briskly into this arch, and pressure over the sole is needed to control it."
+  },
+  "popliteal-vein": {
+    "summary": "The deep vein behind the knee, formed by the tibial veins and continuing upward as the femoral vein.",
+    "location": "It runs through the popliteal fossa behind the knee, at first on the medial side of the popliteal artery and then crossing to its lateral side as it ascends.",
+    "structure": "It begins where the anterior and posterior tibial veins join at the lower border of the popliteus muscle and receives the small saphenous and fibular veins. It passes through the adductor hiatus to become the femoral vein and is sometimes doubled.",
+    "function": "It drains the whole leg and the knee joint and carries the blood upward toward the heart.",
+    "details": [
+      ["Drains", "Leg and knee region, received from the anterior and posterior tibial, fibular and small saphenous veins"],
+      ["Drains into", "Femoral vein, through the adductor hiatus above the knee"]
+    ],
+    "clinical": "Clot forms here readily after immobility or surgery and can travel to the lungs, and the vein can be squeezed by the calf muscles in some people, causing swelling and aching of the leg."
+  },
+  "posterior-auricular-vein": {
+    "summary": "A vein behind the ear that drains the scalp around the auricle into the external jugular vein.",
+    "location": "It descends behind the auricle over the mastoid process, from the side of the head down toward the angle of the mandible.",
+    "structure": "It begins in a plexus that links with the occipital and superficial temporal veins and joins the posterior division of the retromandibular vein to form the external jugular vein. It receives the stylomastoid vein.",
+    "function": "It drains the skin and muscles behind the ear and over the mastoid process.",
+    "details": [
+      ["Drains", "Scalp behind the auricle and the mastoid region, with the stylomastoid vein"],
+      ["Drains into", "External jugular vein, joining the posterior division of the retromandibular vein"]
+    ],
+    "clinical": "Infection of the mastoid can spread along it toward the veins inside the skull, and the vein is kept with the skin when a flap is raised behind the ear."
+  }
+}

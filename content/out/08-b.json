@@ -1,0 +1,327 @@
+{
+  "inferior-subscapular-nerve": {
+    "summary": "Branch of the posterior cord that supplies subscapularis and teres major, helping produce internal rotation and adduction of the shoulder.",
+    "location": "It arises from the posterior cord in the axilla and descends across the posterior wall of the axilla over subscapularis to reach teres major.",
+    "structure": "It carries fibres from C5 and C6 and is also called the lower subscapular nerve. It enters the upper part of teres major and supplies the lower part of subscapularis.",
+    "function": "It moves subscapularis, a medial rotator and stabiliser of the shoulder, and teres major, which medially rotates and adducts the arm.",
+    "details": [
+      ["Origin", "Posterior cord of the brachial plexus, root values C5 and C6"],
+      ["Course", "Descends across the posterior wall of the axilla over subscapularis to reach teres major"],
+      ["Motor", "Subscapularis and teres major"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "Posterior cord injury or compression can weaken internal rotation and adduction of the shoulder through loss of subscapularis and teres major."
+  },
+  "posterior-cord-of-brachial-plexus": {
+    "summary": "Cord of the brachial plexus behind the axillary artery formed by the posterior divisions of all three trunks and giving rise to the subscapular, thoracodorsal, axillary and radial nerves.",
+    "location": "It lies posterior to the second part of the axillary artery on the anterior surface of subscapularis within the axilla, and ends near the lower border of teres major.",
+    "structure": "It is formed by the union of the posterior divisions of the superior, middle and inferior trunks and carries fibres from C5 to C8 and T1. Its branches are the superior and inferior subscapular nerves, the thoracodorsal nerve, the axillary nerve and the radial nerve.",
+    "function": "It distributes motor and sensory fibres to the posterior shoulder and extensor compartments of the arm and forearm, including subscapularis, teres major, latissimus dorsi, deltoid, teres minor and the forearm extensors.",
+    "details": [
+      ["Origin", "Posterior divisions of the superior, middle and inferior trunks of the brachial plexus, root values C5 to C8 and T1"],
+      ["Course", "Runs behind the second part of the axillary artery on subscapularis and ends near the lower border of teres major"],
+      ["Branches", "Superior and inferior subscapular nerves, thoracodorsal nerve, axillary nerve and radial nerve"],
+      ["Supplies", "Subscapularis, teres major, latissimus dorsi, deltoid, teres minor and the extensor muscles of the upper limb"]
+    ],
+    "clinical": "Injury produces loss of shoulder abduction and external rotation together with wrist drop and sensory loss over the lateral shoulder and dorsal radial hand."
+  },
+  "superior-subscapular-nerve": {
+    "summary": "Small branch of the posterior cord that supplies subscapularis and helps stabilise and medially rotate the shoulder.",
+    "location": "It arises from the posterior cord in the axilla and passes downwards on the posterior wall of the axilla to enter the deep surface of subscapularis.",
+    "structure": "Also called the upper subscapular nerve, it carries fibres from C5 and C6 and is usually the first branch of the posterior cord. It enters the upper part of subscapularis.",
+    "function": "It moves subscapularis, producing medial rotation of the arm and holding the humeral head against the glenoid.",
+    "details": [
+      ["Origin", "Posterior cord of the brachial plexus, root values C5 and C6"],
+      ["Course", "Descends in the axilla to enter the deep surface of subscapularis"],
+      ["Motor", "Subscapularis"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "It is affected in posterior cord or upper brachial plexus injuries, contributing to weakness of medial rotation of the shoulder."
+  },
+  "thoracodorsal-nerve": {
+    "summary": "Branch of the posterior cord that accompanies the subscapular vessels to supply latissimus dorsi.",
+    "location": "It arises from the posterior cord between the superior and inferior subscapular nerves and runs along the posterior wall of the axilla with the subscapular artery to reach the deep surface of latissimus dorsi.",
+    "structure": "It carries fibres from C6, C7 and C8 from the ventral rami, which reach it through the posterior divisions of the trunks. It lies on serratus anterior and then enters latissimus dorsi on its deep surface.",
+    "function": "It moves latissimus dorsi, producing extension, adduction and medial rotation of the arm and assisting in forceful expiration and coughing.",
+    "details": [
+      ["Origin", "Posterior cord of the brachial plexus, root values C6 to C8"],
+      ["Course", "Runs along the posterior wall of the axilla with the subscapular artery to the deep surface of latissimus dorsi"],
+      ["Motor", "Latissimus dorsi"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "It is preserved when latissimus dorsi is harvested as a muscle flap, while injury during axillary lymph node dissection weakens shoulder adduction and extension."
+  },
+  "anterior-interosseous-nerve-of-forearm": {
+    "summary": "Branch of the median nerve supplying the deep anterior forearm muscles, including flexor pollicis longus, the radial half of flexor digitorum profundus and pronator quadratus.",
+    "location": "It arises from the median nerve in the proximal forearm, descends along the anterior surface of the interosseous membrane with the anterior interosseous artery, and ends behind pronator quadratus at the wrist.",
+    "structure": "It carries fibres from C8 and T1 and runs in the interval between flexor pollicis longus and flexor digitorum profundus. It supplies the whole of flexor pollicis longus, the radial half of flexor digitorum profundus, pronator quadratus and articular branches to the inferior radioulnar, wrist and carpal joints.",
+    "function": "It flexes the interphalangeal joint of the thumb and the distal interphalangeal joints of the index and middle fingers and pronates the forearm, and carries sensory fibres from the wrist and carpal joints.",
+    "details": [
+      ["Origin", "Median nerve in the proximal forearm, root values C8 and T1"],
+      ["Course", "Descends along the anterior interosseous membrane with the anterior interosseous artery between flexor pollicis longus and flexor digitorum profundus"],
+      ["Motor", "Flexor pollicis longus, the radial half of flexor digitorum profundus and pronator quadratus"],
+      ["Sensory", "No cutaneous supply; articular branches to the inferior radioulnar, wrist and carpal joints"]
+    ],
+    "clinical": "Compression or inflammation of the nerve impairs flexion of the thumb interphalangeal joint and of the index finger distal interphalangeal joint, so tip pinch between thumb and index finger is weak, with no sensory loss."
+  },
+  "common-palmar-digital-branches-of-median-nerve": {
+    "summary": "Branches of the median nerve in the palm that divide into proper palmar digital nerves supplying the adjoining sides of the index, middle and ring fingers and give twigs to the lumbricals.",
+    "location": "They arise in the palm deep to the palmar aponeurosis after the median nerve leaves the carpal tunnel, and pass between the fascicles of the palmar aponeurosis toward the finger clefts.",
+    "structure": "They arise from the lateral and medial portions of the median nerve in the palm. One runs toward the cleft between the index and middle fingers and another toward the cleft between the middle and ring fingers, each dividing into two proper palmar digital nerves.",
+    "function": "They carry sensation from the adjoining sides of the index, middle and ring fingers and give a twig to the second lumbrical and sometimes the third lumbrical.",
+    "details": [
+      ["Origin", "Median nerve in the palm after it leaves the carpal tunnel, root values C6 to T1"],
+      ["Course", "Pass between the divisions of the palmar aponeurosis toward the clefts of the index, middle and ring fingers"],
+      ["Motor", "Twig to the second lumbrical and sometimes the third lumbrical"],
+      ["Sensory", "Adjoining sides of the index, middle and ring fingers through the proper palmar digital nerves"]
+    ],
+    "clinical": "They are affected in carpal tunnel syndrome and palmar lacerations, producing numbness on the adjoining sides of the index, middle and ring fingers."
+  },
+  "communicating-branch-of-median-nerve-with-ulnar-nerve": {
+    "summary": "Small communicating branch in the palm between the common palmar digital branches of the median and ulnar nerves.",
+    "location": "It passes across the palm between the common palmar digital branches of the median and ulnar nerves, usually near the ring finger side of the hand.",
+    "structure": "It is a variable sensory branch that joins the digital nerves of the median and ulnar nerves in the palm and is often called the communication of Berrettini. Its size and presence vary between individuals.",
+    "function": "It transfers sensory fibres between the median and ulnar territories in the palm, most often contributing to sensation on the ring finger.",
+    "details": [
+      ["Origin", "Median nerve via its common palmar digital branches, with connection to the ulnar nerve, root values C7 to T1"],
+      ["Course", "Passes between the common palmar digital branches in the palm"],
+      ["Motor", "None"],
+      ["Sensory", "Contributes fibres to the palmar digital nerves of the ring finger region"]
+    ],
+    "clinical": "It explains why sensation in part of the ring finger may persist after a median or ulnar nerve lesion at the wrist, and it must be recognised during palmar surgery."
+  },
+  "median-nerve": {
+    "summary": "Major nerve of the upper limb that supplies most of the forearm flexors, the thenar muscles and sensation from the lateral hand and lateral three and a half digits.",
+    "location": "It forms in the axilla from the lateral and medial cords, descends beside the brachial artery, crosses the cubital fossa, passes between the two heads of pronator teres, runs between flexor digitorum superficialis and profundus, and enters the hand through the carpal tunnel.",
+    "structure": "It carries fibres from C5 to T1, with C5 to C7 from the lateral cord and C8 and T1 from the medial cord. In the cubital fossa it lies medial to the brachial artery beneath the bicipital aponeurosis, gives the anterior interosseous nerve in the proximal forearm, and gives the palmar branch about 5 cm above the wrist.",
+    "function": "It pronates the forearm, flexes the wrist and the lateral fingers, flexes and abducts the thumb and moves the first two lumbricals. It supplies sensation to the lateral palm, the palmar side of the lateral three and a half digits and their nail beds.",
+    "details": [
+      ["Origin", "Lateral and medial cords of the brachial plexus, root values C5 to T1"],
+      ["Course", "Descends lateral to the brachial artery, passes through the cubital fossa and runs through the carpal tunnel"],
+      ["Motor", "Pronator teres, pronator quadratus, flexor carpi radialis, palmaris longus, flexor digitorum superficialis, radial half of flexor digitorum profundus, flexor pollicis longus, thenar muscles and the first two lumbricals"],
+      ["Sensory", "Palmar skin of the lateral three and a half digits, the lateral palm and the nail beds"]
+    ],
+    "clinical": "Carpal tunnel syndrome produces tingling and numbness in the lateral three and a half digits with later wasting of the thenar eminence, while proximal lesions also weaken pronation and wrist and finger flexion."
+  },
+  "muscular-branches-of-median-nerve": {
+    "summary": "Branches of the median nerve supplying the forearm flexors and pronators and, through the recurrent branch, the thenar muscles.",
+    "location": "They arise from the median nerve in the cubital fossa and forearm, from the anterior interosseous nerve on the deep forearm, and from the recurrent branch at the base of the thenar eminence.",
+    "structure": "In the forearm the branches supply pronator teres, flexor carpi radialis, palmaris longus and flexor digitorum superficialis. The anterior interosseous branch supplies flexor pollicis longus, the radial half of flexor digitorum profundus and pronator quadratus, the recurrent branch supplies three thenar muscles, and digital branches give twigs to the first two lumbricals.",
+    "function": "They produce pronation, wrist flexion, flexion of the thumb and lateral fingers, thumb abduction and opposition, and flexion of the first two lumbricals.",
+    "details": [
+      ["Origin", "Median nerve, including its anterior interosseous and recurrent branches, root values C6 to T1"],
+      ["Course", "Given off from the cubital fossa to the wrist in the forearm and from the recurrent branch in the thenar eminence"],
+      ["Motor", "Pronator teres, flexor carpi radialis, palmaris longus, flexor digitorum superficialis, flexor pollicis longus, radial half of flexor digitorum profundus, pronator quadratus, abductor pollicis brevis, opponens pollicis, superficial head of flexor pollicis brevis and the first two lumbricals"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "The recurrent branch to the thenar muscles is superficial and can be cut in thenar incisions, causing loss of thumb opposition."
+  },
+  "palmar-branch-of-median-nerve": {
+    "summary": "Cutaneous branch of the median nerve that supplies the skin over the ball of the thumb and the central palm.",
+    "location": "It arises from the median nerve about 5 cm proximal to the flexor retinaculum, pierces the palmar carpal ligament and passes superficial to the flexor retinaculum into the palm.",
+    "structure": "It divides into a lateral branch, which supplies the skin over the ball of the thumb and communicates with the lateral antebrachial cutaneous nerve, and a medial branch, which supplies the skin of the palm and communicates with the palmar branch of the ulnar nerve.",
+    "function": "It carries sensation from the skin over the thenar eminence and the central palm, lying superficial to the flexor retinaculum where it is spared by carpal tunnel compression.",
+    "details": [
+      ["Origin", "Median nerve in the distal forearm, root values C6 to T1"],
+      ["Course", "Pierces the palmar carpal ligament and passes superficial to the flexor retinaculum"],
+      ["Motor", "None"],
+      ["Sensory", "Skin over the ball of the thumb and the central palm"]
+    ],
+    "clinical": "Because it travels superficial to the flexor retinaculum, sensation over the thenar eminence and central palm is usually preserved in carpal tunnel syndrome."
+  },
+  "proper-palmar-digital-branches-of-median-nerve": {
+    "summary": "Terminal sensory branches of the median nerve supplying the palmar skin of the thumb, index, middle and radial half of the ring finger and their nail beds.",
+    "location": "They arise in the palm from the lateral portion and common palmar digital branches of the median nerve and run along the sides of the lateral three and a half digits superficial to the corresponding arteries.",
+    "structure": "The lateral portion gives three proper palmar digital nerves, two for the sides of the thumb and one for the radial side of the index finger. The common palmar digital branches divide into proper palmar digital nerves for the adjoining sides of the index, middle and ring fingers. Each nerve sends a dorsal branch near the base of the distal phalanx to the nail region.",
+    "function": "They carry sensation from the palmar skin of the lateral three and a half digits and from the dorsal skin over their distal phalanges and nail beds, and give twigs to the first two lumbricals.",
+    "details": [
+      ["Origin", "Median nerve via its lateral portion and common palmar digital branches, root values C6 to T1"],
+      ["Course", "Run along the sides of the lateral three and a half digits superficial to their arteries"],
+      ["Motor", "Twigs to the first and second lumbricals"],
+      ["Sensory", "Palmar skin of the thumb, index, middle and radial half of the ring finger, plus dorsal skin over their distal phalanges and nail beds"]
+    ],
+    "clinical": "They are affected in carpal tunnel syndrome and in digital lacerations, producing numbness of the lateral three and a half digits."
+  },
+  "dorsal-scapular-nerve": {
+    "summary": "Branch of the C5 root that supplies levator scapulae and the rhomboid muscles, which retract and stabilise the scapula.",
+    "location": "It arises from the anterior ramus of C5, usually pierces the middle scalene, and descends deep to levator scapulae and the rhomboids along the medial border of the scapula.",
+    "structure": "It is formed mainly from the C5 anterior ramus and frequently receives a contribution from C4. It is accompanied by the dorsal scapular artery or the deep branch of the transverse cervical artery.",
+    "function": "It moves levator scapulae, which elevates the scapula, and rhomboid major and minor, which retract and downwardly rotate the scapula and hold it against the chest wall.",
+    "details": [
+      ["Origin", "Anterior ramus of C5, occasionally with a contribution from C4"],
+      ["Course", "Pierces middle scalene and descends deep to levator scapulae and the rhomboids along the medial border of the scapula"],
+      ["Motor", "Rhomboid major, rhomboid minor and levator scapulae"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "Compression in the middle scalene can cause dorsal scapular nerve syndrome, with medial scapular pain and weakness of scapular retraction that pulls the scapula laterally."
+  },
+  "long-thoracic-nerve": {
+    "summary": "Nerve from C5 to C7 that runs down the lateral chest wall to supply serratus anterior.",
+    "location": "It arises from the anterior rami of C5, C6 and C7 in the neck, passes through the cervicoaxillary canal behind the brachial plexus and axillary vessels, and descends on the outer surface of serratus anterior to its lower border.",
+    "structure": "The C5 and C6 roots pierce middle scalene, while the C7 root passes in front of it and may be absent. The nerve lies deep to the clavicle and gives filaments to each digitation of serratus anterior.",
+    "function": "It moves serratus anterior, which protracts the scapula, rotates the glenoid upward and holds the medial border of the scapula against the chest wall during forward reaching, pushing and overhead elevation.",
+    "details": [
+      ["Origin", "Anterior rami of C5, C6 and C7 spinal nerves"],
+      ["Course", "Descends through the cervicoaxillary canal behind the brachial plexus and axillary vessels and runs on the outer surface of serratus anterior"],
+      ["Motor", "Serratus anterior"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "Injury during axillary surgery, chest trauma or prolonged stretch produces a winged scapula, with prominence of the medial border when pushing against a wall and weakness of overhead elevation."
+  },
+  "subclavian-nerve": {
+    "summary": "Small branch of the superior trunk that supplies subclavius and may carry an accessory phrenic nerve.",
+    "location": "It arises from the superior trunk in the lower neck and descends in front of the brachial plexus and subclavian vessels to enter the deep surface of subclavius.",
+    "structure": "It carries fibres from C5 and C6 and is also called the nerve to subclavius. In some people it gives an accessory phrenic nerve that joins the phrenic nerve before supplying the diaphragm.",
+    "function": "It moves subclavius, which steadies and depresses the clavicle at the sternoclavicular joint, and its accessory phrenic branch may contribute to diaphragmatic innervation.",
+    "details": [
+      ["Origin", "Superior trunk of the brachial plexus, root values C5 and C6"],
+      ["Course", "Descends in front of the brachial plexus and subclavian vessels to enter subclavius"],
+      ["Motor", "Subclavius; occasionally gives an accessory phrenic nerve to the diaphragm"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "An accessory phrenic nerve carried by it can preserve part of diaphragmatic innervation after injury to the main phrenic nerve."
+  },
+  "suprascapular-nerve": {
+    "summary": "Branch of the superior trunk that passes through the suprascapular notch to supply supraspinatus and infraspinatus and the shoulder joints.",
+    "location": "It arises from the superior trunk, passes across the posterior triangle of the neck deep to trapezius, enters the supraspinous fossa through the suprascapular notch beneath the superior transverse scapular ligament, and curves round the spinoglenoid notch to the infraspinous fossa.",
+    "structure": "It carries fibres from C5 and C6 and is accompanied by the suprascapular artery, which usually passes above the ligament while the nerve passes below it. It gives two branches to supraspinatus, two to infraspinatus and articular branches to the acromioclavicular and glenohumeral joints.",
+    "function": "It moves supraspinatus, which initiates shoulder abduction, and infraspinatus, which produces lateral rotation of the humerus, and supplies sensation to the shoulder joints.",
+    "details": [
+      ["Origin", "Superior trunk of the brachial plexus, root values C5 and C6"],
+      ["Course", "Passes through the suprascapular notch beneath the superior transverse scapular ligament and curves round the spinoglenoid notch"],
+      ["Motor", "Supraspinatus and infraspinatus"],
+      ["Sensory", "Articular branches to the acromioclavicular and glenohumeral joints"]
+    ],
+    "clinical": "Compression at the suprascapular notch weakens both supraspinatus and infraspinatus, while compression at the spinoglenoid notch, such as by a paralabral cyst, affects infraspinatus alone."
+  },
+  "roots-of-brachial-plexus": {
+    "summary": "The five anterior rami of C5 to T1 that form the brachial plexus and give branches to the neck and shoulder before uniting into trunks.",
+    "location": "They emerge between the anterior and middle scalene muscles in the neck and pass through the cervicoaxillary canal above the clavicle into the axilla.",
+    "structure": "The C5 and C6 roots unite to form the superior trunk, C7 continues as the middle trunk, and C8 and T1 unite to form the inferior trunk. Branches arising at root level include the dorsal scapular, long thoracic and muscular branches to scalene and prevertebral muscles, together with a contribution to the phrenic nerve.",
+    "function": "They carry all motor and sensory fibres of the brachial plexus for the upper limb and shoulder, and their direct branches move levator scapulae, the rhomboids, serratus anterior and the scalene muscles and help innervate the diaphragm.",
+    "details": [
+      ["Origin", "Anterior rami of spinal nerves C5, C6, C7, C8 and T1"],
+      ["Arrangement", "C5 and C6 form the superior trunk, C7 forms the middle trunk, and C8 and T1 form the inferior trunk"],
+      ["Branches", "Dorsal scapular nerve, long thoracic nerve, twigs to scalene and prevertebral muscles and a contribution to the phrenic nerve"],
+      ["Role", "Provide the origin of the brachial plexus for the shoulder and upper limb"]
+    ],
+    "clinical": "Traction avulsion of the upper roots (C5 and C6) weakens shoulder abduction, external rotation and elbow flexion, while lower root (C8 and T1) injury affects the intrinsic muscles of the hand."
+  },
+  "anterior-division-of-inferior-trunk-of-brachial-plexus": {
+    "summary": "Front division of the inferior trunk, carrying C8 and T1 fibres that continue into the axilla as the medial cord.",
+    "location": "It lies behind the clavicle and passes into the axilla, where it continues as the medial cord medial to the axillary artery.",
+    "structure": "It is formed by the anterior division of the inferior trunk and contains fibres from C8 and T1. It continues directly as the medial cord and distributes fibres through the medial pectoral, medial brachial cutaneous, medial antebrachial cutaneous, ulnar and median nerves.",
+    "function": "It supplies motor fibres to ulnar-innervated flexors and intrinsic hand muscles and sensory fibres to the medial arm, medial forearm and medial hand.",
+    "details": [
+      ["Origin", "Anterior division of the inferior trunk of the brachial plexus, root values C8 and T1"],
+      ["Course", "Passes behind the clavicle into the axilla and continues as the medial cord"],
+      ["Motor", "Ulnar-innervated flexors of the forearm and intrinsic hand muscles, and the deep head of flexor pollicis brevis through the median nerve"],
+      ["Sensory", "Skin of the medial arm, medial forearm and medial hand"]
+    ],
+    "clinical": "Injury to the lower trunk or its anterior division weakens the intrinsic hand muscles and ulnar-sided finger flexion, producing clawing of the hand."
+  },
+  "inferior-trunk-of-brachial-plexus": {
+    "summary": "Lower trunk of the brachial plexus, formed by the union of C8 and T1 roots, which divides into anterior and posterior divisions.",
+    "location": "It forms in the lower part of the posterior triangle of the neck, crosses the first rib behind the subclavian artery and passes behind the clavicle into the axilla.",
+    "structure": "It is formed by the union of the anterior rami of C8 and T1. Its anterior division continues as the medial cord, and its posterior division joins the posterior divisions of the superior and middle trunks to form the posterior cord.",
+    "function": "Through its divisions it supplies the intrinsic hand muscles, the ulnar flexors of the forearm and the medial cutaneous territory of the upper limb, and contributes C8 and T1 fibres to the radial nerve for finger extension.",
+    "details": [
+      ["Origin", "Union of the anterior rami of C8 and T1"],
+      ["Course", "Crosses the first rib behind the subclavian artery and passes behind the clavicle into the axilla"],
+      ["Divisions", "Anterior division, which continues as the medial cord, and posterior division, which joins the posterior cord"],
+      ["Supplies", "Intrinsic hand muscles, ulnar flexors of the forearm and the medial cutaneous territory of the upper limb"]
+    ],
+    "clinical": "Compression by a cervical rib, apical lung tumour or traction on an abducted arm damages the lower trunk, causing wasting of the intrinsic hand muscles and numbness along the medial forearm."
+  },
+  "medial-pectoral-nerve": {
+    "summary": "Branch of the medial cord that supplies pectoralis minor and the sternocostal part of pectoralis major.",
+    "location": "It arises from the medial cord in the axilla and passes forwards, usually piercing pectoralis minor, to reach the deep surface of pectoralis major.",
+    "structure": "It carries fibres from C8 and T1 and communicates with the lateral pectoral nerve around the axillary artery. It supplies pectoralis minor and continues through it into the sternocostal part of pectoralis major.",
+    "function": "It moves pectoralis minor, which depresses the shoulder girdle and elevates the ribs during forced inspiration, and the sternocostal part of pectoralis major, which adducts and medially rotates the arm.",
+    "details": [
+      ["Origin", "Medial cord of the brachial plexus, root values C8 and T1"],
+      ["Course", "Passes forwards, usually piercing pectoralis minor, to reach the deep surface of pectoralis major"],
+      ["Motor", "Pectoralis minor and the sternocostal part of pectoralis major"],
+      ["Sensory", "None"]
+    ],
+    "clinical": "It is at risk during axillary surgery and mastectomy with axillary clearance, leading to weakness of shoulder adduction and medial rotation."
+  },
+  "posterior-division-of-inferior-trunk-of-brachial-plexus": {
+    "summary": "Back division of the inferior trunk, carrying C8 and T1 fibres that join the posterior cord.",
+    "location": "It passes behind the clavicle and unites with the posterior divisions of the superior and middle trunks behind the axillary artery to form the posterior cord.",
+    "structure": "It carries fibres from C8 and T1 from the inferior trunk and is the smallest contribution to the posterior cord. Its fibres are distributed mainly through the radial nerve, with some reaching the subscapular and thoracodorsal nerves.",
+    "function": "It contributes motor fibres to the extensor muscles of the forearm and hand and sensory fibres to the posterior aspect of the upper limb.",
+    "details": [
+      ["Origin", "Posterior division of the inferior trunk of the brachial plexus, root values C8 and T1"],
+      ["Course", "Unites with the posterior divisions of the superior and middle trunks behind the axillary artery to form the posterior cord"],
+      ["Motor", "Extensor muscles supplied through the posterior cord, mainly by the radial nerve"],
+      ["Sensory", "Posterior aspect of the upper limb through branches of the radial nerve"]
+    ],
+    "clinical": "Lower trunk lesions from a cervical rib, apical tumour or traction involve this division and add weakness of finger and thumb extension to the intrinsic hand weakness."
+  },
+  "anterior-division-of-middle-trunk-of-brachial-plexus": {
+    "summary": "Front division of the middle trunk, carrying C7 fibres that join the anterior division of the superior trunk to form the lateral cord.",
+    "location": "It lies behind the clavicle and in the axilla, where it unites with the anterior division of the superior trunk to form the lateral cord lateral to the axillary artery.",
+    "structure": "It carries fibres from C7 and joins the anterior division of the superior trunk. Through the lateral cord its fibres reach the lateral pectoral, musculocutaneous and median nerves.",
+    "function": "It supplies motor fibres to the anterior arm muscles and to median-innervated pronators and flexors, and sensory fibres to the lateral forearm and lateral hand.",
+    "details": [
+      ["Origin", "Anterior division of the middle trunk of the brachial plexus, root values C7"],
+      ["Course", "Unites with the anterior division of the superior trunk to form the lateral cord"],
+      ["Motor", "Muscles supplied through the lateral cord, including the anterior arm muscles and the median-innervated pronators and flexors"],
+      ["Sensory", "Skin of the lateral forearm and lateral hand via branches of the lateral cord"]
+    ],
+    "clinical": "Injury to the anterior division contributes to weakness of elbow flexion and of wrist and finger flexion, as its fibres reach the musculocutaneous and median nerves."
+  },
+  "middle-trunk-of-brachial-plexus": {
+    "summary": "Trunk of the brachial plexus formed by the continuation of the C7 root between the superior and inferior trunks.",
+    "location": "It lies in the supraclavicular part of the plexus in the posterior triangle of the neck, crosses the first rib behind the subclavian artery and passes behind the clavicle into the axilla.",
+    "structure": "It is formed by the anterior ramus of C7 alone and divides behind the clavicle into an anterior and a posterior division. The anterior division joins the anterior division of the superior trunk to form the lateral cord, and the posterior division joins the posterior divisions of the superior and inferior trunks to form the posterior cord.",
+    "function": "It distributes C7 fibres to the lateral and posterior cords, supplying extensor muscles of the elbow, wrist and fingers, some forearm pronators and flexors, and sensation over the middle finger and adjacent hand.",
+    "details": [
+      ["Origin", "Anterior ramus of C7"],
+      ["Course", "Passes across the first rib behind the subclavian artery and divides behind the clavicle"],
+      ["Divisions", "Anterior division joins the anterior division of the superior trunk; posterior division joins the posterior divisions of the superior and inferior trunks"],
+      ["Supplies", "C7 fibres to the lateral and posterior cords for extensor and flexor muscles of the forearm"]
+    ],
+    "clinical": "Isolated middle trunk injury is rare, but it weakens elbow, wrist and finger extension and contributes to weakness of pronation and wrist flexion."
+  },
+  "posterior-division-of-middle-trunk-of-brachial-plexus": {
+    "summary": "Back division of the middle trunk, carrying C7 fibres that join the posterior cord.",
+    "location": "It passes behind the clavicle and unites with the posterior divisions of the superior and inferior trunks behind the axillary artery to form the posterior cord.",
+    "structure": "It carries fibres from C7 and contributes to the posterior cord. Its fibres are distributed mainly through the radial nerve to the extensor muscles of the arm and forearm.",
+    "function": "It supplies motor fibres to the extensor muscles of the elbow, wrist and fingers and sensory fibres to the dorsal forearm and lateral hand.",
+    "details": [
+      ["Origin", "Posterior division of the middle trunk of the brachial plexus, root values C7"],
+      ["Course", "Unites with the posterior divisions of the superior and inferior trunks behind the axillary artery to form the posterior cord"],
+      ["Motor", "Extensor muscles supplied through the posterior cord, especially those innervated by the radial nerve"],
+      ["Sensory", "Dorsal aspect of the forearm and lateral hand through the radial nerve"]
+    ],
+    "clinical": "Its C7 fibres are important for elbow, wrist and finger extension, so middle trunk or posterior cord lesions weaken these movements."
+  },
+  "anterior-division-of-superior-trunk-of-brachial-plexus": {
+    "summary": "Front division of the superior trunk, carrying C5 and C6 fibres that join the middle trunk to form the lateral cord.",
+    "location": "It lies behind the clavicle and in the axilla, where it unites with the anterior division of the middle trunk lateral to the axillary artery to form the lateral cord.",
+    "structure": "It carries fibres from C5 and C6 and joins the anterior division of the middle trunk. Through the lateral cord its fibres reach the lateral pectoral, musculocutaneous and median nerves.",
+    "function": "It supplies motor fibres to the anterior arm muscles and the lateral root of the median nerve, and sensory fibres to the lateral forearm and lateral hand.",
+    "details": [
+      ["Origin", "Anterior division of the superior trunk of the brachial plexus, root values C5 and C6"],
+      ["Course", "Unites with the anterior division of the middle trunk to form the lateral cord"],
+      ["Motor", "Muscles supplied through the lateral cord, including the anterior arm muscles and the lateral root contribution to the median nerve"],
+      ["Sensory", "Skin of the lateral forearm and lateral hand via the lateral cord"]
+    ],
+    "clinical": "Injury to the upper trunk and its anterior division from shoulder traction weakens elbow flexion and supination and causes sensory loss over the lateral forearm."
+  },
+  "posterior-division-of-superior-trunk-of-brachial-plexus": {
+    "summary": "Back division of the superior trunk, carrying C5 and C6 fibres to the posterior cord.",
+    "location": "It passes behind the clavicle and joins the posterior divisions of the middle and inferior trunks behind the axillary artery to form the posterior cord.",
+    "structure": "It carries fibres from C5 and C6 and contributes to the posterior cord. Its fibres are distributed through the axillary, subscapular and radial nerves.",
+    "function": "It supplies motor fibres to the shoulder abductors and lateral rotators and to elbow and wrist extensors, and sensory fibres to the lateral shoulder, lateral forearm and radial hand.",
+    "details": [
+      ["Origin", "Posterior division of the superior trunk of the brachial plexus, root values C5 and C6"],
+      ["Course", "Unites with the posterior divisions of the middle and inferior trunks behind the axillary artery to form the posterior cord"],
+      ["Motor", "Shoulder abductors and lateral rotators and elbow and wrist extensors supplied through the posterior cord"],
+      ["Sensory", "Lateral shoulder, lateral forearm and radial hand through branches of the posterior cord"]
+    ],
+    "clinical": "Its fibres travel especially in the axillary and radial nerves, so upper trunk or posterior cord injury weakens shoulder abduction and lateral rotation and may weaken wrist extension."
+  }
+}

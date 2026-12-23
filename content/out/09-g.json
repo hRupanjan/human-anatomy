@@ -1,0 +1,162 @@
+{
+"popliteal-fossa": {
+"summary": "The diamond-shaped hollow behind the knee through which the main vessels and nerves of the leg pass.",
+"location": "It lies above the two heads of gastrocnemius and below the hamstring tendons, directly behind the knee joint.",
+"structure": "Its roof is popliteal fascia and skin, its floor is the popliteal surface of the femur, the knee capsule and popliteus, and it contains the popliteal vessels and the tibial and common fibular nerves.",
+"function": "It is the passage for the femoral vessels and the sciatic nerve branches into the leg, and it contains lymph nodes draining the foot.",
+"details": [["Boundaries", "Hamstring tendons above, gastrocnemius below, popliteal fascia as the roof"], ["Contents", "Popliteal artery and vein, tibial nerve, common fibular nerve and popliteal lymph nodes"]],
+"clinical": "A popliteal aneurysm can be felt here and may threaten the leg, and the common fibular nerve at the upper angle is vulnerable in injuries and to tight bandaging."
+},
+"posterior-region-of-knee": {
+"summary": "The back of the knee, the skin crease and soft tissues overlying the popliteal fossa.",
+"location": "It runs across the back of the knee between the lower thigh and the upper calf.",
+"structure": "The skin crease marks the level of the joint, and the hamstring tendons above blend into the fascia covering the popliteal fossa.",
+"function": "As a landmark it marks the joint line and the position of the popliteal vessels and nerves beneath.",
+"details": [["Bony landmarks", "Femoral condyles and the joint line of the knee"], ["Beneath", "Popliteal fossa and its vessels and nerves"]],
+"clinical": "A swelling behind the knee, a Baker's cyst, bulges into this region and can rupture to mimic a deep vein thrombosis."
+},
+"anterior-region-of-leg": {
+"summary": "The front of the leg over the shin and the tibialis anterior muscle.",
+"location": "It lies between the front of the knee and the ankle, over the tibia and the anterior compartment of the leg.",
+"structure": "The skin lies directly on the subcutaneous border of the tibia medially, with the anterior compartment muscles and the deep fibular nerve more laterally.",
+"function": "It marks the anterior compartment that lifts the foot, and the sharp medial border of the tibia is easily felt through the skin.",
+"details": [["Bony landmarks", "Tibial tuberosity, the subcutaneous border of the tibia and the front of the ankle"], ["Beneath", "Tibialis anterior, the extensor muscles and the deep fibular nerve"]],
+"clinical": "The shin is easily struck because the tibia is subcutaneous, and compartment syndrome of the anterior compartment threatens the foot."
+},
+"posterior-region-of-leg": {
+"summary": "The back of the leg, the calf, containing the gastrocnemius and soleus muscles and the tibial nerve.",
+"location": "It lies between the back of the knee above and the heel below, over the posterior compartment of the leg.",
+"structure": "The two bellies of gastrocnemius form the upper calf and join the calcaneal tendon, and the tibial nerve and posterior tibial vessels run deep between the muscle layers.",
+"function": "It marks the muscles that push the foot down in walking and the tendon that attaches to the heel.",
+"details": [["Bony landmarks", "Popliteal surface above and the calcaneus below"], ["Beneath", "Gastrocnemius, soleus, tibial nerve and the posterior tibial vessels"]],
+"clinical": "Calf pain and swelling suggest a deep vein thrombosis, and a sudden tear of the calf muscle or the calcaneal tendon is common in sport."
+},
+"dorsum-of-foot": {
+"summary": "The upper surface of the foot, where the extensor tendons and the dorsalis pedis pulse can be felt.",
+"location": "It lies between the front of the ankle and the toes, above the metatarsal bones.",
+"structure": "Thin skin covers the extensor tendons and the superficial fibular nerve, and the dorsalis pedis artery crosses the tarsal bones medially.",
+"function": "It marks the tendons that lift the toes and the foot, and its pulse is checked when assessing the blood supply of the foot.",
+"details": [["Bony landmarks", "Talus, navicular and the metatarsal bones"], ["Beneath", "Extensor tendons, dorsalis pedis artery and the superficial fibular nerve"]],
+"clinical": "The dorsalis pedis pulse is palpated here to check the circulation in diabetes and peripheral vascular disease, and lacerations can cut the tendons just under the skin."
+},
+"heel-region": {
+"summary": "The back of the foot over the calcaneus, the part that strikes the ground first in walking.",
+"location": "It lies below the back of the ankle and behind the sole, forming the posterior end of the foot.",
+"structure": "A thick fat pad under the calcaneus cushions each step, and the calcaneal tendon attaches to the back of the bone.",
+"function": "It takes the impact of walking and running, and its fat pad protects the bone and joints beneath.",
+"details": [["Bony landmarks", "Calcaneus and the calcaneal tuberosity"], ["Beneath", "Fat pad, calcaneal tendon and the attachment of the plantar fascia"]],
+"clinical": "Pain under the heel from inflammation of the plantar fascia is worst on the first steps in the morning, and falls onto the heels can fracture the calcaneus."
+},
+"lateral-border-of-foot": {
+"summary": "The outer edge of the foot, along the fifth metatarsal and the cuboid.",
+"location": "It runs along the outside of the foot from the heel to the base of the little toe.",
+"structure": "The skin is thick on the sole and thin on the dorsum, and the fibular tendons pass behind the lateral malleolus along its upper part.",
+"function": "It marks the lateral longitudinal arch of the foot and the attachment of the fibular muscles.",
+"details": [["Bony landmarks", "Calcaneus, cuboid and the fifth metatarsal"], ["Beneath", "Fibular tendons and the lateral longitudinal arch"]],
+"clinical": "The base of the fifth metatarsal is often fractured when the ankle turns over, and it is palpated along this border."
+},
+"medial-border-of-foot": {
+"summary": "The inner edge of the foot, along the first metatarsal and the medial arch.",
+"location": "It runs from the medial side of the heel to the ball of the big toe along the inner side of the foot.",
+"structure": "It is formed by the calcaneus, talus, navicular, medial cuneiform and first metatarsal, with the abductor hallucis muscle along its edge.",
+"function": "It marks the medial longitudinal arch, the spring of the foot, and the attachment of the plantar fascia.",
+"details": [["Bony landmarks", "Talus, navicular and the first metatarsal"], ["Beneath", "Abductor hallucis, tibialis posterior tendon and the medial arch"]],
+"clinical": "A dropped medial arch produces flat feet and pain along this border, and the medial malleolus marks its upper end."
+},
+"hallucial-eminence": {
+"summary": "The pad at the base of the big toe, the inner part of the ball of the foot.",
+"location": "It lies under the head of the first metatarsal at the front of the medial side of the foot.",
+"structure": "It is a thick cushion of fibrofatty tissue with the two sesamoid bones embedded beneath the head of the first metatarsal.",
+"function": "It takes much of the body weight during the push-off phase of walking and protects the first metatarsophalangeal joint.",
+"details": [["Bony landmarks", "Head of the first metatarsal and the sesamoid bones"], ["Beneath", "Flexor hallucis brevis and the plantar digital nerve"]],
+"clinical": "The eminence is a common site of ulceration in diabetes, and inflammation of the sesamoids beneath it causes pain in the forefoot."
+},
+"metatarsal-region": {
+"summary": "The front part of the sole of the foot, over the metatarsal bones and the ball of the foot.",
+"location": "It lies between the midfoot and the toes, spanning the width of the foot beneath the metatarsal heads.",
+"structure": "The deep transverse metatarsal ligament and the interossei lie between the metatarsals, and the common plantar digital nerves pass through the region.",
+"function": "It is the part of the foot that pushes off in walking, and the metatarsal heads carry the load of the forefoot.",
+"details": [["Bony landmarks", "Metatarsal heads and the bases of the proximal phalanges"], ["Beneath", "Interossei, lumbricals and the plantar digital nerves"]],
+"clinical": "Pain under the metatarsal heads, metatarsalgia, follows poor footwear, and compression of a nerve between the heads can cause a Morton's neuroma."
+},
+"dorsal-surfaces-of-digits-of-foot": {
+"summary": "The upper surfaces of the toes, where the extensor tendons can be seen and felt.",
+"location": "They lie at the front of the foot above the phalanges, from the base of each toe to its tip.",
+"structure": "Thin skin covers the extensor tendons and the nail beds, and the cutaneous nerves of the dorsum supply their surface.",
+"function": "They mark the extensor tendons that lift the toes, and their skin is a common site of friction from footwear.",
+"details": [["Bony landmarks", "Proximal, middle and distal phalanges of the toes"], ["Beneath", "Extensor tendons and the dorsal digital nerves"]],
+"clinical": "Corns and calluses form over the toes from shoe pressure, and fungal infection spreads across the skin and nails here."
+},
+"plantar-surfaces-of-digits-of-foot": {
+"summary": "The undersides of the toes, the weight-bearing skin that grips the ground.",
+"location": "They lie at the front of the sole below the phalanges of the toes, from the ball of the foot to the toe tips.",
+"structure": "The skin is thick and ridged, with sweat glands and fibrous septa binding it to the underlying flexor tendons.",
+"function": "They give grip and sensation at push-off and protect the flexor tendons and joints beneath.",
+"details": [["Bony landmarks", "Phalanges of the toes and the metatarsophalangeal joints"], ["Beneath", "Flexor tendons and the plantar digital nerves"]],
+"clinical": "Calluses form under the toes from pressure, and diabetic nerve damage removes sensation from these surfaces and leads to ulceration."
+},
+"distal-transverse-arch-of-foot": {
+"summary": "The front arch of the foot, which runs across the heads of the metatarsals.",
+"location": "It lies across the ball of the foot through the metatarsal heads, in front of the proximal transverse arch.",
+"structure": "It is held by the deep transverse metatarsal ligament and the interossei and shaped by the metatarsal heads themselves.",
+"function": "It spreads the load across the forefoot at push-off and helps the foot adapt to uneven ground.",
+"details": [["Bony landmarks", "Heads of the metatarsal bones"], ["Supported by", "Deep transverse metatarsal ligament and the interossei"]],
+"clinical": "When the arch collapses the metatarsal heads take too much weight, producing metatarsalgia and calluses under the ball of the foot."
+},
+"proximal-transverse-arch-of-foot": {
+"summary": "The rear arch of the foot across the tarsal bones, the highest of the arches of the foot.",
+"location": "It runs across the midfoot through the cuneiforms and the cuboid, behind the distal transverse arch.",
+"structure": "It is supported by the interosseous ligaments of the tarsus and the shape of the bones, with the tibialis posterior tendon helping to hold it up.",
+"function": "It gives the midfoot strength and flexibility and helps the foot twist to absorb uneven ground.",
+"details": [["Bony landmarks", "Cuneiforms and the cuboid bone"], ["Supported by", "Interosseous ligaments of the tarsus and the tibialis posterior tendon"]],
+"clinical": "Collapse of the midfoot arches produces a flat foot with pain on the inner side of the foot."
+},
+"sole": {
+"summary": "The undersurface of the foot, the weight-bearing skin and fascia that contact the ground.",
+"location": "It extends from the heel in front to the toes, between the medial and lateral borders of the foot.",
+"structure": "Thick hairless skin covers the plantar aponeurosis, which binds the sole to the bones, with a deep layer of intrinsic muscles and vessels beneath.",
+"function": "It bears body weight, absorbs shock and gives grip, and its skin thickens where the pressure is greatest.",
+"details": [["Bony landmarks", "Calcaneus, metatarsal heads and the plantar surfaces of the phalanges"], ["Beneath", "Plantar aponeurosis, intrinsic foot muscles and the plantar vessels"]],
+"clinical": "The sole is a common site of diabetic ulceration over pressure points, and plantar warts arise from viral infection of its skin."
+},
+"lateral-part-of-longitudinal-arch-of-foot": {
+"summary": "The outer half of the foot's lengthwise arch, running from the heel to the base of the little toe.",
+"location": "It lies along the outer border of the sole through the calcaneus, cuboid and the fifth metatarsal.",
+"structure": "It is lower and flatter than the medial arch and is supported mainly by the plantar aponeurosis and the long fibular muscles.",
+"function": "It takes weight in walking and adapts the outer side of the foot to the ground.",
+"details": [["Bony landmarks", "Calcaneus, cuboid and the fifth metatarsal"], ["Supported by", "Plantar aponeurosis and the fibular tendons"]],
+"clinical": "Pain along the outer arch follows excessive rolling of the foot, and a fracture at the base of the fifth metatarsal is felt along it."
+},
+"medial-part-of-longitudinal-arch-of-foot": {
+"summary": "The inner half of the lengthwise arch of the foot, the higher and springier of the two.",
+"location": "It runs from the heel through the talus, navicular and cuneiforms to the head of the first metatarsal.",
+"structure": "It is supported by the spring ligament, the plantar aponeurosis and the tendons of tibialis posterior and the long toe flexors.",
+"function": "It stores and releases energy in walking and lifts the inner side of the foot clear of the ground.",
+"details": [["Bony landmarks", "Calcaneus, talus, navicular and the first metatarsal"], ["Supported by", "Spring ligament, plantar aponeurosis and the tibialis posterior tendon"]],
+"clinical": "Weakness of tibialis posterior collapses this arch and produces a painful flat foot, and plantar fasciitis pain is felt along it."
+},
+"anterior-region-of-ankle": {
+"summary": "The front of the ankle, over the ankle joint and the tendons that lift the foot.",
+"location": "It lies between the front of the leg and the dorsum of the foot, between the two malleoli.",
+"structure": "The extensor tendons and the dorsalis pedis artery pass under the extensor retinaculum across the front of the joint.",
+"function": "It marks the ankle joint and the tendons that dorsiflex the foot, and the joint line can be felt here.",
+"details": [["Bony landmarks", "Tibia, talus and the two malleoli"], ["Beneath", "Ankle joint, extensor tendons and the dorsalis pedis artery"]],
+"clinical": "Turning the ankle over damages the ligaments near the joint, and swelling in front of the ankle follows injury to the joint or its tendons."
+},
+"lateral-malleolus": {
+"summary": "The bony prominence on the outer side of the ankle, formed by the lower end of the fibula.",
+"location": "It lies on the outside of the ankle below the neck of the fibula, opposite the medial malleolus and above the outer side of the heel.",
+"structure": "It is the expanded distal end of the fibula and descends lower than the medial malleolus, with a groove behind it for the fibular tendons and rough areas for ligament attachment.",
+"function": "It forms the outer wall of the ankle joint and gives attachment to the talofibular and calcaneofibular ligaments that stabilise the joint.",
+"details": [["Type", "Bony prominence at the distal end of the fibula"], ["Articulates with", "The lateral surface of the talus"], ["Key landmarks", "Attachment of the anterior and posterior talofibular and the calcaneofibular ligaments"]],
+"clinical": "It is the part of the ankle most often fractured, and the fibular tendons behind it can be damaged or displaced after injury."
+},
+"lateral-retromalleolar-region": {
+"summary": "The hollow behind the lateral malleolus through which the fibular tendons pass to the foot.",
+"location": "It lies behind and below the lateral malleolus, in front of the calcaneal tendon and above the outer side of the heel.",
+"structure": "The fibularis longus and brevis tendons run in a groove behind the malleolus under their retinaculum, and the sural nerve passes close by.",
+"function": "It marks the passage of the fibular tendons and the sural nerve behind the outer ankle.",
+"details": [["Bony landmarks", "Lateral malleolus and the calcaneus"], ["Beneath", "Fibular tendons and the sural nerve"]],
+"clinical": "Inflammation or slipping of the fibular tendons causes pain and a snapping sensation behind the lateral malleolus, and the sural nerve can be injured in surgery here."
+}
+}

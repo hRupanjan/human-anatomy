@@ -1,0 +1,344 @@
+{
+  "hypothalamus": {
+    "summary": "A small region of the ventral diencephalon below the thalamus that controls temperature, hunger, thirst, circadian rhythm and hormone release. It links the nervous system to the pituitary gland.",
+    "location": "Forms the floor and lower lateral walls of the third ventricle, below the hypothalamic sulcus and the thalamus. It lies above the pituitary gland and optic chiasm and extends from the lamina terminalis to the mammillary bodies.",
+    "structure": "It contains many small nuclei arranged in anterior (supraoptic), tuberal and mammillary regions, and in periventricular, medial and lateral zones. The paraventricular and supraoptic nuclei send axons to the posterior pituitary, while parvocellular neurons release releasing hormones into the hypophyseal portal system.",
+    "function": "It regulates body temperature, water balance, feeding, sleep and circadian rhythms, and controls the autonomic nervous system. Through the pituitary it directs growth, metabolism, stress and reproductive hormones.",
+    "details": [
+      ["Parts", "Anterior (supraoptic), tuberal and mammillary regions; periventricular, medial and lateral zones"],
+      ["Connections", "Limbic structures, brainstem autonomic nuclei, spinal cord and the pituitary gland"],
+      ["Arterial supply", "Branches of the circle of Willis, including the superior hypophyseal and anterior communicating arteries"],
+      ["Role", "Homeostasis, neuroendocrine control and autonomic regulation"]
+    ],
+    "clinical": "Hypothalamic damage from tumours such as craniopharyngioma, surgery or trauma can cause diabetes insipidus, poikilothermia, hyperphagia and disturbances of sleep and pituitary function."
+  },
+  "optic-tract": {
+    "summary": "A white matter tract running back from the optic chiasm that carries visual information to the lateral geniculate body and other targets. Each tract represents the opposite half of the visual field.",
+    "location": "Runs posterolaterally from the optic chiasm around the cerebral peduncle of the midbrain, above the ambient cistern, to reach the lateral geniculate body of the thalamus. It lies close to the internal capsule and the medial temporal lobe.",
+    "structure": "Each tract contains fibres from the ipsilateral temporal hemiretina and the contralateral nasal hemiretina. Most fibres end in the lateral geniculate body, while others branch to the pretectal nuclei and superior colliculus.",
+    "function": "It conveys visual signals for conscious vision and for reflex responses such as the pupillary light reflex and visually guided eye movements. The left tract carries the right visual field, and vice versa.",
+    "details": [
+      ["Connections", "Optic chiasm anteriorly; lateral geniculate body, pretectal nuclei and superior colliculus posteriorly"],
+      ["Fibres", "Ipsilateral temporal and contralateral nasal retinal ganglion cell axons"],
+      ["Role", "Relay of the contralateral visual hemifield and pupillary light reflex"],
+      ["Arterial supply", "Branches of the anterior choroidal and posterior cerebral arteries"]
+    ],
+    "clinical": "A lesion of the optic tract causes a contralateral homonymous hemianopia. Compression by a pituitary tumour or aneurysm usually also affects the chiasm or third nerve."
+  },
+  "thalamus": {
+    "summary": "A large paired mass of grey matter in the dorsal diencephalon that relays almost all sensory and many motor signals to the cerebral cortex. It also contributes to arousal, attention and consciousness.",
+    "location": "On each side of the third ventricle, above the midbrain and below the lateral ventricles, deep to the internal capsule. Its medial surface forms the upper lateral wall of the third ventricle.",
+    "structure": "It is divided by the internal medullary lamina into anterior, medial and lateral nuclear groups, with the pulvinar posteriorly and the geniculate bodies inferoposteriorly. The interthalamic adhesion joins the two thalami across the third ventricle in most people.",
+    "function": "It relays sensory pathways except olfaction to specific cortical areas, participates in motor loops from the cerebellum and basal ganglia, and regulates cortical arousal and attention through its intralaminar nuclei.",
+    "details": [
+      ["Nuclear groups", "Anterior, medial and lateral groups; pulvinar; medial and lateral geniculate bodies"],
+      ["Connections", "Reciprocal thalamocortical and corticothalamic fibres through the internal capsule"],
+      ["Arterial supply", "Branches of the posterior cerebral and posterior communicating arteries, including thalamoperforating and thalamogeniculate branches"],
+      ["Role", "Sensory and motor relay, control of arousal and cortical synchrony"]
+    ],
+    "clinical": "Thalamic infarction, often from small vessel disease, causes contralateral sensory loss and can lead to persistent central post-stroke pain. Bilateral paramedian infarction can cause marked drowsiness and memory disturbance."
+  },
+  "third-ventricle": {
+    "summary": "A narrow midline cavity of the diencephalon filled with cerebrospinal fluid, lying between the two thalami. It connects the lateral ventricles above with the fourth ventricle through the cerebral aqueduct.",
+    "location": "In the midline of the brain, between the right and left thalami and above the hypothalamus, with the fornix and corpus callosum above. It lies below the body of the lateral ventricles and above the midbrain.",
+    "structure": "It is a flattened, rectangular space lined by ependyma, bordered laterally by the thalami above the hypothalamic sulcus and the hypothalamus below. Its roof is formed by the tela choroidea and choroid plexus, and it has optic, infundibular, pineal and suprapineal recesses.",
+    "function": "It carries cerebrospinal fluid from the lateral ventricles to the cerebral aqueduct and contains the choroid plexus that produces part of the fluid.",
+    "details": [
+      ["Connections", "Interventricular foramina to the lateral ventricles; cerebral aqueduct to the fourth ventricle"],
+      ["Boundaries", "Thalami and hypothalamus laterally; fornix and tela choroidea above; hypothalamus and optic chiasm below"],
+      ["Recesses", "Optic, infundibular, pineal and suprapineal recesses"],
+      ["Role", "Conduction and production of cerebrospinal fluid"]
+    ],
+    "clinical": "A colloid cyst at the interventricular foramen can obstruct the third ventricle and cause acute hydrocephalus with headache and sudden deterioration. Masses in the region may also compress the hypothalamus."
+  },
+  "posterior-commissure": {
+    "summary": "A small bundle of white matter crossing the midline at the junction of the third ventricle and the cerebral aqueduct. Its fibres participate in the consensual pupillary light reflex and vertical gaze.",
+    "location": "At the dorsal aspect of the rostral end of the cerebral aqueduct, at the posterior wall of the third ventricle below the pineal gland. It lies just above the superior colliculi of the midbrain.",
+    "structure": "It is a rounded band of myelinated fibres passing across the midline, with fibres arising from the nucleus of the posterior commissure and neighbouring pretectal, thalamic and tectal regions. Some fibres descend towards the medial longitudinal fasciculus.",
+    "function": "It carries crossing fibres from the olivary pretectal nucleus to the contralateral Edinger-Westphal nucleus, contributing to the consensual pupillary light reflex, and is also linked to vertical eye movement control.",
+    "details": [
+      ["Connections", "Pretectal nuclei, nucleus of the posterior commissure, thalamus and superior colliculus"],
+      ["Role", "Consensual pupillary light reflex and vertical gaze"],
+      ["Relations", "Pineal gland above; cerebral aqueduct below; superior colliculi behind"]
+    ],
+    "clinical": "Damage to the posterior commissure region, for example by a pineal tumour or dorsal midbrain stroke, can produce Parinaud syndrome with impaired upward gaze and light-near dissociation."
+  },
+  "stria-medullaris-thalami": {
+    "summary": "A thin bundle of nerve fibres running along the upper medial border of the thalamus, from the septal and hypothalamic regions to the habenular nuclei. It is part of the epithalamus.",
+    "location": "On the medial surface of the thalamus, in the groove between its dorsal and medial surfaces, forming a ridge along the taenia thalami above the third ventricle. It runs from the region of the interventricular foramen back to the habenular trigone.",
+    "structure": "It is a longitudinal ridge of white matter containing fibres from the septal nuclei, preoptic and hypothalamic areas and anterior thalamic nuclei. Posteriorly it is continuous with the habenular nuclei and the habenular commissure.",
+    "function": "It carries afferent information to the habenula, linking limbic and forebrain structures with the epithalamic control of reward, aversion and mood.",
+    "details": [
+      ["Part of", "Epithalamus"],
+      ["Connections", "Septal nuclei, preoptic hypothalamus and anterior thalamus to the habenular nuclei"],
+      ["Relations", "Medial surface of the thalamus; taenia thalami; habenular trigone"],
+      ["Role", "Afferent pathway to the habenula"]
+    ],
+    "clinical": ""
+  },
+  "posterior-transverse-collateral-sulcus": {
+    "summary": "A small and inconsistently present transverse sulcus on the inferior surface of the occipital and posterior temporal lobes, described in relation to the collateral sulcus. Its exact extent varies between hemispheres.",
+    "location": "On the tentorial or inferior surface of the hemisphere, near the posterior part of the collateral sulcus between the lingual gyrus and the medial occipitotemporal gyrus. It is usually described as a short transverse groove rather than a major fissure.",
+    "structure": "When present it runs transversely from the collateral sulcus region towards the adjacent inferior temporal or occipital cortex. It is not a constant landmark, and many brains show no distinct sulcus under this name.",
+    "function": "It is a surface groove of the inferior occipitotemporal cortex with no separate named function; the surrounding cortex belongs to the visual association areas of the temporal and occipital lobes.",
+    "details": [
+      ["Type", "Sulcus of the inferior cerebral surface"],
+      ["Location", "Posterior part of the collateral sulcus region"],
+      ["Variation", "Presence and length vary between individuals and hemispheres"],
+      ["Role", "Surface landmark only"]
+    ],
+    "clinical": ""
+  },
+  "septal-nuclei": {
+    "summary": "A group of nuclei in the septal area below the corpus callosum and in front of the lamina terminalis. They are part of the limbic system and contribute to reward, emotion and hippocampal rhythm.",
+    "location": "In the basal forebrain on the medial side of the frontal lobe, below the rostrum and genu of the corpus callosum and in front of the lamina terminalis. They lie beside the septum pellucidum and above the anterior commissure.",
+    "structure": "They consist of medium-sized neurons grouped into medial, lateral, dorsal and ventral nuclei. They are reciprocally connected with the hippocampus, amygdala, hypothalamus, habenula, thalamus and brainstem.",
+    "function": "They form part of the reward and reinforcement circuitry with the nucleus accumbens and modulate hippocampal theta rhythm, emotional behaviour and autonomic responses.",
+    "details": [
+      ["Parts", "Medial, lateral, dorsal, ventral and caudal nuclei"],
+      ["Connections", "Fornix and stria terminalis afferents; stria medullaris and brainstem projections"],
+      ["Role", "Reward, emotional behaviour and hippocampal theta rhythm"]
+    ],
+    "clinical": "The septal region is a rare site of brain tumours such as subependymoma, and lesions there may disturb memory, mood and autonomic control."
+  },
+  "amygdaloid-body": {
+    "summary": "An almond-shaped complex of nuclei deep in the medial temporal lobe that processes emotion, especially fear and threat. It attaches emotional significance to sensory input and shapes memory and behaviour.",
+    "location": "In the anterior medial temporal lobe, deep to the uncus and part of the parahippocampal gyrus, in front of the hippocampus and at the anterior end of the inferior horn of the lateral ventricle. It lies above the temporal pole.",
+    "structure": "It is made of several nuclear groups, mainly the basolateral complex, the corticomedial group and the central nucleus, with intercalated cells between them. It is continuous posteriorly with the hippocampal formation and the entorhinal cortex.",
+    "function": "It receives sensory, olfactory and visceral input and projects to the hypothalamus, brainstem and prefrontal cortex, coordinating fear responses, emotional memory and social behaviour.",
+    "details": [
+      ["Parts", "Basolateral, corticomedial and central nuclear groups"],
+      ["Connections", "Olfactory bulb and cortex, association cortex, hippocampus, hypothalamus, brainstem and prefrontal cortex"],
+      ["Arterial supply", "Branches of the anterior choroidal and middle cerebral arteries"],
+      ["Role", "Emotion, fear conditioning, emotional memory and autonomic responses"]
+    ],
+    "clinical": "Bilateral damage causes Klüver-Bucy syndrome with placidity, hyperorality and visual agnosia. The amygdala is also frequently involved in mesial temporal lobe epilepsy, and its central nucleus is a target for stereotactic treatment in selected cases."
+  },
+  "putamen": {
+    "summary": "A large lens-shaped nucleus forming the lateral part of the lentiform nucleus and, with the caudate nucleus, the dorsal striatum. It regulates movement and motor learning as part of the basal ganglia.",
+    "location": "Deep in the cerebral hemisphere, lateral to the globus pallidus and the internal capsule, and medial to the external capsule and insula. It lies below and lateral to the caudate nucleus and above the temporal lobe.",
+    "structure": "It is the larger, darker outer part of the lentiform nucleus, separated from the caudate nucleus by the anterior limb of the internal capsule, with which it is continuous in places. Its cells are mainly medium spiny GABAergic neurons.",
+    "function": "It receives glutamatergic input from the motor and sensory cortices and dopaminergic input from the substantia nigra and projects to the globus pallidus. It is involved in the preparation and execution of movement and in habit learning.",
+    "details": [
+      ["Part of", "Lentiform nucleus and dorsal striatum (basal ganglia)"],
+      ["Connections", "Corticostriatal and nigrostriatal afferents; pallidal efferents"],
+      ["Arterial supply", "Lenticulostriate branches of the middle cerebral artery, with some contribution from the anterior choroidal artery"],
+      ["Role", "Regulation of movement and motor learning"]
+    ],
+    "clinical": "The putamen is the most common site of hypertensive intracerebral haemorrhage from rupture of lenticulostriate arteries, causing contralateral hemiparesis. It also shows reduced activity in Parkinson disease."
+  },
+  "caudate-nucleus": {
+    "summary": "A C-shaped grey matter mass that forms the medial part of the dorsal striatum with the putamen. It contributes to movement, procedural learning, eye movements and cognitive control.",
+    "location": "Deep in each cerebral hemisphere, running alongside the lateral ventricle. Its head lies in the floor of the anterior horn, its body lies lateral to the thalamus beside the body of the ventricle, and its tail curves into the roof of the inferior horn in the temporal lobe.",
+    "structure": "It has a large head, a body and a tapering tail, and is separated from the putamen by the internal capsule. Beneath the anterior limb of the internal capsule, strands of grey matter connect it to the putamen.",
+    "function": "It receives input from the frontal, association and motor cortices and from the substantia nigra, and projects to the globus pallidus and substantia nigra, helping to control goal-directed movement, saccades, reward-based learning and inhibitory control.",
+    "details": [
+      ["Part of", "Dorsal striatum (basal ganglia)"],
+      ["Parts", "Head, body and tail"],
+      ["Connections", "Corticostriatal and nigrostriatal afferents; pallidal and nigral efferents"],
+      ["Arterial supply", "Lenticulostriate arteries for the head; anterior choroidal artery for the tail"],
+      ["Role", "Motor planning, procedural learning, eye movements and inhibitory control"]
+    ],
+    "clinical": "Loss of the caudate head and body is characteristic of Huntington disease and causes chorea, cognitive decline and psychiatric changes. The caudate is also affected in some forms of frontotemporal dementia."
+  },
+  "globus-pallidus": {
+    "summary": "The medial part of the lentiform nucleus, lying deep to the putamen, that serves as the main output nucleus of the basal ganglia. It regulates movement through inhibitory projections to the thalamus.",
+    "location": "Deep in the cerebral hemisphere, medial to the putamen and lateral to the internal capsule. It lies lateral to the thalamus, separated from it by the posterior limb of the internal capsule.",
+    "structure": "It is divided into external and internal segments by the medial medullary lamina. The internal segment contains large GABAergic neurons that project to the motor thalamus and brainstem, while the external segment relays through the subthalamic nucleus.",
+    "function": "It integrates striatal input and modulates thalamocortical activity, suppressing unwanted movement and contributing to the initiation and scaling of voluntary movement.",
+    "details": [
+      ["Parts", "External and internal segments"],
+      ["Part of", "Lentiform nucleus (basal ganglia)"],
+      ["Connections", "Striatal and subthalamic afferents; thalamic and brainstem efferents"],
+      ["Arterial supply", "Lenticulostriate branches of the middle cerebral and anterior choroidal arteries"],
+      ["Role", "Main inhibitory output of the basal ganglia to the thalamus"]
+    ],
+    "clinical": "Lesions of the globus pallidus, for example from carbon monoxide poisoning or Wilson disease, can produce parkinsonism, dystonia and cognitive changes. The internal segment is a target for deep brain stimulation in selected movement disorders."
+  },
+  "ascending-ramus-of-lateral-sulcus": {
+    "summary": "The anterior ascending ramus of the lateral sulcus is a short upward groove that separates the opercular and triangular parts of the inferior frontal gyrus. It is a key landmark of the frontal operculum.",
+    "location": "On the inferior lateral surface of the frontal lobe, arising from the lateral sulcus at the front of the insula and running upwards into the inferior frontal gyrus. It lies in front of the pars opercularis and behind the pars triangularis.",
+    "structure": "It is a branch of the lateral sulcus with a variable upward course, often ending just below the inferior frontal sulcus. Its shape and depth vary between hemispheres and may be duplicated or joined to the horizontal ramus.",
+    "function": "It is a surface landmark rather than a functional unit; it marks the anterior border of the pars opercularis and the posterior limit of the pars triangularis, helping identify the frontal operculum and Broca area.",
+    "details": [
+      ["Type", "Ramus of the lateral sulcus"],
+      ["Separates", "Opercular part (behind) from triangular part (in front) of the inferior frontal gyrus"],
+      ["Location", "Frontal operculum, above the stem of the lateral sulcus"],
+      ["Role", "Landmark for the inferior frontal gyrus and Broca area"]
+    ],
+    "clinical": "In neurosurgery it is used to identify the pars opercularis and triangularis when planning resection near eloquent cortex in the dominant hemisphere."
+  },
+  "horizontal-ramus-of-lateral-sulcus": {
+    "summary": "The anterior horizontal ramus of the lateral sulcus is a short groove running forward into the inferior frontal gyrus. It separates the triangular part above from the orbital part below.",
+    "location": "On the inferior lateral surface of the frontal lobe, arising from the lateral sulcus at the anterior end of the insula and extending forwards. It lies below the ascending ramus and above the orbital surface.",
+    "structure": "It is one of the anterior branches of the lateral sulcus, often shorter and more horizontal than the ascending ramus. Its size varies, and it may be difficult to distinguish from small neighbouring opercular branches.",
+    "function": "It is a surface landmark that separates the pars triangularis from the pars orbitalis of the inferior frontal gyrus and helps identify the frontal operculum.",
+    "details": [
+      ["Type", "Ramus of the lateral sulcus"],
+      ["Separates", "Triangular part (above) from orbital part (below) of the inferior frontal gyrus"],
+      ["Location", "Frontal operculum, above the orbital surface"],
+      ["Role", "Landmark for the inferior frontal gyrus"]
+    ],
+    "clinical": ""
+  },
+  "inferior-frontal-sulcus": {
+    "summary": "A horizontal sulcus on the lateral frontal lobe that separates the middle frontal gyrus above from the inferior frontal gyrus below. It is a reliable landmark of the dorsolateral prefrontal cortex.",
+    "location": "On the lateral surface of the frontal lobe, running forwards from the inferior precentral sulcus towards the frontal pole. It lies below the middle frontal gyrus and above the inferior frontal gyrus, roughly parallel to the superior frontal sulcus.",
+    "structure": "It is an interrupted or continuous groove of variable length, often joined posteriorly to the inferior part of the precentral sulcus. It may be connected with small orbital or frontomarginal branches near the pole.",
+    "function": "It marks the boundary between the middle and inferior frontal gyri and helps locate the frontal opercular areas involved in language and executive control.",
+    "details": [
+      ["Type", "Sulcus of the frontal lobe"],
+      ["Separates", "Middle frontal gyrus above from inferior frontal gyrus below"],
+      ["Relations", "Posteriorly often continuous with the inferior precentral sulcus"],
+      ["Role", "Landmark of the lateral frontal lobe"]
+    ],
+    "clinical": "The inferior frontal sulcus is used as an imaging and surgical landmark to identify the inferior frontal gyrus and the adjacent Broca area in the dominant hemisphere."
+  },
+  "middle-frontal-gyrus": {
+    "summary": "A broad gyrus of the lateral frontal lobe between the superior and inferior frontal sulci. It contains dorsolateral prefrontal cortex and contributes to working memory, attention and eye movement control.",
+    "location": "On the lateral surface of the frontal lobe, above the inferior frontal sulcus and below the superior frontal sulcus, behind the frontal pole and in front of the precentral sulcus. Its posterior part faces the precentral gyrus.",
+    "structure": "It is a wide, convoluted gyrus that makes up a large part of the lateral prefrontal cortex. Its posterior portion includes the frontal eye field region near the junction with the precentral sulcus, and it is continuous round the frontal pole with the orbital and frontomarginal gyri.",
+    "function": "It is part of the dorsolateral prefrontal cortex and supports working memory, planning, attentional control and voluntary saccades, working with the parietal and temporal association areas.",
+    "details": [
+      ["Location", "Lateral frontal lobe between superior and inferior frontal sulci"],
+      ["Cytoarchitecture", "Mainly Brodmann areas 9, 10 and 46, with area 8 posteriorly"],
+      ["Connections", "Reciprocal connections with parietal, temporal and cingulate cortex and the thalamus"],
+      ["Role", "Working memory, executive control and voluntary eye movements"]
+    ],
+    "clinical": "Tumours or strokes involving the middle frontal gyrus can impair working memory, planning and attention. The posterior part is close to the frontal eye field, so lesions there may cause deviation of the eyes."
+  },
+  "olfactory-sulcus": {
+    "summary": "A straight anteroposterior groove on the inferior surface of the frontal lobe that lodges the olfactory bulb and tract. It lies between the straight gyrus and the medial orbital gyrus.",
+    "location": "On the orbital surface of the frontal lobe, running parallel and close to the longitudinal fissure. It separates the gyrus rectus medially from the medial orbital gyrus laterally.",
+    "structure": "It is a well-marked groove that extends backwards from near the frontal pole towards the anterior perforated substance. The olfactory bulb lies in its anterior part and the olfactory tract in its posterior part, with the tract dividing at the olfactory trigone.",
+    "function": "It is the groove that carries the olfactory bulb and tract along the base of the frontal lobe; the adjacent cortex is part of the orbitofrontal region concerned with smell and emotion.",
+    "details": [
+      ["Type", "Sulcus of the inferior frontal lobe"],
+      ["Separates", "Gyrus rectus medially from the medial orbital gyrus laterally"],
+      ["Contents", "Olfactory bulb and olfactory tract"],
+      ["Role", "Landmark of the subfrontal surface and olfactory pathway"]
+    ],
+    "clinical": "The olfactory sulcus is shallow or absent in Kallmann syndrome and in some cases of congenital anosmia, and its depth is used as an imaging marker. Olfactory groove meningiomas arise near it and may cause anosmia."
+  },
+  "orbital-gyri": {
+    "summary": "The four gyri on the inferior surface of the frontal lobe, divided by the H-shaped orbital sulci and resting on the orbital plate of the frontal bone. They form the orbitofrontal cortex.",
+    "location": "On the concave orbital surface of each frontal lobe, above the orbital plate of the frontal bone and behind the frontal pole. They lie below the lateral frontal gyri and lateral to the gyrus rectus and olfactory sulcus.",
+    "structure": "The medial, anterior, lateral and posterior orbital gyri are separated by the medial, lateral and transverse orbital sulci, which together form an H shape. The medial orbital gyrus lies beside the olfactory sulcus, and the posterior orbital gyrus lies just in front of the anterior perforated substance.",
+    "function": "The orbitofrontal cortex integrates sensory and limbic information and is involved in decision making, reward valuation, emotional regulation and social behaviour.",
+    "details": [
+      ["Parts", "Medial, anterior, lateral and posterior orbital gyri"],
+      ["Boundaries", "H-shaped orbital sulci"],
+      ["Relations", "Orbital plate of the frontal bone below; gyrus rectus medially"],
+      ["Connections", "Amygdala, mediodorsal thalamus, temporal and cingulate cortex"],
+      ["Role", "Reward valuation, decision making and emotional control"]
+    ],
+    "clinical": "Damage to the orbital gyri from head injury or a subfrontal tumour can cause disinhibition, poor judgement and personality change. Meningiomas of the orbital roof and olfactory groove arise close to this surface."
+  },
+  "orbital-gyri-frontomarginal-gyrus-and-sulcus": {
+    "summary": "A small transverse gyrus and its sulcus at the anterior margin of the frontal pole, where the superior and orbital surfaces meet. It is a variable surface feature of the frontopolar cortex.",
+    "location": "At the front of the frontal pole, on the margin between the superior and orbital surfaces, in front of the orbital and superior frontal gyri. It lies near the frontomarginal sulcus, which separates it from the neighbouring polar cortex.",
+    "structure": "The frontomarginal gyrus is a short transverse ridge that may be single or multiple, with an accompanying frontomarginal sulcus. Its size and pattern vary considerably between hemispheres.",
+    "function": "It is part of the frontopolar association cortex, which is connected with other prefrontal and limbic areas and contributes to higher-level planning and social cognition; it has no separate named role of its own.",
+    "details": [
+      ["Region", "Frontal pole, margin of the superior and orbital surfaces"],
+      ["Relations", "Orbital gyri behind and below; superior frontal gyrus above"],
+      ["Variation", "Variable in number and size"],
+      ["Role", "Part of the frontopolar association cortex"]
+    ],
+    "clinical": ""
+  },
+  "orbital-sulci-h-shaped-orbital-sulci": {
+    "summary": "The H-shaped group of sulci on the inferior surface of the frontal lobe that divides the orbital surface into four orbital gyri. It consists of the medial, lateral and transverse orbital sulci.",
+    "location": "On the orbital surface of each frontal lobe, above the orbital plate of the frontal bone. The H lies lateral to the olfactory sulcus and the gyrus rectus.",
+    "structure": "The medial and lateral orbital sulci run roughly anteroposteriorly, while the transverse orbital sulcus crosses between them. The pattern is often more like an H, though it varies and may be incomplete or more complex in some brains.",
+    "function": "It marks the boundaries between the medial, anterior, lateral and posterior orbital gyri of the orbitofrontal cortex, which is involved in reward, decision making and emotion.",
+    "details": [
+      ["Type", "Group of sulci of the inferior frontal lobe"],
+      ["Parts", "Medial, lateral and transverse orbital sulci"],
+      ["Separates", "Medial, anterior, lateral and posterior orbital gyri"],
+      ["Variation", "Shape and completeness vary between hemispheres"]
+    ],
+    "clinical": ""
+  },
+  "orbital-sulci-lateral-orbital-sulcus": {
+    "summary": "The lateral limb of the H-shaped orbital sulcus on the inferior surface of the frontal lobe. It runs anteroposteriorly and separates the lateral orbital gyrus from the posterior orbital gyrus.",
+    "location": "On the orbital surface of the frontal lobe, lateral to the transverse orbital sulcus and the medial orbital sulcus. It lies above the lateral part of the orbital plate and lateral to the olfactory sulcus.",
+    "structure": "It is a roughly longitudinal groove that forms the lateral side of the H-shaped orbital sulcus complex, often connected to the transverse orbital sulcus. Its course and connections vary between brains.",
+    "function": "It is a surface landmark of the orbitofrontal cortex, separating parts of the orbital gyri that participate in reward processing, decision making and emotional regulation.",
+    "details": [
+      ["Type", "Sulcus of the inferior frontal lobe"],
+      ["Part of", "H-shaped orbital sulci"],
+      ["Separates", "Lateral orbital gyrus from the posterior orbital gyrus"],
+      ["Variation", "Course and continuity vary between hemispheres"]
+    ],
+    "clinical": ""
+  },
+  "paracentral-gyrus-and-sulcus": {
+    "summary": "The paracentral lobule continues the precentral and postcentral gyri onto the medial surface, with the paracentral sulcus marking its front. It controls movement and sensation of the opposite leg and perineum.",
+    "location": "On the medial surface of the hemisphere, in the part of the paracentral lobule that surrounds the medial end of the central sulcus. It lies behind the medial part of the superior frontal gyrus and in front of the precuneus.",
+    "structure": "It is bounded anteriorly by the paracentral sulcus, a branch of the cingulate sulcus, and posteriorly by the marginal sulcus, another branch of the cingulate sulcus. Its anterior part is continuous with the precentral gyrus and its posterior part with the postcentral gyrus.",
+    "function": "The anterior part contains the motor representation of the contralateral foot, leg and pelvic floor, while the posterior part contains the corresponding sensory representation. It also contributes to voluntary control of micturition and defecation.",
+    "details": [
+      ["Parts", "Anterior motor part and posterior sensory part"],
+      ["Boundaries", "Paracentral sulcus in front; marginal sulcus behind; cingulate sulcus below"],
+      ["Arterial supply", "Branches of the anterior cerebral artery"],
+      ["Role", "Motor and sensory control of the contralateral lower limb and perineum"]
+    ],
+    "clinical": "Anterior cerebral artery infarction involving the paracentral lobule causes contralateral weakness and sensory loss of the leg, often with urinary incontinence. Parasagittal meningiomas can compress the same region."
+  },
+  "paracentral-sulcus": {
+    "summary": "A short sulcus on the medial surface of the frontal lobe that forms the anterior border of the paracentral lobule. It is a branch of the cingulate sulcus.",
+    "location": "On the medial surface of the hemisphere, running upwards from the cingulate sulcus towards the superior margin, in front of the paracentral lobule. It lies behind the medial part of the superior frontal gyrus.",
+    "structure": "It is a ramus of the cingulate sulcus that often curves upwards and backwards, separating the medial frontal cortex from the paracentral lobule. Its length and exact point of origin vary.",
+    "function": "It marks the boundary between the medial superior frontal gyrus and the anterior motor part of the paracentral lobule, which supplies the contralateral lower limb.",
+    "details": [
+      ["Type", "Sulcus of the medial frontal lobe"],
+      ["Part of", "Branches of the cingulate sulcus"],
+      ["Separates", "Medial superior frontal gyrus from the paracentral lobule"],
+      ["Role", "Boundary of the paracentral lobule"]
+    ],
+    "clinical": "It is used as a medial landmark when identifying the paracentral lobule on imaging and during parasagittal surgery."
+  },
+  "precentral-gyrus": {
+    "summary": "The gyrus in front of the central sulcus that contains the primary motor cortex. It controls voluntary movement on the opposite side of the body in a precise somatotopic pattern.",
+    "location": "On the lateral surface of the frontal lobe, behind the precentral sulcus and in front of the central sulcus, extending from the lateral sulcus below to the superior margin above. Medially it is continuous with the anterior part of the paracentral lobule.",
+    "structure": "It is a prominent vertical gyrus whose cortex is agranular and corresponds to Brodmann area 4. Layer V contains giant Betz cells, and the body is represented with the face and hand laterally and the leg medially, the hand area forming a posteriorly directed knob.",
+    "function": "It is the main origin of corticospinal and corticobulbar fibres that control voluntary movement of the contralateral limbs, trunk, face and tongue, with the hand and mouth having disproportionately large representations.",
+    "details": [
+      ["Location", "Frontal lobe, between precentral and central sulci"],
+      ["Cytoarchitecture", "Brodmann area 4 (primary motor cortex)"],
+      ["Connections", "Corticospinal and corticobulbar projections; inputs from premotor, supplementary motor and sensory cortex"],
+      ["Arterial supply", "Branches of the middle cerebral artery laterally and anterior cerebral artery medially"],
+      ["Role", "Initiation and execution of voluntary movement"]
+    ],
+    "clinical": "Damage to the precentral gyrus causes contralateral upper motor neuron weakness, most marked in the face and arm for middle cerebral artery strokes and in the leg for anterior cerebral artery strokes."
+  },
+  "precentral-sulcus-superior-part": {
+    "summary": "The upper segment of the precentral sulcus, lying in front of the upper precentral gyrus. It separates the superior frontal gyrus from the precentral gyrus and is a landmark of the dorsal premotor region.",
+    "location": "On the lateral surface of the frontal lobe, in front of and parallel to the upper part of the central sulcus. It lies below the superior margin and behind the superior frontal gyrus, and its posterior end often joins the superior frontal sulcus.",
+    "structure": "The precentral sulcus is usually divided into superior and inferior parts, and the superior part runs from near the superior margin downwards to an interruption around the middle frontal gyrus. Its posterior end often meets the superior frontal sulcus, and it may be connected with the inferior part by a small bridging segment.",
+    "function": "It marks the anterior limit of the precentral gyrus and helps locate the dorsal premotor cortex and the supplementary motor region on the medial surface.",
+    "details": [
+      ["Type", "Part of the precentral sulcus"],
+      ["Separates", "Superior frontal gyrus in front from the precentral gyrus behind"],
+      ["Relations", "Often continuous with the superior frontal sulcus and with the inferior part of the precentral sulcus"],
+      ["Variation", "The precentral sulcus may have two or three parts or be continuous"],
+      ["Role", "Landmark of the motor and premotor cortex"]
+    ],
+    "clinical": "The region around the junction of the superior precentral sulcus and superior frontal sulcus is used to identify the frontal eye field, and it is a key landmark in surgery near the motor strip."
+  },
+  "precentral-sulcus-inferior-part": {
+    "summary": "The lower segment of the precentral sulcus, separating the middle and inferior frontal gyri from the lower precentral gyrus. It helps identify the ventral premotor and opercular cortex.",
+    "location": "On the lateral surface of the frontal lobe, in front of the lower part of the precentral gyrus and above the lateral sulcus. It lies behind the inferior frontal gyrus and the lower middle frontal gyrus.",
+    "structure": "It runs downwards from the interruption of the precentral sulcus near the middle frontal gyrus to the lateral sulcus. It is often continuous with the inferior frontal sulcus and may be joined to the superior part by a narrow bridge.",
+    "function": "It forms the anterior boundary of the lower precentral gyrus, which contains the motor representation of the face, tongue and larynx and parts of the premotor cortex involved in speech and hand movement.",
+    "details": [
+      ["Type", "Part of the precentral sulcus"],
+      ["Separates", "Middle and inferior frontal gyri in front from the precentral gyrus behind"],
+      ["Relations", "Often continuous with the inferior frontal sulcus; ends near the lateral sulcus"],
+      ["Variation", "May be separate from the superior part or joined to it"],
+      ["Role", "Landmark of the ventral motor and premotor cortex"]
+    ],
+    "clinical": "Its lower end lies close to the pars opercularis and the motor speech area, so it is an important landmark when resecting lesions near the dominant frontal operculum."
+  }
+}

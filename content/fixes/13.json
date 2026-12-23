@@ -1,0 +1,157 @@
+{
+  "ileum": {
+    "structure": "It is narrower and thinner-walled than the jejunum, with lower circular folds that fade near its end. The terminal ileum contains aggregated lymphoid nodules and opens into the caecum at the ileocaecal valve."
+  },
+  "anal-canal": {
+    "summary": "The last segment of the bowel, kept closed by two sphincters until defecation. Its lining changes from rectal-type mucosa to squamous epithelium and then skin.",
+    "structure": "About 4 cm long, with columnar and transitional epithelium above the pectinate line and stratified squamous epithelium below it. The internal sphincter is smooth muscle and the external sphincter is skeletal muscle.",
+    "function": "The sphincters maintain continence and relax during defecation. Sensory input from the anorectal region helps distinguish gas from stool.",
+    "clinical": "Internal haemorrhoids usually cause painless bleeding. Anal fissures and thrombosed external haemorrhoids can be painful because the lower canal has somatic sensation."
+  },
+  "rectum": {
+    "function": "Stores faeces until rectal distension triggers the urge to defecate. Rectal contraction then helps empty its contents into the anal canal.",
+    "details": [
+      [
+        "Blood supply",
+        "Mainly the superior rectal artery, with variable contributions from the middle rectal arteries"
+      ],
+      [
+        "Nerve supply",
+        "Autonomic fibres via the inferior hypogastric plexus, including parasympathetic fibres from the pelvic splanchnic nerves"
+      ],
+      [
+        "Lymph drainage",
+        "Superior rectal nodes along the superior rectal artery and internal iliac nodes"
+      ]
+    ]
+  },
+  "right-ovarian-vein": {
+    "clinical": "Reflux in the right ovarian vein can contribute to pelvic venous congestion, either on its own or with reflux in other pelvic veins."
+  },
+  "uterine-artery": {
+    "summary": "The main artery of the uterus enlarges during pregnancy. It reaches the uterus through the cardinal ligament and anastomoses with the ovarian artery near the uterine tube."
+  },
+  "uterine-vein": {
+    "clinical": "The uterine veins can bleed when the uterine vascular pedicle is divided at hysterectomy and are secured along with the uterine artery."
+  },
+  "fundus-of-uterus": {
+    "structure": "A muscular dome whose outer surface is covered by peritoneum, continuous laterally with the broad ligaments."
+  },
+  "cervix-of-uterus": {
+    "clinical": "Most cervical precancers arise in the transformation zone, the area of the cervix between the original and current squamocolumnar junctions. This zone can lie on the ectocervix or extend into the cervical canal."
+  },
+  "internal-os-of-uterus": {
+    "clinical": "Cervical insufficiency can cause painless dilation in the second trimester. A cervical stitch may be offered in selected cases."
+  },
+  "external-os-of-uterus": {
+    "summary": "The lower opening of the cervical canal, where the canal opens into the vagina. Its shape often changes after vaginal delivery.",
+    "clinical": "A cervical screening brush is placed at the external os to sample the transformation zone. At colposcopy the ectocervix is viewed directly, and the canal is assessed through the os when indicated."
+  },
+  "ampulla-of-uterine-tube": {
+    "summary": "The widest part of the uterine tube and the usual site of fertilisation. It receives the oocyte from the infundibulum.",
+    "structure": "It has the widest lumen in the tube and a mucosa arranged in deep longitudinal folds. Its muscular wall is thinner than that of the isthmus."
+  },
+  "isthmus-of-uterine-tube": {
+    "structure": "Its wall is thick and muscular, and its lumen is narrower than the ampulla. It runs from the ampulla to the short intramural segment, which passes through the uterine wall.",
+    "function": "Ciliary movement and muscular contractions help carry the early embryo towards the uterus. The isthmus also helps regulate sperm passage towards the ampulla."
+  },
+  "ovary": {
+    "location": "It usually lies in the ovarian fossa on the lateral pelvic wall. The external iliac vessels lie superiorly, and the ureter and internal iliac vessels lie behind it."
+  },
+  "cervicovaginal-junction": {
+    "function": "The junction anchors the upper vaginal wall around the cervix and forms the recesses around the part of the cervix that projects into the vagina."
+  },
+  "vesico-uterine-pouch": {
+    "summary": "A shallow peritoneal recess between the urinary bladder and the uterus, formed where the peritoneum reflects from one organ to the other.",
+    "details": [
+      [
+        "Type",
+        "Shallow recess of the peritoneal cavity"
+      ],
+      [
+        "Boundaries",
+        "Upper surface of the bladder in front and anterior surface of the uterus behind"
+      ],
+      [
+        "Relations",
+        "Below the recess the bladder and supravaginal cervix are separated by connective tissue"
+      ]
+    ],
+    "clinical": "At Caesarean section, this peritoneal reflection is a landmark for the bladder in front of the lower uterine segment."
+  },
+  "uterosacral-ligament": {
+    "summary": "Paired fibromuscular supports extending from the cervix and upper vagina towards the sacrum."
+  },
+  "ligament-of-ovary": {
+    "function": "It tethers the uterine pole of the ovary to the uterine horn."
+  },
+  "broad-ligament-of-uterus": {
+    "summary": "A double sheet of peritoneum extending from the uterus to the pelvic sidewall. It carries the uterine tube and attaches to the ovary through a short fold.",
+    "structure": "The mesosalpinx extends below the uterine tube, the mesovarium attaches the ovary to the posterior layer, and the mesometrium forms the larger lower portion. The round ligament runs between its layers towards the front.",
+    "function": "It forms a mesentery for the uterus and uterine tubes, provides a route for vessels, nerves and lymphatics, and links the ovaries to the broad ligament through the mesovaria.",
+    "details": [
+      [
+        "Type",
+        "Double fold of peritoneum"
+      ],
+      [
+        "Connects",
+        "Side of the uterus to the lateral pelvic wall and pelvic floor"
+      ],
+      [
+        "Parts",
+        "Mesometrium, mesosalpinx and mesovarium"
+      ]
+    ]
+  },
+  "mesovarium": {
+    "clinical": "The mesovarium carries vessels into the ovarian hilum and is encountered when the ovary is separated from the broad ligament during oophorectomy."
+  },
+  "lactiferous-ducts": {
+    "summary": "Channels carrying milk from glandular tissue of the breast to openings on the nipple.",
+    "structure": "Small ducts from the lobules join larger ducts that run towards the nipple. The epithelium varies along their length, and the deeper duct system has an outer layer of myoepithelial cells.",
+    "function": "They convey milk to the nipple. During suckling, oxytocin makes myoepithelial cells around the milk-producing alveoli contract, driving milk into the ducts."
+  },
+  "lactiferous-sinuses": {
+    "summary": "Classical descriptions show small widenings of the milk ducts near the nipple. Ultrasound of lactating breasts shows variable duct calibre without consistent dilated reservoirs.",
+    "structure": "The ducts beneath the areola can vary in width and widen transiently during milk ejection.",
+    "function": "Milk passes through this region to reach the nipple during feeding.",
+    "details": [
+      [
+        "Type",
+        "Historically described dilatations of the lactiferous ducts"
+      ],
+      [
+        "Drains",
+        "Towards the terminal openings of the ducts at the nipple"
+      ]
+    ],
+    "clinical": ""
+  },
+  "trigone-of-urinary-bladder": {
+    "summary": "A smooth triangular area inside the bladder between the two ureteric openings and the internal urethral opening.",
+    "function": "It forms a smooth base around the points where urine enters the bladder and leaves through the urethra. The oblique course of the ureters through the bladder wall helps limit reflux.",
+    "details": [
+      [
+        "Blood supply",
+        "Vesical branches of the internal iliac arteries, with branches of the vaginal arteries supplying the bladder base in females"
+      ],
+      [
+        "Nerve supply",
+        "Vesical plexus from the inferior hypogastric plexus, with pelvic splanchnic fibres"
+      ],
+      [
+        "Lymph drainage",
+        "External iliac and internal iliac lymph nodes"
+      ]
+    ],
+    "clinical": "A tumour near a ureteric opening can block that ureter and cause hydronephrosis on the affected side."
+  },
+  "nipple": {
+    "summary": "The projection on the breast where the lactiferous ducts open. Its sensory nerves help trigger the milk ejection reflex during feeding.",
+    "location": "It projects from the front of the breast, surrounded by the areola. Its level on the chest wall varies with breast shape and position."
+  },
+  "areola-of-breast": {
+    "function": "Its glands lubricate and protect the nipple and nearby skin, and its smooth muscle helps erect the nipple."
+  }
+}

@@ -1,0 +1,82 @@
+{
+"postvesical-nodes": {
+"summary": "Lymph nodes behind the urinary bladder, draining the bladder and, in males, the prostate and seminal vesicles.",
+"location": "They lie behind the urinary bladder. In males this is in front of the rectum near the seminal vesicles; in females it is in front of the uterus and vagina.",
+"structure": "They belong to the visceral pelvic nodes and are among the small paravesical nodes scattered in the connective tissue around the bladder.",
+"function": "They receive lymph from the bladder and, in males, from the prostate and seminal vesicles, and drain mainly into the internal and external iliac nodes.",
+"details": [["Drains", "Urinary bladder and, in males, the prostate and seminal vesicles"], ["Drains into", "Internal and external iliac nodes"]],
+"clinical": "They are a possible site of spread in bladder cancer and, in males, prostate cancer."
+},
+"inguinal-ligament": {
+"structure": "It is formed by the external oblique aponeurosis and is continuous below with the fascia lata of the thigh. At its medial end some fibres pass backwards as the lacunar ligament to reach the pectineal line of the pubis.",
+"clinical": "The midpoint between its ends is a landmark for the femoral nerve, while the mid-inguinal point between the anterior superior iliac spine and pubic symphysis marks the femoral artery. Inguinal hernias emerge above its medial end, whereas femoral hernias pass below it."
+},
+"pyramidalis-muscle": {
+"clinical": "It may be absent on one or both sides and varies in size; its attachment to the linea alba helps surgeons identify the midline when making a lower abdominal or classical caesarean incision."
+},
+"bursa-of-piriformis-muscle": {
+"location": "It lies behind the hip joint near the greater trochanter, deep to the piriformis tendon close to its insertion.",
+"structure": "It is a small deep synovial sac between the piriformis tendon and the adjacent femur, with variable size and presence.",
+"function": "It reduces friction between the piriformis tendon and the underlying bone during hip movement.",
+"details": [["Type", "Synovial bursa"], ["Location", "Deep to the piriformis tendon near the greater trochanter"], ["Related muscle", "Piriformis"]],
+"clinical": "Inflammation is uncommon and may contribute to deep gluteal pain near the greater trochanter."
+},
+"coracobrachial-bursa": {
+"summary": "A small synovial bursa beneath the upper tendon of coracobrachialis near the coracoid process, easing its movement over subscapularis.",
+"location": "It lies at the front of the shoulder just below the tip of the coracoid process, deep to the conjoint tendon of coracobrachialis and the short head of biceps brachii and in front of the subscapularis tendon.",
+"structure": "It is a small deep bursa related to the origin of coracobrachialis, not its insertion on the humerus. It may communicate with the subtendinous bursa of subscapularis.",
+"function": "It reduces friction between the conjoint tendon, the coracoid process and the subscapularis tendon during movements of the shoulder.",
+"details": [["Type", "Synovial bursa"], ["Location", "Between the conjoint tendon near the coracoid process and the subscapularis tendon"], ["Related muscle", "Coracobrachialis"]],
+"clinical": "It is a rare cause of pain at the front of the shoulder."
+},
+"intermuscular-gluteal-bursae": {
+"summary": "Two or three small synovial bursae beneath the tendon of gluteus maximus in the upper thigh, reducing friction near its insertion.",
+"location": "They lie below the greater trochanter, deep to the tendon of gluteus maximus and the iliotibial tract, near the linea aspera and the upper part of vastus lateralis.",
+"structure": "They form a small variable group, also called the gluteofemoral bursae, and are separate from the trochanteric bursae that lie over the greater trochanter.",
+"function": "They allow the tendon of gluteus maximus and the iliotibial tract to glide over vastus lateralis and the femur during hip movement.",
+"details": [["Type", "Synovial bursae"], ["Location", "Between the tendon of gluteus maximus and the upper femur and vastus lateralis, below the greater trochanter"], ["Function", "Reduce friction during hip movement"]],
+"clinical": "Inflammation can contribute to pain over the outer side of the upper thigh, just below the greater trochanter."
+},
+"medial-subtendinous-bursa-of-gastrocnemius-muscle": {
+"summary": "A synovial bursa between the tendon of the medial head of gastrocnemius and the back of the knee joint capsule.",
+"location": "It lies at the posteromedial knee deep to the medial head of gastrocnemius, between its tendon and the joint capsule over the medial femoral condyle.",
+"structure": "It often communicates with the knee joint cavity and commonly joins the semimembranosus bursa, forming the gastrocnemius-semimembranosus bursa.",
+"function": "It reduces friction between the medial head of gastrocnemius and the back of the knee joint during knee movement.",
+"details": [["Type", "Synovial bursa"], ["Location", "Between the medial head of gastrocnemius and the knee joint capsule over the medial femoral condyle"], ["Function", "Reduces friction at the posteromedial knee and often communicates with the joint"]],
+"clinical": "Fluid distension of this bursa together with the semimembranosus bursa produces a Baker (popliteal) cyst, a swelling in the posteromedial popliteal fossa associated with knee effusion."
+},
+"semimembranosus-bursa": {
+"location": "It lies at the posteromedial knee between the semimembranosus tendon and the medial head of gastrocnemius, behind the medial femoral condyle.",
+"structure": "It commonly joins the medial subtendinous bursa of gastrocnemius to form the gastrocnemius-semimembranosus bursa, which often opens into the knee joint cavity through a slit in the capsule."
+},
+"subtendinous-bursa-of-iliacus-muscle": {
+"summary": "A synovial bursa between the iliopsoas tendon and the lesser trochanter of the femur, close to the insertion of iliacus.",
+"location": "It lies deep to the iliopsoas tendon at the lesser trochanter, on the upper medial side of the femur below the hip joint.",
+"structure": "It is a small bursa at the insertion of the tendon, distinct from the larger iliopectineal bursa higher up in front of the hip joint capsule.",
+"function": "It reduces friction between the tendon and the lesser trochanter during hip flexion.",
+"details": [["Type", "Synovial bursa"], ["Location", "Between the iliopsoas tendon and the lesser trochanter"], ["Function", "Reduces friction during hip flexion"]],
+"clinical": "It is an uncommon source of groin or upper medial thigh pain. The bursa that may communicate with the hip joint is usually the iliopectineal bursa, not this one."
+},
+"subtendinous-bursa-of-obturator-internus": {
+"summary": "A narrow synovial bursa between the obturator internus tendon and the back of the hip joint capsule.",
+"location": "It lies behind the hip joint, deep to the obturator internus tendon as it runs from the lesser sciatic notch to the greater trochanter.",
+"structure": "It is a small elongated bursa, separate from the sciatic bursa of obturator internus at the lesser sciatic notch, although the two sometimes communicate.",
+"function": "It reduces friction between the obturator internus tendon and the hip joint capsule during rotation of the hip.",
+"details": [["Type", "Synovial bursa"], ["Location", "Between the obturator internus tendon and the hip joint capsule"], ["Related muscle", "Obturator internus"]]
+},
+"trochanteric-bursa-of-gluteus-medius-muscle": {
+"summary": "A synovial bursa between the gluteus medius tendon and the lateral surface of the greater trochanter."
+},
+"posterior-belly-of-digastric-muscle": {
+"location": "It lies in the upper neck deep to the angle of the mandible, running from the mastoid region down to the hyoid bone and forming the posteroinferior boundary of the submandibular triangle."
+},
+"straight-part-of-cricothyroid-muscle": {
+"location": "It lies on the anterolateral larynx, just lateral to the midline, running steeply upward from the cricoid arch to the thyroid cartilage."
+},
+"superior-pharyngeal-constrictor": {
+"location": "It lies in the upper posterior and lateral wall of the nasopharynx and oropharynx, behind the nasal cavity and soft palate and medial to the medial pterygoid muscle."
+},
+"inferior-tarsus": {
+"clinical": "Chalazion arises from obstruction of a tarsal gland within the plate. Weakening or detachment of the lower lid retractors lets the plate turn inwards and contributes to entropion in ageing."
+}
+}

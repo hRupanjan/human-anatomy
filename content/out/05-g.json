@@ -1,0 +1,170 @@
+{
+  "plantaris-muscle": {
+    "summary": "Plantaris is a small muscle of the superficial posterior compartment of the leg with a short belly and a very long thin tendon that assists plantarflexion and knee flexion.",
+    "location": "It lies at the back of the knee deep to the lateral head of gastrocnemius, with its long tendon running between gastrocnemius and soleus to the calcaneal tendon.",
+    "structure": "It arises from the inferior part of the lateral supracondylar ridge of the femur just above the lateral head of gastrocnemius, passes inferomedially behind the knee and becomes a long tendon that inserts into the calcaneal tendon or occasionally separately into the calcaneus.",
+    "function": "It weakly assists plantarflexion of the ankle and flexion of the knee and is thought to have a proprioceptive role.",
+    "details": [
+      ["Origin", "Inferior part of the lateral supracondylar ridge of the femur."],
+      ["Insertion", "Calcaneal tendon or medial side of the calcaneus."],
+      ["Nerve supply", "Tibial nerve (S1, S2)."],
+      ["Blood supply", "Lateral sural and popliteal arteries."],
+      ["Action", "Weakly plantarflexes the ankle and flexes the knee."]
+    ],
+    "clinical": "It is absent in about 8 to 12% of people and its tendon is often harvested for tendon grafts; rupture can mimic calcaneal tendon tear, though isolated plantaris tear causes less weakness."
+  },
+  "popliteus-muscle": {
+    "summary": "Popliteus is a deep muscle at the back of the knee that unlocks the knee by laterally rotating the femur on the tibia and flexes and medially rotates the leg.",
+    "location": "It lies in the popliteal fossa deep to gastrocnemius and plantaris, from the lateral femoral condyle to the posterior tibia above the soleal line.",
+    "structure": "It arises by a rounded tendon from the lateral surface of the lateral femoral condyle within the knee capsule, its tendon separating the lateral meniscus from the fibular collateral ligament, and inserts into the posterior surface of the tibia above the soleal line.",
+    "function": "It unlocks the extended knee by laterally rotating the femur on the tibia in closed chain movement and medially rotates the tibia in open chain movement, and assists knee flexion.",
+    "details": [
+      ["Origin", "Lateral surface of the lateral condyle of the femur."],
+      ["Insertion", "Posterior surface of the tibia above the soleal line."],
+      ["Nerve supply", "Tibial nerve (L5, S1)."],
+      ["Blood supply", "Genicular branches of the popliteal artery."],
+      ["Action", "Unlocks the knee and flexes and medially rotates the leg."]
+    ],
+    "clinical": "It is the only muscle in the posterior compartment of the leg that acts on the knee alone; its tendon is a landmark in lateral meniscal surgery and it can be injured in posterolateral corner knee trauma."
+  },
+  "soleus-muscle": {
+    "summary": "Soleus is a powerful broad muscle of the back of the leg deep to gastrocnemius that plantarflexes the ankle and is important for standing and walking.",
+    "location": "It lies in the superficial posterior compartment of the leg deep to gastrocnemius, from the soleal line of the tibia and upper fibula to the calcaneal tendon.",
+    "structure": "It arises from the posterior surface of the head and upper quarter of the fibula, the soleal line and middle third of the medial border of the tibia, and from a tendinous arch between them; its fibres join the calcaneal tendon to insert into the calcaneus.",
+    "function": "It plantarflexes the ankle, prevents the body falling forward during standing and provides slow postural support in walking.",
+    "details": [
+      ["Origin", "Posterior surface of the head and upper fibula, soleal line and middle third of medial tibia, and tendinous arch."],
+      ["Insertion", "Calcaneal tendon to the calcaneus."],
+      ["Nerve supply", "Tibial nerve (S1, S2)."],
+      ["Blood supply", "Posterior tibial and fibular arteries."],
+      ["Action", "Plantarflexes the ankle."]
+    ],
+    "clinical": "It is rich in slow fatigue-resistant fibres and is a common site of muscle cramp and deep vein thrombosis in the soleal veins; hypertrophy can compress the tibial nerve."
+  },
+  "tibialis-posterior-muscle": {
+    "summary": "Tibialis posterior is the deepest and most central muscle of the posterior compartment of the leg, inverting and plantarflexing the foot and supporting the medial arch.",
+    "location": "It lies deep in the back of the leg between flexor digitorum longus medially and flexor hallucis longus laterally, with its tendon passing behind the medial malleolus into the sole.",
+    "structure": "It arises from the posterior surface of the interosseous membrane and the adjoining tibia and fibula, and its tendon passes behind the medial malleolus and divides into main, plantar and recurrent parts that insert mainly into the navicular tuberosity, medial cuneiform and bases of the metatarsals.",
+    "function": "It inverts and plantarflexes the foot and is the key dynamic stabiliser of the medial longitudinal arch.",
+    "details": [
+      ["Origin", "Posterior surface of the interosseous membrane and adjoining tibia and fibula."],
+      ["Insertion", "Navicular tuberosity, medial cuneiform and bases of metatarsals 2 to 4."],
+      ["Nerve supply", "Tibial nerve (L4, L5)."],
+      ["Blood supply", "Posterior tibial and fibular arteries."],
+      ["Action", "Inverts and plantarflexes the foot and supports the medial arch."]
+    ],
+    "clinical": "Tendinopathy or rupture of the tibialis posterior tendon causes adult acquired flat foot with hindfoot valgus and loss of inversion; it is a major cause of medial ankle pain in middle-aged and older people."
+  },
+  "gracilis-muscle": {
+    "summary": "Gracilis is the most superficial muscle of the medial thigh, a long thin strap that adducts the hip, flexes the knee and medially rotates the leg.",
+    "location": "It lies superficially along the medial side of the thigh from the pubis to the upper medial tibia, medial to adductor longus and magnus.",
+    "structure": "It arises by a thin aponeurosis from the anterior margins of the lower half of the pubic symphysis and upper half of the pubic arch, and its rounded tendon passes behind the medial femoral condyle to insert into the upper medial tibia as part of the pes anserinus.",
+    "function": "It adducts the hip, flexes the knee and medially rotates the leg when the knee is flexed.",
+    "details": [
+      ["Origin", "Anterior margins of the lower half of the pubic symphysis and upper half of the pubic arch."],
+      ["Insertion", "Upper part of the medial surface of the tibia as part of the pes anserinus."],
+      ["Nerve supply", "Obturator nerve (L2, L3)."],
+      ["Blood supply", "Medial circumflex femoral and obturator arteries."],
+      ["Action", "Adducts the hip and flexes and medially rotates the knee."]
+    ],
+    "clinical": "It is commonly used as a free muscle flap in reconstructive microsurgery because it has a reliable dominant pedicle from the medial circumflex femoral artery; pes anserine bursitis can involve its tendon."
+  },
+  "long-head-of-biceps-femoris": {
+    "summary": "The long head of biceps femoris is the superficial lateral hamstring muscle that extends the hip, flexes the knee and laterally rotates the flexed leg.",
+    "location": "It lies in the back of the thigh on the lateral side, from the ischial tuberosity to the lateral side of the fibular head, superficial to the short head and the sciatic nerve.",
+    "structure": "It arises from the lower and inner impression on the posterior part of the ischial tuberosity together with semitendinosus and from the sacrotuberous ligament, then passes obliquely downward and laterally across the sciatic nerve to join the short head in a common tendon inserting on the fibular head.",
+    "function": "It extends the hip, flexes the knee and laterally rotates the leg when the knee is flexed.",
+    "details": [
+      ["Origin", "Lower and inner impression on the posterior ischial tuberosity, with semitendinosus, and sacrotuberous ligament."],
+      ["Insertion", "Lateral side of the head of the fibula, with a small slip to the lateral tibial condyle."],
+      ["Nerve supply", "Tibial part of the sciatic nerve (L5, S1, S2)."],
+      ["Blood supply", "Perforating branches of the deep femoral artery."],
+      ["Action", "Extends the hip and flexes and laterally rotates the knee."]
+    ],
+    "clinical": "It is the most commonly strained hamstring, usually at its proximal musculoaponeurotic junction during sprinting; its tendon is also involved in posterolateral corner knee injuries."
+  },
+  "semimembranosus-muscle": {
+    "summary": "Semimembranosus is the deep medial hamstring muscle that extends the hip, flexes the knee and medially rotates the leg, and forms part of the oblique popliteal ligament.",
+    "location": "It lies in the back of the thigh on the medial side deep to semitendinosus, from the ischial tuberosity to the medial tibial condyle.",
+    "structure": "It arises by a thick flat tendon from the superolateral aspect of the ischial tuberosity, its aponeurosis covering the upper part of the muscle, and inserts mainly into the medial condyle of the tibia, with expansions forming the oblique popliteal ligament and the fascia over popliteus.",
+    "function": "It extends the hip, flexes the knee and medially rotates the leg when the knee is flexed.",
+    "details": [
+      ["Origin", "Superolateral aspect of the ischial tuberosity."],
+      ["Insertion", "Medial condyle of the tibia, with expansions to the oblique popliteal ligament and popliteus fascia."],
+      ["Nerve supply", "Tibial part of the sciatic nerve (L5, S1, S2)."],
+      ["Blood supply", "Perforating branches of the deep femoral artery."],
+      ["Action", "Extends the hip and flexes and medially rotates the knee."]
+    ],
+    "clinical": "It is commonly injured in hamstring strains and its distal tendon can form a popliteal cyst through the joint capsule; it is a landmark in posteromedial knee approaches."
+  },
+  "semitendinosus-muscle": {
+    "summary": "Semitendinosus is a long superficial medial hamstring muscle with a very long tendon that extends the hip, flexes the knee and medially rotates the leg.",
+    "location": "It lies in the back of the thigh on the medial side superficial to semimembranosus, from the ischial tuberosity to the upper medial tibia as part of the pes anserinus.",
+    "structure": "It arises from the lower and medial impression of the ischial tuberosity by a tendon common with the long head of biceps femoris, becomes fusiform and ends in a long round tendon below the mid thigh, which curves around the medial condyle of the tibia to insert into the upper medial tibia.",
+    "function": "It extends the hip, flexes the knee and medially rotates the leg when the knee is flexed.",
+    "details": [
+      ["Origin", "Lower and medial impression of the ischial tuberosity, with the long head of biceps femoris."],
+      ["Insertion", "Upper part of the medial surface of the tibia as part of the pes anserinus."],
+      ["Nerve supply", "Tibial part of the sciatic nerve (L5, S1, S2)."],
+      ["Blood supply", "Perforating branches of the deep femoral artery."],
+      ["Action", "Extends the hip and flexes and medially rotates the knee."]
+    ],
+    "clinical": "Its tendon is commonly harvested for anterior cruciate ligament reconstruction; pes anserine bursitis and hamstring strain are its main clinical associations."
+  },
+  "short-head-of-biceps-femoris": {
+    "summary": "The short head of biceps femoris is the deep head of the biceps femoris that arises from the linea aspera and flexes the knee.",
+    "location": "It lies in the back of the thigh on the lateral side deep to the long head, from the lateral lip of the linea aspera to the fibular head.",
+    "structure": "It arises from the lateral lip of the linea aspera between adductor magnus and vastus lateralis, the lateral supracondylar line and the lateral intermuscular septum, and its fibres join the aponeurosis of the long head to insert with it into the head of the fibula.",
+    "function": "It flexes the knee and laterally rotates the leg when the knee is flexed.",
+    "details": [
+      ["Origin", "Lateral lip of the linea aspera, lateral supracondylar line and lateral intermuscular septum."],
+      ["Insertion", "Lateral side of the head of the fibula, with the long head."],
+      ["Nerve supply", "Common fibular part of the sciatic nerve (L5, S1, S2)."],
+      ["Blood supply", "Perforating branches of the deep femoral artery."],
+      ["Action", "Flexes the knee and laterally rotates the leg."]
+    ],
+    "clinical": "It is the only head of biceps femoris supplied by the common fibular division of the sciatic nerve, so knee flexion can be dissociated from hip extension in sciatic nerve lesions; it is unaffected in isolated tibial nerve palsy."
+  },
+  "gluteus-maximus-muscle": {
+    "summary": "Gluteus maximus is the largest and most superficial gluteal muscle, the main extensor of the hip and a powerful lateral rotator that also stabilises the knee through the iliotibial tract.",
+    "location": "It forms the prominence of the buttock, lying superficial to gluteus medius, the deep gluteal muscles and the ischial tuberosity.",
+    "structure": "It arises from the posterior gluteal line of the ilium, the iliac crest, the sacrum and coccyx, the sacrotuberous ligament and the gluteal aponeurosis; its upper fibres insert into the iliotibial tract and its deeper lower fibres into the gluteal tuberosity of the femur.",
+    "function": "It extends and laterally rotates the hip, abducts the thigh through the iliotibial tract and helps raise the trunk from a sitting or bent position.",
+    "details": [
+      ["Origin", "Posterior gluteal line of the ilium, iliac crest, sacrum, coccyx, sacrotuberous ligament and gluteal aponeurosis."],
+      ["Insertion", "Iliotibial tract and gluteal tuberosity of the femur."],
+      ["Nerve supply", "Inferior gluteal nerve (L5, S1, S2)."],
+      ["Blood supply", "Superior and inferior gluteal arteries."],
+      ["Action", "Extends and laterally rotates the hip."]
+    ],
+    "clinical": "Weakness causes difficulty rising from a chair and climbing stairs, with a gluteus maximus gait where the trunk lurches backward on weight bearing; intramuscular injections are placed in its upper outer quadrant to avoid the sciatic nerve."
+  },
+  "gluteus-medius-muscle": {
+    "summary": "Gluteus medius is a broad radiating muscle on the outer pelvis that abducts the hip and stabilises the pelvis during single-leg stance.",
+    "location": "It lies on the outer surface of the ilium deep to gluteus maximus posteriorly and the gluteal aponeurosis anteriorly, above gluteus minimus.",
+    "structure": "It arises from the outer surface of the ilium between the iliac crest and the posterior gluteal line above and the anterior gluteal line below, and from the gluteal aponeurosis, and inserts by a flattened tendon into an oblique ridge on the lateral surface of the greater trochanter.",
+    "function": "It abducts the hip and stabilises the pelvis in the coronal plane during walking, with anterior fibres flexing and medially rotating the hip and posterior fibres extending and laterally rotating it.",
+    "details": [
+      ["Origin", "Outer surface of the ilium between the iliac crest and posterior gluteal line, and the gluteal aponeurosis."],
+      ["Insertion", "Lateral surface of the greater trochanter of the femur."],
+      ["Nerve supply", "Superior gluteal nerve (L4, L5, S1)."],
+      ["Blood supply", "Superior gluteal artery."],
+      ["Action", "Abducts the hip and stabilises the pelvis."]
+    ],
+    "clinical": "Damage to the superior gluteal nerve or the muscle produces a positive Trendelenburg sign, with the pelvis dropping on the opposite side during single-leg stance, and tendinopathy is a common cause of lateral hip pain."
+  },
+  "gluteus-minimus-muscle": {
+    "summary": "Gluteus minimus is the smallest and deepest gluteal muscle, lying beneath gluteus medius and abducting the hip and stabilising the pelvis.",
+    "location": "It lies on the outer surface of the ilium deep to gluteus medius, from the region between the anterior and inferior gluteal lines to the greater trochanter.",
+    "structure": "It is fan-shaped, arising from the outer surface of the ilium between the anterior and inferior gluteal lines and from the margin of the greater sciatic notch, and its tendon inserts into the anterior border of the greater trochanter and gives an expansion to the hip capsule.",
+    "function": "It abducts the thigh and works with gluteus medius to stabilise the pelvis during single-leg stance, with anterior fibres flexing and medially rotating the hip.",
+    "details": [
+      ["Origin", "Outer surface of the ilium between the anterior and inferior gluteal lines."],
+      ["Insertion", "Anterior border of the greater trochanter of the femur."],
+      ["Nerve supply", "Superior gluteal nerve (L4, L5, S1)."],
+      ["Blood supply", "Superior gluteal artery."],
+      ["Action", "Abducts the hip and stabilises the pelvis."]
+    ],
+    "clinical": "It is a recognised source of lateral hip pain and deep gluteal tenderness, and it is detached or repaired in lateral approaches to the hip for arthroplasty."
+  }
+}

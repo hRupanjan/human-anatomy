@@ -1,0 +1,201 @@
+{
+  "depressor-anguli-oris": {
+    "summary": "The depressor anguli oris is a triangular muscle of the lower face that draws the corner of the mouth downward, as in frowning.",
+    "location": "It lies superficially on each side of the lower jaw beneath the corner of the mouth, with its base along the oblique line of the mandible.",
+    "structure": "Its broad base arises from the oblique line of the mandible and its fibres converge upward to a narrow insertion at the angle of the mouth, blending with orbicularis oris, risorius and platysma.",
+    "function": "It pulls the angle of the mouth downwards and slightly laterally, producing a frown and shaping the lower lip during expression.",
+    "details": [
+      ["Origin", "Oblique line of the mandible, continuous below with the platysma."],
+      ["Insertion", "Angle of the mouth (modiolus), blending with orbicularis oris and risorius."],
+      ["Nerve supply", "Marginal mandibular branch of the facial nerve (CN VII)."],
+      ["Blood supply", "Branches of the facial artery."],
+      ["Action", "Depresses the corner of the mouth."]
+    ],
+    "clinical": "Weakness after injury to the marginal mandibular branch of the facial nerve flattens the lower lip on the affected side and causes an asymmetrical smile; selective resection of the depressor labii inferioris may be used to improve symmetry."
+  },
+  "depressor-labii-inferioris": {
+    "summary": "This quadrilateral muscle of the lower face pulls the lower lip downward and outward, exposing the lower teeth when smiling.",
+    "location": "It sits on the anterior surface of the mandible on each side of the chin, deep and medial to the depressor anguli oris and lateral to the mentalis.",
+    "structure": "It arises from the oblique line of the mandible below the mental foramen, its fibres running upward and medially to blend with the orbicularis oris and the skin of the lower lip.",
+    "function": "It depresses and everts the lower lip, working as an antagonist to the orbicularis oris, and is the main muscle that exposes the mandibular teeth in a smile.",
+    "details": [
+      ["Origin", "Oblique line of the mandible below the mental foramen."],
+      ["Insertion", "Skin and mucosa of the lower lip, blending with orbicularis oris."],
+      ["Nerve supply", "Marginal mandibular branch of the facial nerve (CN VII)."],
+      ["Blood supply", "Branches of the facial artery."],
+      ["Action", "Depresses and everts the lower lip."]
+    ],
+    "clinical": "Paralysis of the marginal mandibular branch leaves the lower lip elevated on one side; resection of the healthy muscle, sometimes under a mental nerve block, can restore symmetry when smiling."
+  },
+  "depressor-septi-nasi": {
+    "summary": "A small paired muscle beneath the nostril that draws the nasal septum and ala downward, narrowing the nostril during nasal expression.",
+    "location": "It lies in the midline just beneath the columella and nasal septum, deep to the upper lip and between the two alae.",
+    "structure": "It arises from the incisive fossa of the maxilla and from fibres of the orbicularis oris, passing upward to insert into the nasal septum and the posterior part of the alar part of nasalis.",
+    "function": "It pulls the ala of the nose downwards and constricts the nostril, opposing the dilator muscles of the nose.",
+    "details": [
+      ["Origin", "Incisive fossa of the maxilla, with fibres from orbicularis oris."],
+      ["Insertion", "Nasal septum and posterior part of the alar part of nasalis."],
+      ["Nerve supply", "Buccal branches of the facial nerve (CN VII)."],
+      ["Action", "Depresses the nasal ala and narrows the nostril."]
+    ],
+    "clinical": "Hyperactivity of the muscle can pull the nasal tip down during smiling, and it is often addressed during rhinoplasty to keep the tip position stable after surgery."
+  },
+  "levator-anguli-oris": {
+    "summary": "The levator anguli oris raises the corner of the mouth upward and medially, helping to deepen the nasolabial fold during a smile.",
+    "location": "It lies deep to the levator labii superioris and zygomatic muscles in the canine fossa of the maxilla, just below the infraorbital foramen.",
+    "structure": "It arises from the canine fossa of the maxilla and descends to insert into the angle of the mouth, where its fibres intermingle with orbicularis oris, zygomaticus major and depressor anguli oris.",
+    "function": "It elevates the angle of the mouth and assists in widening the mouth and deepening the nasolabial fold.",
+    "details": [
+      ["Origin", "Canine fossa of the maxilla, immediately below the infraorbital foramen."],
+      ["Insertion", "Angle of the mouth (modiolus)."],
+      ["Nerve supply", "Buccal branches of the facial nerve (CN VII)."],
+      ["Blood supply", "Branches of the facial artery."],
+      ["Action", "Elevates the angle of the mouth."]
+    ],
+    "clinical": "It is the deepest of the elevators of the upper lip and serves as a landmark during midface dissection, where the facial artery and infraorbital nerve lie close to its plane."
+  },
+  "levator-labii-superioris": {
+    "summary": "A broad sheet of facial muscle that elevates the upper lip, working with neighbouring muscles to raise the lip and deepen the nasolabial fold.",
+    "location": "It lies in the upper lip and cheek between the inferior margin of the orbit above and the upper lip below, medial to zygomaticus minor.",
+    "structure": "It arises from the lower border of the orbit above the infraorbital foramen, from the maxilla and zygomatic bone, and descends to insert into the orbicularis oris of the upper lip.",
+    "function": "It raises the upper lip and everts it slightly, contributing to smiling, sneering and the shape of the nasolabial fold.",
+    "details": [
+      ["Origin", "Lower margin of the orbit above the infraorbital foramen, maxilla and zygomatic bone."],
+      ["Insertion", "Upper lip, blending with orbicularis oris."],
+      ["Nerve supply", "Buccal and zygomatic branches of the facial nerve (CN VII)."],
+      ["Action", "Elevates the upper lip."]
+    ],
+    "clinical": "Its loss in facial nerve palsy flattens the upper lip and obscures the nasolabial fold."
+  },
+  "levator-nasolabialis": {
+    "summary": "Also called levator labii superioris alaeque nasi, this slender muscle elevates the upper lip and dilates the nostril, producing a snarl.",
+    "location": "It runs along the side of the nose from the frontal process of the maxilla to the upper lip and nostril.",
+    "structure": "It arises from the upper part of the frontal process of the maxilla and descends obliquely, dividing into slips that insert into the alar cartilage and skin of the nostril and into the upper lip.",
+    "function": "It raises the upper lip and flares the nostril, and assists in deepening the nasolabial fold.",
+    "details": [
+      ["Origin", "Upper part of the frontal process of the maxilla."],
+      ["Insertion", "Greater alar cartilage and skin of the nostril, and the upper lip."],
+      ["Nerve supply", "Buccal and zygomatic branches of the facial nerve (CN VII)."],
+      ["Blood supply", "Facial and angular arteries."],
+      ["Action", "Elevates the upper lip and dilates the nostril."]
+    ],
+    "clinical": "Weakening it with botulinum toxin is used to soften a prominent gummy smile, and it is a landmark during surgery on the nasal ala."
+  },
+  "mentalis-muscle": {
+    "summary": "The mentalis is a paired muscle of the chin that raises the central part of the lower lip and wrinkles the skin over the mentum.",
+    "location": "It lies at the tip of the chin on either side of the midline, deep to the skin and depressor labii inferioris.",
+    "structure": "It arises from the incisive fossa of the mandible near the mental protuberance and passes downward and medially to insert into the skin of the chin.",
+    "function": "It raises and protrudes the lower lip and wrinkles the chin skin, assisting lip closure and pouting.",
+    "details": [
+      ["Origin", "Incisive fossa of the mandible near the mental protuberance."],
+      ["Insertion", "Skin of the chin."],
+      ["Nerve supply", "Marginal mandibular branch of the facial nerve (CN VII)."],
+      ["Action", "Elevates and protrudes the lower lip and wrinkles the chin."]
+    ],
+    "clinical": "Botulinum toxin injection into the mentalis softens a dimpled or cobbled chin; weakness after facial nerve injury prevents the lip from closing tightly against the upper lip."
+  },
+  "nasalis-muscle": {
+    "summary": "The nasalis is a sphincter-like muscle of the nose with transverse and alar parts that compress and flare the nostrils.",
+    "location": "It covers the nasal cartilages on each side of the nose, beneath the skin of the nasal dorsum and ala.",
+    "structure": "Its transverse part arises from the maxilla lateral to the incisive fossa and sweeps upward and medially to an aponeurosis across the bridge of the nose; its alar part arises from the maxilla over the lateral incisor and inserts into the greater alar cartilage.",
+    "function": "The transverse part compresses and narrows the nostril, while the alar part pulls the alar cartilage downwards and laterally to dilate the nostril.",
+    "details": [
+      ["Origin", "Maxilla lateral to the incisive fossa (transverse part) and over the lateral incisor (alar part)."],
+      ["Insertion", "Aponeurosis over the bridge of the nose (transverse part) and greater alar cartilage (alar part)."],
+      ["Nerve supply", "Zygomatic and buccal branches of the facial nerve (CN VII)."],
+      ["Action", "Compresses the nasal cartilages and flares the nostrils."]
+    ],
+    "clinical": "Because it is superficial it is used to test the facial nerve, and in cleft lip the transverse part must be identified and repositioned during repair."
+  },
+  "orbicularis-oris-muscle": {
+    "summary": "A complex ring of muscle fibres around the mouth that closes the lips, puckers them and helps shape the mouth during speech and eating.",
+    "location": "It surrounds the oral opening within the upper and lower lips, blending at the corners with the other facial muscles that converge on the modiolus.",
+    "structure": "It is not a simple sphincter but interlacing fibres from its own slips and from buccinator, levator and depressor muscles; the deeper fibres derive largely from buccinator and superficial fibres cross at the angles of the mouth.",
+    "function": "It closes and protrudes the lips, keeps food between the teeth during chewing and is essential for lip seal, blowing and speech sounds such as p and b.",
+    "details": [
+      ["Origin", "Maxilla and mandible near the midline, with fibres from the modiolus and buccinator."],
+      ["Insertion", "Skin and mucosa of the lips."],
+      ["Nerve supply", "Buccal and marginal mandibular branches of the facial nerve (CN VII)."],
+      ["Action", "Closes and puckers the lips."]
+    ],
+    "clinical": "Facial nerve palsy causes drooling and an inability to whistle or seal the lips on the affected side; the muscle is also divided in some surgical approaches to the oral cavity."
+  },
+  "orbital-part-of-orbicularis-oculi": {
+    "summary": "The orbital part of the orbicularis oculi is the outer ring of the eyelid muscle that closes the eye firmly and draws surrounding skin toward the orbit.",
+    "location": "It lies around the orbital margin over the frontal bone, temple and cheek, surrounding the thinner palpebral part over the eyelids.",
+    "structure": "Its fibres arise from the nasal part of the frontal bone, the frontal process of the maxilla and the medial palpebral ligament, and sweep around the orbit as a complete ellipse without interruption laterally, blending above with frontalis and corrugator.",
+    "function": "It produces forceful closure of the eyelids and pulls the eyebrow and cheek skin toward the eye, as in squinting or protection from bright light.",
+    "details": [
+      ["Origin", "Nasal part of the frontal bone, frontal process of the maxilla and medial palpebral ligament."],
+      ["Insertion", "Continuous ellipse around the orbit, blending with frontalis and corrugator supercilii."],
+      ["Nerve supply", "Temporal and zygomatic branches of the facial nerve (CN VII)."],
+      ["Action", "Closes the eye forcefully and draws surrounding skin toward the orbit."]
+    ],
+    "clinical": "In facial nerve palsy the orbital part cannot close the eyelid, leaving the cornea exposed to drying and ulceration; it is also the target of botulinum toxin for lateral canthal wrinkles."
+  },
+  "palpebral-part-of-orbicularis-oculi": {
+    "summary": "A thin, pale sheet of muscle in the upper and lower eyelids that closes the lids gently and produces the spontaneous blink.",
+    "location": "It lies within the eyelids superficial to the tarsal plates, inside the ring of the orbital part.",
+    "structure": "It arises from the medial palpebral ligament and forms concentric curves that insert into the lateral palpebral raphe; it includes preseptal and pretarsal fibres, and the pretarsal fibres are thought to drive the spontaneous blink.",
+    "function": "It closes the eyelids lightly in blinking and sleep and helps spread tears across the cornea; the lacrimal part also assists the tear pump.",
+    "details": [
+      ["Origin", "Medial palpebral ligament."],
+      ["Insertion", "Lateral palpebral raphe."],
+      ["Nerve supply", "Temporal and zygomatic branches of the facial nerve (CN VII)."],
+      ["Action", "Closes the eyelids gently and produces blinking."]
+    ],
+    "clinical": "Sparing of the palpebral part is why some patients with facial palsy can still partly close the eye; in surgery for ectropion, tightening or weakening this part changes eyelid position."
+  },
+  "procerus-muscle": {
+    "summary": "A small pyramidal muscle over the bridge of the nose that pulls the medial eyebrow skin downward and produces transverse wrinkles at the glabella.",
+    "location": "It lies in the midline over the lower nasal bone and upper lateral nasal cartilage, deep to the frontalis and between the eyebrows.",
+    "structure": "It arises by tendinous fibres from the fascia over the lower nasal bone and upper lateral nasal cartilage and inserts into the skin of the lower forehead between the eyebrows, blending with frontalis.",
+    "function": "It pulls the medial ends of the eyebrows downward and helps flare the nostrils, creating transverse glabellar wrinkles in frowning or concentration.",
+    "details": [
+      ["Origin", "Fascia over the lower nasal bone and upper lateral nasal cartilage."],
+      ["Insertion", "Skin of the lower forehead between the eyebrows."],
+      ["Nerve supply", "Temporal and zygomatic branches of the facial nerve (CN VII)."],
+      ["Action", "Depresses the medial eyebrow and wrinkles the bridge of the nose."]
+    ],
+    "clinical": "Botulinum toxin injection into the procerus is used to treat glabellar lines; involuntary overactivity of the muscle is part of the procerus sign seen in progressive supranuclear palsy."
+  },
+  "risorius-muscle": {
+    "summary": "A slender, variable muscle of facial expression that retracts the corner of the mouth laterally, producing a closed-lip smile.",
+    "location": "It lies superficially in the cheek, running horizontally from the fascia over the parotid gland to the angle of the mouth over the masseter.",
+    "structure": "It arises from the fascia over the parotid gland and passes forward superficial to the masseter and platysma to insert into the skin at the angle of the mouth; it varies in size and may be absent or asymmetrical.",
+    "function": "It draws the angle of the mouth laterally and slightly backward, contributing to a smile without lifting the lip.",
+    "details": [
+      ["Origin", "Fascia over the parotid gland."],
+      ["Insertion", "Skin at the angle of the mouth."],
+      ["Nerve supply", "Buccal or marginal mandibular branches of the facial nerve (CN VII), with variation."],
+      ["Action", "Retracts the angle of the mouth laterally."]
+    ],
+    "clinical": "It may be absent or asymmetrical in healthy people, so asymmetry of the corner of the mouth is not always pathological; it is at risk during superficial parotid surgery."
+  },
+  "zygomaticus-major-muscle": {
+    "summary": "Zygomaticus major runs from the cheekbone to the corner of the mouth and pulls the angle upward and laterally to produce a broad smile.",
+    "location": "It lies obliquely in the cheek from the zygomatic bone down and medially to the angle of the mouth, lateral to zygomaticus minor and over the buccinator.",
+    "structure": "It arises from the lateral surface of the zygomatic bone near its temporal process and descends to insert into the angle of the mouth, blending with orbicularis oris and other elevators.",
+    "function": "It elevates and retracts the angle of the mouth, the main action of a genuine smile.",
+    "details": [
+      ["Origin", "Lateral surface of the zygomatic bone (temporal process)."],
+      ["Insertion", "Angle of the mouth (modiolus)."],
+      ["Nerve supply", "Zygomatic and buccal branches of the facial nerve (CN VII)."],
+      ["Action", "Elevates and retracts the angle of the mouth."]
+    ],
+    "clinical": "A bifid muscle is a common variant and is associated with cheek dimples; the muscle may be used in reconstructive surgery for lip defects."
+  },
+  "zygomaticus-minor-muscle": {
+    "summary": "Zygomaticus minor is a slender muscle from the zygomatic bone to the upper lip that raises and draws the lip upward and outward during smiling.",
+    "location": "It lies medial to zygomaticus major and lateral to levator labii superioris on the cheek, running down to the upper lip.",
+    "structure": "It arises from the malar surface of the zygomatic bone just behind the zygomaticomaxillary suture and passes downward and medially to insert into the outer part of the upper lip, blending with orbicularis oris.",
+    "function": "It elevates and everts the upper lip and draws it slightly backward, helping to shape the smile and deepen the nasolabial fold.",
+    "details": [
+      ["Origin", "Malar surface of the zygomatic bone."],
+      ["Insertion", "Upper lip, blending with orbicularis oris."],
+      ["Nerve supply", "Buccal branch of the facial nerve (CN VII)."],
+      ["Action", "Elevates and draws the upper lip upward and outward."]
+    ],
+    "clinical": "It is variable in size and may be underdeveloped with no obvious change in smiling; in facial palsy its loss contributes to flattening of the upper lip."
+  }
+}

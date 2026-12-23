@@ -1,0 +1,337 @@
+{
+  "inferior-occipital-gyrus-and-sulcus": {
+    "summary": "The inferior occipital gyrus lies on the lower lateral surface of the occipital lobe, below the inferior occipital sulcus. It is part of the visual association cortex and contributes to object and face recognition.",
+    "location": "On the inferior and lateral surface of the occipital lobe, below and behind the inferior occipital sulcus and behind the inferior temporal gyrus. It lies above the posterior part of the occipitotemporal surface.",
+    "structure": "It is a variable gyrus of the lateral occipital cortex, separated from the middle occipital gyrus above by the inferior occipital sulcus and merging anteriorly with the inferior temporal gyrus. Its sulcus often continues from the inferior temporal sulcus and varies in depth.",
+    "function": "It forms part of the extrastriate visual association cortex and is involved in processing faces and objects, with white matter connections to the amygdala and other temporal visual areas.",
+    "details": [
+      ["Part of", "Occipital lobe (lateral occipital gyri)"],
+      ["Boundaries", "Inferior occipital sulcus above; inferior temporal gyrus in front"],
+      ["Connections", "Extrastriate visual areas, inferior temporal cortex and amygdala"],
+      ["Role", "Visual object and face processing"]
+    ],
+    "clinical": "Lesions in the inferior occipital and adjacent fusiform regions can impair face recognition, and infarction in the posterior cerebral artery territory may affect this cortex together with the primary visual areas."
+  },
+  "lateral-occipital-gyrus-middle-occipital-gyrus": {
+    "summary": "The middle occipital gyrus, also called the lateral occipital gyrus, lies on the lateral surface of the occipital lobe between the superior and inferior occipital sulci. It is part of the visual association cortex.",
+    "location": "On the lateral surface of the occipital lobe, below the superior occipital gyrus and above the inferior occipital gyrus. It lies behind the temporal lobe and the transverse occipital sulcus.",
+    "structure": "It is a broad, often poorly defined gyrus separated from its neighbours by the superior and inferior occipital sulci, which vary in continuity. It forms part of the lateral occipital complex and is continuous anteriorly with the posterior temporal cortex.",
+    "function": "It is involved in higher-order visual processing, including object recognition, spatial analysis and motion perception, and contributes to dorsal and ventral visual streams.",
+    "details": [
+      ["Part of", "Occipital lobe (lateral occipital gyri)"],
+      ["Boundaries", "Superior and inferior occipital sulci"],
+      ["Connections", "Primary and extrastriate visual cortex, parietal and temporal association areas"],
+      ["Role", "Visual association processing of objects and spatial relationships"]
+    ],
+    "clinical": "Damage to the lateral occipital cortex can cause visual agnosia or components of Balint syndrome when the posterior parietal cortex is also involved, usually after posterior cerebral artery or watershed infarction."
+  },
+  "lingual-gyrus": {
+    "summary": "A gyrus on the inferior medial occipital surface, below the calcarine sulcus and above the collateral sulcus. It contains part of the primary visual cortex and contributes to visual memory and word processing.",
+    "location": "On the medial and inferior surface of the occipital lobe, between the calcarine sulcus above and the collateral sulcus below. It lies behind the parahippocampal gyrus and below the cuneus.",
+    "structure": "It is also called the medial occipitotemporal gyrus on the inferior surface, and its upper border forms the lower bank of the calcarine sulcus. It is continuous anteriorly with the parahippocampal gyrus and laterally with the fusiform gyrus.",
+    "function": "Its upper bank contains the primary visual cortex representing the contralateral superior visual field, and its broader cortex participates in visual memory, shape and word form processing.",
+    "details": [
+      ["Part of", "Occipital lobe (medial occipitotemporal surface)"],
+      ["Boundaries", "Calcarine sulcus above; collateral sulcus below"],
+      ["Connections", "Optic radiation, visual association cortex and parahippocampal region"],
+      ["Role", "Upper visual field processing and visual memory"]
+    ],
+    "clinical": "Infarction of the lingual gyrus causes a contralateral superior homonymous quadrantanopia. Damage to the left lingual gyrus together with the splenium can produce alexia without agraphia."
+  },
+  "lunate-sulcus": {
+    "summary": "A curved sulcus on the lateral occipital surface that is prominent in apes and variable in humans. When present, it lies near the anterior border of the primary visual cortex.",
+    "location": "On the lateral surface of the occipital lobe, near the occipital pole and behind the middle occipital gyrus. In humans it is often short, incomplete or absent, and sits more posteriorly than in apes.",
+    "structure": "It is a crescent-shaped groove that in non-human primates marks the boundary between the primary visual area V1 and the secondary visual area V2. In humans it is usually rudimentary and its identification varies between brains.",
+    "function": "It is mainly an anatomical landmark of the occipital visual cortex, and in species where it is well developed it helps define the extent of V1.",
+    "details": [
+      ["Type", "Sulcus of the lateral occipital lobe"],
+      ["Location", "Lateral occipital surface near the occipital pole"],
+      ["Variation", "Prominent in apes, variable and often incomplete in humans"],
+      ["Role", "Landmark of the visual cortex"]
+    ],
+    "clinical": ""
+  },
+  "occipital-pole": {
+    "summary": "The rounded posterior tip of the occipital lobe, where the primary visual cortex represents the central visual field. It is the most posterior part of the cerebral hemisphere.",
+    "location": "At the back of each cerebral hemisphere, resting above the tentorium cerebelli and behind the parieto-occipital sulcus. It lies near the posterior end of the calcarine sulcus.",
+    "structure": "It is the posterior extremity of the occipital lobe, formed by the posterior ends of the cuneus, lingual gyrus and lateral occipital gyri. The macular representation of the primary visual cortex is concentrated near the pole on the medial surface.",
+    "function": "It contains the cortical representation of central vision and is part of the primary and early visual association cortex.",
+    "details": [
+      ["Part of", "Occipital lobe"],
+      ["Relations", "Tentorium cerebelli below; posterior end of the calcarine sulcus medially"],
+      ["Role", "Central visual field representation in the primary visual cortex"]
+    ],
+    "clinical": "Posterior cerebral artery infarction may damage the occipital pole and cause central visual loss, while collateral supply from the middle cerebral artery can sometimes spare the pole and produce macular sparing."
+  },
+  "superior-occipital-gyri": {
+    "summary": "The superior occipital gyrus lies on the upper lateral surface of the occipital lobe, above the lateral occipital sulcus. It is part of the visual association cortex.",
+    "location": "On the superior and lateral surface of the occipital lobe, above the lateral occipital sulcus and below the superior margin of the hemisphere. It lies behind the transverse occipital sulcus and the superior parietal lobule.",
+    "structure": "It is a curved gyrus that runs behind the parieto-occipital junction and is separated from the middle occipital gyrus below by the lateral occipital sulcus. Its boundary with the parietal lobe is marked by the transverse occipital sulcus when this is present.",
+    "function": "It belongs to the extrastriate visual cortex and participates in visual association processing, including spatial and motion-related information and integration with parietal cortex.",
+    "details": [
+      ["Part of", "Occipital lobe (lateral occipital gyri)"],
+      ["Boundaries", "Lateral occipital sulcus below; transverse occipital sulcus in front"],
+      ["Connections", "Primary visual cortex and posterior parietal association areas"],
+      ["Role", "Visual association processing"]
+    ],
+    "clinical": "Lesions of the superior occipital and adjacent parietal cortex can disturb visuospatial processing and visually guided movement, particularly after posterior cerebral or watershed infarction."
+  },
+  "transverse-occipital-sulcus": {
+    "summary": "A sulcus on the lateral occipital surface that descends from the posterior end of the intraparietal sulcus. It helps mark the lateral boundary between the parietal and occipital lobes.",
+    "location": "On the lateral surface of the hemisphere, running downwards behind the intraparietal sulcus near the parieto-occipital junction. It lies in front of the superior occipital gyrus and behind the angular and superior parietal regions.",
+    "structure": "It is often the downward continuation of the intraparietal sulcus and varies in length and continuity. It may connect with the lateral or inferior occipital sulci and is not always distinct from neighbouring grooves.",
+    "function": "It is a surface landmark of the lateral parieto-occipital junction, helping to identify the superior occipital gyrus and the posterior limit of the parietal lobe.",
+    "details": [
+      ["Type", "Sulcus of the lateral occipital region"],
+      ["Relations", "Posterior end of the intraparietal sulcus"],
+      ["Separates", "Superior occipital gyrus from adjacent parietal and occipital gyri"],
+      ["Variation", "Length and continuity vary"],
+      ["Role", "Lateral parieto-occipital landmark"]
+    ],
+    "clinical": "It is used on imaging and during surgery to identify the parietal and occipital lobes laterally."
+  },
+  "intraparietal-sulcus": {
+    "summary": "A horizontal sulcus on the lateral parietal lobe that divides the superior and inferior parietal lobules. It is important for visuospatial attention, reaching and grasping, and numerical processing.",
+    "location": "On the lateral surface of the parietal lobe, running backwards from the postcentral sulcus towards the transverse occipital sulcus. It lies below the superior parietal lobule and above the supramarginal and angular gyri.",
+    "structure": "It is a deep, often continuous sulcus whose banks form several specialised areas of the posterior parietal cortex. It extends from the postcentral region to the occipital lobe and may connect with the superior or inferior occipital sulci.",
+    "function": "It coordinates visual information with motor action, supporting reaching and grasping, eye movements, spatial attention and numerical and mathematical cognition.",
+    "details": [
+      ["Type", "Sulcus of the lateral parietal lobe"],
+      ["Separates", "Superior parietal lobule above from inferior parietal lobule below"],
+      ["Relations", "Extends from the postcentral sulcus to the transverse occipital sulcus"],
+      ["Role", "Visuomotor integration, spatial attention and numerical cognition"]
+    ],
+    "clinical": "Damage to the banks of the intraparietal sulcus, especially in the non-dominant hemisphere, can contribute to hemispatial neglect, optic ataxia and components of Balint syndrome."
+  },
+  "postcentral-gyrus": {
+    "summary": "The gyrus behind the central sulcus that contains the primary somatosensory cortex. It receives touch, proprioceptive, pain and temperature information from the opposite side of the body in a somatotopic pattern.",
+    "location": "On the lateral surface of the parietal lobe, behind the central sulcus and in front of the postcentral sulcus, extending from the lateral sulcus below to the superior margin above. Medially it is continuous with the posterior part of the paracentral lobule.",
+    "structure": "It is a prominent vertical gyrus whose cortex corresponds to Brodmann areas 3, 1 and 2. The body is represented with the face and hand laterally and the leg medially on the paracentral lobule, with large representations for the lips, fingertips and tongue.",
+    "function": "It processes conscious somatosensory information from the contralateral body, including fine touch, vibration, position sense, pain and temperature, and contributes to tactile discrimination and body awareness.",
+    "details": [
+      ["Location", "Parietal lobe, between central and postcentral sulci"],
+      ["Cytoarchitecture", "Brodmann areas 3, 1 and 2 (primary somatosensory cortex)"],
+      ["Connections", "Thalamic ventral posterior nuclei; outputs to parietal association and motor cortex"],
+      ["Arterial supply", "Branches of the middle cerebral artery laterally and anterior cerebral artery medially"],
+      ["Role", "Conscious sensation and tactile discrimination"]
+    ],
+    "clinical": "Damage to the postcentral gyrus causes contralateral loss of sensation, especially fine touch and position sense, with middle cerebral artery strokes affecting the face and arm more than the leg."
+  },
+  "postcentral-sulcus": {
+    "summary": "A sulcus behind the postcentral gyrus that separates it from the superior and inferior parietal lobules. It runs roughly parallel to the central sulcus.",
+    "location": "On the lateral surface of the parietal lobe, immediately behind the postcentral gyrus and in front of the parietal association cortex. It extends downwards from near the superior margin towards the lateral sulcus and may be interrupted.",
+    "structure": "It is often divided into superior and inferior parts and may be continuous with the intraparietal sulcus posteriorly. Its course and continuity vary, and it can be joined by small accessory sulci.",
+    "function": "It marks the posterior border of the primary somatosensory cortex and the beginning of the parietal association cortex involved in spatial and sensorimotor integration.",
+    "details": [
+      ["Type", "Sulcus of the parietal lobe"],
+      ["Separates", "Postcentral gyrus in front from the superior and inferior parietal lobules behind"],
+      ["Relations", "Runs parallel to the central sulcus; related to the intraparietal sulcus"],
+      ["Variation", "Often divided into parts or interrupted"],
+      ["Role", "Landmark of the somatosensory cortex"]
+    ],
+    "clinical": ""
+  },
+  "precuneus": {
+    "summary": "A quadrangular area of cortex on the medial surface of the parietal lobe, between the marginal sulcus and the parieto-occipital sulcus. It is involved in visuospatial imagery, self-awareness and memory.",
+    "location": "On the medial surface of the hemisphere, in front of the cuneus and behind the paracentral lobule, above the posterior cingulate gyrus. It is bounded anteriorly by the marginal sulcus, posteriorly by the parieto-occipital sulcus and inferiorly by the subparietal sulcus.",
+    "structure": "It is the medial part of the superior parietal lobule and has a quadrilateral shape. Its cortex is part of the posterior parietal association cortex and is a major node of the default mode network, connected with the posterior cingulate and frontal regions.",
+    "function": "It supports mental imagery, visuospatial processing, episodic memory retrieval, self-referential thought and aspects of consciousness, and it contributes to planning and spatial orientation.",
+    "details": [
+      ["Part of", "Superior parietal lobule (medial surface)"],
+      ["Boundaries", "Marginal sulcus in front; parieto-occipital sulcus behind; subparietal sulcus below"],
+      ["Connections", "Posterior cingulate, frontal, temporal and parietal association areas"],
+      ["Role", "Visuospatial imagery, memory and default mode network activity"]
+    ],
+    "clinical": "The precuneus shows early metabolic reduction in Alzheimer disease and is vulnerable to posterior cerebral artery infarction, which can cause visuospatial and memory difficulties."
+  },
+  "superior-parietal-lobule": {
+    "summary": "The upper part of the lateral parietal lobe, above the intraparietal sulcus and continuous medially with the precuneus. It integrates sensory and visual information for reaching, grasping and spatial attention.",
+    "location": "On the lateral surface of the parietal lobe, above the intraparietal sulcus, behind the postcentral sulcus and below the superior margin of the hemisphere. It extends back to the transverse occipital sulcus and is continuous medially with the precuneus.",
+    "structure": "It is bounded below by the intraparietal sulcus and in front by the postcentral sulcus, and its cortex corresponds mainly to Brodmann areas 5 and 7. It forms part of the dorsal posterior parietal cortex.",
+    "function": "It combines touch and proprioception with visual information to guide reaching and grasping, maintain spatial attention and represent the body and nearby space.",
+    "details": [
+      ["Part of", "Parietal lobe (dorsal posterior parietal cortex)"],
+      ["Boundaries", "Intraparietal sulcus below; postcentral sulcus in front"],
+      ["Cytoarchitecture", "Brodmann areas 5 and 7"],
+      ["Connections", "Primary somatosensory cortex, premotor cortex and visual association areas"],
+      ["Role", "Sensorimotor integration, reaching and spatial attention"]
+    ],
+    "clinical": "Lesions of the superior parietal lobule, especially on the non-dominant side, can cause optic ataxia and contribute to Balint syndrome, with difficulty guiding the hand to visual targets."
+  },
+  "angular-gyrus": {
+    "summary": "A gyrus of the inferior parietal lobule that arches over the posterior end of the superior temporal sulcus. It is involved in reading, calculation, language and spatial cognition.",
+    "location": "On the lateral surface of the parietal lobe, in the posterior part of the inferior parietal lobule, behind the supramarginal gyrus and above the posterior temporal lobe. It caps the upturned end of the superior temporal sulcus and lies in front of the lateral occipital cortex.",
+    "structure": "It is a horseshoe-shaped gyrus corresponding mainly to Brodmann area 39, continuous anteriorly with the supramarginal gyrus and posteriorly with the occipital association cortex. It forms part of the temporoparietal association cortex.",
+    "function": "It integrates auditory, visual and somatosensory information and supports reading, writing, calculation, semantic retrieval and spatial representation, especially in the dominant hemisphere.",
+    "details": [
+      ["Part of", "Inferior parietal lobule"],
+      ["Cytoarchitecture", "Brodmann area 39"],
+      ["Connections", "Temporal, occipital and frontal association areas"],
+      ["Role", "Reading, calculation, language and spatial cognition"]
+    ],
+    "clinical": "Damage to the dominant angular gyrus can cause Gerstmann syndrome with acalculia, agraphia, finger agnosia and left-right disorientation, and lesions of the non-dominant side can contribute to hemispatial neglect."
+  },
+  "supramarginal-gyrus": {
+    "summary": "A gyrus of the inferior parietal lobule that arches over the posterior end of the lateral sulcus. It contributes to phonological processing, language and sensorimotor integration.",
+    "location": "On the lateral surface of the parietal lobe, in the anterior part of the inferior parietal lobule, above the posterior end of the lateral sulcus and in front of the angular gyrus. It lies behind the postcentral gyrus and above the superior temporal gyrus.",
+    "structure": "It is a horseshoe-shaped gyrus corresponding to Brodmann area 40, continuous posteriorly with the angular gyrus and anteriorly with the postcentral region. It caps the upturned end of the posterior ramus of the lateral sulcus.",
+    "function": "It is involved in phonological and articulatory language processing, tactile and sensorimotor integration and spatial attention, and is connected with frontal and temporal language areas.",
+    "details": [
+      ["Part of", "Inferior parietal lobule"],
+      ["Cytoarchitecture", "Brodmann area 40"],
+      ["Connections", "Temporal, frontal and somatosensory association areas"],
+      ["Role", "Phonological processing, language and sensorimotor integration"]
+    ],
+    "clinical": "Damage to the dominant supramarginal gyrus can produce conduction aphasia with impaired repetition, while non-dominant lesions can contribute to hemispatial neglect."
+  },
+  "inferior-temporal-gyrus": {
+    "summary": "A gyrus on the inferior lateral surface of the temporal lobe, below the inferior temporal sulcus. It is part of the ventral visual stream and contributes to object recognition.",
+    "location": "On the lower lateral and inferior surface of the temporal lobe, below the inferior temporal sulcus and behind the temporal pole. It continues posteriorly towards the lateral occipitotemporal and inferior occipital gyri.",
+    "structure": "It is a long gyrus extending from the temporal pole back towards the occipital lobe, separated from the middle temporal gyrus above by the inferior temporal sulcus. Posteriorly its cortex merges with the visual association areas of the occipitotemporal surface.",
+    "function": "It receives processed visual information from the occipital lobe and is involved in object recognition and visual memory as part of the ventral visual stream.",
+    "details": [
+      ["Part of", "Temporal lobe"],
+      ["Boundaries", "Inferior temporal sulcus above; occipitotemporal sulcus and lateral occipitotemporal gyrus inferomedially"],
+      ["Connections", "Visual association cortex, inferior temporal and prefrontal areas"],
+      ["Role", "Visual object recognition"]
+    ],
+    "clinical": "Lesions of the inferior temporal cortex can impair visual object recognition, and the region is involved in some semantic and visual variant dementias."
+  },
+  "inferior-temporal-sulcus": {
+    "summary": "A longitudinal sulcus on the lateral temporal lobe that separates the middle temporal gyrus above from the inferior temporal gyrus below. It is often interrupted and varies between hemispheres.",
+    "location": "On the lateral surface of the temporal lobe, running parallel to and below the superior temporal sulcus, from near the temporal pole towards the occipital lobe. It lies between the middle and inferior temporal gyri.",
+    "structure": "It is a discontinuous groove made of separate segments in many brains and may connect posteriorly with the anterior occipital sulcus. Its course and completeness vary considerably.",
+    "function": "It marks the boundary between the middle and inferior temporal gyri, which have different roles in language, semantic and visual processing.",
+    "details": [
+      ["Type", "Sulcus of the temporal lobe"],
+      ["Separates", "Middle temporal gyrus above from inferior temporal gyrus below"],
+      ["Relations", "Parallel to the superior temporal sulcus"],
+      ["Variation", "Often interrupted and variable"],
+      ["Role", "Landmark of the lateral temporal lobe"]
+    ],
+    "clinical": ""
+  },
+  "middle-temporal-gyrus": {
+    "summary": "A gyrus on the lateral temporal lobe between the superior and inferior temporal sulci. It is involved in language comprehension, semantic memory and visual motion processing.",
+    "location": "On the lateral surface of the temporal lobe, below the superior temporal sulcus and above the inferior temporal sulcus, extending from near the temporal pole back towards the angular gyrus. It lies behind the superior temporal gyrus region and in front of the occipital lobe.",
+    "structure": "It is a broad gyrus corresponding mainly to Brodmann area 21, continuous posteriorly with the inferior parietal and occipital association cortex. Its posterior part near the temporo-occipital junction includes the motion-sensitive visual area MT (V5).",
+    "function": "It contributes to semantic memory and language comprehension, integrates auditory and visual information and supports the perception of motion in its posterior region.",
+    "details": [
+      ["Part of", "Temporal lobe"],
+      ["Boundaries", "Superior temporal sulcus above; inferior temporal sulcus below"],
+      ["Cytoarchitecture", "Mainly Brodmann area 21, with area 37 posteriorly and area MT/V5 near the temporo-occipital junction"],
+      ["Connections", "Auditory and visual association cortex, temporal pole and frontal language areas"],
+      ["Role", "Semantic memory, language comprehension and motion perception"]
+    ],
+    "clinical": "Lesions of the posterior middle temporal gyrus can affect language comprehension and reading, and damage to the adjacent MT/V5 region causes impaired motion perception."
+  },
+  "occipitotemporal-sulcus-lateral-part": {
+    "summary": "The lateral occipitotemporal sulcus is a groove on the inferior surface of the hemisphere that separates the inferior temporal gyrus from the lateral occipitotemporal gyrus. It runs parallel to the collateral sulcus.",
+    "location": "On the inferior or tentorial surface of the temporal and occipital lobes, lateral to the collateral sulcus and medial to the inferior temporal gyrus. It extends from near the temporal pole backwards towards the occipital lobe.",
+    "structure": "It is a longitudinal sulcus whose lateral part separates the inferior temporal gyrus from the fusiform gyrus on the inferior surface. It may be continuous or interrupted and often joins the inferior temporal sulcus posteriorly.",
+    "function": "It marks the boundary between the inferior temporal gyrus and the lateral occipitotemporal gyrus, both of which participate in the ventral visual stream for object and face recognition.",
+    "details": [
+      ["Type", "Sulcus of the inferior temporal and occipital surface"],
+      ["Separates", "Inferior temporal gyrus laterally from the lateral occipitotemporal gyrus medially"],
+      ["Relations", "Parallel and lateral to the collateral sulcus"],
+      ["Variation", "Continuity varies between hemispheres"],
+      ["Role", "Landmark of the inferior temporal surface"]
+    ],
+    "clinical": ""
+  },
+  "superior-temporal-sulcus": {
+    "summary": "A prominent sulcus on the lateral temporal lobe between the superior and middle temporal gyri. Its cortex is involved in auditory, language and social perception.",
+    "location": "On the lateral surface of the temporal lobe, below and parallel to the lateral sulcus, running from near the temporal pole back and upwards to end in the angular gyrus of the parietal lobe. It lies between the superior and middle temporal gyri.",
+    "structure": "It is a deep, usually continuous sulcus, longer than the inferior temporal sulcus, with its posterior end turning upwards into the angular gyrus. Its banks contain association cortex and it is surrounded by the superior temporal gyrus.",
+    "function": "It is involved in processing speech and other complex sounds, perception of biological motion and social signals such as gaze and facial expression, and in audiovisual integration.",
+    "details": [
+      ["Type", "Sulcus of the temporal lobe"],
+      ["Separates", "Superior temporal gyrus above from middle temporal gyrus below"],
+      ["Relations", "Posterior end ends in the angular gyrus"],
+      ["Connections", "Auditory association cortex, temporal pole, frontal and parietal areas"],
+      ["Role", "Auditory, language and social perception"]
+    ],
+    "clinical": "Lesions around the superior temporal sulcus can impair speech comprehension and social perception, and the region is studied in autism spectrum conditions and in temporal lobe epilepsy."
+  },
+  "temporal-pole": {
+    "summary": "The rounded anterior end of the temporal lobe, lying in the middle cranial fossa. It is part of the paralimbic cortex and contributes to semantic memory and social and emotional processing.",
+    "location": "At the front of the temporal lobe, resting in the anterior part of the middle cranial fossa behind the greater wing of the sphenoid. It lies below the lateral sulcus and behind the orbital surface of the frontal lobe.",
+    "structure": "It is the anterior extremity of the temporal lobe, corresponding mainly to Brodmann area 38, where the superior, middle and inferior temporal gyri merge. Its medial aspect is continuous with the amygdala and entorhinal region.",
+    "function": "It acts as a hub linking perceptual and emotional information with semantic memory and social cognition, and it is connected with the amygdala, orbitofrontal cortex and other temporal areas.",
+    "details": [
+      ["Part of", "Temporal lobe (Brodmann area 38)"],
+      ["Relations", "Middle cranial fossa, greater wing of the sphenoid, lateral sulcus above"],
+      ["Connections", "Amygdala, orbitofrontal cortex, insula and temporal association areas"],
+      ["Role", "Semantic memory, social and emotional processing"]
+    ],
+    "clinical": "The temporal pole is frequently affected in herpes simplex encephalitis and in semantic variant primary progressive aphasia, and it may be removed in anterior temporal lobectomy for epilepsy, sometimes causing changes in naming and social cognition."
+  },
+  "lateral-occipitotemporal-gyrus": {
+    "summary": "The fusiform gyrus lies on the inferior surface of the temporal and occipital lobes between the collateral and occipitotemporal sulci. It is important for face, word and object recognition.",
+    "location": "On the inferior surface of the hemisphere, between the collateral sulcus medially and the occipitotemporal sulcus laterally. It extends from the temporal pole region back to the occipital pole and is continuous anteriorly with the inferior temporal gyrus.",
+    "structure": "It is a spindle-shaped gyrus whose cortex corresponds largely to Brodmann area 37 and adjacent visual association areas. Its mid-portion contains the fusiform face area, and its medial part is related to the lingual and parahippocampal gyri across the collateral sulcus.",
+    "function": "It is part of the ventral visual stream and is involved in high-level visual recognition, including faces, written words, colours and objects, and in visual memory.",
+    "details": [
+      ["Part of", "Inferior occipitotemporal surface"],
+      ["Boundaries", "Collateral sulcus medially; occipitotemporal sulcus laterally"],
+      ["Connections", "Occipital visual cortex, inferior temporal cortex and limbic structures"],
+      ["Role", "Face, word and object recognition"]
+    ],
+    "clinical": "Bilateral or right-sided lesions of the fusiform gyrus can cause prosopagnosia, with inability to recognise familiar faces, and left-sided damage can contribute to pure alexia."
+  },
+  "medial-occipitotemporal-gyrus-parahippocampal": {
+    "summary": "The medial occipitotemporal gyrus includes the parahippocampal gyrus on the medial temporal surface, lying beside the hippocampus. It is important for memory encoding and spatial scene processing.",
+    "location": "On the medial and inferior surface of the temporal and occipital lobes, between the collateral sulcus laterally and the hippocampal fissure and midbrain medially. It lies below the hippocampus and behind the uncus, continuous posteriorly with the lingual gyrus.",
+    "structure": "It comprises the parahippocampal gyrus posteriorly and the uncus anteriorly, with the entorhinal and perirhinal cortex in its anterior part. It is continuous behind the splenium with the isthmus of the cingulate gyrus and is separated from the fusiform gyrus by the collateral sulcus.",
+    "function": "The parahippocampal and entorhinal cortex provide the main cortical input to the hippocampus through the perforant path and are involved in memory encoding and retrieval and in processing spatial scenes and places.",
+    "details": [
+      ["Part of", "Limbic lobe and medial temporal cortex"],
+      ["Parts", "Parahippocampal gyrus, entorhinal and perirhinal cortex, uncus"],
+      ["Boundaries", "Collateral sulcus laterally; hippocampal fissure medially"],
+      ["Connections", "Hippocampus via the perforant path; cingulate gyrus via the isthmus"],
+      ["Role", "Memory encoding, spatial scene processing and olfaction through the uncus"]
+    ],
+    "clinical": "The entorhinal and parahippocampal cortex is damaged early in Alzheimer disease, and the uncus is the site of uncinate seizures and of uncal herniation compressing the midbrain."
+  },
+  "superior-temporal-gyrus-lateral-part": {
+    "summary": "The superior temporal gyrus lies on the lateral temporal lobe between the lateral sulcus and the superior temporal sulcus. It contains the primary auditory cortex and, posteriorly, Wernicke area.",
+    "location": "On the lateral surface of the temporal lobe, below the lateral sulcus and above the superior temporal sulcus, extending from the temporal pole back towards the parietal lobe. Its superior surface forms the temporal plane and is hidden within the lateral sulcus.",
+    "structure": "It is a broad gyrus whose lateral part is visible on the surface, while its superior surface bears the transverse temporal gyri of Heschl. Its posterior part corresponds to Wernicke area in the dominant hemisphere (Brodmann area 22).",
+    "function": "It processes auditory information, with the transverse temporal gyri mediating primary hearing and the surrounding cortex supporting speech perception and language comprehension.",
+    "details": [
+      ["Part of", "Temporal lobe"],
+      ["Boundaries", "Lateral sulcus above; superior temporal sulcus below"],
+      ["Key areas", "Transverse temporal gyri (primary auditory cortex) and Wernicke area posteriorly"],
+      ["Connections", "Medial geniculate body, auditory association cortex and frontal language areas"],
+      ["Role", "Hearing and language comprehension"]
+    ],
+    "clinical": "Damage to the posterior superior temporal gyrus in the dominant hemisphere causes Wernicke aphasia with fluent but meaningless speech and poor comprehension, and bilateral lesions can cause cortical deafness or auditory agnosia."
+  },
+  "temporal-plane": {
+    "summary": "The planum temporale is a triangular area of cortex on the superior surface of the superior temporal gyrus, behind Heschl gyrus. It is part of the auditory association cortex and is often larger in the left hemisphere.",
+    "location": "On the superior surface of the superior temporal gyrus, hidden within the lateral sulcus, behind the transverse temporal gyri and lateral to the insula. It forms the floor of the posterior part of the lateral sulcus.",
+    "structure": "It is a relatively flat triangular region of auditory association cortex corresponding mainly to part of Brodmann area 22. Asymmetry is common, with the left planum temporale larger in many people, and this asymmetry is related to language lateralisation.",
+    "function": "It is involved in the analysis of complex sounds and speech, including phonological processing and auditory spatial information, and forms part of the auditory association cortex and Wernicke area.",
+    "details": [
+      ["Part of", "Superior temporal gyrus (auditory association cortex)"],
+      ["Location", "Superior surface of the superior temporal gyrus, behind Heschl gyrus"],
+      ["Asymmetry", "Often larger on the left in relation to language dominance"],
+      ["Connections", "Primary auditory cortex, posterior superior temporal gyrus and frontal language areas"],
+      ["Role", "Auditory and phonological language processing"]
+    ],
+    "clinical": "The planum temporale is commonly studied in language lateralisation and in developmental dyslexia, and lesions of the surrounding posterior superior temporal cortex cause Wernicke aphasia."
+  },
+  "transverse-temporal-gyri": {
+    "summary": "The transverse temporal gyri of Heschl are ridges on the superior surface of the superior temporal gyrus that contain the primary auditory cortex. They are hidden within the lateral sulcus.",
+    "location": "On the superior surface of the superior temporal gyrus (the temporal plane), running obliquely from the lateral sulcus towards the insula. They lie behind the temporal pole and in front of the planum temporale.",
+    "structure": "There are usually one or two transverse gyri, with the anterior gyrus containing the primary auditory cortex (Brodmann area 41) and the posterior gyrus auditory association cortex (area 42). They are tonotopically organised, with high frequencies represented medially and low frequencies laterally.",
+    "function": "They receive auditory input from the medial geniculate body through the auditory radiation and perform the first cortical processing of sound frequency and intensity, sending information to surrounding auditory association cortex.",
+    "details": [
+      ["Part of", "Superior temporal gyrus"],
+      ["Cytoarchitecture", "Brodmann areas 41 and 42"],
+      ["Connections", "Medial geniculate body via the auditory radiation"],
+      ["Role", "Primary auditory processing"]
+    ],
+    "clinical": "Bilateral damage to the transverse temporal gyri causes cortical deafness, while unilateral lesions can impair sound localisation and complex sound processing rather than causing complete hearing loss."
+  }
+}

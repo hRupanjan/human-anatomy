@@ -1,0 +1,6 @@
+raw/
+node_modules/
+dist/
+.remember/
+.serena/
+__pycache__/

@@ -1,0 +1,297 @@
+{
+  "anterior-segmental-artery-of-right-lung": {
+    "summary": "The segmental branch of the right superior lobar artery that supplies the anterior segment of the right upper lobe.",
+    "location": "It passes anteriorly and slightly inferiorly into the front of the right upper lobe, behind the upper anterior chest wall.",
+    "structure": "It arises from the right superior lobar (truncus anterior) artery in the right hilum and runs with the anterior segmental bronchus. It may arise separately or share a trunk with the apical or posterior segmental artery.",
+    "function": "It delivers deoxygenated blood to the anterior segment of the right upper lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right superior lobar artery"],
+      ["Course", "Anteriorly within the right upper lobe along the anterior segmental bronchus"],
+      ["Supplies", "Anterior segment of the right upper lobe"]
+    ],
+    "clinical": "The anterior segmental branch is divided individually during right upper lobectomy or segmentectomy, and its separation from the middle lobe vessels is an important hilar step."
+  },
+  "apical-segmental-artery-of-right-lung": {
+    "summary": "The segmental branch of the right superior lobar artery that climbs to supply the apical segment at the top of the right upper lobe.",
+    "location": "It ascends toward the apex of the right lung above the level of the first rib.",
+    "structure": "It arises from the right superior lobar (truncus anterior) artery and ascends with the apical segmental bronchus. On the right the apical segmental artery usually arises separately rather than as an apicoposterior trunk as on the left.",
+    "function": "It carries deoxygenated blood to the apical segment of the right upper lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right superior lobar artery"],
+      ["Course", "Superiorly toward the apex of the right upper lobe"],
+      ["Supplies", "Apical segment of the right upper lobe"]
+    ],
+    "clinical": "Apical segment lesions include reactivation tuberculosis and superior sulcus (Pancoast) tumours, and the apical artery is the highest branch controlled during right upper lobectomy."
+  },
+  "inferior-lobar-artery-of-right-lung": {
+    "summary": "The lobar branch of the right pulmonary artery that supplies the right lower lobe and gives off the superior segmental and basal segmental arteries.",
+    "location": "It descends in the oblique fissure and hilum of the right lower lobe, behind the middle lobar artery.",
+    "structure": "It is the continuation of the interlobar part of the right pulmonary artery after the middle lobar artery arises. It gives off the superior segmental artery first, then divides into basal segmental arteries for the medial, anterior, lateral and posterior basal segments.",
+    "function": "It delivers deoxygenated blood to the entire right lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right pulmonary artery (interlobar continuation)"],
+      ["Course", "Downward in the right lower lobe, giving branches to its segments"],
+      ["Branches", "Superior segmental artery, medial, anterior, lateral and posterior basal segmental arteries"],
+      ["Supplies", "Right lower lobe"]
+    ],
+    "clinical": "The right lower lobar artery lies close to the bronchus intermedius and is identified during lower lobectomy; it is a common site for emboli because of its large size and direct continuation."
+  },
+  "lateral-basal-segmental-artery-of-right-lung": {
+    "summary": "The basal segmental branch of the right inferior lobar artery that supplies the lateral basal segment of the right lower lobe.",
+    "location": "It runs inferolaterally in the right lower lobe toward the lateral costodiaphragmatic recess.",
+    "structure": "It arises from the basal part of the right inferior lobar artery, usually between the anterior basal and posterior basal branches. It follows the lateral basal segmental bronchus into the lateral part of the lower lobe.",
+    "function": "It supplies deoxygenated blood to the lateral basal segment of the right lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right inferior lobar artery or its basal trunk"],
+      ["Course", "Inferolaterally within the right lower lobe"],
+      ["Supplies", "Lateral basal segment of the right lower lobe"]
+    ],
+    "clinical": "Basal segmental arterial anatomy is variable, and recognising the lateral basal branch separately is needed for anatomical segmentectomy of the right lower lobe."
+  },
+  "lateral-segmental-artery-of-right-lung": {
+    "summary": "The segmental branch of the right middle lobar artery that supplies the lateral segment of the right middle lobe.",
+    "location": "It runs laterally within the right middle lobe, between the horizontal and oblique fissures.",
+    "structure": "It arises from the right middle lobar artery at the hilum and passes laterally with the lateral segmental bronchus. It supplies the lateral part of the wedge-shaped middle lobe that lies against the anterior chest wall.",
+    "function": "It delivers deoxygenated blood to the lateral segment of the right middle lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right middle lobar artery"],
+      ["Course", "Laterally within the right middle lobe along the lateral segmental bronchus"],
+      ["Supplies", "Lateral segment of the right middle lobe"]
+    ],
+    "clinical": "Middle lobe vessels are short and arise close to the bronchus intermedius, and the lateral segmental artery is divided during middle lobectomy for middle lobe syndrome or tumour."
+  },
+  "medial-basal-segmental-artery-of-right-lung": {
+    "summary": "The basal segmental branch of the right inferior lobar artery that supplies the medial basal segment of the right lower lobe.",
+    "location": "It runs inferomedially into the medial basal part of the right lower lobe, next to the right side of the heart and diaphragm.",
+    "structure": "It arises from the basal part of the right inferior lobar artery and follows the medial basal segmental bronchus. It is relatively constant on the right and is often the first basal branch to arise.",
+    "function": "It delivers deoxygenated blood to the medial basal segment of the right lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right inferior lobar artery or its basal trunk"],
+      ["Course", "Inferomedially within the right lower lobe"],
+      ["Supplies", "Medial basal segment of the right lower lobe"]
+    ],
+    "clinical": "The medial basal segment lies beside the heart and inferior vena cava, and its artery is a landmark in the basal hilum during right lower lobectomy."
+  },
+  "medial-segmental-artery-of-right-lung": {
+    "summary": "The segmental branch of the right middle lobar artery that supplies the medial segment of the right middle lobe.",
+    "location": "It runs medially within the right middle lobe toward the right border of the heart.",
+    "structure": "It arises from the right middle lobar artery in the hilum and travels with the medial segmental bronchus. It supplies the medial part of the middle lobe, which forms part of the right cardiac border on a chest radiograph.",
+    "function": "It carries deoxygenated blood to the medial segment of the right middle lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right middle lobar artery"],
+      ["Course", "Medially within the right middle lobe along the medial segmental bronchus"],
+      ["Supplies", "Medial segment of the right middle lobe"]
+    ],
+    "clinical": "Consolidation in the medial segment of the middle lobe silhouettes the right heart border, and its artery is identified separately from the lateral segmental branch during middle lobectomy."
+  },
+  "middle-lobar-artery-of-right-lung": {
+    "summary": "The lobar branch of the right pulmonary artery that supplies the right middle lobe and divides into lateral and medial segmental arteries.",
+    "location": "It arises in the lower part of the right hilum from the interlobar artery, in front of the bronchus intermedius, and enters the middle lobe.",
+    "structure": "It is a short trunk given off by the interlobar part of the right pulmonary artery opposite the origin of the middle lobar bronchus. It divides into lateral and medial segmental arteries as it enters the middle lobe between the horizontal and oblique fissures.",
+    "function": "It delivers deoxygenated blood to the lateral and medial segments of the right middle lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right pulmonary artery (interlobar part)"],
+      ["Course", "Into the right middle lobe between the horizontal and oblique fissures"],
+      ["Branches", "Lateral and medial segmental arteries"],
+      ["Supplies", "Right middle lobe"]
+    ],
+    "clinical": "The middle lobar artery is small and easily injured during right hilar dissection, and its branches are divided in middle lobectomy or bilobectomy for middle lobe tumours."
+  },
+  "posterior-basal-segmental-artery-of-right-lung": {
+    "summary": "The terminal and largest basal branch of the right inferior lobar artery, supplying the posterior basal segment of the right lower lobe.",
+    "location": "It runs downward and backward into the posterior costodiaphragmatic part of the right lower lobe.",
+    "structure": "It is the continuation of the right inferior lobar artery beyond its other basal branches and accompanies the posterior basal segmental bronchus. It supplies a large volume of the lower lobe that occupies the posterior costophrenic recess.",
+    "function": "It carries deoxygenated blood to the posterior basal segment of the right lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right inferior lobar artery (as its main continuation)"],
+      ["Course", "Inferiorly and posteriorly in the right lower lobe"],
+      ["Supplies", "Posterior basal segment of the right lower lobe"]
+    ],
+    "clinical": "The posterior basal segment is a dependent region prone to aspiration pneumonia and abscess, and its artery is the principal lower lobe branch secured during lobectomy."
+  },
+  "posterior-segmental-artery-of-right-lung": {
+    "summary": "The segmental branch of the right superior lobar artery that supplies the posterior segment of the right upper lobe.",
+    "location": "It runs posteriorly and slightly upward into the back of the right upper lobe, near the upper posterior chest wall.",
+    "structure": "It arises from the right superior lobar (truncus anterior) artery at the hilum and passes with the posterior segmental bronchus. It is closely related to the apical and anterior segmental branches at its origin.",
+    "function": "It delivers deoxygenated blood to the posterior segment of the right upper lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right superior lobar artery"],
+      ["Course", "Posteriorly within the right upper lobe along the posterior segmental bronchus"],
+      ["Supplies", "Posterior segment of the right upper lobe"]
+    ],
+    "clinical": "The posterior segment of the upper lobe is a frequent site of aspiration in the supine position, and its artery is isolated during right upper lobectomy or posterior segmentectomy."
+  },
+  "right-pulmonary-artery": {
+    "summary": "The longer branch of the pulmonary trunk that runs horizontally behind the ascending aorta and superior vena cava to the right hilum, dividing into the truncus anterior and interlobar artery.",
+    "location": "It arises from the pulmonary trunk and crosses the mediastinum to the right hilum, passing below the aortic arch and behind the ascending aorta and superior vena cava.",
+    "structure": "It is longer and more horizontal than the left pulmonary artery, lying in front of the right main bronchus and behind the superior vena cava. At the right hilum it divides into the truncus anterior to the upper lobe and the interlobar artery to the middle and lower lobes.",
+    "function": "It carries the right ventricular output destined for the right lung to the alveolar capillaries for gas exchange.",
+    "details": [
+      ["Origin", "Bifurcation of the pulmonary trunk"],
+      ["Course", "Below the aortic arch, behind the ascending aorta and superior vena cava, in front of the right main bronchus"],
+      ["Branches", "Truncus anterior to the superior lobe; interlobar artery giving middle and inferior lobar arteries"],
+      ["Supplies", "Right lung (deoxygenated blood for gas exchange)"]
+    ],
+    "clinical": "Its long horizontal course makes it easy to identify on CT pulmonary angiography, and it is at risk during right pneumonectomy or sleeve resection at the hilum."
+  },
+  "superior-lobar-artery-of-right-lung": {
+    "summary": "The first branch of the right pulmonary artery, also called the truncus anterior, which supplies the right upper lobe through apical, posterior and anterior segmental arteries.",
+    "location": "It arises from the right pulmonary artery just before it enters the right hilum, above the bronchus intermedius.",
+    "structure": "It is usually a short trunk passing upward and forward into the right upper lobe, in front of the right upper lobar bronchus. It divides into apical, posterior and anterior segmental arteries within the lobe.",
+    "function": "It delivers deoxygenated blood to all three segments of the right upper lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right pulmonary artery"],
+      ["Course", "Superiorly and anteriorly into the right upper lobe"],
+      ["Branches", "Apical, posterior and anterior segmental arteries"],
+      ["Supplies", "Right upper lobe"]
+    ],
+    "clinical": "The truncus anterior is the first major arterial branch divided in right upper lobectomy and is separate from the interlobar artery that supplies the middle and lower lobes."
+  },
+  "superior-segmental-artery-of-right-lung": {
+    "summary": "The first branch of the right inferior lobar artery, which supplies the superior segment of the right lower lobe.",
+    "location": "It arises at the top of the right lower lobe and passes posteriorly into the superior segment.",
+    "structure": "It arises from the right inferior lobar artery shortly after that vessel begins, often near the level of the middle lobar origin, and courses posteriorly with the superior segmental bronchus. It may occasionally arise directly from the interlobar artery.",
+    "function": "It carries deoxygenated blood to the superior segment of the right lower lobe for gas exchange.",
+    "details": [
+      ["Origin", "Right inferior lobar artery, sometimes directly from the interlobar artery"],
+      ["Course", "Posteriorly into the superior segment of the right lower lobe"],
+      ["Supplies", "Superior segment of the right lower lobe"]
+    ],
+    "clinical": "The superior segment of the lower lobe is a dependent site for aspiration when supine, and its artery is the first branch secured in right lower lobectomy."
+  },
+  "inferior-basal-vein-of-left-lung": {
+    "summary": "The lower of the two basal veins of the left lower lobe, which drains the basal part of the lobe and joins the superior basal vein to form the common basal vein.",
+    "location": "It runs in the basal part of the left lower lobe below the superior basal vein.",
+    "structure": "It collects blood from the basal segments of the left lower lobe and joins the superior basal vein to form the common basal vein, which opens into the left inferior pulmonary vein. Its tributaries follow the basal segmental bronchi.",
+    "function": "It returns oxygenated blood from the basal portion of the left lower lobe toward the left atrium.",
+    "details": [
+      ["Drains", "Basal part of the left lower lobe"],
+      ["Drains into", "Left inferior pulmonary vein, usually through the common basal vein"]
+    ],
+    "clinical": "During left lower lobectomy the basal veins are divided separately from the superior vein, and their short length requires careful dissection near the left atrium."
+  },
+  "left-inferior-pulmonary-vein": {
+    "summary": "The pulmonary vein that drains the left lower lobe into the left atrium and is formed by the superior vein of the left lung and the common basal vein.",
+    "location": "It runs from the hilum of the left lower lobe to the posteroinferior aspect of the left atrium.",
+    "structure": "It is formed by the union of the superior vein of the left lung and the common basal vein, which itself is formed by the superior and inferior basal veins. It passes medially to open into the left atrium and has no valve.",
+    "function": "It returns oxygenated blood from the left lower lobe to the left atrium.",
+    "details": [
+      ["Drains", "Left lower lobe"],
+      ["Drains into", "Left atrium"],
+      ["Tributaries", "Superior vein of left lung, common basal vein (superior and inferior basal veins)"]
+    ],
+    "clinical": "The left inferior pulmonary vein is a target for radiofrequency isolation in atrial fibrillation ablation, where its antral region is encircled; it is also divided during left lower lobectomy."
+  },
+  "superior-basal-vein-of-left-lung": {
+    "summary": "One of the two basal veins of the left lower lobe, draining the upper basal segments and uniting with the inferior basal vein to form the common basal vein.",
+    "location": "It runs in the basal part of the left lower lobe, above the inferior basal vein.",
+    "structure": "It collects blood from the upper part of the basal group of segments, including the anterior and lateral basal regions, and passes medially. It joins the inferior basal vein to form the common basal vein before entering the left inferior pulmonary vein.",
+    "function": "It returns oxygenated blood from the basal segments of the left lower lobe toward the left atrium.",
+    "details": [
+      ["Drains", "Basal segments of the left lower lobe"],
+      ["Drains into", "Left inferior pulmonary vein, via the common basal vein"]
+    ],
+    "clinical": "The superior basal vein is a consistent landmark in the left lower lobe hilum, lying below the superior vein and above the inferior basal vein during lobectomy."
+  },
+  "superior-vein-of-left-lung": {
+    "summary": "The vein that drains the superior segment of the left lower lobe and joins the common basal vein to form the left inferior pulmonary vein.",
+    "location": "It runs from the superior segment of the left lower lobe to the left inferior pulmonary vein in the lower hilum.",
+    "structure": "It receives tributaries from the superior segment of the left lower lobe and passes medially below the left main bronchus. It joins the common basal vein, or opens directly with it into the left inferior pulmonary vein.",
+    "function": "It returns oxygenated blood from the superior segment of the left lower lobe to the left atrium.",
+    "details": [
+      ["Drains", "Superior segment of the left lower lobe"],
+      ["Drains into", "Left inferior pulmonary vein"]
+    ],
+    "clinical": "The superior vein of the left lower lobe lies near the superior segmental artery and bronchus and is divided together with the basal veins in left lower lobectomy."
+  },
+  "anterior-vein-of-left-lung": {
+    "summary": "The segmental vein that drains the anterior segment of the left upper lobe and opens into the left superior pulmonary vein.",
+    "location": "It runs in the anterior part of the left upper lobe, passing medially toward the left superior pulmonary vein.",
+    "structure": "It collects blood from the anterior segment of the left upper lobe, corresponding to the anterior segmental bronchus and artery. It joins the apicoposterior vein or opens directly into the left superior pulmonary vein.",
+    "function": "It returns oxygenated blood from the anterior segment of the left upper lobe to the left atrium.",
+    "details": [
+      ["Drains", "Anterior segment of the left upper lobe"],
+      ["Drains into", "Left superior pulmonary vein"]
+    ],
+    "clinical": "The anterior vein is one of the tributaries encircled during left superior pulmonary vein isolation for atrial fibrillation, and it is divided during left upper lobectomy."
+  },
+  "apicoposterior-vein-of-left-lung": {
+    "summary": "The segmental vein formed by tributaries from the apical and posterior segments of the left upper lobe and draining into the left superior pulmonary vein.",
+    "location": "It runs from the apical and posterior parts of the left upper lobe medially to the left superior pulmonary vein.",
+    "structure": "It receives blood from the apical and posterior segments of the left upper lobe, which are often combined as the apicoposterior segment on the left. It passes medially below the left upper lobar bronchus to join the left superior pulmonary vein.",
+    "function": "It returns oxygenated blood from the apical and posterior parts of the left upper lobe to the left atrium.",
+    "details": [
+      ["Drains", "Apical and posterior segments of the left upper lobe"],
+      ["Drains into", "Left superior pulmonary vein"]
+    ],
+    "clinical": "The apicoposterior vein is the uppermost major tributary of the left superior pulmonary vein and is handled carefully during left upper lobectomy because of its short, thin wall."
+  },
+  "inferior-lingular-vein-of-left-lung": {
+    "summary": "The segmental vein that drains the inferior lingular segment of the left upper lobe and empties into the left superior pulmonary vein, often through a lingular vein.",
+    "location": "It runs medially from the lower part of the lingula toward the left superior pulmonary vein.",
+    "structure": "It receives blood from the inferior lingular segment and joins the superior lingular vein to form the lingular vein, or opens directly into the left superior pulmonary vein. It accompanies the inferior lingular bronchus.",
+    "function": "It returns oxygenated blood from the inferior lingular segment to the left atrium.",
+    "details": [
+      ["Drains", "Inferior lingular segment of the left upper lobe"],
+      ["Drains into", "Left superior pulmonary vein, directly or through the lingular vein"]
+    ],
+    "clinical": "The lingular veins are divided in lingular segmentectomy or left upper lobectomy, and their proximity to the left superior pulmonary vein requires clear identification."
+  },
+  "left-superior-pulmonary-vein": {
+    "summary": "The pulmonary vein that drains the left upper lobe and lingula into the left atrium, formed by the apicoposterior, anterior and lingular veins.",
+    "location": "It runs from the hilum of the left upper lobe medially and inferiorly to open into the left atrium.",
+    "structure": "It is formed by the apicoposterior vein and anterior vein from the upper lobe and by the lingular veins from the lingula. It passes in front of the left main bronchus and opens into the left atrium without a valve.",
+    "function": "It returns oxygenated blood from the left upper lobe and lingula to the left atrium.",
+    "details": [
+      ["Drains", "Left upper lobe and lingula"],
+      ["Drains into", "Left atrium"],
+      ["Tributaries", "Apicoposterior vein, anterior vein, superior and inferior lingular veins"]
+    ],
+    "clinical": "The left superior pulmonary vein is encircled during atrial fibrillation ablation and divided during left upper lobectomy; it is the more anterior of the two left pulmonary veins."
+  },
+  "lingular-vein-of-left-lung": {
+    "summary": "The venous trunk formed by the union of the superior and inferior lingular veins, which drains the lingula and opens into the left superior pulmonary vein.",
+    "location": "It runs medially from the lingula of the left upper lobe toward the left superior pulmonary vein.",
+    "structure": "It is formed by the superior and inferior lingular veins and is a common but variable tributary of the left superior pulmonary vein. When absent, the two lingular veins open separately into the left superior pulmonary vein.",
+    "function": "It returns oxygenated blood from the lingula of the left upper lobe to the left atrium.",
+    "details": [
+      ["Drains", "Superior and inferior lingular segments of the left upper lobe"],
+      ["Drains into", "Left superior pulmonary vein"]
+    ],
+    "clinical": "The lingular vein is the main venous landmark of the lingula during lingular segmentectomy, and its variable termination affects the venous dissection in left upper lobectomy."
+  },
+  "superior-lingular-vein-of-left-lung": {
+    "summary": "The segmental vein that drains the superior lingular segment of the left upper lobe and joins the inferior lingular vein to form the lingular vein.",
+    "location": "It runs medially from the upper part of the lingula toward the left superior pulmonary vein.",
+    "structure": "It receives blood from the superior lingular segment and unites with the inferior lingular vein, or drains directly into the left superior pulmonary vein. It accompanies the superior lingular bronchus.",
+    "function": "It returns oxygenated blood from the superior lingular segment to the left atrium.",
+    "details": [
+      ["Drains", "Superior lingular segment of the left upper lobe"],
+      ["Drains into", "Left superior pulmonary vein, directly or through the lingular vein"]
+    ],
+    "clinical": "It lies next to the lingular arterial branches and must be distinguished from them during lingular resection, since thin-walled veins are easily torn."
+  },
+  "inferior-basal-vein-of-right-lung": {
+    "summary": "The lower of the two basal veins of the right lower lobe, which drains the basal part of the lobe and joins the superior basal vein to form the common basal vein.",
+    "location": "It runs in the basal part of the right lower lobe below the superior basal vein.",
+    "structure": "It collects blood from the basal segments of the right lower lobe and unites with the superior basal vein to form the common basal vein, which opens into the right inferior pulmonary vein. Its tributaries follow the basal segmental bronchi.",
+    "function": "It returns oxygenated blood from the basal portion of the right lower lobe toward the left atrium.",
+    "details": [
+      ["Drains", "Basal part of the right lower lobe"],
+      ["Drains into", "Right inferior pulmonary vein, usually through the common basal vein"]
+    ],
+    "clinical": "The basal veins of the right lower lobe lie close to the left atrial wall and are divided separately from the superior vein during right lower lobectomy."
+  },
+  "right-inferior-pulmonary-vein": {
+    "summary": "The pulmonary vein that drains the right lower lobe into the left atrium, formed by the superior vein of the right lung and the common basal vein.",
+    "location": "It runs from the hilum of the right lower lobe medially to the posteroinferior part of the left atrium.",
+    "structure": "It is formed by the superior vein of the right lung and the common basal vein, which is formed by the superior and inferior basal veins. It is the lowest of the pulmonary veins and opens into the left atrium without a valve.",
+    "function": "It returns oxygenated blood from the right lower lobe to the left atrium.",
+    "details": [
+      ["Drains", "Right lower lobe"],
+      ["Drains into", "Left atrium"],
+      ["Tributaries", "Superior vein of right lung, common basal vein (superior and inferior basal veins)"]
+    ],
+    "clinical": "It lies close to the right inferior pulmonary ligament and is a target for radiofrequency isolation in atrial fibrillation ablation; it is divided during right lower lobectomy."
+  }
+}

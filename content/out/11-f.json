@@ -1,0 +1,327 @@
+{
+  "posterior-deep-temporal-artery": {
+    "summary": "Branch of the maxillary artery that ascends deep to temporalis and supplies the muscle and temporal region.",
+    "location": "Temporal fossa, ascending from the infratemporal fossa deep to temporalis behind the anterior deep temporal artery.",
+    "structure": "Arises from the second part of the maxillary artery and passes upward over the greater wing of the sphenoid to the deep surface of temporalis. It divides into branches that ramify within the muscle and anastomose with the middle temporal and other deep temporal arteries.",
+    "function": "Supplies temporalis muscle and the adjacent pericranium and bone of the temporal fossa.",
+    "details": [
+      ["Origin", "Maxillary artery"],
+      ["Course", "Ascends in the temporal fossa deep to temporalis"],
+      ["Anastomoses", "Middle temporal artery and other deep temporal arteries"],
+      ["Supplies", "Temporalis muscle and pericranium of the temporal fossa"]
+    ],
+    "clinical": "It can bleed during pterional craniotomy or temporalis dissection and is encountered in surgery on the infratemporal and temporal fossae."
+  },
+  "posterior-division-of-internal-iliac-artery": {
+    "summary": "Posterior trunk of the internal iliac artery that supplies the pelvic wall, iliac fossa and gluteal region through the iliolumbar, lateral sacral and superior gluteal arteries.",
+    "location": "Pelvis, arising from the internal iliac artery near the greater sciatic foramen and passing posteriorly toward the sacroiliac region.",
+    "structure": "The internal iliac artery divides into anterior and posterior divisions, and the posterior division gives rise to the iliolumbar, lateral sacral and superior gluteal arteries, though the branching pattern varies.",
+    "function": "Supplies the posterior pelvic wall, iliac fossa, sacral canal and gluteal region and forms collateral connections with lumbar and femoral arteries.",
+    "details": [
+      ["Origin", "Internal iliac artery"],
+      ["Branches", "Iliolumbar, lateral sacral and superior gluteal arteries"],
+      ["Supplies", "Posterior pelvic wall, iliac fossa, sacrum and gluteal region"]
+    ],
+    "clinical": "It is a frequent target of transcatheter embolisation in severe pelvic fracture haemorrhage, and its superior gluteal branch is at risk during posterior approaches to the hip."
+  },
+  "posterior-ethmoidal-artery": {
+    "summary": "Small branch of the ophthalmic artery that passes through the posterior ethmoidal canal to supply the posterior ethmoidal air cells and nasal septum.",
+    "location": "Orbit, posterior ethmoidal canal and nasal cavity, arising from the ophthalmic artery and passing between the medial rectus and superior oblique muscles.",
+    "structure": "Arises from the ophthalmic artery and runs between the upper border of medial rectus and superior oblique to enter the posterior ethmoidal canal. It gives meningeal and nasal branches, the nasal branches supplying the posterior ethmoidal air cells and nasal septum and anastomosing with the sphenopalatine artery.",
+    "function": "Supplies the posterior ethmoidal air cells, the dura of the anterior cranial fossa and the nasal septum.",
+    "details": [
+      ["Origin", "Ophthalmic artery"],
+      ["Course", "Passes between the medial rectus and superior oblique muscles through the posterior ethmoidal canal"],
+      ["Branches", "Meningeal and nasal branches"],
+      ["Anastomoses", "Sphenopalatine artery in the nasal cavity"],
+      ["Supplies", "Posterior ethmoidal air cells, anterior cranial dura and nasal septum"]
+    ],
+    "clinical": "Its position makes it a landmark during endoscopic transethmoidal approaches to the skull base, where it can be injured and cause bleeding or orbital complications."
+  },
+  "posterior-intercostal-arteries": {
+    "summary": "Paired segmental arteries that run in the intercostal spaces and supply the chest wall, with the lower ones arising from the thoracic aorta.",
+    "location": "Posterior thoracic wall, running laterally in the costal grooves below the ribs with the intercostal nerves and veins.",
+    "structure": "The first and second posterior intercostal arteries usually arise from the superior intercostal branch of the costocervical trunk, while the lower ones arise from the posterior aspect of the thoracic aorta. Each runs in the costal groove below the upper rib and anastomoses with anterior intercostal branches of the internal thoracic or musculophrenic arteries.",
+    "function": "Supplies the intercostal muscles, ribs, parietal pleura, spinal cord and overlying skin and back muscles.",
+    "details": [
+      ["Origin", "First and second from the superior intercostal artery; lower ones from the thoracic aorta"],
+      ["Course", "Run laterally in the costal grooves below the ribs"],
+      ["Branches", "Dorsal, spinal, collateral and lateral cutaneous branches"],
+      ["Anastomoses", "Anterior intercostal arteries from the internal thoracic and musculophrenic arteries"],
+      ["Supplies", "Intercostal muscles, ribs, pleura, spinal cord and chest wall skin"]
+    ],
+    "clinical": "They lie in the costal groove with the intercostal nerve and vein and are avoided by inserting needles along the upper border of a rib; they enlarge as collaterals in aortic coarctation and can be injured in chest trauma."
+  },
+  "posterior-lateral-nasal-branches-of-sphenopalatine-artery": {
+    "summary": "Branches of the sphenopalatine artery that run forward on the lateral wall of the nose to supply the posterior nasal cavity.",
+    "location": "Lateral wall of the nasal cavity, arising from the sphenopalatine artery as it passes through the sphenopalatine foramen.",
+    "structure": "Arise from the sphenopalatine artery and enter the nasal cavity through the sphenopalatine foramen. They run forward over the superior, middle and inferior conchae, supplying the mucosa and anastomosing with the anterior and posterior ethmoidal and greater palatine branches.",
+    "function": "Supply the mucosa of the lateral nasal wall, the conchae and the adjacent paranasal sinuses.",
+    "details": [
+      ["Origin", "Sphenopalatine artery"],
+      ["Course", "Pass through the sphenopalatine foramen onto the lateral nasal wall"],
+      ["Anastomoses", "Ethmoidal and greater palatine arteries"],
+      ["Supplies", "Mucosa of the lateral nasal wall and conchae"]
+    ],
+    "clinical": "They are a source of posterior epistaxis and are a target of endoscopic sphenopalatine artery ligation or embolisation."
+  },
+  "posterior-parietal-artery": {
+    "summary": "Cortical branch of the middle cerebral artery that supplies the posterior part of the lateral parietal lobe.",
+    "location": "Lateral surface of the parietal lobe, arising from the middle cerebral artery and passing posteriorly over the inferior and superior parietal lobules.",
+    "structure": "Arises from the middle cerebral artery in the lateral sulcus and runs posteriorly over the lateral parietal cortex. It divides into branches to the superior and inferior parietal lobules and to the adjacent posterior temporal region.",
+    "function": "Supplies the posterior lateral parietal cortex, including association areas involved in visuospatial processing, language and calculation.",
+    "details": [
+      ["Origin", "Middle cerebral artery"],
+      ["Course", "Passes posteriorly over the lateral parietal lobe"],
+      ["Supplies", "Superior and inferior parietal lobules and adjacent cortex"]
+    ],
+    "clinical": "Occlusion causes contralateral hemispatial neglect when the non-dominant hemisphere is affected, or features such as Gerstmann syndrome and aphasia when the dominant hemisphere is involved."
+  },
+  "posterior-septal-branches-of-sphenopalatine-artery": {
+    "summary": "Branches of the sphenopalatine artery that cross the sphenoid to the nasal septum and supply its posterior mucosa.",
+    "location": "Posterior nasal cavity, arising from the sphenopalatine artery as it passes through the sphenopalatine foramen and passing medially to the nasal septum.",
+    "structure": "The sphenopalatine artery ends on the nasal septum as the posterior septal branches after crossing the undersurface of the sphenoid. They anastomose with the ethmoidal arteries and the septal branch of the superior labial artery, and one branch descends in a groove on the vomer to the incisive canal.",
+    "function": "Supply the mucosa and perichondrium of the posterior nasal septum and anastomose with the descending palatine artery at the incisive canal.",
+    "details": [
+      ["Origin", "Sphenopalatine artery"],
+      ["Course", "Cross the undersurface of the sphenoid to the nasal septum, with a branch descending on the vomer"],
+      ["Anastomoses", "Ethmoidal arteries and septal branch of the superior labial artery"],
+      ["Supplies", "Mucosa of the posterior nasal septum"]
+    ],
+    "clinical": "They are a major source of posterior epistaxis, which may require endoscopic sphenopalatine artery ligation or embolisation, and they are at risk during septal surgery."
+  },
+  "posterior-superior-alveolar-artery": {
+    "summary": "Branch of the maxillary artery that descends onto the maxilla to supply the posterior upper teeth, gingiva and maxillary sinus.",
+    "location": "Infratemporal fossa and maxilla, arising from the maxillary artery near the entrance to the pterygopalatine fossa and descending on the maxillary tuberosity.",
+    "structure": "Arises from the maxillary artery, often with the infraorbital artery, and descends on the posterior surface of the maxilla. It gives branches to the molar and premolar teeth, the lining of the maxillary sinus and the adjacent gingiva and alveolar bone.",
+    "function": "Supplies the posterior upper teeth and gums and the mucous membrane of the maxillary sinus.",
+    "details": [
+      ["Origin", "Maxillary artery, often in conjunction with the infraorbital artery"],
+      ["Course", "Descends on the posterior surface of the maxilla"],
+      ["Branches", "Dental, gingival and sinus branches"],
+      ["Supplies", "Maxillary molars and premolars, gingiva, alveolar bone and maxillary sinus mucosa"]
+    ],
+    "clinical": "It is at risk during Caldwell-Luc surgery, maxillary sinus floor elevation and posterior maxillary implant placement, and block of its branches is used for upper molar procedures."
+  },
+  "posterior-temporal-branch": {
+    "summary": "Cortical branch of the middle cerebral artery that supplies the posterior part of the temporal lobe.",
+    "location": "Lateral surface of the temporal lobe, arising from the middle cerebral artery and passing posteriorly along the superior and middle temporal gyri.",
+    "structure": "Arises from the middle cerebral artery in the lateral sulcus and runs posteriorly over the lateral temporal cortex. It divides into branches to the posterior superior, middle and inferior temporal gyri and the adjacent temporo-occipital region.",
+    "function": "Supplies the posterior lateral temporal cortex, including auditory association areas and, in the dominant hemisphere, language-related cortex.",
+    "details": [
+      ["Origin", "Middle cerebral artery"],
+      ["Course", "Passes posteriorly over the lateral surface of the temporal lobe"],
+      ["Supplies", "Posterior temporal cortex and adjacent temporo-occipital region"]
+    ],
+    "clinical": "Occlusion can produce receptive language impairment when the dominant hemisphere is involved and may contribute to visual field deficits or auditory processing difficulties."
+  },
+  "prefrontal-artery": {
+    "summary": "Cortical branch of the anterior cerebral artery that supplies the prefrontal cortex on the medial frontal lobe.",
+    "location": "Medial surface of the frontal lobe, arising from the callosomarginal or anterior cerebral artery and passing to the prefrontal region.",
+    "structure": "Arises from the anterior cerebral or callosomarginal artery and runs over the medial frontal cortex. It divides into branches that supply the medial prefrontal gyri and adjacent cortex anterior to the motor areas.",
+    "function": "Supplies the medial prefrontal cortex, a region involved in planning, judgement and personality.",
+    "details": [
+      ["Origin", "Anterior cerebral or callosomarginal artery"],
+      ["Course", "Passes over the medial surface of the prefrontal region"],
+      ["Supplies", "Medial prefrontal cortex"]
+    ],
+    "clinical": "Occlusion or damage in its territory can cause apathy, abulia and personality change, as seen in anterior cerebral artery strokes."
+  },
+  "proper-hepatic-artery": {
+    "summary": "Branch of the common hepatic artery that ascends in the porta hepatis and divides into the right and left hepatic arteries.",
+    "location": "Upper abdomen and porta hepatis, ascending from the common hepatic artery within the hepatoduodenal ligament alongside the portal vein and bile duct.",
+    "structure": "Arises from the common hepatic artery after it gives off the gastroduodenal artery and ascends in the free edge of the lesser omentum. It lies in the portal triad with the portal vein posteriorly and the common bile duct laterally, and divides into right and left hepatic arteries near the liver.",
+    "function": "Supplies the liver, gallbladder through the cystic artery and the proximal bile ducts.",
+    "details": [
+      ["Origin", "Common hepatic artery"],
+      ["Course", "Ascends in the hepatoduodenal ligament to the porta hepatis"],
+      ["Branches", "Right and left hepatic arteries, with the right commonly giving the cystic artery"],
+      ["Relations", "Lies in the portal triad in front of the portal vein and medial to the common bile duct"],
+      ["Supplies", "Liver, gallbladder and intrahepatic bile ducts"]
+    ],
+    "clinical": "It is clamped during the Pringle manoeuvre to control liver haemorrhage and is reconstructed in liver transplantation, where hepatic artery thrombosis can cause biliary necrosis and graft failure."
+  },
+  "proximal-lateral-striate-branches": {
+    "summary": "Perforating branches arising from the proximal part of the M1 segment of the middle cerebral artery to supply the lateral basal ganglia and internal capsule.",
+    "location": "Base of the brain, arising from the proximal M1 segment near the internal carotid bifurcation and entering the brain through the anterior perforated substance.",
+    "structure": "Arise from the proximal part of the M1 segment of the middle cerebral artery and ascend through the anterior perforated substance. They run as small end arteries to the putamen, caudate nucleus and internal capsule.",
+    "function": "Supply the putamen, globus pallidus, caudate nucleus and internal capsule, especially the genu and posterior limb.",
+    "details": [
+      ["Origin", "M1 segment of the middle cerebral artery"],
+      ["Course", "Pass upward through the anterior perforated substance"],
+      ["Supplies", "Putamen, globus pallidus, caudate nucleus and internal capsule"]
+    ],
+    "clinical": "They are damaged in hypertensive small vessel disease and microaneurysm formation, and their occlusion causes lacunar strokes such as pure motor hemiparesis."
+  },
+  "right-colic-artery": {
+    "summary": "Branch of the superior mesenteric artery that runs to the right and supplies the ascending colon.",
+    "location": "Right side of the abdomen, arising from the superior mesenteric artery and passing retroperitoneally in front of the right ureter and gonadal vessels toward the ascending colon.",
+    "structure": "Arises from the superior mesenteric artery, sometimes from a common trunk with the ileocolic artery, and passes to the right behind the peritoneum. It runs in front of the right ureter, gonadal vessels and psoas major and divides near the ascending colon into ascending and descending branches.",
+    "function": "Supplies the ascending colon and anastomoses with the middle colic and ileocolic arteries through the marginal artery.",
+    "details": [
+      ["Origin", "Superior mesenteric artery, sometimes with the ileocolic artery"],
+      ["Course", "Passes rightward behind the peritoneum in front of the right ureter and psoas major"],
+      ["Branches", "Ascending and descending branches"],
+      ["Anastomoses", "Middle colic and ileocolic arteries via the marginal artery"],
+      ["Supplies", "Ascending colon"]
+    ],
+    "clinical": "It is a pedicle divided during right hemicolectomy, and its variable presence and origin are noted during right-sided colonic surgery."
+  },
+  "right-common-carotid-artery": {
+    "summary": "Artery arising from the brachiocephalic trunk that supplies the right side of the head and neck and divides into the internal and external carotid arteries.",
+    "location": "Right root of the neck, ascending from the brachiocephalic trunk behind the right sternoclavicular joint within the carotid sheath.",
+    "structure": "Arises from the brachiocephalic trunk behind the right sternoclavicular joint and ascends in the neck within the carotid sheath. At the upper border of the thyroid cartilage it divides into the internal and external carotid arteries.",
+    "function": "Supplies the right side of the head and neck and the right cerebral hemisphere through its terminal branches.",
+    "details": [
+      ["Origin", "Brachiocephalic trunk"],
+      ["Course", "Ascends in the right carotid sheath beside the trachea"],
+      ["Branches", "Internal and external carotid arteries, with no branches in the neck before the bifurcation"],
+      ["Supplies", "Right side of the head, neck, face and brain"]
+    ],
+    "clinical": "Atherosclerosis at its bifurcation causes embolic stroke and transient ischaemic attacks, and the artery is exposed during carotid endarterectomy and at risk in penetrating neck trauma."
+  },
+  "right-renal-artery": {
+    "summary": "Paired branch of the abdominal aorta that carries blood to the right kidney and gives branches to the right adrenal gland and ureter.",
+    "location": "Upper posterior abdomen, arising from the right side of the abdominal aorta and passing laterally behind the inferior vena cava to the right kidney.",
+    "structure": "Arises from the lateral aspect of the abdominal aorta just below the superior mesenteric artery and passes laterally behind the inferior vena cava. Near the hilum it divides into anterior and posterior branches and gives the inferior suprarenal artery before dividing.",
+    "function": "Supplies the right kidney and gives branches to the right adrenal gland, right ureter and renal capsule.",
+    "details": [
+      ["Origin", "Abdominal aorta"],
+      ["Course", "Passes laterally from the aorta behind the inferior vena cava to the right renal hilum"],
+      ["Branches", "Anterior and posterior divisions, inferior suprarenal and ureteric branches"],
+      ["Supplies", "Right kidney, right adrenal gland and upper ureter"]
+    ],
+    "clinical": "Renal artery stenosis or fibromuscular dysplasia can narrow it and cause renovascular hypertension, and it is used for the arterial anastomosis in kidney transplantation."
+  },
+  "right-testicular-artery": {
+    "summary": "Paired branch of the abdominal aorta that descends through the abdomen to supply the right testis and its coverings.",
+    "location": "Retroperitoneum and right spermatic cord, arising from the anterior abdominal aorta below the renal arteries and descending across psoas major toward the deep inguinal ring.",
+    "structure": "Arises from the anterolateral abdominal aorta below the renal arteries and passes downward in the retroperitoneum over psoas major. It enters the spermatic cord at the deep inguinal ring, descends through the inguinal canal and reaches the testis, anastomosing with the artery of the ductus deferens and cremasteric artery.",
+    "function": "Supplies the right testis, epididymis and some of the coverings of the spermatic cord.",
+    "details": [
+      ["Origin", "Abdominal aorta"],
+      ["Course", "Descends in the retroperitoneum and passes through the inguinal canal in the spermatic cord"],
+      ["Anastomoses", "Artery of the ductus deferens and cremasteric artery"],
+      ["Supplies", "Right testis, epididymis and spermatic cord coverings"]
+    ],
+    "clinical": "It is the main arterial supply of the right testis and is preserved during varicocele repair and orchidopexy, while torsion of the spermatic cord can occlude it and cause testicular infarction."
+  },
+  "septal-branches-of-posterior-ethmoidal-artery": {
+    "summary": "Small branches of the posterior ethmoidal artery that supply the mucosa of the posterior nasal septum.",
+    "location": "Posterior nasal cavity, arising from the posterior ethmoidal artery and passing medially to the nasal septum.",
+    "structure": "Arise from the nasal branches of the posterior ethmoidal artery after they enter the nasal cavity and pass to the septum. They descend in the mucoperiosteum of the posterior septum and anastomose with the sphenopalatine and other ethmoidal arteries.",
+    "function": "Supply the mucosa of the posterosuperior nasal septum.",
+    "details": [
+      ["Origin", "Posterior ethmoidal artery"],
+      ["Course", "Pass medially to the posterior nasal septum"],
+      ["Anastomoses", "Sphenopalatine and anterior ethmoidal arteries"],
+      ["Supplies", "Mucosa of the posterior nasal septum"]
+    ],
+    "clinical": "They contribute to the posterior septal blood supply and are at risk during posterior septal surgery and endoscopic transnasal approaches to the sphenoid sinus."
+  },
+  "short-posterior-ciliary-arteries": {
+    "summary": "Group of small branches of the ophthalmic artery that pierce the sclera around the optic nerve to supply the choroid and retina.",
+    "location": "Orbit and eyeball, arising from the ophthalmic artery and piercing the posterior sclera close to the optic nerve.",
+    "structure": "Multiple branches arise from the ophthalmic artery and pierce the sclera in a ring around the optic nerve. They supply the choroid and form an anastomotic ring around the optic nerve head and anastomose with the long posterior ciliary arteries.",
+    "function": "Supply the choroid, the retinal pigment epithelium and outer layers of the retina, including the fovea, and the optic nerve head.",
+    "details": [
+      ["Origin", "Ophthalmic artery"],
+      ["Course", "Pierce the posterior sclera around the optic nerve"],
+      ["Anastomoses", "Long posterior ciliary arteries and anterior ciliary arteries"],
+      ["Supplies", "Choroid, outer retina including the fovea and optic nerve head"]
+    ],
+    "clinical": "Occlusion causes ischaemic optic neuropathy or choroidal ischaemia, and they can be damaged during posterior segment eye surgery or in giant cell arteritis."
+  },
+  "sigmoid-arteries": {
+    "summary": "Two or three branches of the inferior mesenteric artery that run to the left and supply the descending and sigmoid colon.",
+    "location": "Left lower abdomen and pelvis, arising from the inferior mesenteric artery and running obliquely downward to the left behind the peritoneum.",
+    "structure": "Usually two or three arteries arise from the inferior mesenteric artery and pass obliquely downward to the left in front of psoas major, the ureter and gonadal vessels. They divide and anastomose above with the left colic artery and below with the superior rectal artery.",
+    "function": "Supply the lower descending colon, iliac colon and sigmoid colon and form the inferior part of the marginal artery.",
+    "details": [
+      ["Origin", "Inferior mesenteric artery"],
+      ["Course", "Run obliquely downward and to the left behind the peritoneum"],
+      ["Anastomoses", "Left colic artery above and superior rectal artery below"],
+      ["Supplies", "Lower descending colon and sigmoid colon"]
+    ],
+    "clinical": "They are divided during sigmoid colectomy and anterior resection, and the rectosigmoid watershed zone they supply is vulnerable to ischaemia."
+  },
+  "spinal-branch-of-iliolumbar-artery": {
+    "summary": "Small branch of the iliolumbar artery that passes through the lumbosacral intervertebral foramen to supply the cauda equina.",
+    "location": "Lumbosacral junction and vertebral canal, arising from the iliolumbar artery and entering the intervertebral foramen between the last lumbar vertebra and sacrum.",
+    "structure": "Arises from the iliolumbar artery, usually through its lumbar branch, and passes through the lumbosacral intervertebral foramen into the vertebral canal. It divides to supply the meninges, nerve roots of the cauda equina and adjacent bone.",
+    "function": "Supplies the cauda equina nerve roots, meninges, lumbosacral vertebrae and dorsal root ganglia.",
+    "details": [
+      ["Origin", "Iliolumbar artery"],
+      ["Course", "Passes through the lumbosacral intervertebral foramen into the vertebral canal"],
+      ["Supplies", "Cauda equina, meninges and lumbosacral vertebrae"]
+    ],
+    "clinical": "It contributes to the blood supply of the cauda equina and may be injured during lumbosacral spinal surgery or in sacral fractures, leading to neurological deficit."
+  },
+  "splenic-artery": {
+    "summary": "Largest branch of the coeliac trunk that runs a tortuous course to the left along the pancreas and supplies the spleen, stomach and pancreas.",
+    "location": "Upper abdomen, arising from the coeliac trunk and running to the left along the upper border of the pancreas toward the splenic hilum.",
+    "structure": "Arises from the coeliac trunk and passes to the left behind the omental bursa along the upper margin of the pancreas. It is characteristically tortuous and gives off pancreatic, short gastric and left gastroepiploic branches before entering the splenic hilum.",
+    "function": "Supplies the spleen, the tail and body of the pancreas and the fundus and greater curvature of the stomach.",
+    "details": [
+      ["Origin", "Coeliac trunk"],
+      ["Course", "Tortuous course along the upper border of the pancreas to the splenic hilum"],
+      ["Branches", "Pancreatic branches, short gastric arteries, left gastroepiploic artery and splenic branches"],
+      ["Supplies", "Spleen, pancreas and stomach"]
+    ],
+    "clinical": "Splenic artery aneurysm is the commonest visceral artery aneurysm, and the artery is ligated or embolised in hypersplenism, splenic trauma and portal hypertension; it is at risk during splenectomy and pancreatic surgery."
+  },
+  "subcostal-artery": {
+    "summary": "Lowest pair of thoracic segmental arteries that run below the twelfth ribs to supply the posterior abdominal wall.",
+    "location": "Lower posterior thorax and abdominal wall, passing along the lower border of the twelfth rib behind the kidney and in front of quadratus lumborum.",
+    "structure": "The subcostal arteries are the lowest pair of branches from the thoracic aorta, in series with the posterior intercostal arteries. Each passes along the lower border of the twelfth rib with the subcostal nerve, pierces the posterior aponeurosis of transversus abdominis and runs forward between transversus abdominis and internal oblique.",
+    "function": "Supplies the lower intercostal and abdominal wall muscles, skin, spinal cord and kidney region and anastomoses with the superior epigastric, lower intercostal and lumbar arteries.",
+    "details": [
+      ["Origin", "Thoracic aorta"],
+      ["Course", "Passes along the lower border of the twelfth rib and into the abdominal wall between transversus abdominis and internal oblique"],
+      ["Branches", "Dorsal and collateral branches"],
+      ["Anastomoses", "Superior epigastric, lower intercostal and lumbar arteries"],
+      ["Supplies", "Posterior abdominal wall muscles, skin, spinal cord and twelfth rib region"]
+    ],
+    "clinical": "They are at risk during flank incisions, nephrectomy and percutaneous renal access, and they can cause abdominal wall haematoma after blunt trauma."
+  },
+  "submental-artery": {
+    "summary": "Largest cervical branch of the facial artery that runs beneath the chin and supplies the skin and muscles of the submental region.",
+    "location": "Submandibular region and chin, arising from the facial artery near the submandibular gland and running forward on the mylohyoid below the body of the mandible.",
+    "structure": "Arises from the facial artery as it leaves the submandibular gland and runs forward on the mylohyoid just below the mandible and beneath the digastric. At the symphysis menti it turns upward over the lower border of the mandible and anastomoses with the sublingual and mylohyoid arteries.",
+    "function": "Supplies the mylohyoid, anterior digastric, submental skin and lower lip region.",
+    "details": [
+      ["Origin", "Facial artery"],
+      ["Course", "Runs forward on mylohyoid below the mandible and turns up at the symphysis"],
+      ["Anastomoses", "Sublingual artery and mylohyoid branch of the inferior alveolar artery"],
+      ["Supplies", "Submental muscles, skin and anterior lower jaw"]
+    ],
+    "clinical": "It is the vascular pedicle for the submental island flap used in facial and oral reconstruction, and it is at risk during submandibular gland surgery and level I neck dissection."
+  },
+  "superficial-temporal-artery": {
+    "summary": "Smaller terminal branch of the external carotid artery that ascends over the temple and supplies the scalp and forehead.",
+    "location": "Parotid region and temple, arising from the external carotid artery within the parotid gland and passing over the posterior root of the zygomatic arch in front of the ear.",
+    "structure": "Arises from the external carotid artery behind the neck of the mandible and ascends through the parotid gland. It crosses the zygomatic arch in front of the tragus with the auriculotemporal nerve and divides into frontal and parietal branches; it also gives the transverse facial, middle temporal, zygomaticoorbital and auricular branches.",
+    "function": "Supplies the scalp, temporal region, parotid gland, external ear and part of the face.",
+    "details": [
+      ["Origin", "External carotid artery"],
+      ["Course", "Ascends within the parotid gland and crosses the zygomatic arch in front of the tragus"],
+      ["Branches", "Transverse facial, middle temporal, zygomaticoorbital, auricular, frontal and parietal branches"],
+      ["Supplies", "Scalp, temple, parotid region and external ear"]
+    ],
+    "clinical": "Its pulse is palpable in front of the tragus and it is the vessel biopsied in suspected giant cell arteritis, while its frontal and parietal branches supply the scalp in coronal and temporal flaps."
+  },
+  "superior-anorectal-artery": {
+    "summary": "Terminal branch of the inferior mesenteric artery that descends in the sigmoid mesocolon to supply the upper rectum and anal canal.",
+    "location": "Pelvis, arising from the inferior mesenteric artery at the pelvic brim and descending in the sigmoid mesocolon behind the rectum.",
+    "structure": "Continues from the inferior mesenteric artery as its terminal branch and crosses the left common iliac vessels to enter the pelvis. It runs downward in the mesorectum behind the rectum and divides into left and right branches that supply the upper rectum and form submucosal anastomoses with the middle and inferior rectal arteries.",
+    "function": "Supplies the upper rectum and upper anal canal above the pectinate line.",
+    "details": [
+      ["Origin", "Inferior mesenteric artery"],
+      ["Course", "Descends in the sigmoid mesocolon and mesorectum posterior to the rectum"],
+      ["Branches", "Left and right branches"],
+      ["Anastomoses", "Middle and inferior rectal arteries"],
+      ["Supplies", "Upper rectum and upper anal canal"]
+    ],
+    "clinical": "It is the main blood supply to the upper rectum and is divided during anterior resection, and its branches are relevant in transanal haemorrhoidal dearterialisation and in portal-systemic collateral flow in portal hypertension."
+  }
+}

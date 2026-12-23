@@ -1,0 +1,277 @@
+{
+  "inferior-deep-lateral-cervical-nodes": {
+    "summary": "The lower part of the deep cervical chain of lymph nodes, lying along the internal jugular vein in the lower neck.",
+    "location": "They lie along the lower part of the internal jugular vein under cover of sternocleidomastoid, just above the clavicle.",
+    "structure": "A chain of nodes embedded around the internal jugular vein and carotid sheath below the level of the omohyoid muscle. They receive lymph from the upper deep cervical nodes and from the back of the neck and scalp.",
+    "function": "They filter lymph from the deep structures of the head and neck and pass it to the jugular lymphatic trunk.",
+    "details": [
+      ["Drains", "Upper deep cervical nodes, the back of the scalp and the apical axillary nodes"],
+      ["Drains into", "Jugular lymphatic trunk and then the thoracic duct on the left or the right lymphatic duct"]
+    ],
+    "clinical": "Nodes here are palpated above the clavicle, and persistent enlargement may indicate a head or neck tumour or, on the left side, spread from within the chest or abdomen."
+  },
+  "inferior-diaphragmatic-nodes": {
+    "summary": "Small lymph nodes on the under surface of the diaphragm that drain the diaphragm and parts of the upper abdomen.",
+    "location": "They lie on the abdominal surface of the diaphragm along the inferior phrenic vessels, around the central tendon and towards its margins.",
+    "structure": "A few small nodes scattered on the inferior surface of the diaphragm beside the inferior phrenic vessels. They receive lymph from the diaphragm, the bare area of the liver and the adjacent peritoneum.",
+    "function": "They filter lymph from the underside of the diaphragm and pass it to the coeliac and lumbar nodes.",
+    "details": [
+      ["Drains", "Diaphragm, the bare area of the liver and adjacent peritoneum"],
+      ["Drains into", "Coeliac nodes and lateral lumbar nodes"]
+    ],
+    "clinical": "They can be involved when tumours of the liver or diaphragm spread, and they lie where the diaphragm is divided in upper abdominal surgery."
+  },
+  "inferior-gluteal-nodes": {
+    "summary": "Small deep lymph nodes of the buttock that lie along the inferior gluteal vessels and drain the gluteal region.",
+    "location": "They lie deep in the buttock beside the inferior gluteal vessels as they leave the pelvis through the greater sciatic foramen, below the piriformis.",
+    "structure": "A few small nodes sit in the fat around the inferior gluteal vessels and receive deep lymphatics from the gluteal muscles and the overlying skin.",
+    "function": "They filter lymph from the buttock and pass it to the internal iliac nodes within the pelvis.",
+    "details": [
+      ["Drains", "Gluteal muscles and the skin of the buttock"],
+      ["Drains into", "Internal iliac nodes"]
+    ],
+    "clinical": "Deep infection or tumour of the buttock can involve these nodes, and they lie close to the sciatic nerve as it leaves the pelvis."
+  },
+  "inferior-pancreatic-nodes": {
+    "summary": "Lymph nodes along the lower border of the pancreas that drain the gland and the adjacent duodenum.",
+    "location": "They lie along the inferior border of the pancreas near the superior mesenteric vessels, in front of the aorta and left renal vein.",
+    "structure": "A row of small nodes in the fat along the lower edge of the pancreas, following the inferior pancreaticoduodenal vessels. They receive lymph from the pancreas and the neighbouring duodenum.",
+    "function": "They filter lymph from the pancreas and pass it to the coeliac and superior mesenteric nodes.",
+    "details": [
+      ["Drains", "Pancreas and the adjacent duodenum"],
+      ["Drains into", "Coeliac nodes and central superior mesenteric nodes"]
+    ],
+    "clinical": "They are removed with the head of the pancreas in a pancreaticoduodenectomy for pancreatic cancer, and their involvement worsens the outlook."
+  },
+  "inferior-superficial-inguinal-nodes": {
+    "summary": "The lower group of superficial inguinal lymph nodes, lying along the great saphenous vein and draining the whole lower limb.",
+    "location": "They lie below the inguinal ligament in the upper thigh, along the great saphenous vein within the femoral triangle.",
+    "structure": "A vertical chain of nodes in the subcutaneous fat beside the upper part of the great saphenous vein. They receive the superficial lymphatics of the lower limb except those of the lateral side of the foot and leg.",
+    "function": "They filter lymph from the lower limb and pass it to the external iliac nodes.",
+    "details": [
+      ["Drains", "Superficial lymphatics of the lower limb, apart from the lateral side of the foot and leg which pass to the popliteal nodes"],
+      ["Drains into", "External iliac nodes"]
+    ],
+    "clinical": "They enlarge after infection of the foot or leg, are the first nodes felt in the groin, and are the commonest site of metastasis from melanoma of the lower limb."
+  },
+  "inferior-tracheobronchial-nodes": {
+    "summary": "The lymph nodes below the bifurcation of the trachea, sitting between the two main bronchi at the carina.",
+    "location": "They lie in the subcarinal space below the tracheal bifurcation, between the main bronchi behind the pericardium.",
+    "structure": "A group of nodes in the fat beneath the carina around the origins of the main bronchi. They receive efferents from the bronchopulmonary nodes of both lungs.",
+    "function": "They filter lymph from the lungs and airways and pass it to the tracheobronchial nodes above and the bronchomediastinal trunks.",
+    "details": [
+      ["Drains", "Lungs, main bronchi and the bronchopulmonary nodes"],
+      ["Drains into", "Superior tracheobronchial nodes and the bronchomediastinal lymphatic trunks"]
+    ],
+    "clinical": "Enlargement of the subcarinal nodes is a key sign of spread from lung cancer, and they are sampled by endobronchial ultrasound during staging."
+  },
+  "intercostal-nodes": {
+    "summary": "Nodes in the back of each intercostal space that drain the deep tissues of the chest wall.",
+    "location": "They occupy the posterior parts of the intercostal spaces beside the intercostal vessels, near the heads of the ribs.",
+    "structure": "They lie along the intercostal vessels at the back of each space, and small lateral intercostal nodes interrupt the lymphatics that reach them. They receive the deep lymphatics of the postero-lateral chest wall.",
+    "function": "They filter lymph from the deep chest wall and pass it towards the thoracic duct and cisterna chyli below and the lymphatic ducts above.",
+    "details": [
+      ["Drains", "Deep lymphatics of the postero-lateral chest wall"],
+      ["Drains into", "Cisterna chyli or thoracic duct below and the thoracic or right lymphatic duct above"]
+    ],
+    "clinical": "They can be involved by spread of breast or lung cancer to the chest wall, and they lie beside the intercostal vessels where chest drains and thoracocentesis are performed."
+  },
+  "intermediate-common-iliac-nodes": {
+    "summary": "Nodes behind the common iliac vessels, lying between the medial and lateral groups of the common iliac chain.",
+    "location": "They lie on the posterior aspect of the common iliac vessels in front of the sacrum, between the medial and lateral common iliac nodes.",
+    "structure": "A few nodes in the fat behind the common iliac artery and vein. They receive efferents from the external and internal iliac nodes.",
+    "function": "They form a relay between the iliac nodes below and the lateral aortic nodes above.",
+    "details": [
+      ["Drains", "External and internal iliac nodes"],
+      ["Drains into", "Lateral aortic nodes"]
+    ],
+    "clinical": "They are removed in pelvic lymph node dissection for pelvic cancers, and their enlargement on imaging suggests spread beyond the true pelvis."
+  },
+  "intermediate-external-iliac-nodes": {
+    "summary": "Nodes behind the external iliac vessels, lying between the medial and lateral groups of the external iliac chain.",
+    "location": "They lie behind the external iliac vessels along the pelvic brim, between the medial and lateral external iliac nodes.",
+    "structure": "A few nodes in the fat behind the external iliac artery and vein. They receive lymph from the medial and lateral external iliac groups and from the pelvic organs.",
+    "function": "They relay lymph from the pelvic organs and the lower limb towards the common iliac nodes.",
+    "details": [
+      ["Drains", "Medial and lateral external iliac nodes and the pelvic organs"],
+      ["Drains into", "Common iliac nodes"]
+    ],
+    "clinical": "They form part of the standard pelvic lymph node dissection for bladder and prostate cancer, and their involvement determines the stage of the disease."
+  },
+  "intermediate-lacunar-node": {
+    "summary": "One of the small nodes of the femoral canal, lying between the lateral and medial lacunar nodes at the femoral ring.",
+    "location": "It lies within the femoral canal at the femoral ring, just behind the inguinal ligament and medial to the femoral vein.",
+    "structure": "A small node in the fat of the femoral canal between the lateral and medial lacunar nodes. Like the rest of the group it is inconsistent in number and position.",
+    "function": "It filters lymph from the groin and lower limb on its way to the external iliac nodes.",
+    "details": [
+      ["Drains", "Lymph from the lower limb and pelvic wall arriving through the other inguinal nodes"],
+      ["Drains into", "External iliac nodes"]
+    ],
+    "clinical": "Nodes in the femoral canal are inspected during groin dissection for cancer of the vulva or lower limb, and an enlarged node here alters the staging of the disease."
+  },
+  "intermediate-lumbar-nodes": {
+    "summary": "Lymph nodes around the inferior vena cava and between the great vessels, draining the kidneys, gonads and abdominal wall.",
+    "location": "They lie in the upper lumbar region around the inferior vena cava and in the groove between the aorta and the vena cava.",
+    "structure": "A chain of nodes in the fat around the great vessels in front of the lumbar vertebrae. They receive lymph from nodes lower in the abdomen and directly from the kidneys, suprarenal glands, ureters, gonads and abdominal wall.",
+    "function": "They filter lymph from these organs and from the lower abdominal nodes and pass it towards the cisterna chyli.",
+    "details": [
+      ["Drains", "Suprarenal glands, kidneys, ureters, testes or ovaries, uterine tubes, uterine fundus, abdominal wall and nodes further down the abdomen"],
+      ["Drains into", "Lateral aortic nodes and the lumbar lymphatic trunks"]
+    ],
+    "clinical": "Testicular cancer spreads first to these lumbar nodes, and their enlargement on CT guides the staging and treatment of testicular tumours."
+  },
+  "interpectoral-nodes": {
+    "summary": "Small nodes between pectoralis major and pectoralis minor that drain the breast and the pectoral muscles.",
+    "location": "They lie in the interpectoral space between the pectoralis major and pectoralis minor muscles, near the pectoral branches of the axillary artery.",
+    "structure": "A few small nodes lie in the fat between the two pectoral muscles. They receive lymph from the pectoral muscles and the mammary gland and pass it to the axillary nodes.",
+    "function": "They filter lymph from the breast and chest wall before it reaches the axillary nodes.",
+    "details": [
+      ["Drains", "Pectoral muscles and the mammary gland"],
+      ["Drains into", "Axillary lymphatic plexus and apical axillary nodes"]
+    ],
+    "clinical": "In breast cancer their involvement signals retrograde spread of the tumour, and they are removed during mastectomy with axillary clearance."
+  },
+  "intraglandular-parotid-nodes": {
+    "summary": "Lymph nodes embedded within the parotid gland that drain the scalp, ear, eyelids and the gland itself.",
+    "location": "They lie within the substance of the parotid gland in the cheek, among the branches of the facial nerve and the parotid vessels.",
+    "structure": "A few small nodes lie in the fat and fascia within the parotid gland, both superficial and deep to the plane of the facial nerve. They receive lymph from the scalp, auricle, eyelids and the parotid gland.",
+    "function": "They filter lymph from the side of the head and the parotid gland and pass it to the deep cervical nodes.",
+    "details": [
+      ["Drains", "Scalp, auricle, eyelids and the parotid gland"],
+      ["Drains into", "Deep cervical nodes and the jugular lymphatic trunk"]
+    ],
+    "clinical": "They are at risk in parotid surgery because the facial nerve runs among them, and they can harbour metastases from skin cancers of the scalp and face."
+  },
+  "intrapulmonary-nodes": {
+    "summary": "Lymph nodes lying within the lung along the bronchi and pulmonary vessels, the first deep relay for lymph from the lung substance.",
+    "location": "They lie within the lung tissue alongside the branching bronchi and pulmonary vessels, from the hilum out towards the smaller airways.",
+    "structure": "Small nodes embedded in the lung follow the bronchial tree and vessels, and no lymphatic vessels reach the alveoli themselves. Their efferents pass towards the nodes at the hilum.",
+    "function": "They filter lymph draining the lung parenchyma and airways and pass it towards the hilum and the tracheobronchial nodes.",
+    "details": [
+      ["Drains", "Lung parenchyma, bronchi and pulmonary vessels"],
+      ["Drains into", "Bronchopulmonary nodes at the hilum and then the tracheobronchial nodes"]
+    ],
+    "clinical": "Their involvement forms part of the nodal staging of lung cancer and is assessed on CT and at lobectomy."
+  },
+  "jugulodigastric-node": {
+    "summary": "The largest node of the deep cervical chain and the first to receive lymph from the mouth, throat and tonsils.",
+    "location": "It lies high in the neck where the posterior belly of the digastric muscle crosses the internal jugular vein, under the upper part of sternocleidomastoid.",
+    "structure": "A large node at the upper end of the jugular chain and often the biggest node in the neck. It receives the first lymph from the face, mouth, pharynx and palatine tonsils.",
+    "function": "It filters lymph from the mouth and throat before passing it down the deep cervical chain.",
+    "details": [
+      ["Drains", "Face, mouth, pharynx and palatine tonsils"],
+      ["Drains into", "Lower deep cervical nodes and the jugular lymphatic trunk"]
+    ],
+    "clinical": "It becomes enlarged and tender in tonsillitis and streptococcal pharyngitis, and persistent enlargement in an adult raises suspicion of a pharyngeal or tonsillar tumour."
+  },
+  "juxta-intestinal-mesenteric-nodes": {
+    "summary": "The outermost group of mesenteric lymph nodes, lying along the smallest vessels at the edge of the mesentery beside the gut.",
+    "location": "They lie along the vasa recta and terminal arterial arcades within the mesentery of the small intestine, close to the intestinal wall.",
+    "structure": "Small nodes scattered along the small vessels at the mesenteric border of the small intestine. They receive lymph directly from the wall of the small intestine.",
+    "function": "They form the first filtration relay for the small intestine and pass lymph to the intermediate mesenteric nodes.",
+    "details": [
+      ["Drains", "Wall of the small intestine"],
+      ["Drains into", "Intermediate and central mesenteric nodes and the intestinal lymphatic trunk"]
+    ],
+    "clinical": "They enlarge in inflammatory conditions of the small bowel such as Crohn's disease and are removed with the bowel in operations for small bowel cancer."
+  },
+  "juxta-oesophageal-nodes": {
+    "summary": "Lymph nodes lying close to the oesophagus in the mediastinum that drain the oesophageal wall.",
+    "location": "They lie beside the oesophagus in the posterior mediastinum, between the oesophagus and the vertebral column and around the aorta.",
+    "structure": "Small nodes scattered along the oesophagus, closely applied to its wall and vessels. They receive lymph from the oesophageal wall and pass it to the posterior mediastinal and tracheobronchial nodes.",
+    "function": "They filter lymph from the oesophagus and pass it towards the bronchomediastinal trunks and the thoracic duct.",
+    "details": [
+      ["Drains", "Wall of the oesophagus"],
+      ["Drains into", "Posterior mediastinal nodes, tracheobronchial nodes and the thoracic duct"]
+    ],
+    "clinical": "Their involvement in oesophageal cancer is a major factor in staging and in deciding whether the tumour can be removed surgically."
+  },
+  "lateral-aortic-nodes": {
+    "summary": "The chains of lymph nodes along the sides of the abdominal aorta, the final abdominal relay before lymph enters the thoracic duct.",
+    "location": "They lie along each side of the abdominal aorta in front of the lumbar vertebrae, from the coeliac axis down to the aortic bifurcation.",
+    "structure": "Rows of nodes in the fat along the aorta, receiving efferents from the intermediate lumbar and common iliac nodes. Their efferents form the lumbar lymphatic trunks.",
+    "function": "They filter lymph from the pelvic organs, lower limbs and abdominal wall before it enters the cisterna chyli.",
+    "details": [
+      ["Drains", "Common iliac nodes, intermediate lumbar nodes, kidneys and gonads"],
+      ["Drains into", "Lumbar lymphatic trunks and the cisterna chyli"]
+    ],
+    "clinical": "Their enlargement is an early sign of spread from testicular, ovarian or renal cancers and is assessed on CT before treatment begins."
+  },
+  "lateral-axillary-nodes": {
+    "summary": "The axillary nodes lying along the axillary vein that drain the whole arm except the strip accompanying the cephalic vein.",
+    "location": "They lie along the medial and posterior aspects of the axillary vein in the axilla, lateral to the lower border of pectoralis minor.",
+    "structure": "A group of several nodes clinging to the axillary vein within the axilla. Their efferents pass to the central and apical axillary groups and to the inferior deep cervical nodes.",
+    "function": "They filter lymph from the upper limb and pass it towards the apex of the axilla.",
+    "details": [
+      ["Drains", "Whole upper limb except the area whose lymph accompanies the cephalic vein"],
+      ["Drains into", "Central and apical axillary nodes and the inferior deep cervical nodes"]
+    ],
+    "clinical": "They enlarge after infections of the arm, are involved when melanoma of the upper limb spreads, and lie close to the axillary vein during axillary surgery."
+  },
+  "lateral-caval-nodes": {
+    "summary": "Lymph nodes along the sides of the inferior vena cava that drain the right kidney, suprarenal gland and posterior abdominal wall.",
+    "location": "They lie along the margins of the inferior vena cava in the upper lumbar region, to the right of the aorta.",
+    "structure": "Small nodes in the fat beside the inferior vena cava, receiving lymph from the intermediate lumbar nodes and the right kidney and suprarenal gland.",
+    "function": "They filter lymph from the right side of the posterior abdominal wall and pass it to the central lumbar nodes and the cisterna chyli.",
+    "details": [
+      ["Drains", "Right kidney, right suprarenal gland and the intermediate lumbar nodes"],
+      ["Drains into", "Intermediate lumbar nodes and the lumbar lymphatic trunks"]
+    ],
+    "clinical": "Their enlargement beside the vena cava is assessed when staging renal cell carcinoma, which commonly spreads to these nodes."
+  },
+  "lateral-common-iliac-nodes": {
+    "summary": "Nodes along the outer side of the common iliac vessels, part of the pelvic lymph node chain.",
+    "location": "They lie along the lateral aspect of the common iliac vessels in front of the sacroiliac joint region, beside the medial and intermediate groups.",
+    "structure": "A few nodes in the fat alongside the common iliac artery and vein. They receive efferents from the external and internal iliac nodes.",
+    "function": "They relay lymph from the pelvis and lower limb towards the lateral aortic nodes.",
+    "details": [
+      ["Drains", "External and internal iliac nodes"],
+      ["Drains into", "Lateral aortic nodes"]
+    ],
+    "clinical": "They are removed in pelvic lymph node dissections for pelvic cancers, and their enlargement suggests that disease has spread beyond the true pelvis."
+  },
+  "lateral-lacunar-node": {
+    "summary": "The outermost of the small nodes in the femoral canal, lying beside the femoral vein at the femoral ring.",
+    "location": "It lies within the femoral canal at the lateral edge of the femoral ring, immediately medial to the femoral vein and behind the inguinal ligament.",
+    "structure": "A small node in the fat of the femoral canal alongside the medial and intermediate lacunar nodes. Like them it varies in number and may be absent.",
+    "function": "It filters lymph from the groin and lower limb on its way to the external iliac nodes.",
+    "details": [
+      ["Drains", "Superficial and deep inguinal nodes"],
+      ["Drains into", "External iliac nodes"]
+    ],
+    "clinical": "Surgeons inspect the nodes of the femoral canal during groin dissection for vulval or lower limb cancer, and an enlarged node here alters the staging of the disease."
+  },
+  "lateral-pericardial-nodes": {
+    "summary": "Small lymph nodes along the sides of the pericardium that drain the pericardium and the adjacent mediastinal pleura.",
+    "location": "They lie on each side of the fibrous pericardium in the mediastinum, close to the phrenic nerves and the roots of the lungs.",
+    "structure": "A few nodes in the fat beside the pericardium, receiving lymph from the pericardium and the mediastinal pleura. Their efferents pass to the tracheobronchial and brachiocephalic nodes.",
+    "function": "They filter lymph from the pericardium and pass it towards the bronchomediastinal lymphatic trunks.",
+    "details": [
+      ["Drains", "Pericardium and the adjacent mediastinal pleura"],
+      ["Drains into", "Tracheobronchial and brachiocephalic nodes"]
+    ],
+    "clinical": "Enlargement of these nodes on CT can indicate mediastinal spread of lung cancer, and they lie where mediastinal surgery is carried out."
+  },
+  "lateral-sacral-nodes": {
+    "summary": "Small nodes along the lateral sacral vessels that drain the sacrum and the back of the pelvic wall.",
+    "location": "They lie on the pelvic surface of the sacrum beside the sacral foramina, along the lateral sacral vessels.",
+    "structure": "A few small nodes in the fat over the front of the sacrum follow the lateral sacral arteries and veins. They receive lymph from the sacral canal region and the posterior pelvic wall.",
+    "function": "They filter lymph from the back of the pelvic wall and pass it to the internal iliac nodes.",
+    "details": [
+      ["Drains", "Sacrum, sacral canal region and the posterior pelvic wall"],
+      ["Drains into", "Internal iliac nodes"]
+    ],
+    "clinical": "They can be involved by tumours of the sacrum and pelvic wall, and they lie close to the sacral nerve roots during sacral surgery."
+  },
+  "lateral-superior-jugular-node": {
+    "summary": "A node at the upper end of the jugular chain of the neck, lying near the top of the internal jugular vein.",
+    "location": "It lies high in the neck beside the upper part of the internal jugular vein, under the upper part of sternocleidomastoid.",
+    "structure": "A single node or small group at the upper end of the deep cervical chain, receiving lymph from the upper deep cervical nodes and the side of the head. The name is not a standard Terminologia Anatomica term and descriptions of this node are few.",
+    "function": "It filters lymph from the upper part of the deep cervical chain and passes it down towards the jugular lymphatic trunk.",
+    "details": [
+      ["Drains", "Upper deep cervical nodes and the side of the head"],
+      ["Drains into", "Lower deep cervical nodes and the jugular lymphatic trunk"]
+    ],
+    "clinical": "It is palpated high in the neck during examination of the head and neck, and persistent enlargement may indicate a tumour of the pharynx or upper airway."
+  }
+}

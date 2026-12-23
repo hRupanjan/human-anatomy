@@ -1,0 +1,362 @@
+{
+  "jejunum": {
+    "summary": "Middle part of the small intestine between duodenum and ileum, specialised for chemical digestion and absorption of most nutrients.",
+    "location": "It begins at the duodenojejunal flexure to the left of the second lumbar vertebra and occupies mainly the left upper and umbilical regions, suspended from the posterior abdominal wall by its mesentery before continuing into the ileum in the right lower abdomen without a distinct anatomical boundary.",
+    "structure": "It is an intraperitoneal tube whose mucosa has tall villi covered by enterocytes with microvilli, goblet cells and enteroendocrine cells. Its plicae circulares are largest and most numerous in the jejunum, and the mesentery contains less fat, fewer arterial arcades and longer vasa recta than that of the ileum. It contains very few Brunner glands or Peyer patches.",
+    "function": "It continues the digestion of carbohydrate, protein and fat with pancreatic enzymes and bile, absorbs amino acids, small peptides, glucose, fructose, fatty acids, vitamins and electrolytes, and mixes and propels chyme by segmentation and peristalsis. Its pH is near neutral to slightly alkaline.",
+    "details": [
+      ["Type", "Middle part of the small intestine"],
+      ["Distinguishing features", "Tall villi, prominent plicae circulares, long vasa recta and less mesenteric fat than the ileum"],
+      ["Blood supply", "Jejunal branches of the superior mesenteric artery with fewer arterial arcades and long vasa recta"],
+      ["Nerve supply", "Sympathetic fibres from the superior mesenteric plexus and parasympathetic fibres from the vagus"],
+      ["Role", "Digestion and absorption of most nutrients"]
+    ],
+    "clinical": "Coeliac disease causes villous atrophy that impairs nutrient absorption, and the jejunum is a recognised though uncommon site of small bowel diverticula and adenocarcinoma."
+  },
+  "mesocolic-taenia": {
+    "summary": "One of the three longitudinal muscle bands of the colon, lying on the posteromedial surface of the caecum and colon and posteriorly on the transverse colon at the attachment of the transverse mesocolon.",
+    "location": "It runs along the posteromedial surface of the caecum, ascending, descending and sigmoid colon, and along the posterior surface of the transverse colon at the site where the transverse mesocolon attaches. It converges with the other taeniae at the base of the vermiform appendix and spreads out at the rectosigmoid junction.",
+    "structure": "It is a ribbon of longitudinal smooth muscle of the muscularis externa and is one of the three taeniae coli along with the free and omental taeniae. Its line marks the attachment of mesocolon to the colon. Like the other taeniae it is thrown into haustra by its shorter length relative to the colonic wall.",
+    "function": "Its tonic contraction shortens the colon and produces the haustra, and it contributes to colonic motility and mass peristalsis.",
+    "details": [
+      ["Type", "Longitudinal smooth muscle band (taenia) of the colon"],
+      ["Position", "Posteromedial on the caecum, ascending, descending and sigmoid colon, and posterior on the transverse colon at the attachment of the transverse mesocolon"],
+      ["Relations", "Converges at the base of the appendix and spreads out at the rectosigmoid junction"],
+      ["Role", "Contracts lengthwise to produce haustra and assists colonic motility"]
+    ],
+    "clinical": "Its line of attachment identifies the plane of the transverse mesocolon during colectomy, while the gaps between the taeniae are weak points where colonic diverticula form."
+  },
+  "oesophagus": {
+    "summary": "Fibromuscular tube between the pharynx and stomach through which food passes by peristalsis, guarded by upper and lower sphincters that prevent aspiration and reflux.",
+    "location": "It extends from the lower border of the cricoid cartilage at C6 to the cardia of the stomach at T11, passing behind the trachea and heart in the mediastinum, through the oesophageal hiatus of the diaphragm at T10 and then as a short abdominal segment into the stomach.",
+    "structure": "It is about 25 cm long and divided into cervical, thoracic and abdominal parts. Its mucosa is non-keratinised stratified squamous epithelium changing to columnar epithelium at the squamocolumnar junction near the cardia, and its muscularis externa has striated muscle in the upper third, mixed muscle in the middle third and smooth muscle in the lower third. It has an upper sphincter formed by cricopharyngeus and a physiological lower sphincter, and three constrictions where it is crossed by the cricopharyngeus, the aortic arch and left main bronchus, and the diaphragm.",
+    "function": "It propels the bolus from the pharynx to the stomach by coordinated peristalsis. Its upper sphincter prevents air from entering and its lower sphincter prevents gastric contents from refluxing, while submucosal glands lubricate the lumen.",
+    "details": [
+      ["Parts", "Cervical, thoracic and abdominal parts"],
+      ["Length", "About 25 cm in adults"],
+      ["Constrictions", "Pharyngoesophageal at cricopharyngeus, bronchoaortic where crossed by the aortic arch and left main bronchus, and diaphragmatic at the oesophageal hiatus"],
+      ["Blood supply", "Branches of the inferior thyroid, thoracic aorta, left gastric and inferior phrenic arteries"],
+      ["Nerve supply", "Vagus and sympathetic trunk through the oesophageal plexus, with striated muscle supplied by vagal lower motor neurons"]
+    ],
+    "clinical": "Gastro-oesophageal reflux damages the lower squamous mucosa and can lead to Barrett oesophagus and adenocarcinoma, while dilated submucosal veins in portal hypertension form oesophageal varices that can bleed massively."
+  },
+  "omental-taenia": {
+    "summary": "One of the three taeniae coli, lying posterolaterally on the caecum and colon and anterosuperiorly on the transverse colon where the greater omentum attaches.",
+    "location": "It runs on the posterolateral aspect of the caecum, ascending, descending and sigmoid colon, and on the anterosuperior surface of the transverse colon where layers three and four of the greater omentum meet the colon. It converges at the base of the vermiform appendix and spreads out at the rectosigmoid junction.",
+    "structure": "It is a ribbon of longitudinal smooth muscle of the muscularis externa, one of the three taeniae coli along with the free and mesocolic taeniae. Its position changes at the transverse colon because of the twist of that segment. Its line marks the attachment of the greater omentum.",
+    "function": "Its tonic contraction shortens the colon and forms haustra, and it contributes to colonic motility and mass peristalsis.",
+    "details": [
+      ["Type", "Longitudinal smooth muscle band (taenia) of the colon"],
+      ["Position", "Posterolateral on the caecum, ascending, descending and sigmoid colon, and anterosuperior on the transverse colon where the greater omentum attaches"],
+      ["Relations", "Converges at the base of the appendix and spreads out at the rectosigmoid junction"],
+      ["Role", "Contracts lengthwise to produce haustra and assists colonic motility"]
+    ],
+    "clinical": "It marks the attachment of the greater omentum to the transverse colon and is used with the other taeniae to identify colonic segments during surgery, while the thin wall between taeniae is a site for diverticula."
+  },
+  "sigmoid-colon": {
+    "summary": "S-shaped mobile part of the colon between the descending colon and rectum that stores and expels faeces and gas.",
+    "location": "It begins at the superior aperture of the lesser pelvis as the continuation of the descending colon, crosses in front of the sacrum toward the right, curves back to the midline at the level of S3 and continues downwards into the rectum. It is suspended by the sigmoid mesocolon and lies in front of the left external iliac vessels, piriformis and sacral plexus and behind the bladder or uterus.",
+    "structure": "It is a loop about 35 to 40 cm long with the typical colonic taeniae coli, haustra and omental appendices, and is completely surrounded by peritoneum. Its sigmoid mesocolon is longest over the central loop and shorter at its junction with the descending colon and rectum, so the ends are fixed and the middle is free to move. Its wall is often thickened by high intraluminal pressure.",
+    "function": "It absorbs water and electrolytes, stores faeces and gas and propels them into the rectum. Its arched upper portion can hold gas so that flatus may be expelled separately from faeces.",
+    "details": [
+      ["Type", "Part of the large intestine, intraperitoneal with a sigmoid mesocolon"],
+      ["Blood supply", "Sigmoid branches of the inferior mesenteric artery and the marginal artery"],
+      ["Nerve supply", "Sympathetic fibres from the inferior mesenteric plexus and parasympathetic fibres from the pelvic splanchnic nerves"],
+      ["Lymph drainage", "Sigmoid and inferior mesenteric lymph nodes"],
+      ["Role", "Stores and propels faeces and gas into the rectum"]
+    ],
+    "clinical": "It is the commonest site of diverticulosis and diverticulitis, and a long mobile loop on a narrow sigmoid mesocolon can twist to cause sigmoid volvulus with large bowel obstruction."
+  },
+  "stomach": {
+    "summary": "Dilated J-shaped muscular chamber of the gastrointestinal tract between the oesophagus and duodenum that stores food, secretes acid and enzymes and churns it into chyme.",
+    "location": "It lies in the left upper quadrant and epigastrium between the cardia at T11 and the pylorus at L1, inferior to the diaphragm and anterior to the lesser sac and pancreas. Its lesser curvature faces to the right toward the liver, and its greater curvature faces to the left and inferiorly with the greater omentum attached.",
+    "structure": "It has a cardia, fundus, body, pyloric antrum, pyloric canal and pylorus, with lesser and greater curvatures. Its wall consists of mucosa with gastric pits and glands, submucosa, muscularis externa with outer longitudinal, middle circular and inner oblique layers, and serosa. It has a physiological lower oesophageal sphincter at the cardia and an anatomical pyloric sphincter at the outlet, and its mucosa is folded into rugae when empty.",
+    "function": "It stores food and secretes hydrochloric acid, pepsinogen, gastric lipase and intrinsic factor, mixes food with secretions by vigorous peristalsis and empties chyme through the pylorus in a controlled manner. It absorbs some substances such as alcohol and aspirin and secretes gastrin and somatostatin.",
+    "details": [
+      ["Parts", "Cardia, fundus, body, pyloric antrum, pyloric canal and pylorus"],
+      ["Curvatures", "Lesser curvature giving attachment to the lesser omentum and greater curvature giving attachment to the greater omentum"],
+      ["Blood supply", "Right and left gastric, right and left gastro-omental and short gastric arteries from the coeliac trunk"],
+      ["Nerve supply", "Parasympathetic fibres from the vagus and sympathetic fibres from the coeliac plexus"],
+      ["Lymph drainage", "Gastric, gastro-omental, pancreaticosplenic and coeliac lymph nodes"]
+    ],
+    "clinical": "Helicobacter pylori and nonsteroidal anti-inflammatory drugs cause gastric ulcers, chronic atrophic gastritis can lead to pernicious anaemia and gastric adenocarcinoma, and the stomach is the site of sleeve gastrectomy and gastric bypass."
+  },
+  "transverse-colon": {
+    "summary": "Horizontal intraperitoneal part of the colon between the right and left colic flexures, suspended by the transverse mesocolon and absorbing water and electrolytes.",
+    "location": "It extends from the right colic flexure below the liver across the upper abdomen to the left colic flexure near the spleen, which lies higher and more posteriorly. It hangs in a variable U-shaped curve anterior to the small intestine and duodenum, attached to the greater omentum anteriorly and to the transverse mesocolon posteriorly, whose root crosses the pancreas.",
+    "structure": "It is intraperitoneal and suspended by the transverse mesocolon. Its taeniae coli are rotated by the twist of the segment, with the free taenia inferior, the mesocolic taenia posterior at the mesocolon attachment and the omental taenia anterosuperior at the greater omentum attachment. The left colic flexure is attached to the diaphragm by the phrenicocolic ligament and lies in a watershed zone between the superior and inferior mesenteric arterial territories.",
+    "function": "It absorbs water and electrolytes, mixes and stores intestinal contents, hosts bacterial fermentation and propels faeces toward the descending colon.",
+    "details": [
+      ["Type", "Part of the large intestine, intraperitoneal and suspended by the transverse mesocolon"],
+      ["Blood supply", "Middle colic artery from the superior mesenteric artery, with collateral supply from the right and left colic arteries"],
+      ["Nerve supply", "Sympathetic fibres from the superior mesenteric plexus and parasympathetic fibres from the vagus proximally and pelvic splanchnic nerves distally"],
+      ["Lymph drainage", "Middle colic and superior mesenteric lymph nodes"],
+      ["Role", "Absorbs water and electrolytes and propels faeces toward the descending colon"]
+    ],
+    "clinical": "It lies anterior to the pancreas and duodenum and is a common site for colonic adenocarcinoma and colostomy formation, while the splenic flexure is a watershed zone susceptible to ischaemic colitis."
+  },
+  "anterior-lateral-segment-of-liver-vi": {
+    "summary": "Segment VI of the liver, the anterior lateral segment of the right lobe, lying beneath segment VII and forming the right lateral division with it.",
+    "location": "It occupies the inferior and anterior part of the right lateral sector of the right lobe, beneath the posterior lateral segment (VII). It lies near the right lateral and inferior borders of the liver, related to the right kidney posteriorly and the hepatic flexure inferiorly.",
+    "structure": "It is one of the Couinaud segments, a pyramidal unit of liver tissue with its own branch of the portal vein, hepatic artery and bile duct. Its portal inflow comes from the right posterior branch of the portal vein with the corresponding hepatic artery branch, and its bile drains into the right posterior sectoral duct. Its venous blood drains mainly through the right hepatic vein.",
+    "function": "As a functional unit of the liver it performs the metabolic, detoxifying, synthetic and bile-producing functions of hepatic tissue, with its own portal inflow and biliary drainage.",
+    "details": [
+      ["Segment", "Segment VI of the liver (Couinaud classification)"],
+      ["Position", "Anteroinferior part of the right lateral division, beneath segment VII"],
+      ["Vascular inflow", "Right posterior branch of the portal vein and the corresponding branch of the right hepatic artery"],
+      ["Biliary drainage", "Right posterior sectoral bile duct"],
+      ["Venous drainage", "Right hepatic vein"]
+    ],
+    "clinical": "Its inferior position near the right kidney and hepatic flexure makes lesions there accessible from the right flank, and it can be removed as an anatomical segment during liver resection."
+  },
+  "anterior-medial-segment-of-liver-v": {
+    "summary": "Segment V of the liver, the anterior medial segment of the right lobe, lying beneath segment VIII and forming the right medial division with it.",
+    "location": "It forms the anteroinferior part of the right medial sector of the right lobe, beneath the posterior medial segment (VIII). It lies near the inferior border of the liver and the gallbladder fossa, medial to segment VI and lateral to segment IV.",
+    "structure": "It is a Couinaud segment with its own portal pedicle. Its inflow comes from the right anterior branch of the portal vein and the corresponding branch of the right hepatic artery, its bile drains into the right anterior sectoral bile duct and its venous blood drains through the middle hepatic vein and tributaries of the right hepatic vein.",
+    "function": "As a functional liver unit it carries out hepatic metabolism, detoxification, plasma protein synthesis and bile production for its own portal territory.",
+    "details": [
+      ["Segment", "Segment V of the liver (Couinaud classification)"],
+      ["Position", "Anteroinferior part of the right medial division, beneath segment VIII"],
+      ["Vascular inflow", "Right anterior branch of the portal vein and the corresponding branch of the right hepatic artery"],
+      ["Biliary drainage", "Right anterior sectoral bile duct"],
+      ["Venous drainage", "Middle hepatic vein and tributaries of the right hepatic vein"]
+    ],
+    "clinical": "It lies next to the gallbladder fossa, so gallbladder carcinoma can invade segment V, and the plane between it and adjacent segments is important in anatomical liver resections."
+  },
+  "left-anterior-lateral-segment-of-liver-iii": {
+    "summary": "Segment III of the liver, the anterior lateral (anteroinferior) segment of the left lobe, lying beneath segment II and forming the left lateral division with it.",
+    "location": "It occupies the anteroinferior part of the left lateral sector of the left lobe, below the posterior lateral segment (II). It forms part of the anterior and inferior border of the left lobe and lies near the fissure for the ligamentum teres, related inferiorly to the stomach.",
+    "structure": "It is a Couinaud segment with its own portal pedicle. Its inflow comes from the left lateral branch of the portal vein and the corresponding branch of the left hepatic artery, its bile drains into the left lateral sectoral bile duct and its venous blood drains through the left hepatic vein.",
+    "function": "As a functional liver unit it performs the metabolic, synthetic, detoxifying and bile-producing functions of hepatic tissue for its own portal territory.",
+    "details": [
+      ["Segment", "Segment III of the liver (Couinaud classification)"],
+      ["Position", "Anteroinferior part of the left lateral division, beneath segment II"],
+      ["Vascular inflow", "Left lateral branch of the portal vein and the corresponding branch of the left hepatic artery"],
+      ["Biliary drainage", "Left lateral sectoral bile duct"],
+      ["Venous drainage", "Left hepatic vein"]
+    ],
+    "clinical": "It forms the thin anterior edge of the left lobe and is readily injured in upper abdominal trauma, and it is often removed with segment II in a left lateral sectionectomy."
+  },
+  "left-medial-segment-of-liver-iv": {
+    "summary": "Segment IV of the liver, the medial segment of the left lobe between the umbilical fissure and the gallbladder fossa, including the quadrate lobe.",
+    "location": "It lies in the left medial sector between the umbilical fissure and ligamentum teres on the left and the gallbladder fossa and main portal fissure on the right, superior to the quadrate lobe and adjacent to the porta hepatis. It is divided into a superior part (IVa) and an inferior part (IVb), the latter including the quadrate lobe.",
+    "structure": "It is a Couinaud segment receiving portal inflow from medial branches of the left portal vein and corresponding branches of the left hepatic artery, with bile draining into the left medial sectoral bile duct and venous blood draining through the middle hepatic vein. It is separated from the caudate lobe posteriorly by the porta hepatis.",
+    "function": "As a functional liver unit it carries out hepatic metabolism, detoxification, protein synthesis and bile production for its own portal territory.",
+    "details": [
+      ["Segment", "Segment IV (IVa superior and IVb inferior), including the quadrate lobe (Couinaud classification)"],
+      ["Position", "Left medial division between the umbilical fissure and the gallbladder fossa, superior to the quadrate lobe"],
+      ["Vascular inflow", "Medial branches of the left portal vein and corresponding branches of the left hepatic artery"],
+      ["Biliary drainage", "Left medial sectoral bile duct"],
+      ["Venous drainage", "Middle hepatic vein"]
+    ],
+    "clinical": "It receives portal branches from the left side and may hypertrophy when right portal flow is reduced; its relation to the gallbladder bed and hepatic hilum matters in central liver resections."
+  },
+  "left-posterior-lateral-segment-of-liver-ii": {
+    "summary": "Segment II of the liver, the posterior lateral (posterosuperior) segment of the left lobe, lying above segment III and forming the left lateral division with it.",
+    "location": "It occupies the posterosuperior part of the left lateral sector of the left lobe, above the anterior lateral segment (III). It lies posteriorly against the left hemidiaphragm near the oesophagogastric junction and lesser sac.",
+    "structure": "It is a Couinaud segment with its own portal pedicle. Its inflow comes from the left lateral branch of the portal vein and the corresponding branch of the left hepatic artery, its bile drains into the left lateral sectoral bile duct and its venous blood drains through the left hepatic vein.",
+    "function": "As a functional liver unit it performs hepatic metabolism, detoxification, synthetic functions and bile production for its own portal territory.",
+    "details": [
+      ["Segment", "Segment II of the liver (Couinaud classification)"],
+      ["Position", "Posterosuperior part of the left lateral division, above segment III"],
+      ["Vascular inflow", "Left lateral branch of the portal vein and corresponding branch of the left hepatic artery"],
+      ["Biliary drainage", "Left lateral sectoral bile duct"],
+      ["Venous drainage", "Left hepatic vein"]
+    ],
+    "clinical": "Its position next to the diaphragm and oesophagogastric junction makes lesions there accessible by a left subcostal approach, and it is removed with segment III in a left lateral sectionectomy."
+  },
+  "posterior-lateral-segment-of-liver-vii": {
+    "summary": "Segment VII of the liver, the posterior lateral segment of the right lobe, lying above segment VI and forming the right lateral division with it.",
+    "location": "It occupies the posterosuperior part of the right lateral sector of the right lobe beneath the right hemidiaphragm, above the anterior lateral segment (VI). It is related posteriorly to the bare area of the liver, right kidney and adrenal gland.",
+    "structure": "It is a Couinaud segment with its own portal pedicle. Its inflow comes from the right posterior branch of the portal vein and the corresponding branch of the right hepatic artery, its bile drains into the right posterior sectoral bile duct and its venous blood drains through the right hepatic vein.",
+    "function": "As a functional liver unit it performs the metabolic, synthetic, detoxifying and bile-producing functions of hepatic tissue for its own portal territory.",
+    "details": [
+      ["Segment", "Segment VII of the liver (Couinaud classification)"],
+      ["Position", "Posterosuperior part of the right lateral division, above segment VI"],
+      ["Vascular inflow", "Right posterior branch of the portal vein and corresponding branch of the right hepatic artery"],
+      ["Biliary drainage", "Right posterior sectoral bile duct"],
+      ["Venous drainage", "Right hepatic vein"]
+    ],
+    "clinical": "Its high posterior position beneath the diaphragm makes tumours there difficult to reach laparoscopically and it may require open resection, and it lies next to the bare area of the liver."
+  },
+  "posterior-medial-segment-of-liver-viii": {
+    "summary": "Segment VIII of the liver, the posterior medial segment of the right lobe, lying above segment V and forming the right medial division with it.",
+    "location": "It occupies the posterosuperior part of the right medial sector of the right lobe beneath the diaphragm, above the anterior medial segment (V). It lies near the inferior vena cava and is drained by the middle and right hepatic veins.",
+    "structure": "It is a Couinaud segment with its own portal pedicle. Its inflow comes from the right anterior branch of the portal vein and the corresponding branch of the right hepatic artery, its bile drains into the right anterior sectoral bile duct and its venous blood drains through the middle and right hepatic veins.",
+    "function": "As a functional liver unit it performs the metabolic, detoxifying, synthetic and bile-producing functions of hepatic tissue for its own portal territory.",
+    "details": [
+      ["Segment", "Segment VIII of the liver (Couinaud classification)"],
+      ["Position", "Posterosuperior part of the right medial division, above segment V"],
+      ["Vascular inflow", "Right anterior branch of the portal vein and corresponding branch of the right hepatic artery"],
+      ["Biliary drainage", "Right anterior sectoral bile duct"],
+      ["Venous drainage", "Middle and right hepatic veins"]
+    ],
+    "clinical": "It forms the dome of the right lobe beneath the diaphragm and lies near the inferior vena cava, so tumours there are difficult to image and resect and the segment is encountered during mobilisation of the right lobe in liver transplantation."
+  },
+  "posterior-segment-of-liver-i": {
+    "summary": "Segment I of the liver, the caudate lobe, a separate posterior region that receives blood from both right and left portal branches and drains directly into the inferior vena cava.",
+    "location": "It lies on the posterior surface of the liver between the inferior vena cava on the right and the fissure for the ligamentum venosum on the left, posterior to the porta hepatis and anterior to the inferior vena cava.",
+    "structure": "The caudate lobe forms Couinaud segment I and includes the caudate lobe proper with its papillary and caudate processes. It receives branches from both the right and left portal veins and hepatic arteries, drains bile through small ducts into the right and left hepatic ducts, and has one or more small hepatic veins opening directly into the inferior vena cava.",
+    "function": "It is a functional mass of hepatic tissue with an independent dual portal supply and direct venous drainage into the inferior vena cava, carrying out the metabolic and bile-producing functions of the liver.",
+    "details": [
+      ["Segment", "Segment I of the liver, the caudate lobe (Couinaud classification)"],
+      ["Position", "Posterior surface of the liver between the inferior vena cava and the fissure for the ligamentum venosum"],
+      ["Blood supply", "Branches of both the right and left portal veins and hepatic arteries"],
+      ["Venous drainage", "Small hepatic veins draining directly into the inferior vena cava"],
+      ["Biliary drainage", "Small bile ducts draining into the right and left hepatic ducts"]
+    ],
+    "clinical": "Because its venous blood drains directly into the inferior vena cava rather than through the main hepatic veins, the caudate lobe often hypertrophies in Budd-Chiari syndrome, and its position near the vena cava makes resection technically demanding."
+  },
+  "accessory-parotid-gland": {
+    "summary": "Small detached mass of parotid gland tissue lying near the parotid duct on the masseter, present in some people and draining saliva into the duct or separately.",
+    "location": "It usually lies on the superficial surface of the masseter muscle close to the parotid duct, a short distance anterior to the main parotid gland, along the line from the tragus toward the upper lip and alar base.",
+    "structure": "It is a small lobulated nodule of accessory parotid tissue separated from the main gland by loose connective tissue. Its ducts may join the parotid duct or open separately into the vestibule. Its prevalence varies among individuals and populations.",
+    "function": "It produces serous saliva like the main parotid gland and drains it through the parotid duct or its own small duct into the vestibule of the mouth, helping to moisten food and begin starch digestion.",
+    "details": [
+      ["Type", "Accessory serous salivary gland tissue separate from the parotid gland"],
+      ["Parts and ducts", "Small lobulated mass on the masseter with ducts joining the parotid duct or opening separately"],
+      ["Blood supply", "Branches of the transverse facial and facial arteries"],
+      ["Nerve supply", "Parasympathetic secretomotor fibres from the glossopharyngeal nerve through the otic ganglion and auriculotemporal nerve, like the parotid gland"],
+      ["Role", "Produces serous saliva and drains into the parotid duct or vestibule"]
+    ],
+    "clinical": "Like the parotid gland it can develop sialadenitis, pleomorphic adenoma or mucoepidermoid carcinoma, so it is preserved with the duct and buccal branches of the facial nerve during parotid surgery."
+  },
+  "gingiva": {
+    "summary": "Masticatory mucosa covering the alveolar bone of the jaws and surrounding the necks of the teeth, forming a protective seal around them.",
+    "location": "It covers the alveolar processes of the maxilla and mandible inside the mouth, extending from the gingival margin around each tooth neck to the mucogingival junction where it meets the looser alveolar mucosa. It is divided into marginal, attached and interdental gingiva.",
+    "structure": "It consists of keratinised or parakeratinised stratified squamous epithelium with a dense collagenous lamina propria attached firmly to the periosteum and to the tooth at the junctional epithelium. The marginal gingiva forms a collar around the tooth, the attached gingiva is firmly bound to bone and the interdental gingiva forms papillae between adjacent teeth. A gingival sulcus separates the marginal gingiva from the tooth surface.",
+    "function": "It resists the friction of food during chewing and forms a barrier that protects the underlying periodontium from mechanical and bacterial insult. Its tight attachment to bone and tooth maintains the gingival seal around the necks of the teeth.",
+    "details": [
+      ["Type", "Masticatory mucosa with keratinised or parakeratinised stratified squamous epithelium"],
+      ["Parts", "Marginal, attached and interdental gingiva"],
+      ["Blood supply", "Superior and inferior alveolar arteries and gingival branches of the labial, buccal and lingual vessels"],
+      ["Nerve supply", "Superior alveolar nerves for the maxillary gingiva and inferior alveolar, buccal and mental nerves for the mandibular gingiva"],
+      ["Role", "Protects the periodontium and seals around the necks of the teeth"]
+    ],
+    "clinical": "Plaque accumulation causes gingivitis with redness, swelling and bleeding, and untreated inflammation may extend to periodontitis with periodontal pocket formation, bone loss and eventual tooth loss."
+  },
+  "parotid-duct": {
+    "summary": "Duct of the parotid gland that carries serous saliva across the masseter and through the buccinator to open in the vestibule opposite the upper second molar.",
+    "location": "It emerges from the anterior border of the parotid gland, runs forwards across the superficial surface of the masseter muscle and turns medially at its anterior border to pierce the buccinator and open at the parotid papilla in the vestibule opposite the maxillary second molar tooth.",
+    "structure": "It is formed inside the parotid gland by the union of interlobular ducts and is about 7 cm long with a thick wall. It is enclosed along its course by the buccal fat pad, runs with the transverse facial artery and buccal nerve branches, and pierces the buccinator obliquely so that the muscle acts as a valve preventing air from entering the duct.",
+    "function": "It conveys serous parotid saliva containing amylase into the vestibule of the mouth, aiding mastication, swallowing, oral hygiene and the beginning of starch digestion.",
+    "details": [
+      ["Origin", "Formed in the parotid gland by the union of interlobular ducts and emerges from the anterior border of the gland"],
+      ["Course", "Runs across the masseter muscle and pierces buccinator to open at the parotid papilla opposite the maxillary second molar"],
+      ["Relations", "Close to the transverse facial artery and buccal branches of the facial nerve, and surrounded by buccal fat pad along part of its course"],
+      ["Role", "Conveys parotid saliva into the vestibule of the mouth"]
+    ],
+    "clinical": "Obstruction by a sialolith or external compression causes painful swelling of the parotid gland, and the duct is cannulated for sialography and dilated intraorally to remove stones."
+  },
+  "parotid-gland": {
+    "summary": "Largest of the paired salivary glands, a mainly serous gland in front of the ear that secretes saliva through the parotid duct.",
+    "location": "It lies on the side of the face in front of and below the external acoustic meatus, behind the ramus of the mandible and in front of the mastoid process and sternocleidomastoid muscle, extending from the zygomatic arch to the angle of the mandible.",
+    "structure": "It is a lobulated, mainly serous compound tubuloacinar gland enclosed in tough parotid fascia from the deep cervical fascia. It is divided into superficial and deep lobes by the plane of the facial nerve, and from lateral to medial the facial nerve, retromandibular vein, external carotid artery, superficial temporal artery, branches of the great auricular nerve and maxillary artery pass through it. Its duct emerges from its anterior border.",
+    "function": "It secretes serous saliva rich in amylase and other proteins through the parotid duct into the vestibule, moistening food, aiding swallowing and oral hygiene and beginning starch digestion. Secretion is stimulated strongly by eating.",
+    "details": [
+      ["Type", "Largest salivary gland, paired mainly serous compound tubuloacinar gland"],
+      ["Structures within the gland", "From lateral to medial: facial nerve, retromandibular vein, external carotid artery, superficial temporal artery, branches of the great auricular nerve and maxillary artery"],
+      ["Blood supply", "Superficial temporal, maxillary and posterior auricular branches of the external carotid artery"],
+      ["Nerve supply", "Parasympathetic secretomotor fibres from the glossopharyngeal nerve via the otic ganglion and auriculotemporal nerve, and sensory fibres from the great auricular and auriculotemporal nerves"],
+      ["Duct", "Parotid duct opens into the vestibule opposite the maxillary second molar"]
+    ],
+    "clinical": "Parotid swelling occurs in mumps and in obstructive parotitis, pleomorphic adenoma is its commonest benign tumour, and surgery risks the facial nerve branches running through the gland, while damage to auriculotemporal fibres can cause gustatory sweating."
+  },
+  "sublingual-gland": {
+    "summary": "Smallest of the major salivary glands, a paired predominantly mucous gland in the floor of the mouth that lubricates the mouth through several small ducts.",
+    "location": "It lies in the floor of the mouth, anterior and superior to the submandibular gland, inferior and lateral to the tongue and beneath the sublingual fold of mucous membrane. It is bounded laterally by the mandible and inferolaterally by the mylohyoid muscle.",
+    "structure": "It is the smallest, most diffuse and only unencapsulated major salivary gland. It is a mixed gland with mucous acini predominating and serous demilunes, drained by 8 to 20 small ducts of Rivinus that open on the sublingual fold and a larger sublingual duct of Bartholin that usually joins the submandibular duct to open at the sublingual caruncle.",
+    "function": "It secretes mainly mucous saliva that lubricates the floor of the mouth and tongue and aids mastication, swallowing and speech, contributing a small proportion of total salivary volume.",
+    "details": [
+      ["Type", "Smallest paired major salivary gland, mixed but predominantly mucous and unencapsulated"],
+      ["Ducts", "Several small ducts of Rivinus opening on the sublingual fold and a larger sublingual duct of Bartholin joining the submandibular duct"],
+      ["Blood supply", "Sublingual and submental arteries"],
+      ["Nerve supply", "Parasympathetic secretomotor fibres from the facial nerve via the chorda tympani and submandibular ganglion, and sensory fibres from the lingual nerve"],
+      ["Role", "Produces mucous saliva that lubricates the floor of the mouth"]
+    ],
+    "clinical": "Trauma or obstruction of its ducts can produce a ranula, a bluish mucous swelling in the floor of the mouth, and a plunging ranula may extend through the mylohyoid into the submandibular region."
+  },
+  "submandibular-duct": {
+    "summary": "Duct of the submandibular gland that runs forward in the floor of the mouth to open at the sublingual caruncle and drains submandibular and some sublingual saliva.",
+    "location": "It arises from the deep part of the submandibular gland and runs forwards between the mylohyoid laterally and the hyoglossus and genioglossus medially, passing medial to the sublingual gland to open at the sublingual caruncle beside the frenulum of the tongue.",
+    "structure": "It is about 5 cm long with a thinner wall than the parotid duct. It begins from the deep part of the gland, is related to the lingual nerve, which loops around it, and lies above the hypoglossal nerve on the hyoglossus. It usually receives the larger sublingual duct before opening by a narrow orifice at the sublingual caruncle.",
+    "function": "It drains saliva from the submandibular gland, and some from the sublingual gland, into the floor of the mouth at the sublingual caruncle.",
+    "details": [
+      ["Origin", "Deep part of the submandibular gland"],
+      ["Course", "Runs forwards between mylohyoid and hyoglossus, related to the lingual nerve and lying above the hypoglossal nerve, to open at the sublingual caruncle"],
+      ["Relations", "The lingual nerve loops around the duct, and the sublingual gland lies lateral to its anterior part"],
+      ["Role", "Drains submandibular saliva and some sublingual saliva into the floor of the mouth"]
+    ],
+    "clinical": "It is the salivary duct most often affected by stones, which cause pain and swelling of the submandibular gland at meals, and the duct and lingual nerve are at risk during surgery in the floor of the mouth."
+  },
+  "submandibular-gland": {
+    "summary": "Paired major mixed salivary gland beneath the body of the mandible that produces most of the unstimulated saliva.",
+    "location": "It lies in the submandibular triangle beneath the inferior border of the mandible, wrapping around the posterior free border of the mylohyoid muscle so that its superficial lobe lies in the neck and its deep lobe lies in the floor of the mouth. It is related to the submandibular lymph nodes and to the facial artery and vein.",
+    "structure": "It is a mixed branched tubuloacinar gland with serous acini predominating, enclosed in a capsule from the investing layer of deep cervical fascia. It has a superficial lobe and a smaller deep lobe separated by the mylohyoid muscle, and its duct arises from the deep part and hooks around the posterior border of mylohyoid. Its acini contain serous cells, mucous cells and serous demilunes.",
+    "function": "It secretes about 60 to 67% of unstimulated saliva, containing water, mucins, amylase, lysozyme and immunoglobulin A, through the submandibular duct into the sublingual caruncle to moisten food, aid swallowing and protect the teeth.",
+    "details": [
+      ["Type", "Paired mixed branched tubuloacinar salivary gland, with serous acini predominating"],
+      ["Parts", "Superficial lobe and deep lobe separated by the mylohyoid muscle"],
+      ["Blood supply", "Facial and lingual arteries"],
+      ["Nerve supply", "Parasympathetic secretomotor fibres from the facial nerve via the chorda tympani and submandibular ganglion, and sensory fibres from the lingual nerve"],
+      ["Duct", "Submandibular duct drains the gland into the sublingual caruncle"]
+    ],
+    "clinical": "It is the gland most commonly affected by sialolithiasis and by mumps, and surgical removal risks injury to the marginal mandibular branch of the facial nerve, the lingual nerve and the hypoglossal nerve."
+  },
+  "tongue": {
+    "summary": "Muscular organ of the mouth that moves food for chewing and swallowing, bears taste buds and shapes speech sounds.",
+    "location": "It lies in the floor of the mouth with its oral part, comprising the apex, body and dorsum, in front of the terminal sulcus and its pharyngeal part or base behind it. It is attached to the mandible, hyoid bone, styloid process and soft palate and lies between the teeth and palate above and the mylohyoid and geniohyoid below.",
+    "structure": "It is a muscular hydrostat divided by a fibrous lingual septum, with a dorsal surface covered by specialised mucosa bearing filiform, fungiform, vallate and foliate papillae and taste buds. Its four intrinsic muscles alter its shape and its four extrinsic muscles, genioglossus, hyoglossus, styloglossus and palatoglossus, alter its position. The posterior pharyngeal part contains lymphoid lingual tonsil tissue.",
+    "function": "It manipulates food during mastication, shapes the bolus and initiates swallowing, provides the sense of taste and works with the lips and palate to articulate speech. Its intrinsic and extrinsic muscles produce the precise movements needed for these tasks.",
+    "details": [
+      ["Parts", "Apex, body, root and dorsum, divided into oral anterior two-thirds and pharyngeal posterior one-third by the terminal sulcus"],
+      ["Muscles", "Intrinsic longitudinal, transverse and vertical muscles and extrinsic genioglossus, hyoglossus, styloglossus and palatoglossus"],
+      ["Motor nerve supply", "Hypoglossal nerve to all muscles except palatoglossus, which is supplied by the vagus"],
+      ["Sensory supply", "Lingual nerve for general sensation from the anterior two-thirds, chorda tympani for taste from the anterior two-thirds and glossopharyngeal nerve for general sensation and taste from the posterior one-third"],
+      ["Blood supply", "Lingual artery with contributions from the facial and ascending pharyngeal arteries"]
+    ],
+    "clinical": "Hypoglossal nerve injury makes the tongue deviate toward the side of the lesion and later waste, and squamous cell carcinoma of the lateral border or base of the tongue spreads early to the deep cervical lymph nodes."
+  },
+  "adenohypophysis": {
+    "summary": "Anterior lobe of the pituitary gland, a glandular endocrine structure that synthesises and secretes hormones regulating growth, stress, reproduction, thyroid function and lactation.",
+    "location": "It lies in the sella turcica of the sphenoid bone in the middle cranial fossa, anterior to the neurohypophysis and connected to the hypothalamus by the infundibular stalk. It lies above the sphenoid sinus and below the diaphragma sellae and optic chiasm.",
+    "structure": "It develops from oral ectoderm as an upgrowth of Rathke pouch and consists of the pars distalis, which forms most of the lobe, the pars tuberalis around the stalk and the rudimentary pars intermedia. Its cells include somatotrophs, lactotrophs, corticotrophs, thyrotrophs and gonadotrophs, some chromophils and chromophobes. It receives hypothalamic releasing and inhibiting hormones through the hypophyseal portal system.",
+    "function": "It secretes growth hormone, prolactin, adrenocorticotropic hormone, thyroid-stimulating hormone, luteinising hormone and follicle-stimulating hormone in response to hypothalamic signals, and these hormones are under negative feedback from target gland hormones.",
+    "details": [
+      ["Parts", "Pars distalis, pars tuberalis and pars intermedia"],
+      ["Hormones", "Growth hormone, prolactin, adrenocorticotropic hormone, thyroid-stimulating hormone, luteinising hormone and follicle-stimulating hormone"],
+      ["Blood supply", "Hypophyseal portal veins from the primary capillary plexus at the median eminence, with venous drainage into the cavernous sinus through hypophyseal veins"],
+      ["Nerve supply", "Hypothalamic releasing and inhibiting hormones reach it through portal blood rather than by direct nerve fibres"],
+      ["Origin", "Oral ectoderm of Rathke pouch"]
+    ],
+    "clinical": "Pituitary adenomas may secrete prolactin, growth hormone or corticotropin, and a large anterior pituitary tumour compresses the optic chiasm from below to cause bitemporal hemianopia."
+  },
+  "neurohypophysis": {
+    "summary": "Posterior lobe of the pituitary gland, a neural extension of the hypothalamus that stores and releases oxytocin and vasopressin into the blood.",
+    "location": "It lies in the sella turcica of the sphenoid bone behind the adenohypophysis and is continuous above through the infundibular stalk with the median eminence of the hypothalamus. It lies above the sphenoid sinus and has fenestrated capillaries that allow hormone entry into the blood.",
+    "structure": "It consists of the pars nervosa and the infundibular stalk. It is composed of unmyelinated axons from magnocellular neurosecretory neurons in the paraventricular and supraoptic nuclei of the hypothalamus, supporting pituicytes, neurosecretory Herring bodies and a rich capillary bed. It develops as a downgrowth from the diencephalon and does not synthesise its own hormones.",
+    "function": "It stores and releases oxytocin, which causes uterine contraction and milk ejection, and vasopressin, which increases water reabsorption in the collecting ducts and constricts blood vessels. The hormones are synthesised in the hypothalamus and transported along the axons to be released into the systemic circulation.",
+    "details": [
+      ["Parts", "Pars nervosa and infundibular stalk"],
+      ["Origin", "Neuroectodermal downgrowth from the diencephalon"],
+      ["Hormones", "Oxytocin and vasopressin, synthesised in the paraventricular and supraoptic nuclei of the hypothalamus"],
+      ["Blood supply", "Inferior hypophyseal arteries from the internal carotid artery supplying a capillary plexus that drains into hypophyseal veins"],
+      ["Role", "Stores and releases oxytocin and vasopressin into the systemic circulation"]
+    ],
+    "clinical": "Damage to the hypothalamus or infundibular stalk from trauma or surgery impairs vasopressin release and causes central diabetes insipidus with polyuria and polydipsia, while excessive vasopressin secretion causes hyponatraemia."
+  },
+  "pineal-gland": {
+    "summary": "Small pine-cone-shaped midline endocrine gland of the epithalamus that secretes melatonin to regulate circadian rhythms and sleep-wake cycles.",
+    "location": "It lies in the epithalamus on the posterior wall of the third ventricle, above the superior colliculi of the midbrain tectum and below the splenium of the corpus callosum, between the thalami and attached by the habenular and posterior commissures.",
+    "structure": "It is an unpaired small reddish-grey body shaped like a pine cone, containing pinealocytes and glial interstitial cells in lobules separated by connective tissue septa. It accumulates basophilic calcium phosphate concretions called corpora arenacea or brain sand with age, and as a circumventricular organ its capillaries are permeable. It receives sympathetic innervation through the nervi conarii from the superior cervical ganglion.",
+    "function": "Its pinealocytes synthesise melatonin from serotonin in darkness, controlled by the suprachiasmatic nucleus through the sympathetic pathway, and release it into the blood and cerebrospinal fluid to regulate sleep-wake timing and seasonal rhythms. Light suppresses melatonin production.",
+    "details": [
+      ["Type", "Small unpaired midline endocrine gland of the epithalamus and a circumventricular organ"],
+      ["Cells", "Pinealocytes and glial interstitial cells, with calcified corpora arenacea"],
+      ["Blood supply", "Branches of the medial posterior choroidal arteries and posterior pericallosal branches"],
+      ["Nerve supply", "Sympathetic postganglionic fibres from the superior cervical ganglion through the nervi conarii"],
+      ["Role", "Secretes melatonin to regulate circadian rhythms and sleep-wake cycles"]
+    ],
+    "clinical": "Tumours of the pineal region compress the midbrain tectum and cerebral aqueduct, causing obstructive hydrocephalus and upgaze palsy with light-near dissociation (Parinaud syndrome), and physiological pineal calcification is visible on CT."
+  }
+}

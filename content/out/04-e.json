@@ -1,0 +1,202 @@
+{
+ "longus-capitis-muscle": {
+  "summary": "A deep prevertebral muscle of the neck that flexes the head and upper cervical spine and runs from the cervical transverse processes to the skull base.",
+  "location": "It lies on the anterior aspect of the cervical spine, deep to the prevertebral fascia and behind the pharynx and carotid sheath.",
+  "structure": "It arises by four tendinous slips from the anterior tubercles of the transverse processes of C3 to C6 and converges upward to insert on the inferior surface of the basilar part of the occipital bone.",
+  "function": "Bilateral contraction flexes the head and neck, while unilateral contraction flexes and rotates the head to the same side.",
+  "details": [["Origin", "Anterior tubercles of the transverse processes of C3 to C6"], ["Insertion", "Inferior surface of the basilar part of the occipital bone"], ["Nerve supply", "Branches of the cervical plexus (C1 to C3)"], ["Blood supply", "Ascending pharyngeal and vertebral arteries"], ["Action", "Flexes the head and neck; unilaterally flexes and rotates the head to the same side"]],
+  "clinical": "It is stretched in whiplash injury and lies immediately behind the retropharyngeal space, so it separates the pharynx from the cervical spine."
+ },
+ "longus-colli-muscle": {
+  "summary": "A deep prevertebral muscle on the anterior cervical spine with superior oblique, inferior oblique and vertical parts that flex and stabilise the neck.",
+  "location": "It lies on the anterior surface of the vertebral column from the atlas to the third thoracic vertebra, deep to the prevertebral fascia.",
+  "structure": "Its superior oblique part runs from the anterior tubercles of C3 to C5 to the anterior tubercle of the atlas, its inferior oblique part from the upper thoracic bodies to the C5 and C6 transverse processes, and its vertical part between the lower cervical and upper thoracic bodies and the bodies of C2 to C4.",
+  "function": "It flexes the cervical spine, stabilises the vertebrae during neck movement and checks excessive extension.",
+  "details": [["Origin", "Bodies of T1 to T3 and transverse processes of C3 to C6"], ["Insertion", "Anterior arch of the atlas, bodies of C2 to C4 and transverse processes of C5 and C6"], ["Nerve supply", "Ventral rami of C2 to C6"], ["Blood supply", "Ascending pharyngeal, vertebral and ascending cervical arteries"], ["Action", "Flexes and stabilises the cervical spine"]],
+  "clinical": "It is commonly injured in rear-end whiplash and acute calcific tendinitis of the muscle causes severe neck pain, dysphagia and odynophagia that can mimic retropharyngeal abscess."
+ },
+ "mylohyoid-muscle": {
+  "summary": "A flat suprahyoid muscle forming the floor of the mouth and elevating the hyoid bone and tongue during swallowing.",
+  "location": "It lies in the floor of the mouth deep to the anterior belly of digastric, spanning between the two sides of the mandible and the hyoid bone.",
+  "structure": "It arises from the mylohyoid line on the inner surface of the mandible and inserts into a median raphe and the body of the hyoid bone, forming a muscular sling with its fellow.",
+  "function": "It elevates the floor of the mouth, tongue and hyoid bone during the oral phase of swallowing, and assists in depressing the mandible.",
+  "details": [["Origin", "Mylohyoid line of the mandible"], ["Insertion", "Median raphe and body of the hyoid bone"], ["Nerve supply", "Mylohyoid nerve from the inferior alveolar nerve (mandibular division of the trigeminal nerve)"], ["Blood supply", "Submental and sublingual arteries"], ["Action", "Elevates the floor of the mouth and hyoid bone and assists mandibular depression"]],
+  "clinical": "It forms the anatomical floor of the submandibular and sublingual spaces; infections such as Ludwig angina can spread across these spaces around its posterior border."
+ },
+ "omohyoid-muscle": {
+  "summary": "A two-bellied infrahyoid strap muscle that depresses and retracts the hyoid bone and tenses the lower part of the carotid sheath.",
+  "location": "Its inferior belly lies in the lower posterior triangle of the neck, its intermediate tendon crosses the neck deep to sternocleidomastoid, and its superior belly lies beside the sternohyoid.",
+  "structure": "It arises from the upper border of the scapula near the suprascapular notch, passes through an intermediate tendon held to the clavicle and first rib by a fascial sling, and inserts into the body of the hyoid bone.",
+  "function": "It depresses and retracts the hyoid bone and larynx after swallowing and stabilises the hyoid bone for the action of the suprahyoid muscles.",
+  "details": [["Origin", "Upper border of the scapula near the suprascapular notch"], ["Insertion", "Body of the hyoid bone"], ["Nerve supply", "Ansa cervicalis (C1 to C3)"], ["Blood supply", "Superior and inferior thyroid and transverse cervical arteries"], ["Action", "Depresses and retracts the hyoid bone"]],
+  "clinical": "Its intermediate tendon is a landmark dividing the anterior and posterior triangles and is related to the internal jugular vein and omohyoid fascia during neck dissection."
+ },
+ "platysma": {
+  "summary": "A broad sheet of superficial muscle in the neck that tenses the skin of the neck and draws down the lower lip and angle of the mouth.",
+  "location": "It lies in the superficial fascia of the neck, extending from the upper chest and shoulder up to the lower face and mandible.",
+  "structure": "It arises from the fascia over pectoralis major and deltoid and inserts into the lower border of the mandible and the skin and fascia of the lower face and perioral region, blending with facial muscles.",
+  "function": "It tenses the skin of the neck, assists in depressing the mandible and lower lip and draws the angle of the mouth downward in expressions of tension or fear.",
+  "details": [["Origin", "Fascia over pectoralis major and deltoid"], ["Insertion", "Lower border of the mandible and skin of the lower face"], ["Nerve supply", "Cervical branch of the facial nerve (CN VII)"], ["Blood supply", "Submental and transverse cervical branches of the facial artery and superficial branches of the subclavian artery"], ["Action", "Tenses the neck skin and depresses the lower lip and mandible"]],
+  "clinical": "Its thin sheet lies just deep to the skin and is often cut during neck dissections; platysmal bands become prominent with ageing and are targeted in aesthetic surgery."
+ },
+ "posterior-belly-of-digastric-muscle": {
+  "summary": "The posterior belly of the digastric muscle, a suprahyoid muscle that elevates and retracts the hyoid bone and assists in swallowing.",
+  "location": "It lies in the upper neck deep to the angle of the mandible, running from the mastoid region down to the hyoid bone and forming the lateral boundary of the submandibular triangle.",
+  "structure": "It arises from the mastoid notch of the temporal bone and passes anteroinferiorly to join the intermediate tendon, which perforates stylohyoid and attaches to the hyoid.",
+  "function": "It elevates and retracts the hyoid bone during swallowing and, with the hyoid fixed, assists in depressing the mandible.",
+  "details": [["Origin", "Mastoid notch of the temporal bone"], ["Insertion", "Intermediate tendon attached to the hyoid bone"], ["Nerve supply", "Facial nerve (CN VII)"], ["Blood supply", "Occipital and posterior auricular arteries"], ["Action", "Elevates and retracts the hyoid bone"]],
+  "clinical": "It develops from the second pharyngeal arch and is supplied by the facial nerve, unlike the anterior belly; it is a key landmark for the hypoglossal nerve and carotid bifurcation."
+ },
+ "rectus-anterior-capitis-muscle": {
+  "summary": "A small deep prevertebral muscle of the upper neck, usually called rectus capitis anterior, that flexes the head at the atlanto-occipital joint.",
+  "location": "It lies deep in the upper neck behind the pharynx, on the anterior aspect of the atlas and the atlanto-occipital joint.",
+  "structure": "It arises from the anterior surface of the lateral mass and the root of the transverse process of the atlas and passes upward to insert on the basilar part of the occipital bone.",
+  "function": "It flexes the head at the atlanto-occipital joint and helps stabilise the craniocervical junction.",
+  "details": [["Origin", "Anterior surface of the lateral mass and transverse process of the atlas"], ["Insertion", "Basilar part of the occipital bone"], ["Nerve supply", "Ventral rami of C1 and C2"], ["Blood supply", "Ascending pharyngeal and vertebral arteries"], ["Action", "Flexes the head at the atlanto-occipital joint"]],
+  "clinical": "It is a short deep muscle that is difficult to palpate; it may be involved in whiplash strain and is approached anteriorly in surgery of the craniocervical junction."
+ },
+ "rectus-lateralis-capitis-muscle": {
+  "summary": "A small deep muscle of the upper neck, usually called rectus capitis lateralis, that laterally flexes the head at the atlanto-occipital joint.",
+  "location": "It lies at the side of the atlas, deep in the upper neck between the transverse process of the atlas and the jugular process of the occipital bone.",
+  "structure": "It is a short flat muscle arising from the transverse process of the atlas and inserting into the jugular process of the occipital bone.",
+  "function": "It laterally flexes the head to the same side and stabilises the atlanto-occipital joint.",
+  "details": [["Origin", "Transverse process of the atlas"], ["Insertion", "Jugular process of the occipital bone"], ["Nerve supply", "Ventral rami of C1 and C2"], ["Blood supply", "Vertebral and ascending pharyngeal arteries"], ["Action", "Laterally flexes the head"]],
+  "clinical": "Its name is sometimes reversed in older texts; it is a short stabiliser of the craniocervical junction and lies near the internal jugular vein and lower cranial nerves."
+ },
+ "scalenus-anterior-muscle": {
+  "summary": "A deep lateral neck muscle running from the cervical transverse processes to the first rib, elevating the rib and laterally flexing the neck.",
+  "location": "It lies in the lateral neck deep to sternocleidomastoid, in front of scalenus medius and behind the subclavian vein.",
+  "structure": "It arises from the anterior tubercles of the transverse processes of C3 to C6 and inserts on the scalene tubercle of the first rib.",
+  "function": "It elevates the first rib during forced inspiration and laterally flexes and flexes the cervical spine.",
+  "details": [["Origin", "Anterior tubercles of the transverse processes of C3 to C6"], ["Insertion", "Scalene tubercle of the first rib"], ["Nerve supply", "Ventral rami of C4 to C6"], ["Blood supply", "Ascending cervical and vertebral arteries"], ["Action", "Elevates the first rib and laterally flexes the neck"]],
+  "clinical": "The phrenic nerve descends on its anterior surface and the brachial plexus and subclavian artery pass behind it through the interscalene triangle, making it central to thoracic outlet syndrome and interscalene brachial plexus block."
+ },
+ "scalenus-medius-muscle": {
+  "summary": "The largest of the scalene muscles, running from the cervical transverse processes to the first rib and acting as a lateral flexor of the neck.",
+  "location": "It lies in the lateral neck behind scalenus anterior and in front of levator scapulae, deep to the prevertebral fascia.",
+  "structure": "It arises from the posterior tubercles of the transverse processes of C2 to C7 and inserts on the superior surface of the first rib behind the groove for the subclavian artery.",
+  "function": "It elevates the first rib during inspiration and laterally flexes the cervical spine to the same side.",
+  "details": [["Origin", "Posterior tubercles of the transverse processes of C2 to C7"], ["Insertion", "Superior surface of the first rib behind the subclavian groove"], ["Nerve supply", "Ventral rami of C3 to C8"], ["Blood supply", "Ascending cervical and vertebral arteries"], ["Action", "Elevates the first rib and laterally flexes the neck"]],
+  "clinical": "The brachial plexus and subclavian artery emerge between scalenus anterior and scalenus medius, so hypertrophy or variant bands here can cause neurogenic thoracic outlet syndrome."
+ },
+ "scalenus-posterior-muscle": {
+  "summary": "The smallest and deepest scalene muscle, running from the lower cervical transverse processes to the second rib.",
+  "location": "It lies in the lateral neck behind scalenus medius, deep to the prevertebral fascia and levator scapulae.",
+  "structure": "It arises from the posterior tubercles of the transverse processes of C4 to C6 and inserts on the outer surface of the second rib.",
+  "function": "It elevates the second rib during forced inspiration and assists in lateral flexion of the cervical spine.",
+  "details": [["Origin", "Posterior tubercles of the transverse processes of C4 to C6"], ["Insertion", "Outer surface of the second rib"], ["Nerve supply", "Ventral rami of C6 to C8"], ["Blood supply", "Transverse cervical and ascending cervical arteries"], ["Action", "Elevates the second rib and laterally flexes the neck"]],
+  "clinical": "It is variable in size and may be attached to the first rib as well; it is not usually a primary cause of thoracic outlet syndrome but lies near the brachial plexus roots."
+ },
+ "sternocleidomastoid-muscle": {
+  "summary": "A prominent paired neck muscle from sternum and clavicle to the mastoid process that rotates and flexes the head and neck and elevates the clavicle.",
+  "location": "It runs obliquely across the side of the neck from the sternoclavicular region to the mastoid process, dividing the neck into anterior and posterior triangles.",
+  "structure": "It has a medial sternal head from the manubrium and a lateral clavicular head from the medial third of the clavicle, which unite to insert on the mastoid process and superior nuchal line.",
+  "function": "Unilateral contraction flexes the neck to the same side and rotates the head to the opposite side, while bilateral contraction flexes the neck or helps raise the thoracic cage.",
+  "details": [["Origin", "Anterior surface of the manubrium (sternal head) and medial third of the clavicle (clavicular head)"], ["Insertion", "Mastoid process of the temporal bone and superior nuchal line of the occipital bone"], ["Nerve supply", "Spinal accessory nerve (CN XI) for motor supply, with C2 and C3 for proprioception"], ["Blood supply", "Sternocleidomastoid branches of the occipital and superior thyroid arteries"], ["Action", "Unilaterally flexes the neck and rotates the head to the opposite side; bilaterally flexes the neck and elevates the clavicle"]],
+  "clinical": "The spinal accessory nerve enters its deep surface and is at risk during neck dissection or lymph node biopsy; atrophy produces a webbed neck and weakness of head rotation to the opposite side."
+ },
+ "sternohyoid-muscle": {
+  "summary": "A thin infrahyoid strap muscle from the sternum and clavicle to the hyoid bone that depresses the hyoid bone.",
+  "location": "It lies in the anterior neck superficial to sternothyroid and thyroid gland, just lateral to the midline.",
+  "structure": "It arises from the posterior border of the medial end of the clavicle, the posterior sternoclavicular ligament and the posterior manubrium, and inserts on the lower border of the body of the hyoid bone.",
+  "function": "It depresses the hyoid bone after elevation during swallowing and helps steady the hyoid bone during movements of the tongue and larynx.",
+  "details": [["Origin", "Posterior border of the medial clavicle, posterior sternoclavicular ligament and posterior manubrium"], ["Insertion", "Lower border of the body of the hyoid bone"], ["Nerve supply", "Ansa cervicalis (C1 to C3)"], ["Blood supply", "Superior thyroid and lingual arteries"], ["Action", "Depresses the hyoid bone"]],
+  "clinical": "It lies immediately superficial to the thyroid gland and is retracted in thyroidectomy and tracheostomy; it may be doubled, have accessory slips or be absent."
+ },
+ "sternothyroid-muscle": {
+  "summary": "An infrahyoid muscle deep to sternohyoid that runs from the manubrium to the oblique line of the thyroid cartilage and depresses the larynx.",
+  "location": "It lies in the anterior neck behind the sternohyoid muscle and directly on the lateral lobe of the thyroid gland.",
+  "structure": "It arises from the posterior surface of the manubrium below the origin of sternohyoid and from the first costal cartilage, and inserts on the oblique line of the lamina of the thyroid cartilage.",
+  "function": "It depresses the larynx and hyoid bone after swallowing and stabilises the larynx during vocalisation.",
+  "details": [["Origin", "Posterior surface of the manubrium and first costal cartilage"], ["Insertion", "Oblique line on the lamina of the thyroid cartilage"], ["Nerve supply", "Ansa cervicalis (C1 to C3)"], ["Blood supply", "Superior thyroid artery"], ["Action", "Depresses the larynx and hyoid bone"]],
+  "clinical": "Because it attaches to the thyroid lamina, it limits upward extension of a goitre, so enlargement tends to spread anteriorly or posteriorly."
+ },
+ "stylohyoid-muscle": {
+  "summary": "A slender suprahyoid muscle from the styloid process to the hyoid bone that elevates and retracts the hyoid bone during swallowing.",
+  "location": "It lies in the upper neck anterior and superior to the posterior belly of digastric, deep to the parotid gland and angle of the mandible.",
+  "structure": "It arises from the posterior and lateral surface of the styloid process near its base and inserts on the body of the hyoid bone at its junction with the greater cornu, and is perforated near its insertion by the intermediate tendon of digastric.",
+  "function": "It elevates and retracts the hyoid bone, initiating swallowing by drawing the hyoid posteriorly and superiorly.",
+  "details": [["Origin", "Posterior and lateral surface of the styloid process near its base"], ["Insertion", "Body of the hyoid bone at its junction with the greater cornu"], ["Nerve supply", "Branch of the facial nerve (CN VII)"], ["Blood supply", "Lingual and facial arteries"], ["Action", "Elevates and retracts the hyoid bone"]],
+  "clinical": "It is derived from the second pharyngeal arch, shares facial nerve innervation with the posterior belly of digastric and stylopharyngeus region, and is a landmark near the external carotid artery."
+ },
+ "thyrohyoid-muscle": {
+  "summary": "A small infrahyoid muscle from the thyroid cartilage to the hyoid bone that depresses the hyoid bone and elevates the larynx.",
+  "location": "It lies in the anterior neck over the thyrohyoid membrane, superficial to the laryngeal inlet and deep to the strap muscles, lateral to the midline.",
+  "structure": "It arises from the oblique line on the lamina of the thyroid cartilage and inserts on the lower border of the greater cornu of the hyoid bone, appearing as an upward continuation of sternothyroid.",
+  "function": "It draws the hyoid bone and thyroid cartilage together, depressing the hyoid bone and elevating the larynx, which helps control the shape and tension of the laryngeal inlet during swallowing and sound production.",
+  "details": [["Origin", "Oblique line on the lamina of the thyroid cartilage"], ["Insertion", "Lower border of the greater cornu of the hyoid bone"], ["Nerve supply", "C1 fibres carried with the hypoglossal nerve"], ["Blood supply", "Superior thyroid artery"], ["Action", "Depresses the hyoid bone and elevates the larynx"]],
+  "clinical": "It is the only infrahyoid muscle not supplied by the ansa cervicalis, receiving C1 fibres via the hypoglossal nerve; it is spared in isolated hypoglossal nerve injury distal to that branch."
+ },
+ "ary-epiglottic-part-of-oblique-arytenoid-muscle": {
+  "summary": "The aryepiglottic part of the oblique arytenoid muscle, which runs in the aryepiglottic fold and helps lower the epiglottis during swallowing.",
+  "location": "It lies in the aryepiglottic fold at the lateral margin of the laryngeal inlet, between the apex of the arytenoid cartilage and the epiglottis.",
+  "structure": "It arises from the apex of the arytenoid cartilage and inserts into the lateral border of the epiglottis, supporting the aryepiglottic fold as a continuation of the oblique arytenoid fibres.",
+  "function": "It lowers the epiglottis and draws the aryepiglottic fold medially, helping close the laryngeal inlet during swallowing.",
+  "details": [["Origin", "Apex of the arytenoid cartilage"], ["Insertion", "Border of the epiglottis"], ["Nerve supply", "Recurrent laryngeal nerve (vagus nerve, CN X)"], ["Action", "Lowers the epiglottis and supports the aryepiglottic fold"]],
+  "clinical": "It is one of the intrinsic laryngeal muscles that protect the airway; dysfunction or oedema of the aryepiglottic fold can compromise the laryngeal inlet."
+ },
+ "external-part-of-thyro-arytenoid-muscle": {
+  "summary": "The main external part of the thyro-arytenoid muscle, which adducts the vocal fold and relaxes the vocal ligament.",
+  "location": "It lies on the lateral surface of the larynx, within the thyroid lamina and lateral to the vocal ligament and vocalis muscle.",
+  "structure": "It arises from the angle and internal surface of the thyroid lamina and inserts on the muscular process and lateral border of the arytenoid cartilage, lying external to the vocalis and thyro-epiglottic parts.",
+  "function": "It draws the arytenoid cartilage forward and medially, relaxing the vocal ligament and helping close the glottis.",
+  "details": [["Origin", "Angle and internal surface of the thyroid cartilage lamina"], ["Insertion", "Muscular process and lateral border of the arytenoid cartilage"], ["Nerve supply", "Recurrent laryngeal nerve (vagus nerve, CN X)"], ["Action", "Relaxes the vocal ligament and assists closure of the glottis"]],
+  "clinical": "Weakness contributes to breathy dysphonia, and laryngeal electromyography may sample the thyro-arytenoid muscle in assessing recurrent laryngeal nerve function."
+ },
+ "lateral-crico-arytenoid-muscle": {
+  "summary": "An intrinsic laryngeal muscle from the lateral cricoid cartilage to the arytenoid that adducts the vocal fold and closes the glottis.",
+  "location": "It lies on the lateral aspect of the larynx, deep to the thyroid lamina and above the cricoid arch.",
+  "structure": "It arises from the superior border and lateral external surface of the cricoid arch and inserts on the muscular process of the arytenoid cartilage.",
+  "function": "It pulls the muscular process forward and medially to rotate the arytenoid and adduct the vocal fold, narrowing the rima glottidis for phonation and airway protection.",
+  "details": [["Origin", "Superior border and lateral external surface of the cricoid cartilage"], ["Insertion", "Muscular process of the arytenoid cartilage"], ["Nerve supply", "Recurrent laryngeal nerve (vagus nerve, CN X)"], ["Action", "Adducts the vocal fold and closes the rima glottidis"]],
+  "clinical": "It works with the transverse arytenoid to close the posterior glottis; paralysis from recurrent laryngeal nerve injury causes hoarseness and an incomplete glottic closure."
+ },
+ "oblique-part-of-cricothyroid-muscle": {
+  "summary": "The oblique part of the cricothyroid muscle, which tilts the thyroid cartilage and tenses the vocal fold.",
+  "location": "It lies on the anterolateral aspect of the larynx, with fibres running from the cricoid arch towards the inferior cornu of the thyroid cartilage.",
+  "structure": "It arises from the anterior arch of the cricoid cartilage and passes posterosuperiorly to insert near the inferior horn and lower border of the thyroid lamina, blending with the straight part.",
+  "function": "It draws the thyroid cartilage forward and downward over the cricoid, lengthening and tensing the vocal fold to raise vocal pitch.",
+  "details": [["Origin", "Anterior arch of the cricoid cartilage"], ["Insertion", "Inferior horn and lower border of the thyroid cartilage"], ["Nerve supply", "External laryngeal nerve (superior laryngeal branch of the vagus nerve, CN X)"], ["Action", "Tenses the vocal fold by tilting the thyroid cartilage"]],
+  "clinical": "The cricothyroid is the only intrinsic laryngeal muscle supplied by the external laryngeal nerve, which is at risk during thyroidectomy near the superior thyroid artery."
+ },
+ "posterior-crico-arytenoid-muscle": {
+  "summary": "The only intrinsic laryngeal muscle that abducts the vocal fold, opening the rima glottidis for breathing.",
+  "location": "It lies on the posterior aspect of the larynx on the posterior lamina of the cricoid cartilage, deep to the posterior pharyngeal wall.",
+  "structure": "It arises from the posterior surface of the cricoid lamina and inserts on the muscular process of the arytenoid cartilage, fanning out in a broad triangular arrangement.",
+  "function": "It rotates the arytenoid cartilage laterally to abduct the vocal fold, opening the glottis during inspiration and forced breathing.",
+  "details": [["Origin", "Posterior surface of the lamina of the cricoid cartilage"], ["Insertion", "Muscular process of the arytenoid cartilage"], ["Nerve supply", "Recurrent laryngeal nerve (vagus nerve, CN X)"], ["Action", "Abducts the vocal fold and opens the rima glottidis"]],
+  "clinical": "Bilateral paralysis causes the vocal folds to fall near the midline and can produce stridor and airway obstruction, while unilateral paralysis causes hoarseness."
+ },
+ "straight-part-of-cricothyroid-muscle": {
+  "summary": "The straight part of the cricothyroid muscle, which passes from the cricoid arch to the thyroid lamina and tenses the vocal fold.",
+  "location": "It lies on the anterolateral larynx, lateral to the midline, running obliquely upward from the cricoid arch to the thyroid cartilage.",
+  "structure": "It arises from the anterior arch of the cricoid cartilage and inserts into the lower border of the thyroid lamina, forming the more anterior and vertical portion of cricothyroid.",
+  "function": "It tilts the thyroid cartilage forward and downward on the cricoid, lengthening and tensing the vocal fold to raise pitch.",
+  "details": [["Origin", "Anterior arch of the cricoid cartilage"], ["Insertion", "Lower border of the lamina of the thyroid cartilage"], ["Nerve supply", "External laryngeal nerve (superior laryngeal branch of the vagus nerve, CN X)"], ["Action", "Tenses the vocal fold by tilting the thyroid cartilage"]],
+  "clinical": "The cricothyroid and its straight part are assessed in laryngeal electromyography and are vulnerable to external laryngeal nerve injury during thyroid surgery."
+ },
+ "thyro-epiglottic-part-of-thyro-arytenoid-muscle": {
+  "summary": "The thyro-epiglottic part of the thyro-arytenoid muscle, which runs from the thyroid lamina to the epiglottis and helps lower the epiglottis.",
+  "location": "It lies within the larynx between the internal surface of the thyroid cartilage and the epiglottis and quadrangular membrane.",
+  "structure": "It arises from the internal surface of the thyroid cartilage and passes upward and medially to insert on the epiglottis and quadrangular membrane, forming the upper part of the thyro-arytenoid complex.",
+  "function": "It depresses the epiglottis and draws the aryepiglottic folds medially, helping protect the laryngeal inlet during swallowing.",
+  "details": [["Origin", "Internal surface of the thyroid cartilage"], ["Insertion", "Epiglottis and quadrangular membrane"], ["Nerve supply", "Recurrent laryngeal nerve (vagus nerve, CN X)"], ["Action", "Depresses the epiglottis and narrows the laryngeal inlet"]],
+  "clinical": "It is one of the intrinsic muscles protecting the airway; its action complements the aryepiglottic part of the oblique arytenoid during swallowing."
+ },
+ "transverse-arytenoid-muscle": {
+  "summary": "A single intrinsic laryngeal muscle connecting the two arytenoid cartilages that closes the posterior glottis.",
+  "location": "It lies on the posterior aspect of the larynx, filling the concavity between the two arytenoid cartilages.",
+  "structure": "It arises from the posterior surface and lateral border of one arytenoid cartilage and inserts into the corresponding parts of the opposite cartilage, with transverse and oblique fibres blended with the oblique arytenoid.",
+  "function": "It approximates the arytenoid cartilages and closes the posterior part of the rima glottidis during phonation and swallowing.",
+  "details": [["Origin", "Posterior surface and lateral border of one arytenoid cartilage"], ["Insertion", "Posterior surface and lateral border of the opposite arytenoid cartilage"], ["Nerve supply", "Recurrent laryngeal nerve (vagus nerve, CN X), bilaterally"], ["Action", "Approximates the arytenoid cartilages and closes the posterior glottis"]],
+  "clinical": "Its electromyographic activity can be monitored during thyroidectomy to help confirm recurrent laryngeal nerve function."
+ },
+ "inferior-pharyngeal-constrictor": {
+  "summary": "The lowest and thickest pharyngeal constrictor, with thyropharyngeal and cricopharyngeal parts that propel food into the oesophagus and form the upper oesophageal sphincter.",
+  "location": "It lies in the lower posterior and lateral wall of the pharynx, behind the larynx and thyroid gland, from the thyroid and cricoid cartilages to the pharyngeal raphe.",
+  "structure": "Its thyropharyngeal part arises from the oblique line of the thyroid lamina and its cricopharyngeal part from the cricoid arch; the fibres sweep backward to insert into the median pharyngeal raphe, with the cricopharyngeal fibres passing horizontally as a sphincter.",
+  "function": "It contracts sequentially during swallowing to push the bolus into the oesophagus, and the cricopharyngeus maintains tonic closure of the upper oesophageal sphincter between swallows.",
+  "details": [["Origin", "Oblique line of the thyroid cartilage and cricoid cartilage"], ["Insertion", "Median pharyngeal raphe"], ["Nerve supply", "Pharyngeal plexus from the vagus nerve (CN X), with recurrent laryngeal fibres to the cricopharyngeal part"], ["Blood supply", "Inferior thyroid and ascending pharyngeal arteries"], ["Action", "Constricts the pharynx during swallowing and closes the upper oesophageal sphincter"]],
+  "clinical": "Weakness between thyropharyngeus and cricopharyngeus at Killian's dehiscence predisposes to a pharyngeal pouch (Zenker diverticulum), and cricopharyngeal dysfunction causes dysphagia."
+ }
+}

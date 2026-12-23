@@ -1,0 +1,310 @@
+{
+  "superior-mesenteric-artery": {
+    "summary": "Feeds the midgut: this large branch of the abdominal aorta supplies the small bowel from the lower duodenum to the distal two thirds of the transverse colon.",
+    "location": "It arises from the front of the abdominal aorta just below the celiac trunk, at the level of the upper part of the first lumbar vertebra. Its root crosses in front of the third part of the duodenum and the left renal vein.",
+    "structure": "After leaving the aorta it passes downward and forward behind the neck of the pancreas and the splenic vein, then runs down between the layers of the mesentery to the right of its companion vein. Its branches form chains of arcades along the gut, joined along the colon by a marginal artery completed by branches of the inferior mesenteric artery.",
+    "function": "It carries oxygenated blood to the small intestine and the caecum, appendix, ascending colon and proximal two thirds of the transverse colon, and also supplies the lower part of the head of the pancreas.",
+    "details": [
+      ["Origin", "Anterior surface of the abdominal aorta, just below the celiac trunk"],
+      ["Course", "Passes behind the neck of the pancreas and the splenic vein, then descends between the layers of the mesentery"],
+      ["Branches", "Inferior pancreaticoduodenal, jejunal and ileal, ileocolic, right colic and middle colic arteries"],
+      ["Supplies", "Small intestine, caecum and appendix, ascending colon, proximal two thirds of the transverse colon and part of the pancreatic head"]
+    ],
+    "clinical": "Sudden blockage of this artery starves the small bowel of blood and is a surgical emergency with a high death rate. The artery can also pinch the third part of the duodenum or the left renal vein against the aorta."
+  },
+  "superior-phrenic-arteries": {
+    "summary": "Small paired arteries from the lower chest aorta that feed the upper and back part of the diaphragm.",
+    "location": "They arise from the back and sides of the lower thoracic aorta above the diaphragm and run to the upper surface of the muscle behind the pericardium.",
+    "structure": "Each is a slender vessel that spreads over the posterior part of the diaphragmatic surface. They join up with the musculophrenic and pericardiacophrenic arteries around the muscle.",
+    "function": "They deliver oxygenated blood to the posterior fibres of the diaphragm, sharing this territory with the other arteries of the muscle.",
+    "details": [
+      ["Origin", "Lower part of the thoracic aorta"],
+      ["Course", "Short course upward and laterally to the upper surface of the diaphragm"],
+      ["Branches", "Small branches to the posterior diaphragm and the overlying pleura"],
+      ["Supplies", "Posterior part of the diaphragm"]
+    ],
+    "clinical": ""
+  },
+  "supra-orbital-artery": {
+    "summary": "A branch of the ophthalmic artery that climbs through the brow to feed the forehead and the front of the scalp.",
+    "location": "It runs forward through the orbit above the eye, then leaves the skull through the supraorbital notch or foramen in the upper rim of the orbit, a little lateral to the midline of the brow.",
+    "structure": "Within the orbit it travels above the levator palpebrae superioris with the supraorbital nerve. On the forehead it splits into superficial branches that run in the frontalis muscle and deeper branches on the pericranium.",
+    "function": "It supplies the skin and muscles of the forehead and the anterior scalp, and links up with the supratrochlear and superficial temporal arteries.",
+    "details": [
+      ["Origin", "Ophthalmic artery, within the orbit"],
+      ["Course", "Passes forward above the eye and leaves the skull through the supraorbital notch or foramen"],
+      ["Branches", "Superficial and deep branches on the forehead, running with the supraorbital nerve"],
+      ["Supplies", "Skin and muscles of the forehead and the front of the scalp"]
+    ],
+    "clinical": "The artery marks the point where the supraorbital nerve reaches the forehead, so it is felt for when blocking that nerve before forehead surgery."
+  },
+  "supratrochlear-artery": {
+    "summary": "A terminal branch of the ophthalmic artery that rises over the brow to feed the skin and muscle of the medial forehead.",
+    "location": "It leaves the orbit at the supratrochlear notch on the medial part of the upper orbital rim, close to the trochlea of the superior oblique muscle.",
+    "structure": "It passes forward in the superomedial orbit medial to the trochlear nerve, then ascends on the forehead beside the supratrochlear nerve. It joins up with the supraorbital artery and with the matching vessel of the opposite side.",
+    "function": "It supplies the skin and frontalis muscle of the medial forehead, together with the adjacent scalp and pericranium.",
+    "details": [
+      ["Origin", "Ophthalmic artery, near the trochlea of the superior oblique muscle"],
+      ["Course", "Passes forward and upward through the superomedial orbit, then climbs the forehead"],
+      ["Branches", "Branches to the frontalis muscle, forehead skin and pericranium"],
+      ["Supplies", "Medial forehead and the adjacent scalp"]
+    ],
+    "clinical": "The paramedian forehead flap used in nasal reconstruction is raised on this artery as its blood supply, so the vessel is planned before the flap is cut."
+  },
+  "temporal-branches-of-middle-cerebral-artery": {
+    "summary": "Cortical branches of the middle cerebral artery that spread over the side and underside of the temporal lobe.",
+    "location": "They fan out from the middle cerebral artery as it runs through the lateral sulcus, then emerge on the outer surface of the temporal lobe.",
+    "structure": "Several branches leave the main stem within the lateral sulcus and run backward and downward over the temporal gyri. They anastomose with branches of the posterior cerebral artery on the lower surface of the lobe.",
+    "function": "They feed the temporal cortex concerned with hearing, language comprehension and memory, on the side of the brain that handles language in most people.",
+    "details": [
+      ["Origin", "Middle cerebral artery, within the lateral sulcus"],
+      ["Course", "Run outward and backward over the lateral and inferior surfaces of the temporal lobe"],
+      ["Supplies", "Lateral temporal cortex and the underlying white matter"]
+    ],
+    "clinical": "Blockage of one of these branches causes a stroke in the temporal lobe, which on the dominant side can disturb the understanding of speech."
+  },
+  "temporo-occipital-branch": {
+    "summary": "A name for the cortical vessel that feeds the junction of the temporal and occipital lobes; texts differ on which artery it belongs to.",
+    "location": "It lies on the lateral and lower surface of the brain where the temporal lobe meets the occipital lobe, just beneath the pia mater.",
+    "structure": "It runs over the cortical surface and gives branches that dip into the sulci. Some texts call it a branch of the middle cerebral artery and others part of the posterior cerebral artery, so the name marks a territory rather than one fixed stem.",
+    "function": "It feeds the cortex at the temporo-occipital junction, where what is seen is matched with what is recognised.",
+    "details": [
+      ["Origin", "Cortical branch of the middle or posterior cerebral artery, depending on the nomenclature used"],
+      ["Course", "Runs over the cortical surface at the junction of the temporal and occipital lobes"],
+      ["Supplies", "Cortex of the temporo-occipital junction"]
+    ],
+    "clinical": ""
+  },
+  "thoracic-aorta": {
+    "summary": "The part of the aorta that runs through the chest, carrying oxygenated blood to the chest wall, lungs and upper abdominal organs.",
+    "location": "It begins at the lower border of the fourth thoracic vertebra, where the aortic arch ends, and descends in the posterior mediastinum to the aortic hiatus of the diaphragm in front of the twelfth thoracic vertebra.",
+    "structure": "At its start it lies to the left of the vertebral column and moves towards the midline as it descends, ending directly in front of the spine. The oesophagus crosses in front of it just above the diaphragm, and the azygos vein and thoracic duct lie to its right.",
+    "function": "It carries blood to the chest wall, the upper surface of the diaphragm, the oesophagus and the bronchi, and sends posterior intercostal arteries to the spinal cord and back.",
+    "details": [
+      ["Origin", "Continuation of the aortic arch at the lower border of the fourth thoracic vertebra"],
+      ["Course", "Descends through the posterior mediastinum to the aortic hiatus of the diaphragm"],
+      ["Branches", "Posterior intercostal and subcostal arteries, bronchial, oesophageal and superior phrenic arteries"],
+      ["Supplies", "Chest wall, spinal cord, lungs, oesophagus and the posterior diaphragm"]
+    ],
+    "clinical": "Rupture of a thoracic aortic aneurysm, or of the vessel after blunt chest injury, is often fatal before treatment can start. The aorta is also clamped here during open repair of a thoracic aneurysm."
+  },
+  "transverse-facial-artery": {
+    "summary": "A branch of the superficial temporal artery that crosses the cheek to feed the parotid gland, the masseter and the overlying skin.",
+    "location": "It runs forward across the side of the face on the masseter muscle, between the lower border of the zygomatic arch above and the parotid duct below.",
+    "structure": "It is given off inside the parotid gland before the superficial temporal artery leaves the gland, and divides into several branches as it crosses the cheek. It is accompanied by one or two branches of the facial nerve.",
+    "function": "It supplies the parotid gland and its duct, the masseter and the skin of the cheek, and links up with branches of the facial and maxillary arteries.",
+    "details": [
+      ["Origin", "Superficial temporal artery, within the parotid gland"],
+      ["Course", "Crosses the masseter below the zygomatic arch, with branches of the facial nerve"],
+      ["Branches", "Branches to the parotid gland and duct, the masseter and the cheek skin"],
+      ["Supplies", "Parotid region, masseter muscle and the skin of the cheek"]
+    ],
+    "clinical": "The vessel is a landmark over the masseter during parotid surgery, and cutting it or its accompanying facial nerve branches is a risk when the gland is removed."
+  },
+  "anterior-inferior-cerebellar-artery": {
+    "summary": "One of the three paired arteries feeding the cerebellum, supplying the front of its underside and the lower part of the pons.",
+    "location": "It arises from the lower part of the basilar artery at the junction of the medulla and the pons and runs backward and laterally towards the cerebellopontine angle.",
+    "structure": "Its course varies, but it usually loops toward the internal auditory meatus, where it commonly gives the labyrinthine artery to the inner ear. It ends on the anteroinferior surface of the cerebellum, where it joins with the other cerebellar arteries.",
+    "function": "It feeds the flocculus, the middle cerebellar peduncle and the lower lateral part of the pons, and in most people supplies the inner ear.",
+    "details": [
+      ["Origin", "Basilar artery, at the junction of the medulla and the pons"],
+      ["Course", "Runs backward and laterally toward the internal auditory meatus and the front of the cerebellum"],
+      ["Branches", "Labyrinthine artery in most people, pontine branches and cerebellar branches"],
+      ["Supplies", "Anteroinferior cerebellum, flocculus, middle cerebellar peduncle and the lower lateral pons"]
+    ],
+    "clinical": "Blockage causes a lateral pontine stroke with vertigo, numbness of the face, weakness of the face and hearing loss on the same side as the blocked artery."
+  },
+  "basilar-artery": {
+    "summary": "A single midline artery formed by the two vertebral arteries that supplies the brainstem, the cerebellum and the back of the brain.",
+    "location": "It lies in a shallow groove on the front of the pons, ascending from the junction of the medulla and pons to the junction of the pons and midbrain.",
+    "structure": "It is formed where the two vertebral arteries join between the abducens nerves and ends by dividing into the two posterior cerebral arteries. Along its length it gives off many pontine arteries, and near each end the cerebellar arteries.",
+    "function": "It carries blood to the pons and the cerebellum and, through the posterior cerebral arteries, to the occipital and lower temporal lobes.",
+    "details": [
+      ["Origin", "Union of the two vertebral arteries at the junction of the medulla and pons"],
+      ["Course", "Ascends in the basilar sulcus on the front of the pons"],
+      ["Branches", "Pontine arteries, anterior inferior cerebellar and superior cerebellar arteries, and the two posterior cerebral arteries"],
+      ["Supplies", "Pons, cerebellum, midbrain and the posterior part of the cerebrum"]
+    ],
+    "clinical": "Blockage of the basilar artery can produce locked-in syndrome, in which the patient is conscious but unable to move or speak apart from the eyes."
+  },
+  "lateral-occipital-artery": {
+    "summary": "The outer terminal branch of the posterior cerebral artery, feeding the underside of the occipital lobe and the back of the temporal lobe.",
+    "location": "It runs laterally from the end of the posterior cerebral artery over the basal surface of the brain, on the occipital and posterior temporal cortex.",
+    "structure": "It divides into anterior, middle and posterior inferior temporal branches that spread over the tentorial surface of the lobe, with smaller branches dipping into the sulci.",
+    "function": "It supplies the visual and temporal cortex on the underside of the brain.",
+    "details": [
+      ["Origin", "Posterior cerebral artery, as its lateral terminal branch"],
+      ["Course", "Runs laterally over the basal surface of the occipital and posterior temporal lobes"],
+      ["Branches", "Anterior, middle and posterior inferior temporal branches"],
+      ["Supplies", "Basal surface of the occipital lobe and the posterior part of the temporal lobe"]
+    ],
+    "clinical": "Stroke in its territory can leave central vision intact while making it hard to recognise familiar faces and objects."
+  },
+  "lateral-pontine-branches-of-basilar-artery": {
+    "summary": "Small arteries leaving the sides of the basilar artery to feed the lateral part of the pons.",
+    "location": "They arise along the length of the basilar artery where it rests on the front of the pons, and enter the brainstem at the side of the pontine groove.",
+    "structure": "These are short circumferential and perforating branches that run around the side of the pons and pierce its surface. Their number and size vary from person to person.",
+    "function": "They feed the lateral pons, including fibre tracts passing through it and part of the middle cerebellar peduncle.",
+    "details": [
+      ["Origin", "Sides of the basilar artery along its course over the pons"],
+      ["Course", "Run laterally around the surface of the pons and enter its substance"],
+      ["Supplies", "Lateral pons and the adjacent middle cerebellar peduncle"]
+    ],
+    "clinical": "Blockage of one of these small vessels causes a lacunar stroke in the pons, which may appear as weakness or clumsiness of a limb on the opposite side."
+  },
+  "medial-occipital-artery": {
+    "summary": "The inner terminal branch of the posterior cerebral artery, feeding the medial surface of the occipital lobe where vision is processed.",
+    "location": "It runs backward over the medial surface of the occipital lobe, above and below the calcarine sulcus.",
+    "structure": "Its main divisions are the calcarine artery, which reaches the cuneus and lingual gyrus, and the parieto-occipital artery, and some texts treat these as branches rather than parts of the vessel itself.",
+    "function": "It supplies the primary visual cortex around the calcarine sulcus.",
+    "details": [
+      ["Origin", "Posterior cerebral artery, as its medial terminal branch"],
+      ["Course", "Runs backward over the medial surface of the occipital lobe"],
+      ["Branches", "Calcarine and parieto-occipital arteries"],
+      ["Supplies", "Cuneus, lingual gyrus and the primary visual cortex"]
+    ],
+    "clinical": "Blockage of the calcarine branch causes loss of the opposite half of the visual field in both eyes, known as homonymous hemianopia."
+  },
+  "medial-pontine-branches-of-basilar-artery": {
+    "summary": "Small arteries given off the front of the basilar artery that feed the medial part of the pons.",
+    "location": "They arise from the front and sides of the basilar artery in the groove on the ventral pons and enter the brainstem near the midline.",
+    "structure": "These are short paramedian perforating vessels of varying number that pass straight into the substance of the pons.",
+    "function": "They feed the medial pons, including the corticospinal tracts that carry movement signals from the cortex toward the spinal cord.",
+    "details": [
+      ["Origin", "Front and sides of the basilar artery along the pons"],
+      ["Course", "Short perforating branches that run straight into the medial pons"],
+      ["Supplies", "Medial pons, corticospinal tracts and pontine nuclei"]
+    ],
+    "clinical": "A small infarct in their territory can cause pure motor weakness of the opposite side of the body."
+  },
+  "parieto-occipital-artery": {
+    "summary": "A branch of the medial occipital artery that climbs the parieto-occipital sulcus to feed the cuneus and the back of the precuneus.",
+    "location": "It lies on the medial surface of the brain in the parieto-occipital sulcus, which separates the precuneus above from the cuneus below.",
+    "structure": "It arises near the start of the medial occipital artery and ascends in the depth of the sulcus, dividing into small branches to the cortex on either side.",
+    "function": "It supplies the upper part of the cuneus and a posterior part of the precuneus, areas that help combine vision with an awareness of position.",
+    "details": [
+      ["Origin", "Medial occipital artery, a branch of the posterior cerebral artery"],
+      ["Course", "Ascends in the parieto-occipital sulcus on the medial surface of the brain"],
+      ["Supplies", "Upper cuneus and the posterior part of the precuneus"]
+    ],
+    "clinical": ""
+  },
+  "posterior-cerebral-artery": {
+    "summary": "The artery of the back of the brain, arising where the basilar artery splits and feeding the occipital lobe, the underside of the temporal lobe and the thalamus.",
+    "location": "It begins at the upper end of the basilar artery at the junction of the pons and midbrain and winds around the cerebral peduncle to reach the lower surface of the brain.",
+    "structure": "Its branches fall into central perforating branches to the thalamus and midbrain, choroidal branches, and cortical branches over the occipital and temporal lobes. It links with the internal carotid system through the posterior communicating artery.",
+    "function": "It supplies the visual cortex, the thalamus and the memory-related cortex on the underside of the temporal lobe.",
+    "details": [
+      ["Origin", "Terminal bifurcation of the basilar artery"],
+      ["Course", "Winds around the cerebral peduncle and runs back over the tentorial surface of the temporal and occipital lobes"],
+      ["Branches", "Thalamoperforating and thalamogeniculate arteries, posterior choroidal arteries and temporal and occipital cortical branches"],
+      ["Supplies", "Occipital lobe, lower temporal lobe, thalamus, midbrain and the choroid plexus of the third and lateral ventricles"]
+    ],
+    "clinical": "Blockage causes a stroke of the occipital lobe with loss of the opposite half of the visual field, and involvement of the thalamic branches may cause severe pain or sensory loss."
+  },
+  "posterior-inferior-cerebellar-artery": {
+    "summary": "The largest branch of the vertebral artery, feeding the lower back part of the cerebellum, the upper spinal cord and the side of the medulla.",
+    "location": "It arises from the vertebral artery just before the two vertebral arteries join and winds backward around the upper part of the medulla oblongata.",
+    "structure": "It passes between the origins of the vagus and accessory nerves and over the inferior cerebellar peduncle to the underside of the cerebellum, where it divides into medial and lateral branches. It also supplies the choroid plexus of the fourth ventricle.",
+    "function": "It feeds the inferior surface of the cerebellum, the choroid plexus of the fourth ventricle and the lateral part of the medulla.",
+    "details": [
+      ["Origin", "Vertebral artery, just before it joins its fellow"],
+      ["Course", "Winds back around the medulla between the vagus and accessory nerves to the undersurface of the cerebellum"],
+      ["Branches", "Medial and lateral terminal branches and choroidal branches to the fourth ventricle"],
+      ["Supplies", "Inferior cerebellum, choroid plexus of the fourth ventricle and the lateral medulla"]
+    ],
+    "clinical": "Blockage causes lateral medullary syndrome, with difficulty swallowing, hoarseness, loss of pain and temperature sense on one side of the face and the opposite side of the body, and unsteadiness."
+  },
+  "superior-cerebellar-artery": {
+    "summary": "A branch of the upper basilar artery that wraps around the brainstem to feed the top of the cerebellum and part of the midbrain.",
+    "location": "It arises just below where the basilar artery divides and passes laterally beneath the oculomotor nerve and around the cerebral peduncle.",
+    "structure": "As it winds around the upper brainstem it lies close to the trochlear nerve and the tentorium, then divides over the upper surface of the cerebellum. It also sends branches to the pineal body and the roof of the third ventricle.",
+    "function": "It supplies the superior cerebellar peduncle, the upper cerebellum and the tectum of the midbrain.",
+    "details": [
+      ["Origin", "Basilar artery, just below its terminal bifurcation"],
+      ["Course", "Passes laterally around the cerebral peduncle, just below the oculomotor nerve"],
+      ["Branches", "Cerebellar branches and small branches to the pineal body, superior medullary velum and tela choroidea"],
+      ["Supplies", "Upper cerebellum, cerebellar peduncles and the midbrain tectum"]
+    ],
+    "clinical": "When it presses on the trigeminal nerve at the brainstem it can cause trigeminal neuralgia, and its blockage produces a cerebellar stroke with headache and unsteadiness."
+  },
+  "vertebral-artery": {
+    "summary": "One of the paired arteries that rise through the neck to join and form the basilar artery, feeding the brainstem, cerebellum and upper spinal cord.",
+    "location": "It usually arises from the subclavian artery behind the scalenus anterior and climbs through the transverse foramina of the upper six cervical vertebrae before entering the skull through the foramen magnum.",
+    "structure": "After crossing the posterior arch of the atlas and passing through the suboccipital triangle it pierces the dura and joins its fellow to form the basilar artery. It gives off spinal and meningeal branches and the posterior inferior cerebellar artery.",
+    "function": "It carries blood to the upper spinal cord, brainstem and cerebellum and, through the basilar and posterior cerebral arteries, to the back of the brain.",
+    "details": [
+      ["Origin", "Posterosuperior aspect of the subclavian artery"],
+      ["Course", "Ascends through the transverse foramina of the cervical vertebrae, loops over the posterior arch of the atlas and enters the skull through the foramen magnum"],
+      ["Branches", "Spinal branches, meningeal branches, the anterior spinal artery and the posterior inferior cerebellar artery"],
+      ["Supplies", "Upper spinal cord, medulla, cerebellum and, through the basilar system, the posterior cerebrum"]
+    ],
+    "clinical": "Its loop over the atlas leaves it open to injury during neck manipulation or fractures of the upper cervical spine, and tearing of the vessel wall is a recognised cause of stroke in young adults."
+  },
+  "accessory-hemi-azygos-vein": {
+    "summary": "A vein on the left chest wall that drains the middle intercostal spaces and empties into the azygos system.",
+    "location": "It descends on the left side of the vertebral column in the posterior mediastinum, behind the aorta and oesophagus, then crosses to the right side of the spine.",
+    "structure": "It is formed by the union of the left posterior intercostal veins of the middle of the thorax. Its pattern varies: it may join the hemiazygos vein or cross over to open directly into the azygos vein.",
+    "function": "It drains blood from the middle left intercostal spaces back toward the heart through the azygos system.",
+    "details": [
+      ["Drains", "Left posterior intercostal veins of the middle of the thorax"],
+      ["Drains into", "Azygos vein, either directly or through the hemiazygos vein"]
+    ],
+    "clinical": "It forms part of the collateral route that returns blood to the heart when the venae cavae are obstructed, and it can bleed during surgery on the thoracic spine or aorta."
+  },
+  "angular-vein": {
+    "summary": "The upper end of the facial vein at the side of the nose, draining the inner corner of the eye and the nearby skin.",
+    "location": "It runs obliquely downward beside the nose at the medial corner of the eye, formed where the supratrochlear and supraorbital veins meet.",
+    "structure": "Above, it joins the supraorbital vein to form the superior ophthalmic vein, which carries blood back through the orbit to the cavernous sinus. Below, it receives the lateral nasal and inferior palpebral veins and continues as the facial vein.",
+    "function": "It drains blood from the medial canthus, the side of the nose and the upper lip.",
+    "details": [
+      ["Drains", "Medial corner of the eye, the side of the nose and the upper lip"],
+      ["Drains into", "Facial vein, continuing downward toward the internal jugular vein"]
+    ],
+    "clinical": "Because its connections with the orbit have no valves, infection at the side of the nose can spread back to the cavernous sinus and cause clotting there."
+  },
+  "anterior-circumflex-humeral-vein": {
+    "summary": "A vein that loops around the front of the upper humerus to drain the shoulder region.",
+    "location": "It runs around the front of the surgical neck of the humerus with the anterior circumflex humeral artery, deep to the deltoid and pectoralis major muscles.",
+    "structure": "It is a short vessel that begins in the muscles around the shoulder joint and curves around the bone, where it communicates with the posterior circumflex humeral vein.",
+    "function": "It drains the front of the shoulder, including the upper humerus and the capsule of the shoulder joint.",
+    "details": [
+      ["Drains", "Front of the shoulder, upper humerus and shoulder joint capsule"],
+      ["Drains into", "Axillary vein"]
+    ],
+    "clinical": "Fracture of the surgical neck of the humerus can tear this vein and the artery beside it, causing bleeding into the shoulder."
+  },
+  "anterior-division-of-retromandibular-vein": {
+    "summary": "The forward-running half of the retromandibular vein, which joins the facial vein to form the common facial vein.",
+    "location": "It descends in the lower part of the parotid gland in front of the ear, over the external carotid artery and beneath the facial nerve.",
+    "structure": "The retromandibular vein splits into an anterior and a posterior division low in the parotid gland. The anterior division passes forward and meets the facial vein just behind the angle of the mandible.",
+    "function": "It returns blood from the deeper parts of the face and the parotid region toward the internal jugular vein.",
+    "details": [
+      ["Drains", "Deep face and parotid region, received from the retromandibular vein"],
+      ["Drains into", "Facial vein, forming the common facial vein that empties into the internal jugular vein"]
+    ],
+    "clinical": "Its position inside the parotid gland puts it at risk during parotid surgery, and it can be cut when the gland is removed."
+  },
+  "anterior-intercavernous-sinus": {
+    "summary": "A small channel crossing the midline in front of the pituitary gland, linking the two cavernous sinuses.",
+    "location": "It runs across the midline in front of the pituitary gland, within the cavernous sinus region on either side of the sella turcica.",
+    "structure": "With its posterior counterpart it encircles the pituitary gland, forming a venous ring around it. It is usually the larger of the two intercavernous sinuses, and one or other may be absent.",
+    "function": "It equalises blood flow between the two cavernous sinuses.",
+    "details": [
+      ["Drains", "Cavernous sinus on each side, across the midline"],
+      ["Drains into", "Cavernous sinuses, forming a venous circle around the pituitary gland"]
+    ],
+    "clinical": "A pituitary tumour growing through the wall of the cavernous sinus may involve this channel, and clot can spread along it from one cavernous sinus to the other."
+  },
+  "anterior-jugular-vein": {
+    "summary": "A superficial vein draining the front of the neck, usually paired and often joined above the sternum by a venous arch.",
+    "location": "It begins near the hyoid bone by the confluence of small veins from the submandibular region and descends between the midline and the front edge of the sternocleidomastoid muscle.",
+    "structure": "At the root of the neck it passes deep to the sternocleidomastoid to open into the external jugular vein or, in some people, the subclavian vein. Just above the sternum the two veins are linked by the jugular venous arch.",
+    "function": "It drains the skin and superficial fascia over the front of the thyroid gland and the upper chest.",
+    "details": [
+      ["Drains", "Skin and superficial tissues of the front of the neck, with small laryngeal and thyroid tributaries"],
+      ["Drains into", "External jugular vein or, in some people, the subclavian vein"]
+    ],
+    "clinical": "It varies greatly in size and may be duplicated, and it can be cut during a tracheostomy, so a midline incision is used to keep clear of it."
+  }
+}
