@@ -18,20 +18,20 @@ const common = (name: string) => COMMON.filter(([r]) => r.test(name)).map(c => c
 
 interface Entry { part: Part; name: string; common: string; own: string; hay: string }
 
-export function searchBox(on: { choose: (id: string) => void; active: (yes: boolean) => void }) {
+export function searchBox(on: { choose: (id: string) => void }) {
   const input = el('input', {
     type: 'search', id: 'search', placeholder: 'Search structures', autocomplete: 'off', spellcheck: 'false', role: 'combobox',
     'aria-expanded': 'false', 'aria-controls': 'results', 'aria-autocomplete': 'list', 'aria-label': 'Search structures by name or Latin name',
   })
   const count = el('p', { class: 'note', role: 'status' })
   const list = el('ul', { id: 'results', role: 'listbox', 'aria-label': 'Search results' })
-  const results = el('div', { class: 'pane results', hidden: true }, count, list)
-  const root = el('div', { class: 'search' }, icon('search'), input, el('kbd', { text: '/', 'aria-hidden': 'true' }))
+  const results = el('div', { class: 'results', hidden: true }, count, list)
+  const root = el('div', { class: 'search', role: 'search' }, icon('search'), input, el('kbd', { text: '/', 'aria-hidden': 'true' }), results)
   let entries: Entry[] = [], shown: Part[] = [], cursor = -1, labels = new Map<string, string>()
 
   const run = () => {
     const q = fold(input.value), words = q.split(' ').filter(Boolean), open = words.length > 0
-    results.hidden = !open; input.setAttribute('aria-expanded', String(open)); on.active(open); cursor = -1; input.removeAttribute('aria-activedescendant')
+    results.hidden = !open; input.setAttribute('aria-expanded', String(open)); cursor = -1; input.removeAttribute('aria-activedescendant')
     if (!open) return
     const scored: [number, Entry][] = []
     for (const e of entries) {
@@ -63,8 +63,12 @@ export function searchBox(on: { choose: (id: string) => void; active: (yes: bool
     if (e.key === 'ArrowUp') { e.preventDefault(); move(cursor < 0 ? shown.length - 1 : cursor - 1) }
     if (e.key === 'Enter') { e.preventDefault(); choose(Math.max(0, cursor)) }
   })
+  // Results leave when attention moves elsewhere, and come back with the words still there.
+  root.addEventListener('focusout', e => { if (!root.contains(e.relatedTarget as Node | null)) { results.hidden = true; input.setAttribute('aria-expanded', 'false') } })
+  root.addEventListener('mousedown', e => { if (results.contains(e.target as Node)) e.preventDefault() })
+  input.addEventListener('focus', () => { if (input.value) run() })
   return {
-    root, results, input,
+    root, input,
     clear() { input.value = ''; run() },
     build(parts: Part[], layers: LayerInfo[]) {
       labels = new Map(layers.map(l => [l.id, l.label]))

@@ -4,7 +4,7 @@ import {
 } from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 import { tissue, type Body, type Hit, type Layer, type LoadedPart } from './body'
-import { DEPTH_GROUPS, depthOpacity, type ViewLayer } from './data'
+import { ALL_STOPS, DEPTH_GROUPS, depthOpacity, type ViewLayer } from './data'
 
 export type LayerMode = 'show' | 'faint' | 'hide'
 export type ViewName = 'front' | 'back' | 'left' | 'right'
@@ -13,6 +13,7 @@ const AZIMUTH: Record<ViewName, number> = { front: 0, left: Math.PI / 2, back: M
 /** Everything that decides what the canvas shows. */
 export interface Look {
   depth: number
+  stops: readonly number[]
   overrides: ReadonlyMap<ViewLayer, LayerMode>
   hidden: ReadonlySet<string>
   isolated?: ReadonlySet<string>
@@ -23,10 +24,10 @@ export interface Look {
 }
 export interface Inset { left: number; top: number; right: number; bottom: number }
 
-const ORDER = DEPTH_GROUPS.flat()
+const ORDER: ViewLayer[] = ['outline', ...DEPTH_GROUPS.flat()]
 /** Clear in life: drawn as glass, so the iris behind them can be seen. */
 const CLEAR = new Set(['cornea', 'anterior-chamber-of-eyeball', 'anterior-segment-of-eyeball', 'lens'])
-const FAINT = .2, GHOST = .17
+const FAINT = .2, GHOST = .17, GLASS = .5
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const ease = (t: number) => (t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2)
 
@@ -40,11 +41,19 @@ export class Stage {
   private glass = new Map<string, Mesh>()
   private glasses = new Group()
   private body?: Body
-  private look: Look = { depth: 0, overrides: new Map(), hidden: new Set(), focus: new Set(), fade: false }
+  private look: Look = { depth: 0, stops: ALL_STOPS, overrides: new Map(), hidden: new Set(), focus: new Set(), fade: false }
   private opacity = new Map<ViewLayer, number>()
   private hover?: string
   private accent = new Color('#0d9488')
+  private glassColor = new Color('#fff')
   private inset: Inset = { left: 0, top: 0, right: 0, bottom: 0 }
+  /** Where the middle of the free space is drawn now; glides to where `inset` puts it. */
+  private shift = new Vector2()
+  private shiftFrom?: { at: Vector2; t: number }
+  /** The whole body is in frame and should stay so when the free space changes. */
+  private framed = true
+  /** One frame for every stage of a place, so that sizes can be compared. */
+  private common?: { size: Vector3; floor: boolean }
   private frame = 0
   private tween?: (now: number) => boolean
   private moving = false
@@ -56,6 +65,10 @@ export class Stage {
   /** Called with the part under the pointer, or undefined. */
   onHover: (hit: Hit | undefined, x: number, y: number) => void = () => {}
   onPick: (hit: Hit | undefined) => void = () => {}
+  /** The visitor turned, moved or zoomed the body by hand. */
+  onTouch: () => void = () => {}
+  /** Called when the camera moved: its angle around the body, and screen pixels per metre at the subject. */
+  onCamera: (theta: number, scale: number) => void = () => {}
 
   constructor(private canvas: HTMLCanvasElement) {
     this.renderer = new WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' })
@@ -71,8 +84,10 @@ export class Stage {
     Object.assign(this.controls, { enableDamping: !reduced.matches, dampingFactor: .12, zoomToCursor: true, rotateSpeed: .75, zoomSpeed: 1.1, minDistance: .03, screenSpacePanning: true, minPolarAngle: .05, maxPolarAngle: Math.PI - .05 })
     reduced.addEventListener('change', () => { this.controls.enableDamping = !reduced.matches })
     this.controls.addEventListener('change', () => this.invalidate())
-    this.controls.addEventListener('start', () => { this.tween = undefined; this.moving = true; this.setHover(undefined) })
-    this.controls.addEventListener('end', () => { this.moving = false })
+    const before = new Vector3(); let distance = 1, wasFramed = true
+    this.controls.addEventListener('start', () => { this.tween = undefined; this.moving = true; before.copy(this.controls.target); distance = this.spherical().radius; wasFramed = this.framed; this.framed = false; this.setHover(undefined); this.onTouch() })
+    // Only turning the body leaves all of it in frame.
+    this.controls.addEventListener('end', () => { this.moving = false; this.framed = wasFramed && before.equals(this.controls.target) && Math.abs(this.spherical().radius / distance - 1) < .001 })
     canvas.addEventListener('webglcontextrestored', () => this.invalidate())
     this.bindPointer(); this.bindKeys()
     new ResizeObserver(() => this.resize()).observe(canvas.parentElement!)
@@ -85,8 +100,29 @@ export class Stage {
     for (const m of this.glass.values()) this.dropSolid(m)
     this.solid.clear(); this.glass.clear(); this.hover = undefined
     this.body = body
+    this.controls.minDistance = .03 * this.unit
     for (const l of body?.layers.values() ?? []) this.scene.add(l.mesh)
     this.setLook(this.look)
+  }
+  private get unit() { return this.body?.unit ?? 1 }
+  setFrame(common: { size: Vector3; floor: boolean } | undefined) { this.common = common }
+  /** Parts were moved by `body.pose`: bring the ones drawn on their own along. */
+  posed() {
+    for (const set of [this.solid, this.glass]) for (const [id, m] of set) m.matrix.copy(this.body!.loaded.get(id)!.matrix)
+    this.invalidate()
+  }
+  /** Hold the present picture over the canvas, and fade it out once the returned function is called. */
+  freeze(): () => void {
+    if (reduced.matches || !this.body) return () => {}
+    this.draw(performance.now())
+    const c = this.canvas, copy = document.createElement('canvas')
+    copy.width = c.width; copy.height = c.height; copy.className = 'frozen'; copy.style.cssText = c.style.cssText; copy.setAttribute('aria-hidden', 'true')
+    copy.getContext('2d')!.drawImage(c, 0, 0)
+    c.after(copy)
+    return () => {
+      requestAnimationFrame(() => copy.classList.add('gone'))
+      setTimeout(() => copy.remove(), 650)
+    }
   }
   layersAdded(layers: Layer[]) { for (const l of layers) this.scene.add(l.mesh); this.setLook(this.look) }
 
@@ -96,8 +132,9 @@ export class Stage {
     if (!body) return this.invalidate()
     for (const group of DEPTH_GROUPS) for (const id of group) {
       const mode = look.overrides.get(id)
-      this.opacity.set(id, mode === 'show' ? 1 : mode === 'faint' ? FAINT : mode === 'hide' ? 0 : depthOpacity(id, look.depth))
+      this.opacity.set(id, mode === 'show' ? 1 : mode === 'faint' ? FAINT : mode === 'hide' ? 0 : depthOpacity(id, look.depth, look.stops))
     }
+    this.opacity.set('outline', GLASS)
     const want = new Set([...look.focus, ...(look.isolated ?? [])].filter(id => body.loaded.has(id) && !look.hidden.has(id)))
     if (look.isolated) for (const id of want) if (!look.isolated.has(id) && !look.focus.has(id)) want.delete(id)
     for (const [id, m] of this.solid) if (!want.has(id)) { this.dropSolid(m); this.solid.delete(id) }
@@ -143,8 +180,8 @@ export class Stage {
     }
   }
 
-  setTheme(background: string, accent: string) {
-    this.renderer.setClearColor(new Color(background)); this.accent.set(accent); this.tint(); this.invalidate()
+  setTheme(background: string, accent: string, glass: string) {
+    this.glassColor.set(glass); this.renderer.setClearColor(new Color(background)); this.accent.set(accent); this.tint(); this.invalidate()
   }
 
   setHover(id: string | undefined) {
@@ -160,7 +197,7 @@ export class Stage {
   // ---------- picking ----------
   private solidAt = (lp: LoadedPart) => {
     const id = lp.part.id
-    if (this.look.hidden.has(id)) return false
+    if (this.look.hidden.has(id) || lp.layer.id === 'outline') return false
     if (this.solid.has(id)) return true
     return !this.look.isolated && this.layerOpacity(lp.layer.id) >= .5
   }
@@ -176,14 +213,29 @@ export class Stage {
   private exposure(lps: LoadedPart[], dir: Vector3): number {
     const ids = new Set(lps.map(l => l.part.id)); let seen = 0, n = 0
     for (const lp of lps.slice(0, 6)) for (const p of this.body!.samples(lp, Math.max(4, Math.floor(16 / lps.length)))) {
-      const hit = this.body!.pick(new Ray(p.clone().addScaledVector(dir, 3), dir.clone().negate()), l => ids.has(l.part.id) || this.solidAt(l))
+      const hit = this.body!.pick(new Ray(p.clone().addScaledVector(dir, 3 * this.unit), dir.clone().negate()), l => ids.has(l.part.id) || this.solidAt(l))
       n++; if (hit && ids.has(hit.part.part.id)) seen++
     }
     return n ? seen / n : 1
   }
 
   // ---------- camera ----------
-  setInset(i: Inset) { this.inset = i; this.resize() }
+  setInset(i: Inset) {
+    const o = this.inset
+    if (o.left === i.left && o.right === i.right && o.top === i.top && o.bottom === i.bottom) return
+    this.inset = i
+    this.shiftFrom = { at: this.shift.clone(), t: performance.now() }
+    if (this.framed && this.body) this.home(undefined, true, 420)
+    this.invalidate()
+  }
+  /** Returns true while the picture is still gliding. */
+  private glide(now: number) {
+    const { w, h } = this.free(), i = this.inset, to = v2.set((i.right - i.left) / 2, (i.bottom - i.top) / 2), f = this.shiftFrom
+    const k = !f || reduced.matches ? 1 : Math.min(1, Math.max(0, (now - f.t) / 420))
+    if (f && k < 1) this.shift.lerpVectors(f.at, to, ease(k)); else { this.shift.copy(to); this.shiftFrom = undefined }
+    this.camera.setViewOffset(w, h, this.shift.x, this.shift.y, w, h)
+    return k < 1
+  }
   private free() {
     const { clientWidth: w, clientHeight: h } = this.canvas, i = this.inset
     return { w, h, fw: Math.max(80, w - i.left - i.right), fh: Math.max(80, h - i.top - i.bottom) }
@@ -198,21 +250,22 @@ export class Stage {
     this.renderer.setPixelRatio(this.fullRatio); this.lowered = false; this.renderer.setSize(w, h, false)
     this.canvas.style.width = `${w}px`; this.canvas.style.height = `${h}px`
     this.camera.aspect = w / h
-    const i = this.inset
-    this.camera.setViewOffset(w, h, (i.right - i.left) / 2, (i.bottom - i.top) / 2, w, h)
-    this.camera.updateProjectionMatrix()
+    if (this.framed && this.body) this.home(undefined, false)
     if (this.frame) cancelAnimationFrame(this.frame)
     this.frame = 0; this.draw(performance.now())
   }
   private homeDistance() {
-    const s = this.body!.bounds.getSize(v1)
+    const s = this.common?.size ?? this.body!.bounds.getSize(v1)
     return this.fit(Math.max(s.x, s.z) / 2 * 1.06, s.y / 2 * 1.05) + s.z / 2
   }
-  home(view: ViewName = 'front', animate = true) {
+  /** The whole body, from a named side or from where the visitor is standing. */
+  home(view?: ViewName, animate = true, ms?: number) {
     if (!this.body) return
-    const d = this.homeDistance()
+    const d = this.homeDistance(), middle = this.body.bounds.getCenter(new Vector3()), now = this.spherical()
+    if (this.common?.floor) middle.y = this.body.bounds.min.y + this.common.size.y / 2
     this.controls.maxDistance = d * 2
-    this.moveTo(this.body.bounds.getCenter(new Vector3()), new Spherical(d, Math.PI / 2 - .03, AZIMUTH[view]), animate)
+    this.framed = true
+    this.moveTo(middle, new Spherical(d, view || !now.radius ? Math.PI / 2 - .03 : now.phi, view ? AZIMUTH[view] : now.theta), animate, ms)
   }
   /** Turn to a side without losing the current subject. */
   view(name: ViewName) {
@@ -221,6 +274,7 @@ export class Stage {
     this.moveTo(this.controls.target.clone(), new Spherical(s.radius, Math.PI / 2 - .03, AZIMUTH[name]), true)
   }
   zoom(factor: number) {
+    this.framed = false
     const s = this.spherical()
     s.radius = MathUtils.clamp(s.radius * factor, this.controls.minDistance, this.controls.maxDistance)
     this.moveTo(this.controls.target.clone(), s, true, 220)
@@ -228,14 +282,16 @@ export class Stage {
   /** Gentle move for a part the user clicked: keep the angle, only correct an awkward distance. */
   nudge(id: string) {
     const lp = this.body?.loaded.get(id); if (!lp) return
+    this.framed = false
     const sp = lp.box.getBoundingSphere(new Sphere()), want = this.fitSphere(sp.radius), s = this.spherical()
-    s.radius = MathUtils.clamp(s.radius, want, Math.max(want * 3.2, .5))
+    s.radius = MathUtils.clamp(s.radius, want, Math.max(want * 3.2, .5 * this.unit))
     this.moveTo(sp.center, s, true)
   }
   /** Bring parts into view from the side where they are least covered. Returns how much of them is exposed. */
   show(ids: string[], opts: { animate?: boolean; view?: ViewName } = {}): number {
     const lps = ids.map(i => this.body?.loaded.get(i)).filter(x => !!x)
     if (!lps.length) return 1
+    this.framed = false
     const box = new Box3(); for (const l of lps) box.union(l.box)
     const sp = box.getBoundingSphere(new Sphere()), now = this.spherical()
     const options = opts.view ? [AZIMUTH[opts.view]] : [now.theta, 0, .7, -.7, Math.PI / 2, -Math.PI / 2, Math.PI, Math.PI - .7, Math.PI + .7]
@@ -253,10 +309,10 @@ export class Stage {
   }
   /** After looking at something deep inside, step back out of the body. */
   stepOut() {
-    const s = this.spherical(); if (s.radius >= .7) return
-    s.radius = .9; this.moveTo(this.controls.target.clone(), s, true)
+    const s = this.spherical(); if (s.radius >= .7 * this.unit) return
+    s.radius = .9 * this.unit; this.moveTo(this.controls.target.clone(), s, true)
   }
-  private fitSphere(r: number) { return Math.max(.09, this.fit(r * 1.35, r * 1.35)) }
+  private fitSphere(r: number) { return Math.max(.09 * this.unit, this.fit(r * 1.35, r * 1.35)) }
   private spherical() { return new Spherical().setFromVector3(v1.copy(this.camera.position).sub(this.controls.target)) }
 
   private moveTo(target: Vector3, to: Spherical, animate: boolean, ms = 750) {
@@ -302,13 +358,16 @@ export class Stage {
   private draw(now: number) {
     if (this.tween) { if (!this.tween(now)) this.tween = undefined; this.invalidate() }
     const more = this.controls.update(); if ((more && this.controls.enableDamping) || this.moving) this.invalidate()
+    if (this.glide(now)) this.invalidate()
     this.pace(now)
-    const d = this.camera.position.distanceTo(this.controls.target)
-    this.camera.near = MathUtils.clamp(d * .04, .002, .08); this.camera.far = d + 4; this.camera.updateProjectionMatrix()
+    const d = this.camera.position.distanceTo(this.controls.target), u = this.unit
+    this.camera.near = MathUtils.clamp(d * .04, .002 * u, Math.max(.08 * u, d * .01)); this.camera.far = d + 4 * u; this.camera.updateProjectionMatrix()
+    this.onCamera(this.controls.getAzimuthalAngle(), this.canvas.clientHeight / (2 * Math.tan(MathUtils.degToRad(this.camera.fov / 2)) * d))
     this.renderer.clear()
     const layers = [...(this.body?.layers.values() ?? [])], { fade } = this.look
     const only = (set: Layer[], solids: boolean) => { for (const l of layers) l.mesh.visible = set.includes(l); this.solids.visible = solids; this.renderer.render(this.scene, this.camera) }
     const mode = (l: Layer, colour: boolean, alpha: number) => {
+      if (l.id === 'outline') l.material.color.copy(this.glassColor)
       l.material.colorWrite = colour; l.material.opacity = alpha
       const tr = alpha < 1; if (l.material.transparent !== tr) { l.material.transparent = tr; l.material.needsUpdate = true }
     }
@@ -322,7 +381,7 @@ export class Stage {
     // Each see-through shell writes depth first, then colour, so only its nearest surface shows.
     for (const shell of fade ? [part] : part.map(l => [l])) {
       if (!shell.length) continue
-      const alpha = (l: Layer) => Math.min(.998, op(l)) * (fade ? GHOST : 1)
+      const alpha = (l: Layer) => Math.min(.998, op(l)) * (fade && l.id !== 'outline' ? GHOST : 1)
       for (const l of shell) mode(l, false, alpha(l))
       only(shell, false)
       for (const l of shell) mode(l, true, alpha(l))
@@ -368,8 +427,8 @@ export class Stage {
         case '-': return this.zoom(1.25)
         default: return
       }
-      e.preventDefault(); this.moveTo(this.controls.target.clone(), s, true, 200)
+      e.preventDefault(); this.onTouch(); this.moveTo(this.controls.target.clone(), s, true, 200)
     })
   }
 }
-const v1 = new Vector3(), ndc = new Vector2(), caster = new Raycaster()
+const v1 = new Vector3(), v2 = new Vector2(), ndc = new Vector2(), caster = new Raycaster()

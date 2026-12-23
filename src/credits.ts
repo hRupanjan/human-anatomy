@@ -17,9 +17,15 @@ export const CREDITS: Credit[] = [
   },
   {
     title: 'Human Reference Atlas',
-    text: '3D Reference Organ Sets for United, Female and Male, v1.10, by the HuBMAP Consortium, based on the Visible Human Project of the US National Library of Medicine. Source of the female skin, breast, uterus, ovaries and bladder, and of the kidneys in both bodies. Changed here: simplified, renamed, recoloured and moved to fit.',
+    text: '3D Reference Organ Sets for United, Female and Male, v1.10, by the HuBMAP Consortium, based on the Visible Human Project of the US National Library of Medicine. Source of the female skin, breast, uterus, ovaries and bladder, of the kidneys in both bodies, and of the placenta. Changed here: simplified, renamed, recoloured and moved to fit.',
     licence: 'CC BY 4.0',
     url: 'https://humanatlas.io/3d-reference-library',
+  },
+  {
+    title: 'Pediatric-CT-SEG',
+    text: 'CT scans of children with organs outlined by experts, by P. Jordan and colleagues, from The Cancer Imaging Archive, doi 10.7937/TCIA.X0H0-1706. Source of the organs in Growing up and, resized, in Before birth. Changed here: turned the outlines into smooth surfaces and sized them to the average for each age. The outlines of skin, breasts and sex glands in the collection were not used.',
+    licence: 'CC BY 4.0',
+    url: 'https://doi.org/10.7937/TCIA.X0H0-1706',
   },
   {
     title: 'Cranial Nerves and Foramina',
@@ -35,6 +41,10 @@ export const CREDITS: Credit[] = [
   {
     title: 'How exact is it?',
     text: 'Each body is a composite, not one person. The female muscles, vessels, nerves and most bones are the male set fitted to a female skeleton and skin, so their course is right but fine detail is approximate. The inner ear and the female urethra are simplified shapes drawn for this site. Real anatomy varies from person to person.',
+  },
+  {
+    title: 'Growing up and Before birth',
+    text: 'The skeleton and brain of children and babies are the adult ones, resized part by part to published average proportions. The fetus, uterus, cord and first cells are models built from published measurements, not scans. Each stage says how it was made under About this stage. Children are shown only as organs and skeleton inside a plain outline.',
   },
   {
     title: 'This site',

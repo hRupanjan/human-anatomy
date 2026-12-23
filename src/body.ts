@@ -7,7 +7,7 @@ import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.j
 import { MeshBVH } from 'three-mesh-bvh'
 import { viewLayer, type Manifest, type Part, type ViewLayer } from './data'
 
-const ROUGH: Record<ViewLayer, number> = { fascia: .6, skin: .72, muscles: .58, organs: .46, vessels: .5, nerves: .6, lymph: .55, joints: .5, bones: .68 }
+const ROUGH: Record<ViewLayer, number> = { outline: .5, fascia: .6, skin: .72, muscles: .58, organs: .46, vessels: .5, nerves: .6, lymph: .55, joints: .5, bones: .68 }
 
 export interface LoadedPart { part: Part; layer: Layer; instance: number; box: Box3; bvh?: MeshBVH; matrix: Matrix4; inverse: Matrix4 }
 
@@ -25,13 +25,16 @@ export class Layer {
 
 export interface Hit { part: LoadedPart; distance: number; point: Vector3 }
 
-/** Tissue material. Surfaces turning away from the viewer darken a little, which separates neighbouring muscles and vessels. */
+/** Tissue material. Surfaces turning away from the viewer darken a little, which separates neighbouring muscles and vessels.
+ * Skin hardly does, or the edges of its regions would show as seams. */
 export function tissue(id: ViewLayer): MeshStandardMaterial {
   const m = new MeshStandardMaterial({ roughness: ROUGH[id], metalness: 0, side: DoubleSide })
   m.forceSinglePass = true
   m.onBeforeCompile = s => {
-    s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>',
-      'outgoingLight *= mix(.5, 1., smoothstep(0., .8, abs(dot(normal, normalize(vViewPosition)))));\n#include <opaque_fragment>')
+    s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', id === 'outline'
+      // Like blown glass: clear where it faces the viewer, visible at its edge.
+      ? 'diffuseColor.a *= mix(1., .12, smoothstep(0., .75, abs(dot(normal, normalize(vViewPosition)))));\n#include <opaque_fragment>'
+      : `outgoingLight *= mix(${id === 'skin' ? '.86' : '.5'}, 1., smoothstep(0., .8, abs(dot(normal, normalize(vViewPosition)))));\n#include <opaque_fragment>`)
   }
   return m
 }
@@ -53,6 +56,9 @@ export class Body {
   readonly loaded = new Map<string, LoadedPart>()
   readonly byId = new Map<string, Part>()
   readonly bounds = new Box3()
+  /** Size of this body against a grown one. Every camera distance scales with it, so a 3 mm embryo handles like an adult. */
+  readonly unit: number
+  private rest = new Map<LoadedPart, { matrix: Matrix4; box: Box3 }>()
   private idle: LoadedPart[] = []
   private idleTimer = 0
   private disposed = false
@@ -62,6 +68,7 @@ export class Body {
       this.byId.set(p.id, p)
       this.bounds.expandByPoint(V.set(p.box[0], p.box[1], p.box[2])).expandByPoint(V.set(p.box[3], p.box[4], p.box[5]))
     }
+    this.unit = Math.max(1e-4, this.bounds.getSize(V).length() / 1.9)
   }
 
   /** One file normally makes one layer; the muscle file makes two. */
@@ -93,18 +100,39 @@ export class Body {
       g.setAttribute('position', pad4(m.geometry.getAttribute('position'))); g.setAttribute('normal', pad4(m.geometry.getAttribute('normal')))
       g.setIndex(m.geometry.index)
       const gid = mesh.addGeometry(g), instance = mesh.addInstance(gid)
-      mesh.setMatrixAt(instance, m.matrixWorld); mesh.setColorAt(instance, color.set(part.color))
+      mesh.setMatrixAt(instance, m.matrixWorld); mesh.setColorAt(instance, color.set(id === 'outline' ? '#fff' : part.color))
       const [a, b, c, d, e, f] = part.box
       const lp: LoadedPart = {
         part, layer, instance, matrix: m.matrixWorld.clone(), inverse: m.matrixWorld.clone().invert(),
-        box: new Box3(new Vector3(a, b, c), new Vector3(d, e, f)).expandByScalar(.0004),
+        box: new Box3(new Vector3(a, b, c), new Vector3(d, e, f)).expandByScalar(.0004 * this.unit),
       }
       layer.parts.push(lp); this.loaded.set(part.id, lp)
       m.geometry.dispose()
     }
     this.layers.set(id, layer)
-    this.idle.push(...layer.parts)
+    if (id !== 'outline') this.idle.push(...layer.parts)
     return layer
+  }
+
+  /** Move tagged parts, each by a world-space matrix from its resting place. */
+  pose(poses: ReadonlyMap<string, Matrix4>) {
+    for (const lp of this.loaded.values()) {
+      if (!lp.part.tag) continue
+      let r = this.rest.get(lp)
+      if (!r) this.rest.set(lp, r = { matrix: lp.matrix.clone(), box: lp.box.clone() })
+      const m = poses.get(lp.part.tag)
+      lp.matrix.copy(r.matrix); lp.box.copy(r.box)
+      if (m) { lp.matrix.premultiply(m); lp.box.applyMatrix4(m) }
+      lp.inverse.copy(lp.matrix).invert(); lp.layer.mesh.setMatrixAt(lp.instance, lp.matrix)
+    }
+  }
+  /** Make room in the frame for every position the tagged parts will take. */
+  reserve(poses: ReadonlyMap<string, Matrix4>) {
+    for (const p of this.manifest.parts) {
+      const m = p.tag && poses.get(p.tag); if (!m) continue
+      const [a, b, c, d, e, f] = p.box
+      this.bounds.union(new Box3(new Vector3(a, b, c), new Vector3(d, e, f)).applyMatrix4(m))
+    }
   }
 
   setColor(lp: LoadedPart, tint?: Color, amount = 0) {

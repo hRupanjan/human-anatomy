@@ -8,7 +8,7 @@ import { MeshoptEncoder, MeshoptDecoder, MeshoptSimplifier } from 'meshoptimizer
 await Promise.all([MeshoptEncoder.ready, MeshoptDecoder.ready, MeshoptSimplifier.ready]);
 const [sex, only] = process.argv.slice(2), dir = `raw/build/${sex}/`;
 // absolute error in metres, triangle cap per part
-const Q = { skin: [0.00015, 60000], muscles: [0.0003, 10000], bones: [0.0002, 14000], joints: [0.0003, 3000], vessels: [0.0002, 6000], nerves: [0.0002, 10000], lymph: [0.0002, 4000], organs: [0.0002, 16000] };
+const Q = { outline: [0.0006, 14000], skin: [0.00015, 60000], muscles: [0.0003, 10000], bones: [0.0002, 14000], joints: [0.0003, 3000], vessels: [0.0002, 6000], nerves: [0.0002, 10000], lymph: [0.0002, 4000], organs: [0.0002, 16000] };
 // 2 * volume / area: radius of a tube, thickness of a sheet. Without it, hair-thin nerves and tracts collapse and lose their ends.
 function thickness(P, I) {
   let A = 0, V = 0; const o = [P[I[0] * 3], P[I[0] * 3 + 1], P[I[0] * 3 + 2]];
@@ -19,16 +19,16 @@ function thickness(P, I) {
   return 2 * Math.abs(V) / (A || 1);
 }
 mkdirSync(`public/data/${sex}`, { recursive: true });
-for (const layer of only ? [only] : readdirSync(dir).filter(f => /^[a-z]+\.json$/.test(f)).map(f => f.slice(0, -5))) {
+for (const layer of only ? [only] : readdirSync(dir).filter(f => /^[a-z]+\.v$/.test(f)).map(f => f.slice(0, -2))) {
   const parts = JSON.parse(readFileSync(dir + layer + '.json')), buf = n => { const b = readFileSync(dir + layer + n); return b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength); };
-  const V = new Float32Array(buf('.v')), F = new Uint32Array(buf('.f'));
+  const fine = /^(d\d|w\d|cs|birth)/.test(sex) && /skin|organs/.test(layer), V = new Float32Array(buf('.v')), F = new Uint32Array(buf('.f'));
   const doc = new Document(), b = doc.createBuffer(), scene = doc.createScene(layer), stats = {}; let before = 0, after = 0; const dump = [];
   doc.createExtension(KHRMeshQuantization).setRequired(true);
   for (const p of parts) {
     let pos = V.slice(p.v[0] * 3, (p.v[0] + p.v[1]) * 3), idx = F.slice(p.f[0] * 3, (p.f[0] + p.f[1]) * 3); before += idx.length / 3;
     const [err, cap] = Q[layer], flags = ['ErrorAbsolute', ...(idx.length > 3e5 ? ['Prune'] : [])];
     // finer tolerance for tiny structures, so ossicles and nuclei keep their shape
-    const e = Math.max(1e-5, Math.min(err, p.size / 150, thickness(pos, idx) / (sex === 'female' ? 12 : 6)));
+    const e = Math.max(Math.min(1e-5, p.size / 3000), Math.min(err, p.size / (fine ? 1500 : 150), thickness(pos, idx) / (sex === 'female' ? 12 : 6)));
     let [s] = MeshoptSimplifier.simplify(idx, pos, 3, 0, e, flags);
     if (s.length / 3 > cap) [s] = MeshoptSimplifier.simplify(idx, pos, 3, cap * 3, e * 4, flags);
     if (s.length < 12) s = idx;

@@ -1,0 +1,522 @@
+[
+ {
+  "id": "d1",
+  "place": "before-birth",
+  "label": "Day 1",
+  "age": "Day 1 after fertilisation, week 2 of pregnancy",
+  "data": "d1",
+  "size": {
+   "label": "Across",
+   "mm": 0.14
+  },
+  "summary": "Egg and sperm have become one cell. Their two sets of chromosomes still sit apart, in the two pronuclei.",
+  "changes": [
+   [
+    "Zona pellucida",
+    "The clear shell around the egg; it lets only one sperm in"
+   ],
+   [
+    "Pronuclei",
+    "One from each parent, 23 chromosomes each. They meet, and the first division begins about a day after fertilisation"
+   ],
+   [
+    "Polar bodies",
+    "Two tiny cells that carried away the egg's spare chromosomes"
+   ],
+   [
+    "Where",
+    "In the wide outer part of the uterine tube"
+   ]
+  ],
+  "basis": "A diagram built from published sizes, not a scan. Colours are chosen for clarity; real cells are nearly transparent."
+ },
+ {
+  "id": "d3",
+  "place": "before-birth",
+  "label": "Day 3",
+  "age": "Day 3 after fertilisation, week 3 of pregnancy",
+  "data": "d3",
+  "size": {
+   "label": "Across",
+   "mm": 0.14
+  },
+  "summary": "Eight cells inside the same shell: the cells divide without the whole growing any larger.",
+  "changes": [
+   [
+    "Cells",
+    "About eight, called blastomeres"
+   ],
+   [
+    "Genes",
+    "The embryo now starts to run on its own genes instead of the egg's stores"
+   ],
+   [
+    "Next",
+    "The cells flatten against each other and become a solid ball, the morula"
+   ],
+   [
+    "Where",
+    "Travelling down the uterine tube towards the uterus"
+   ]
+  ],
+  "basis": "A diagram built from published sizes, not a scan. Colours are chosen for clarity; real cells are nearly transparent."
+ },
+ {
+  "id": "d6",
+  "place": "before-birth",
+  "label": "Day 6",
+  "age": "Day 6 after fertilisation, week 3 of pregnancy",
+  "data": "d6",
+  "size": {
+   "label": "Across",
+   "mm": 0.22
+  },
+  "summary": "A hollow ball, the blastocyst, has hatched from its shell and begins to attach to the lining of the uterus.",
+  "changes": [
+   [
+    "Outer cells",
+    "The trophoblast, which will build most of the placenta"
+   ],
+   [
+    "Inner cells",
+    "The epiblast becomes the baby; the hypoblast lines the early yolk sac"
+   ],
+   [
+    "Implantation",
+    "Starts about now and is complete by around day 12"
+   ],
+   [
+    "Shown",
+    "Cut open at the front, with far fewer cells than a real blastocyst has"
+   ]
+  ],
+  "basis": "A diagram built from published sizes, not a scan. Colours are chosen for clarity; real cells are nearly transparent."
+ },
+ {
+  "id": "w12",
+  "place": "before-birth",
+  "label": "12 weeks",
+  "age": "70 days after fertilisation, week 12 of pregnancy",
+  "data": "w12",
+  "size": {
+   "label": "Crown to rump",
+   "mm": 54
+  },
+  "weight": "about 14 g",
+  "summary": "Every organ has formed. From here on the work is mostly growth and maturing.",
+  "changes": [
+   [
+    "Name",
+    "Called a fetus since the end of week 10"
+   ],
+   [
+    "Fingers and toes",
+    "Separate, with nails beginning"
+   ],
+   [
+    "Kidneys",
+    "Starting to make urine, which becomes part of the amniotic fluid"
+   ],
+   [
+    "Sex",
+    "The outer sex organs are only now becoming different in boys and girls"
+   ]
+  ],
+  "basis": "No openly licensed 3D scan of a fetus was found, so this is a model built from measurements. The skeleton is an adult one and the organs are a one year old's, both resized to published averages for this week and curled into the usual position. Bones are shown whole although much of the skeleton is still cartilage, and the body surface is simplified. The placenta is the Human Reference Atlas full term model, made smaller for this week; the uterus, sac and cord are drawn around them, with the front of the uterus cut away."
+ },
+ {
+  "id": "w16",
+  "place": "before-birth",
+  "label": "16 weeks",
+  "age": "14 weeks after fertilisation, week 16 of pregnancy",
+  "data": "w16",
+  "size": {
+   "label": "Crown to rump",
+   "mm": 116
+  },
+  "weight": "about 150 g",
+  "summary": "The limbs reach their proper proportions and the skeleton is hardening quickly.",
+  "changes": [
+   [
+    "Movement",
+    "Active, though many mothers do not feel it yet"
+   ],
+   [
+    "Bones",
+    "Clearly visible on an X-ray"
+   ],
+   [
+    "Face",
+    "Eyes and ears move close to their final places"
+   ],
+   [
+    "Skin",
+    "Thin and see-through, with almost no fat beneath"
+   ]
+  ],
+  "basis": "No openly licensed 3D scan of a fetus was found, so this is a model built from measurements. The skeleton is an adult one and the organs are a one year old's, both resized to published averages for this week and curled into the usual position. Bones are shown whole although much of the skeleton is still cartilage, and the body surface is simplified. The placenta is the Human Reference Atlas full term model, made smaller for this week; the uterus, sac and cord are drawn around them, with the front of the uterus cut away."
+ },
+ {
+  "id": "w20",
+  "place": "before-birth",
+  "label": "20 weeks",
+  "age": "18 weeks after fertilisation, week 20 of pregnancy",
+  "data": "w20",
+  "size": {
+   "label": "Crown to heel",
+   "mm": 256
+  },
+  "weight": "about 330 g",
+  "summary": "Halfway. The mother usually feels movement by now, and the uterus reaches her navel.",
+  "changes": [
+   [
+    "Skin",
+    "Covered in fine hair, lanugo, and a waxy coat, vernix"
+   ],
+   [
+    "Ultrasound",
+    "The detailed check of the organs is usually done around now"
+   ],
+   [
+    "Hearing",
+    "The inner ear is formed; responses to sound follow in the next weeks"
+   ],
+   [
+    "Lungs",
+    "Airways are branching, but cannot yet exchange gas"
+   ]
+  ],
+  "basis": "No openly licensed 3D scan of a fetus was found, so this is a model built from measurements. The skeleton is an adult one and the organs are a one year old's, both resized to published averages for this week and curled into the usual position. Bones are shown whole although much of the skeleton is still cartilage, and the body surface is simplified. The placenta is the Human Reference Atlas full term model, made smaller for this week; the uterus, sac and cord are drawn around them, with the front of the uterus cut away."
+ },
+ {
+  "id": "w28",
+  "place": "before-birth",
+  "label": "28 weeks",
+  "age": "26 weeks after fertilisation, week 28 of pregnancy",
+  "data": "w28",
+  "size": {
+   "label": "Crown to heel",
+   "mm": 376
+  },
+  "weight": "about 1.1 kg",
+  "summary": "The eyes open and the brain folds quickly. Most babies born now survive with intensive care.",
+  "changes": [
+   [
+    "Lungs",
+    "Making some surfactant, the substance that keeps the air sacs open"
+   ],
+   [
+    "Brain",
+    "Its surface is folding into gyri and sulci"
+   ],
+   [
+    "Fat",
+    "Being laid down under the skin"
+   ],
+   [
+    "Sleep",
+    "Periods of sleep and waking can be told apart"
+   ]
+  ],
+  "basis": "No openly licensed 3D scan of a fetus was found, so this is a model built from measurements. The skeleton is an adult one and the organs are a one year old's, both resized to published averages for this week and curled into the usual position. Bones are shown whole although much of the skeleton is still cartilage, and the body surface is simplified. The placenta is the Human Reference Atlas full term model, made smaller for this week; the uterus, sac and cord are drawn around them, with the front of the uterus cut away."
+ },
+ {
+  "id": "w36",
+  "place": "before-birth",
+  "label": "36 weeks",
+  "age": "34 weeks after fertilisation, week 36 of pregnancy",
+  "data": "w36",
+  "size": {
+   "label": "Crown to heel",
+   "mm": 474
+  },
+  "weight": "about 2.7 kg",
+  "summary": "Most babies have turned head down and now mainly put on weight.",
+  "changes": [
+   [
+    "Position",
+    "Head down in about 95 of 100 babies by term"
+   ],
+   [
+    "Lungs",
+    "Nearly mature"
+   ],
+   [
+    "Placenta",
+    "Passes the mother's antibodies to the baby, most of them in these last weeks"
+   ],
+   [
+    "Room",
+    "Less of it, so movements feel different, but they should not become fewer"
+   ]
+  ],
+  "basis": "No openly licensed 3D scan of a fetus was found, so this is a model built from measurements. The skeleton is an adult one and the organs are a one year old's, both resized to published averages for this week and curled into the usual position. Bones are shown whole although much of the skeleton is still cartilage, and the body surface is simplified. The placenta is the Human Reference Atlas full term model, made smaller for this week; the uterus, sac and cord are drawn around them, with the front of the uterus cut away."
+ },
+ {
+  "id": "birth",
+  "place": "before-birth",
+  "label": "Birth",
+  "age": "About 38 weeks after fertilisation, week 40 of pregnancy",
+  "data": "birth",
+  "size": {
+   "label": "Crown to heel",
+   "mm": 495
+  },
+  "weight": "about 3.3 kg",
+  "summary": "The baby moves down through the mother's pelvis, turning as it goes so that the widest part of the head always meets the widest part of the passage.",
+  "changes": [
+   [
+    "Labour",
+    "Usually 8 to 18 hours for a first baby, shorter for later ones"
+   ],
+   [
+    "Pelvis",
+    "Its inlet is widest from side to side, its outlet from front to back, which is why the baby turns"
+   ],
+   [
+    "Skull",
+    "The plates of the baby's head can slide over each other, so the head moulds to fit"
+   ],
+   [
+    "Other ways",
+    "Some babies come bottom first, and many are born by caesarean section"
+   ]
+  ],
+  "basis": "The pelvis is the adult woman's from this site. The baby is a model built from measurements, as at the earlier weeks, and moves as a stiff body, so in places it overlaps the bones: a real baby bends, turns its shoulders and its head moulds to pass. The mother's muscles, vagina, bladder and bowel are left out, as is the cord once the baby moves down, so that the movement can be seen, the uterus is cut open at the front, and the cervix is drawn in two halves that move apart where a real one thins and widens as a ring.",
+  "steps": [
+   {
+    "title": "Before labour",
+    "text": "The baby lies head down with the chin on the chest. The head is entering the pelvis, usually facing one of the mother's sides. The cervix is closed."
+   },
+   {
+    "title": "The cervix opens",
+    "text": "Contractions of the uterus pull the cervix up and open it to about 10 centimetres. This first stage is the longest part of labour. The sac usually breaks by now and the amniotic fluid drains."
+   },
+   {
+    "title": "Down and round",
+    "text": "The second stage begins. With each push the head moves down. When it meets the muscles of the pelvic floor it turns, so the baby now faces the mother's back."
+   },
+   {
+    "title": "The head is born",
+    "text": "The back of the head slips under the pubic bone at the front. The head then tips back, and the forehead, face and chin come out one after another."
+   },
+   {
+    "title": "The shoulders turn",
+    "text": "The head turns to the side again, in line with the shoulders. The shoulders turn inside the pelvis; the front one comes out under the pubic bone first, then the other."
+   },
+   {
+    "title": "The baby is born",
+    "text": "The rest of the body follows quickly. With the first breaths the lungs fill with air and blood begins to flow through them. The cord is clamped, often after a minute or more."
+   },
+   {
+    "title": "The placenta follows",
+    "text": "In the third stage the uterus shrinks and the placenta peels off its wall, usually within half an hour. The uterus stays tightly contracted, which stops the bleeding."
+   }
+  ]
+ },
+ {
+  "id": "newborn",
+  "place": "growing-up",
+  "label": "Newborn",
+  "age": "The day of birth, at full term",
+  "data": {
+   "male": "0y-m",
+   "female": "0y-f"
+  },
+  "size": {
+   "label": "Length",
+   "mm": 495
+  },
+  "weight": "about 3.3 kg",
+  "summary": "The head makes up a quarter of the body's length, and the legs only about a third.",
+  "changes": [
+   [
+    "Skull",
+    "Plates of bone joined by soft seams and fontanelles, so the head can mould during birth and the brain can grow"
+   ],
+   [
+    "Wrists and kneecaps",
+    "Still cartilage, so they would not show on an X-ray"
+   ],
+   [
+    "Heart and lungs",
+    "The first breaths open the lungs; the two short cuts that let blood bypass them before birth begin to close"
+   ],
+   [
+    "Teeth",
+    "Already forming inside the jaws, none through the gum"
+   ]
+  ],
+  "basis": "No openly licensed scan of a newborn with complete organs was found. The organs here are a one year old's, resized to a newborn, so the liver, adrenal glands and thymus look smaller for the body than they really are. The skeleton is an adult one resized segment by segment to typical newborn proportions: the fontanelles, growth plates and cartilage ends are not modelled. Length and weight are WHO medians, averaged for boys and girls."
+ },
+ {
+  "id": "1y",
+  "place": "growing-up",
+  "label": "1 year",
+  "age": "12 months",
+  "data": {
+   "male": "1y-m",
+   "female": "1y-f"
+  },
+  "size": {
+   "label": "Length",
+   "mm": 749
+  },
+  "weight": "about 9.3 kg",
+  "summary": "Birth weight has roughly tripled and length has grown by half in only twelve months.",
+  "changes": [
+   [
+    "Brain",
+    "About twice its size at birth"
+   ],
+   [
+    "Teeth",
+    "The first milk incisors are through"
+   ],
+   [
+    "Wrists",
+    "The first two wrist bones, the capitate and hamate, have begun to turn from cartilage to bone"
+   ],
+   [
+    "Spine",
+    "The neck curve comes with holding up the head, the lower back curve with standing and walking"
+   ]
+  ],
+  "basis": "Organs come from the CT scan of one real child of this age, outlined by experts. Every child differs, and what the stomach, bowel and bladder hold changes their size. The skeleton and brain are adult ones resized to the child's own chest and to typical proportions, so growth plates and the still open front fontanelle are not shown. Length and weight are WHO medians, averaged for boys and girls."
+ },
+ {
+  "id": "5y",
+  "place": "growing-up",
+  "label": "5 years",
+  "age": "5 years",
+  "data": {
+   "male": "5y-m",
+   "female": "5y-f"
+  },
+  "size": {
+   "label": "Height",
+   "mm": 1097
+  },
+  "weight": "about 18 kg",
+  "summary": "The brain is close to adult size while the body is barely a quarter of its final weight.",
+  "changes": [
+   [
+    "Teeth",
+    "All 20 milk teeth are in place, with the adult teeth waiting behind them"
+   ],
+   [
+    "Kneecaps",
+    "Turning from cartilage to bone, usually between three and six years"
+   ],
+   [
+    "Legs",
+    "Growing faster than the trunk, so the child looks longer limbed each year"
+   ],
+   [
+    "Boys and girls",
+    "Almost the same in size and shape until puberty"
+   ]
+  ],
+  "basis": "Organs come from the CT scan of one real child of this age, outlined by experts. Every child differs, and what the stomach, bowel and bladder hold changes their size. The skeleton and brain are adult ones resized to the child's own chest and to typical proportions; growth plates are not shown, and the adult teeth waiting in the jaws are left out. Height and weight are WHO medians, averaged for boys and girls."
+ },
+ {
+  "id": "10y",
+  "place": "growing-up",
+  "label": "10 years",
+  "age": "10 years",
+  "data": {
+   "male": "10y-m",
+   "female": "10y-f"
+  },
+  "size": {
+   "label": "Height",
+   "mm": 1382
+  },
+  "weight": "about 32 kg",
+  "summary": "The last calm years before puberty, with steady growth of about 5 to 6 cm a year.",
+  "changes": [
+   [
+    "Teeth",
+    "A mixed set: adult incisors and first molars, with milk teeth still being replaced"
+   ],
+   [
+    "Thymus",
+    "Large for the body, training T cells; it shrinks after puberty"
+   ],
+   [
+    "Puberty",
+    "Often begins in girls between 8 and 13 years, in boys between 9 and 14"
+   ],
+   [
+    "Bones",
+    "Lengthen at the growth plates near their ends"
+   ]
+  ],
+  "basis": "Organs come from the CT scan of one real child of this age, outlined by experts. Every child differs; the boy's lungs are large because the scan was taken on a deep breath. The skeleton and brain are adult ones resized to the child's own chest and to typical proportions, so growth plates are not shown. All teeth are drawn in their adult form. Height and weight are WHO medians, averaged for boys and girls."
+ },
+ {
+  "id": "15y",
+  "place": "growing-up",
+  "label": "15 years",
+  "age": "15 years",
+  "data": {
+   "male": "15y-m",
+   "female": "15y-f"
+  },
+  "size": {
+   "label": "Height",
+   "mm": 1654
+  },
+  "weight": "about 54 kg",
+  "summary": "Puberty has set the two sexes on different paths: broader shoulders in boys, a wider pelvis in girls.",
+  "changes": [
+   [
+    "Girls",
+    "Close to adult height; the uterus has taken its adult shape and periods have usually begun"
+   ],
+   [
+    "Boys",
+    "Still growing; the prostate, larynx and muscles enlarge under testosterone"
+   ],
+   [
+    "Growth plates",
+    "Closing from the elbow outwards, usually a year or two earlier in girls"
+   ],
+   [
+    "Brain",
+    "Full sized, but still refining its connections into the twenties"
+   ]
+  ],
+  "basis": "Organs come from the CT scan of one real person of this age, outlined by experts, and their sizes vary widely between people. The skeleton and brain are adult ones resized to the person's own chest and to typical proportions, so growth plates are not shown. Height is the WHO median and weight a rounded typical value, averaged for boys and girls."
+ },
+ {
+  "id": "adult",
+  "place": "growing-up",
+  "label": "Adult",
+  "age": "Fully grown",
+  "data": {
+   "male": "male",
+   "female": "female"
+  },
+  "summary": "Growth in height ends when the growth plates turn to bone, usually by the late teens in women and around twenty in men.",
+  "changes": [
+   [
+    "Skeleton",
+    "About 206 bones, down from more than 270 separate pieces at birth, because many fuse"
+   ],
+   [
+    "Bone mass",
+    "Peaks at around thirty"
+   ],
+   [
+    "Thymus",
+    "Mostly replaced by fat"
+   ],
+   [
+    "Wisdom teeth",
+    "May come through between 17 and 25, or never"
+   ]
+  ],
+  "basis": "The same adult bodies as in Body, where the sources and limits of each part are described."
+ }
+]

@@ -23,6 +23,15 @@ const PATHS = {
   up: 'M5 15l7-7 7 7',
   plus: 'M12 5v14M5 12h14',
   minus: 'M5 12h14',
+  fit: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5',
+  play: 'M8 5l11 7-11 7z',
+  pause: 'M8.5 5v14M15.5 5v14',
+  back: 'M15 5l-7 7 7 7',
+  only: 'M12 8.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7zM4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4',
+  hidden: 'M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6zM4 4l16 16',
+  shown: 'M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6zM12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5z',
+  fade: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 4v16M15 7v10M18 9.5v5',
+  reset: 'M4 5v5h5M4.6 10A8 8 0 1 1 4 13',
 }
 export function icon(name: keyof typeof PATHS): SVGSVGElement {
   const ns = 'http://www.w3.org/2000/svg', s = document.createElementNS(ns, 'svg'), p = document.createElementNS(ns, 'path')

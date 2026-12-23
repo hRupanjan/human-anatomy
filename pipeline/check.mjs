@@ -1,11 +1,25 @@
 // Checks the shipped data in public/data: ids match between manifest and GLB, sides are right, boxes agree, nothing sits outside the skin. node pipeline/check.mjs
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { NodeIO, getBounds } from '@gltf-transform/core';
 import { EXTMeshoptCompression, KHRMeshQuantization } from '@gltf-transform/extensions';
 import { MeshoptDecoder } from 'meshoptimizer';
 await MeshoptDecoder.ready;
 const io = new NodeIO().registerExtensions([EXTMeshoptCompression, KHRMeshQuantization]).registerDependencies({ 'meshopt.decoder': MeshoptDecoder });
 let fail = 0; const bad = (...a) => { fail++; if (fail < 40) console.log('FAIL', ...a); };
+const stages = readdirSync('public/data').filter(d => !['male', 'female', 'content'].includes(d) && existsSync(`public/data/${d}/manifest.json`));
+const text = process.argv[2] === 'all' ? Object.assign({}, ...readdirSync('public/data/content').map(f => JSON.parse(readFileSync(`public/data/content/${f}`)))) : null;
+for (const s of stages) { // life stages: every mesh listed, boxes agree, all inside the outline, all described
+  const m = JSON.parse(readFileSync(`public/data/${s}/manifest.json`)), by = new Map(m.parts.map(p => [p.id, p])), seen = new Set(), out = m.parts.find(p => p.layer === 'outline'); if (by.size !== m.parts.length) bad(s, 'duplicate ids');
+  for (const l of m.layers) for (const n of (await io.read(`public/data/${s}/${l.file}`)).getRoot().listNodes()) {
+    const p = by.get(n.getName()); if (!p) { bad(s, 'not in manifest', n.getName()); continue; } seen.add(p.id); const b = getBounds(n), a = [...b.min, ...b.max], d = Math.hypot(...[0, 1, 2].map(k => p.box[k + 3] - p.box[k]));
+    if (a.some((x, i) => !(Math.abs(x - p.box[i]) < 1.5e-4 + .08 * d))) bad(s, p.id, 'box differs');
+  }
+  for (const p of m.parts) { if (!seen.has(p.id)) bad(s, 'no mesh', p.id); if (text && p.layer !== 'outline' && !text[p.slug]) bad(s, 'no description', p.slug); if (/y-[mf]$/.test(s) && p.layer === 'skin') bad(s, 'children have no skin layer');
+    if (out && p.box.some((v, i) => i < 3 ? v < out.box[i] - .004 : v > out.box[i] + .004)) bad(s, p.id, 'outside the outline'); }
+  console.log(s, seen.size, 'parts checked');
+}
+const life = existsSync('public/data/life.json') ? JSON.parse(readFileSync('public/data/life.json')).stages : [];
+for (const s of life) for (const d of typeof s.data === 'string' ? [s.data] : Object.values(s.data)) if (!existsSync(`public/data/${d}/manifest.json`)) bad(s.id, 'folder missing', d);
 for (const sex of ['male', 'female']) {
   const m = JSON.parse(readFileSync(`public/data/${sex}/manifest.json`)), mid = sex === 'male' ? 0 : -0.006, seen = new Set(), skin = [9, 9, 9, -9, -9, -9];
   const by = new Map(m.parts.map(p => [p.id, p])); if (by.size !== m.parts.length) bad(sex, 'duplicate ids');
