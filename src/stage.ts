@@ -4,7 +4,7 @@ import {
 } from 'three'
 import { HDRLoader } from 'three/examples/jsm/loaders/HDRLoader.js'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-import { cutting, quality, tissue, type Body, type Hit, type Layer, type LoadedPart } from './body'
+import { cutting, quality, showRoots, tissue, type Body, type Hit, type Layer, type LoadedPart } from './body'
 import { ALL_STOPS, DEPTH_GROUPS, depthOpacity, type ViewLayer } from './data'
 
 export type LayerMode = 'show' | 'faint' | 'hide'
@@ -32,6 +32,7 @@ export interface Inset { left: number; top: number; right: number; bottom: numbe
 const ORDER: ViewLayer[] = ['outline', ...DEPTH_GROUPS.flat()]
 /** Clear in life: drawn as glass, so the iris behind them can be seen. */
 const CLEAR = new Set(['cornea', 'anterior-chamber-of-eyeball', 'anterior-segment-of-eyeball', 'lens'])
+const CARDS = new Set(['hairs-of-head', 'eyebrow', 'eyelashes'])
 const FAINT = .2, GHOST = .17, GLASS = .5
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const ease = (t: number) => (t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2)
@@ -137,7 +138,7 @@ export class Stage {
         m.sheen = high && id === 'skin' ? .2 : 0; m.clearcoat = high ? m.userData['cornea'] ? 1 : id === 'organs' ? .28 : 0 : 0
       }
     })
-    this.onQuality(high); this.invalidate()
+    this.onQuality(high); this.setLook(this.look)
   }
 
   // ---------- content ----------
@@ -213,6 +214,13 @@ export class Stage {
     if (this.opacity.get('skin') === 1 && body.layers.has('skin') && body.layers.has('fat') && !look.isolated && !look.hidden.size && !this.cut) for (const id of ['fat', 'fascia', 'muscles', 'vessels', 'lymph', 'joints', 'bones'] as const) this.opacity.set(id, 0)
     this.opacity.set('outline', GLASS)
     const want = new Set([...look.focus, ...(look.isolated ?? [])].filter(id => body.loaded.has(id) && !look.hidden.has(id) && (!look.isolated || look.isolated.has(id))))
+    // Let partial coverage reveal opaque skin. During a layer transition
+    // the cards stay in the batch for its matching depth and colour passes.
+    const skin = body.layers.get('skin')
+    showRoots.value = look.hidden.has('hairs-of-head') || (look.isolated && !look.isolated.has('hairs-of-head')) ? 0 : 1
+    if (this.highQuality && skin?.material.map && !look.fade && !look.isolated && this.layerOpacity('skin') >= .999) {
+      for (const { part } of skin.parts) if (CARDS.has(part.slug) && !look.hidden.has(part.id)) want.add(part.id)
+    }
     for (const [id, m] of this.solid) if (!want.has(id)) { this.dropSolid(m); this.solid.delete(id) }
     for (const id of want) if (!this.solid.has(id)) this.solid.set(id, this.makeSolid(body.loaded.get(id)!))
     for (const lp of body.loaded.values()) {
@@ -227,6 +235,12 @@ export class Stage {
   private makeSolid(lp: LoadedPart): Mesh {
     const m = new Mesh(lp.layer.slice(lp.instance), tissue(lp.layer.id, lp.layer.material.map))
     m.matrixAutoUpdate = false; m.matrix.copy(lp.matrix); m.frustumCulled = false; m.name = lp.part.id
+    if (lp.layer.material.map && CARDS.has(lp.part.slug)) {
+      const mat = m.material as MeshStandardMaterial
+      mat.defines = { ...mat.defines, BLEND_CARDS: 1 }
+      // Occlude the far side of the ponytail through overlapping cards.
+      mat.transparent = true; mat.depthWrite = lp.part.slug === 'hairs-of-head'
+    }
     this.solids.add(m)
     return m
   }

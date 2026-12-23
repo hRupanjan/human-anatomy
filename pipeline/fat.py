@@ -52,6 +52,38 @@ def pattern(sex, p, n):
         T += W[:, k]*t
     return T
 
+def smooth_collar(V, U, inv, cards, top, low):
+    """Interpolate the woman's fat offsets across the shared jaw/neck cut."""
+    def ease(x):
+        t = np.clip(x, 0, 1)
+        return t * t * (3 - 2 * t)
+
+    x, y, z = V.T
+    front = ease((z + .115) / .065)
+    band = ease((y - .570) / .038) * ease((.718 - y) / .038) * front
+    band *= ease((.105 - np.abs(x + .006)) / .035)
+    band[cards] = 0
+    idx = np.flatnonzero(band)
+    # Interpolate displacements at the original vertices, not the 0.1 mm
+    # rounded positions used to estimate volume. Thin seam triangles would
+    # otherwise inherit abrupt changes of normal at either morph endpoint.
+    kernel = cKDTree(V[idx]).sparse_distance_matrix(cKDTree(U), .024, output_type='coo_matrix')
+    kernel.data = np.exp(-0.5 * (kernel.data / .007) ** 2)
+    kernel = kernel.tocsr()
+    norm = np.asarray(kernel.sum(1))
+    result = []
+    for shape in (top, low):
+        delta = (kernel @ (shape - U)) / norm
+        if shape is low:
+            # Almost no inward room over the superficial facial nerve.
+            jaw = ease((V[idx, 1] - .620) / .038) * ease((np.abs(V[idx, 0] + .006) - .018) / .024)
+            delta *= (1 - .9 * jaw)[:, None]
+        target = shape[inv]
+        target[idx] += (V[idx] + delta - target[idx]) * band[idx, None]
+        result.append(target)
+    return result
+
+
 def build(sex):
     V, F, J = surface(sex, 'skin'); quiet = np.zeros(len(V), bool); groin = np.zeros(len(V), bool)
     for q in J: quiet[q['v'][0]:sum(q['v'])] = bool(STILL.search(q['id'])); groin[q["v"][0]:sum(q["v"])] = bool(re.search("urogenital|pubic-hair", q["id"]))
@@ -95,8 +127,17 @@ def build(sex):
     want = (f0-LOW[sex])*M0/(1-LOW[sex])/900; wide_ = np.clip(dq/.06, 0, 1); wide_ = wide_*wide_*(3-2*wide_); gz = np.zeros(len(U)); np.maximum.at(gz, inv, groin.astype(float)); gd = np.clip((cKDTree(U[gz > 0]).query(U)[0]-.03)/.07, 0, 1); wide_ = wide_*gd*gd*(3-2*gd); clamp = lambda D: D*np.minimum(1, room2*.85/np.maximum(-(D*n0).sum(1), 1e-9))[:, None]; cut = lambda k: (lambda D: U+clamp(D+(flow(flow(D))-D)*wide_[:, None]))(wide_[:, None]*-n0*even(np.minimum(even(np.minimum(room2*.8, T*k), 8), room2*.8), 6)[:, None]); lo, hi = 0, .04
     for _ in range(8):
         k2 = (lo+hi)/2; lo, hi = (k2, hi) if -volume(cut(k2)) < want else (lo, k2)
-    low = U+(cut(k2)-U)*stop[:, None]; dl = volume(low); pc = [fatty(dl), f0, *(fatty(volume(U+(top-U)*x)) for x in (.25, .5, .75)), fatty(dv)]
-    d = f'{ROOT}/raw/build/{sex}/'; top[inv].astype('<f4').tofile(d+'skin.t'); low[inv].astype('<f4').tofile(d+'skin.t2')
+    low = U+(cut(k2)-U)*stop[:, None]
+    if sex == 'female':
+        high_skin, low_skin = smooth_collar(V, U, inv, cards, top, low)
+        # Sample the same field on the volume grid and the underlying fat.
+        first = np.unique(inv, return_index=True)[1]
+        top, low = high_skin[first], low_skin[first]
+        dv = volume(top)
+    else:
+        high_skin, low_skin = top[inv], low[inv]
+    dl = volume(low); pc = [fatty(dl), f0, *(fatty(volume(U+(top-U)*x)) for x in (.25, .5, .75)), fatty(dv)]
+    d = f'{ROOT}/raw/build/{sex}/'; high_skin.astype('<f4').tofile(d+'skin.t'); low_skin.astype('<f4').tofile(d+'skin.t2')
     # the fat itself: just under the skin, and following it
     bald = np.concatenate([F[q['f'][0]:sum(q['f'])] for q in J if not re.search('hair|eyebrow|eyelash|nail', q['id'])]); fine = Solid(V, bald, .003); g = gaussian_filter(fine.sdf, .8); g = g-np.quantile(fine.at(g, U[out].mean(1)), .1)+.0025; fv, ff, _, _ = marching_cubes(g, 0); fv = fine.lo+(fv+.5)*fine.d; lab = trimesh_main(fv, ff); fv, ff = lab
     dd, jj = cKDTree(U).query(fv, 6); w = 1/(dd+1e-4); w /= w.sum(1, keepdims=True); mv = lambda X: fv+((X-U)[jj]*w[..., None]).sum(1); ft, fl = mv(top), mv(low)

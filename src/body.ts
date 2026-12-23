@@ -24,7 +24,7 @@ export class Layer {
   slice(instance: number): BufferGeometry {
     const g = new BufferGeometry(), src = this.mesh.geometry, r = this.mesh.getGeometryRangeAt(instance)!
     g.setAttribute('position', src.getAttribute('position')); g.setAttribute('normal', src.getAttribute('normal'))
-    for (const key of ['uv', 'iris']) if (src.hasAttribute(key)) g.setAttribute(key, src.getAttribute(key))
+    for (const key of ['uv', 'iris', 'rootCoverage']) if (src.hasAttribute(key)) g.setAttribute(key, src.getAttribute(key))
     g.setIndex(src.index); g.setDrawRange(r.start, r.count)
     return g
   }
@@ -38,6 +38,7 @@ export interface Hit { part: LoadedPart; distance: number; point: Vector3 }
 export const cutting = { value: 0 }
 /** Shared so quality changes also affect already-created and selected parts. */
 export const quality = { value: 1 }
+export const showRoots = { value: 1 }
 /** Limb segments for moving the body (see move.ts): each a capsule from joint to joint, and where it has moved to.
  * Every point of every layer follows the segments it lies nearest, blended, so skin, muscle, vessel and nerve bend together. */
 export const SEGMENTS = 14
@@ -66,18 +67,34 @@ if (uMove > .5 && distance(mvPosition.xyz, uZone.xyz) < uZone.w) {
 vTissuePosition = mvPosition.xyz;
 mvPosition = modelViewMatrix * mvPosition;
 gl_Position = projectionMatrix * mvPosition;`
-// A shared atlas keeps skin, brows, hair and lashes in the same draw batch.
-// UV zero belongs to the old body. Use the same alpha cutout at every
-// quality level, including the depth prepass during a layer transition.
+// The opaque skin batch also handles Simple quality and depth transitions.
+// In High quality the stage draws the five card regions separately over it.
 const HEAD = `#ifdef USE_MAP
 if (vMapUv.x > .001) {
   vec4 albedo = texture2D(map, vMapUv);
   if (vMapUv.x > .5) {
-    if (albedo.a < (vMapUv.y > .5 ? .35 : .42)) discard;
+    bool hair = vMapUv.y < .5;
+    bool brow = !hair && vMapUv.x < .75;
+    #ifndef BLEND_CARDS
+      if (albedo.a < (hair ? .42 : .35)) discard;
+    #else
+      if (uQuality < .5) {
+        if (albedo.a < (hair ? .42 : .35)) discard;
+      } else {
+        float coverage = hair ? mix(.12, 1., smoothstep(.02, .86, vRoots)) : (brow ? .86 : .52);
+        diffuseColor.a *= albedo.a * coverage;
+        if (diffuseColor.a < .01) discard;
+      }
+    #endif
     if (uQuality > .5) {
-      vec3 card = vMapUv.y > .5 ? vec3(.68) + albedo.rgb : albedo.rgb / vec3(.055, .036, .024);
-      diffuseColor.rgb *= clamp(card, vec3(.35), vec3(3.));
-      if (vMapUv.y > .5) diffuseColor.rgb = mix(vec3(.48,.26,.16), diffuseColor.rgb, smoothstep(.27, .99, albedo.a) * .72 + .14);
+      // The atlas is in linear RGB. Preserve the tint applied by selection.
+      if (hair || brow) diffuseColor.rgb *= uHair / uCardBase;
+      if (hair) {
+        // Compress the highlights without flattening the light strands.
+        vec3 strand = albedo.rgb / uHairMap;
+        diffuseColor.rgb *= .32 + 2.31 * strand / (strand + 2.4);
+      }
+      else if (!brow) diffuseColor.rgb *= .48;
     }
   } else if (vMapUv.y > .992) {
     diffuseColor.rgb *= vec3(.16, .05, .05);
@@ -85,10 +102,10 @@ if (vMapUv.x > .001) {
     float blend = smoothstep(.009, .048, vTissuePosition.y - uJoin);
     vec3 ratio = albedo.rgb / uCheek;
     diffuseColor.rgb *= mix(vec3(1.), clamp(ratio, vec3(.05), vec3(1.45)), blend * albedo.a * .86);
+    diffuseColor.rgb *= mix(vec3(1.), uHair / uSkinBase, vRoots * uShowRoots);
   }
 }
 #endif`
-
 export function tissue(id: ViewLayer, atlas?: Texture | null): MeshStandardMaterial {
   const m = new MeshPhysicalMaterial({ roughness: ROUGH[id], metalness: 0, side: DoubleSide, sheen: id === 'skin' && quality.value ? .2 : 0, sheenColor: '#d9876a', sheenRoughness: .8, clearcoat: id === 'organs' && quality.value ? .28 : 0, clearcoatRoughness: .25 })
   if (atlas) m.map = atlas
@@ -103,8 +120,15 @@ s.uniforms['uMove'] = moving.on; s.uniforms['uZone'] = moving.zone; s.uniforms['
 if (atlas) {
       const male = atlas.name === 'male'
       s.uniforms['uJoin'] = { value: male ? 1.47735 : .63035 }
-      s.uniforms['uCheek'] = { value: new Color(male ? '#e1ac8a' : '#e1b89d') }
-      s.fragmentShader = 'uniform float uJoin; uniform vec3 uCheek;\n' + s.fragmentShader.replace('#include <map_fragment>', HEAD)
+      // Reference albedos sampled over both cheeks and forehead, away from features.
+      s.uniforms['uCheek'] = { value: new Color(male ? '#edb795' : '#e5bfa5') }
+      s.uniforms['uHairMap'] = { value: new Color(male ? '#222323' : '#553827') }
+      s.uniforms['uHair'] = { value: new Color(male ? '#382b25' : '#604131') }
+      s.uniforms['uCardBase'] = { value: new Color('#3a2a20') }
+      s.uniforms['uSkinBase'] = { value: new Color('#d9a384') }
+      s.uniforms['uShowRoots'] = showRoots
+      s.vertexShader = 'attribute float rootCoverage; varying float vRoots;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvRoots = rootCoverage;')
+      s.fragmentShader = 'uniform float uJoin, uShowRoots; uniform vec3 uCheek, uHairMap, uHair, uCardBase, uSkinBase; varying float vRoots;\n' + s.fragmentShader.replace('#include <map_fragment>', HEAD)
     }
     if (id === 'nerves') {
       s.vertexShader = 'attribute vec2 iris; varying vec2 vIris;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvIris = iris;')
@@ -234,6 +258,9 @@ export class Body {
         const uv = src.getAttribute('uv'), coords = new Float32Array(uv.count * 2)
         for (let i = 0; i < uv.count; i++) { coords[2*i] = uv.getX(i); coords[2*i+1] = uv.getY(i) }
         g.setAttribute('uv', new BufferAttribute(coords, 2))
+        const roots = src.getAttribute('_root'), coverage = new Uint8Array(uv.count)
+        for (let i = 0; i < uv.count; i++) coverage[i] = Math.round(255 * roots.getX(i))
+        g.setAttribute('rootCoverage', new BufferAttribute(coverage, 1, true))
       }
       if (id === 'nerves') {
         const pos = src.getAttribute('position'), iris = new Float32Array(pos.count * 2)

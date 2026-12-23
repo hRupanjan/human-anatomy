@@ -37,6 +37,8 @@ for (const layer of only ? [only] : readdirSync(dir).filter(f => /^[a-z]+\.v$/.t
   const baseSkin = layer === 'skin' && process.env.BASE_SKIN;
   const uv = !baseSkin && layer === 'skin' && existsSync(dir + 'skin.uv') ? new Float32Array(buf('.uv')) : null;
   if (uv && uv.length * 3 !== V.length * 2) throw new Error('Stale skin UVs');
+  const roots = uv && new Uint8Array(buf('.roots'));
+  if (roots && roots.length * 3 !== V.length) throw new Error('Stale scalp coverage');
   const goals = baseSkin ? [] : ['.t', '.t2'].filter(x => existsSync(dir + layer + x)).map(x => new Float32Array(buf(x)));
   if (goals.some(g => g.length !== V.length)) throw new Error(`${sex} ${layer}: targets are older than the mesh; run fat.py or morph.py again`);
   const doc = new Document(), b = doc.createBuffer(), scene = doc.createScene(layer), stats = {}; let before = 0, after = 0; const dump = [];
@@ -54,16 +56,18 @@ for (const layer of only ? [only] : readdirSync(dir).filter(f => /^[a-z]+\.v$/.t
     const [remap, n] = MeshoptSimplifier.compactMesh(s), P = new Float32Array(n * 3);
     for (let i = 0; i < remap.length; i++) if (remap[i] !== 0xffffffff) P.set(pos.subarray(i * 3, i * 3 + 3), remap[i] * 3);
     const tex = uv && new Float32Array(n * 2);
+    const coverage = roots && new Uint8Array(n);
     if (tex) for (let i = 0; i < remap.length; i++) if (remap[i] !== 0xffffffff) {
       const j = (p.v[0] + i) * 2;
       tex.set(uv.subarray(j, j + 2), remap[i] * 2);
+      coverage[remap[i]] = roots[p.v[0] + i];
     }
     const G = goals.map(g => {
       const from = g.subarray(p.v[0] * 3), R = new Float32Array(n * 3);
       for (let i = 0; i < remap.length; i++) if (remap[i] !== 0xffffffff) R.set(from.subarray(i * 3, i * 3 + 3), remap[i] * 3);
       return [p.id, R, s, normals(R, s)];
     });
-    dump.push([p.id, P, s, normals(P, s), G, tex]); after += s.length / 3; stats[p.id] = s.length / 3;
+    dump.push([p.id, P, s, normals(P, s), G, tex, coverage]); after += s.length / 3; stats[p.id] = s.length / 3;
   }
   if (sex === 'male' && layer === 'skin') { // its regions are bevelled slabs: blend normals across the borders so that they do not show as grooves
     for (const set of [dump, ...goals.map((_, g) => dump.map(d => d[4][g]))]) {
@@ -76,10 +80,11 @@ for (const layer of only ? [only] : readdirSync(dir).filter(f => /^[a-z]+\.v$/.t
     all.forEach((d, o) => d[3].set(next[o]));
     }
   }
-  for (const [id, P, s, N, G, tex] of dump) {
+  for (const [id, P, s, N, G, tex, coverage] of dump) {
     const acc = (a, t) => doc.createAccessor().setArray(a).setType(t).setBuffer(b), n = P.length / 3;
     const prim = doc.createPrimitive().setAttribute('POSITION', acc(P, 'VEC3')).setAttribute('NORMAL', acc(N, 'VEC3')).setIndices(acc(n < 65535 ? new Uint16Array(s) : new Uint32Array(s), 'SCALAR'));
     if (tex) prim.setAttribute('TEXCOORD_0', acc(tex, 'VEC2'));
+    if (coverage) prim.setAttribute('_ROOT', acc(coverage, 'SCALAR').setNormalized(true));
     G.forEach(([, R, , M], g) => prim.setAttribute(`_P${g + 1}`, acc(R.map((x, i) => x - P[i]), 'VEC3')).setAttribute(`_N${g + 1}`, acc(M, 'VEC3')));
     scene.addChild(doc.createNode(id).setMesh(doc.createMesh(id).addPrimitive(prim)));
   }
@@ -88,6 +93,24 @@ for (const layer of only ? [only] : readdirSync(dir).filter(f => /^[a-z]+\.v$/.t
     writeFileSync(dir + layer + '.simp.json', JSON.stringify(J)); writeFileSync(dir + layer + '.sv', Buffer.concat(dump.map(d => Buffer.from(d[1].buffer)))); writeFileSync(dir + layer + '.sf', Buffer.concat(dump.map(d => Buffer.from(new Uint32Array(d[2]).buffer))));
   }
   await doc.transform(reorder({ encoder: MeshoptEncoder }), quantize({ quantizePosition: uv ? 16 : 14, quantizationVolume: uv ? 'scene' : 'mesh', quantizeTexcoord: 14, quantizeNormal: 8, quantizeGeneric: 14 }));
+  if (uv && goals.length) {
+    // The scene grid may collapse adjacent points at the neck cut. Give
+    // coincident points the same deltas so the fat morph cannot open a seam.
+    const shared = new Map();
+    for (const node of doc.getRoot().listNodes()) {
+      if (/^(hairs-of-head|eyebrow|eyelashes)/.test(node.getName())) continue;
+      const prim = node.getMesh().listPrimitives()[0], pos = prim.getAttribute('POSITION');
+      const offsets = goals.map((_, i) => prim.getAttribute(`_P${i + 1}`));
+      const matrix = node.getWorldMatrix(), point = [];
+      for (let i = 0; i < pos.getCount(); i++) {
+        pos.getElement(i, point);
+        if (matrix[5] * point[1] + matrix[13] < (sex === 'male' ? 1.477 : .630)) continue;
+        const key = point.join(','), prev = shared.get(key);
+        if (prev) offsets.forEach((attr, k) => attr.setElement(i, prev[k]));
+        else shared.set(key, offsets.map(attr => attr.getElement(i, [])));
+      }
+    }
+  }
   doc.createExtension(EXTMeshoptCompression).setRequired(true).setEncoderOptions({ method: EXTMeshoptCompression.EncoderMethod.FILTER });
   const io = new NodeIO().registerExtensions([EXTMeshoptCompression, KHRMeshQuantization]).registerDependencies({ 'meshopt.encoder': MeshoptEncoder, 'meshopt.decoder': MeshoptDecoder });
   const out = await io.writeBinary(doc); writeFileSync(`public/data/${sex}/${layer}.glb`, out);
