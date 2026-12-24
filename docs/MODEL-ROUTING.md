@@ -44,3 +44,20 @@ Signed off 2026-12-23. Not covered: a physical phone, Safari itself, a slow conn
 - Random sample of 140 by Claude Alt: 6 serious errors left, 10 minor. At least two were introduced by the first pass.
 - Second pass (Claude Alt) over the other 1,714: 83 corrected. No sample was drawn after it, so the remaining error rate is not measured.
 - Doubtful positions were settled by measuring the 3D model.
+
+## Life-stage fact check, 2026-12-23
+- Codex read the stage and part text for Before birth and Growing up: 28 findings, 3 serious (reduced fetal movement, waters breaking, how the head passes the pelvis), 25 minor.
+- The orchestrator judged every one sound and applied them all, five in its own wording. No sample was drawn afterwards.
+
+## Growth and body fat engines, 2026-12-23
+- Written and checked by the orchestrator (Claude Opus), no delegate: the work was tightly coupled to the pipeline and viewer already in its context.
+
+## Common problems and embryo stages
+- Writer: Claude Alt (claude-opus-5-6, high), 178 conditions in 62 topics, each with 1 to 3 cited public sources, numbers checked against them.
+- Fact check: Codex (gpt-5.6-terra, high), different vendor. 1 serious finding (abdominal thrusts must not be used in pregnancy), applied through content/conditions/fixes.json. Embryo stage text: no findings.
+
+## Food, air, urine and pin, 2026-12-23
+- Built by Claude (orchestrator). Fact check: Codex (gpt-5.6-terra, high). 1 serious finding (receptors 'detect', pain is felt in the brain), applied; also motor speed 60 to 80 m/s, reflex wording, food transit times.
+
+## Moving the body, 2026-12-23
+- Built by Claude (orchestrator). Fact check: Codex (gpt-6.1-terra, high). 4 serious findings applied: supraspinatus and psoas have their own nerves (noted), return movement wording (gravity and lengthening), muscle first fires at the listed time rather than visibly contracting. Minor: volume-keeping bulge (about 8%), rectus femoris off the withdrawal's relaxing list, pathway wording.

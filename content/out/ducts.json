@@ -1,0 +1,57 @@
+{
+ "thoracic-duct": {
+  "summary": "The largest lymph vessel. It carries lymph from most of the body, including both legs, the abdomen and the left side of the chest, head and arm, back into the blood.",
+  "location": "It runs up from the upper abdomen through the back of the chest, in front of the spine, between the aorta and the azygos vein. Around the fifth thoracic vertebra it crosses to the left and ends in the root of the neck where the left internal jugular and subclavian veins meet.",
+  "structure": "A thin-walled tube about 40 cm long and a few millimetres wide, with valves that keep lymph moving one way. It often divides and rejoins along its course. In this model it is drawn from published descriptions, because the scans the body is built from do not include it.",
+  "function": "Returns fluid that has leaked out of the blood vessels, together with proteins and white blood cells, to the bloodstream. It also carries fat absorbed from the gut, which makes the lymph milky after a meal.",
+  "details": [
+   [
+    "Length",
+    "About 38 to 45 cm in adults"
+   ],
+   [
+    "Drains",
+    "About three quarters of the body"
+   ],
+   [
+    "Ends",
+    "At the left venous angle, where the left internal jugular and left subclavian veins join"
+   ]
+  ],
+  "clinical": "Injury during chest or neck surgery, or blockage by a tumour, can let milky lymph collect around a lung. This is called a chylothorax."
+ },
+ "cisterna-chyli": {
+  "summary": "A small sac at the lower end of the thoracic duct that collects lymph from the legs, pelvis and gut.",
+  "location": "In the upper abdomen, in front of the first and second lumbar vertebrae, just to the right of the aorta and behind the right crus of the diaphragm.",
+  "structure": "A widened lymph vessel a few centimetres long, formed where the lumbar and intestinal lymph trunks join. In many people there is no clear sac, only a network of vessels. In this model it is drawn from published descriptions, because the scans the body is built from do not include it.",
+  "function": "Gathers lymph from the lower body and fat-rich lymph, called chyle, from the intestines, and passes it up into the thoracic duct.",
+  "details": [
+   [
+    "Receives",
+    "The left and right lumbar trunks and the intestinal trunk"
+   ],
+   [
+    "Name",
+    "Latin for cistern of chyle, the milky lymph from the gut"
+   ]
+  ],
+  "clinical": "It can be seen on scans and is sometimes mistaken for an enlarged lymph node. Damage during surgery on the aorta or the back of the abdomen can cause milky fluid to collect in the abdomen."
+ },
+ "right-lymphatic-duct": {
+  "summary": "A short lymph vessel that returns lymph from the right side of the head and neck, the right arm and the right side of the chest to the blood.",
+  "location": "At the root of the neck on the right, ending where the right internal jugular and right subclavian veins meet.",
+  "structure": "Only about 1 to 2 cm long, formed by the joining of the right jugular, subclavian and bronchomediastinal lymph trunks. In many people these trunks open into the veins separately and there is no single duct. In this model it is drawn from published descriptions, because the scans the body is built from do not include it.",
+  "function": "Drains about a quarter of the body, the right upper part, into the bloodstream.",
+  "details": [
+   [
+    "Length",
+    "About 1 to 2 cm"
+   ],
+   [
+    "Drains",
+    "Right side of the head, neck and chest, and the right arm"
+   ]
+  ],
+  "clinical": "Rarely injured. Like the thoracic duct, damage to it can let lymph leak into the chest or neck."
+ }
+}

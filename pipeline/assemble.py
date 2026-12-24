@@ -7,7 +7,9 @@ MAIN = {'Head': 'Head', 'Neck': 'Neck', 'Trunk': 'Trunk', 'Left upper limb': 'Up
 def color(layer, name, mat):
     n, m = name.lower(), (mat or '').lower()
     if layer == 'skin':
-        if 'hairs' in n or 'eyebrow' in n or 'eyelash' in n: return '#3a2a20'
+        if 'eyelash' in n: return '#604638'
+        if 'hairs' in n or 'eyebrow' in n: return '#3a2a20'
+        if re.search(r'\blip\b|angle of mouth', n): return '#c98c80'
         return '#f0c9b4' if 'nail' in n else '#d9a384'
     if layer == 'bones':
         if re.search('molar|canine|incisor', n): return '#f7f3e8'
@@ -64,6 +66,11 @@ class Body:
                 V.append(yup(p['_v']).astype('<f4')); F.append(p['_f'].astype('<u4'))
                 lo, hi = yup(np.stack([p['_lo'], p['_hi']])); man.append({k: v for k, v in p.items() if k[0] != '_' and v not in (None, [])} | dict(box=[round(float(x), 4) for x in (*np.minimum(lo, hi), *np.maximum(lo, hi))]))
             json.dump(J, open(d+layer+'.json', 'w')); np.concatenate(V).tofile(d+layer+'.v'); np.concatenate(F).tofile(d+layer+'.f')
+        if sex in ('male', 'female'):
+            # Preserve the unmodified region surfaces for repeatable head fitting.
+            from shutil import copyfile
+            for ext in ('.v', '.f', '.json'):
+                copyfile(d+'skin'+ext, d+'skin-base'+ext)
         json.dump(man, open(d+'manifest-parts.json', 'w', encoding='utf8'), ensure_ascii=False)
         print(sex, len(man), 'parts', len({m['slug'] for m in man}), 'slugs', C.Counter(m['layer'] for m in man))
 
@@ -147,6 +154,12 @@ def add_ears(body, z, warp=lambda v: v):
         c = z.geo('Vestibule.'+s)[0]; c = (c.min(0)+c.max(0))/2
         for n, v, f in inner_ear(c, s): body.add(n, s, 'nerves', warp(v), f, ['Nervous system', 'Sense organs', 'Ear', 'Internal ear'], 'Head', src='Original (schematic)')
 
+def join(b, move, to, reach):
+    """bend the near end of a vessel or duct onto what it should meet; the far end stays put"""
+    from scipy.spatial import cKDTree
+    P = {p['id']: p for p in b.parts}; p = P[move]; v = p['_v'] = np.array(p['_v'], 'f8'); u = np.unique(p['_f']); t = P[to]; q = t['_v'][np.unique(t['_f'])]; d, j = cKDTree(q).query(v[u]); k = d.argmin(); a = v[u][k].copy()
+    r = np.linalg.norm(v-a, axis=1); w = np.clip(1-r/min(reach, .8*r[u].max()), 0, 1); v += (q[j[k]]-a)*(w*w*(3-2*w))[:, None]; p['_lo'], p['_hi'] = v[u].min(0), v[u].max(0); print('joined', move, 'to', to, round(d[k]*1e3, 1), 'mm')
+
 if __name__ == '__main__':
     sex = sys.argv[1]; b = Body(); z = Src('z')
     if sex == 'female': import female; female.build(b, z)
@@ -160,4 +173,11 @@ if __name__ == '__main__':
             t = z.geo('Kidney.'+s)[0]; a, A, c, D = k.min(0), k.max(0), t.min(0), t.max(0); sc = np.cbrt(np.prod((D-c)/(A-a)))
             return lambda v: (v-(a+A)/2)*sc+(c+D)/2
         kidneys(b, Src('m'), fit); add_ears(b, z)
+    for x, n in (('l', 'left'), ('r', 'right')): join(b, n+'-renal-vein', 'renal-pelvis.'+x, .055); join(b, 'ureter.'+x, 'renal-pelvis.'+x, .09)
     b.write(sex)
+    if sex == 'female':
+        from pathlib import Path
+        from headshape import fit
+
+        directory = Path(ROOT) / 'raw/build/female'
+        fit(directory, directory)

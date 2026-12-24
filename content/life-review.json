@@ -1,0 +1,254 @@
+[
+  {
+    "file": "content/life-stages.json",
+    "where": "d1.age",
+    "quote": "Day 1 after fertilisation, week 2 of pregnancy",
+    "problem": "This uses the week number differently from the Day 3 and Day 6 labels. In the usual dating convention, fertilisation is around 2 completed weeks of pregnancy, at the start of the third gestational week.",
+    "replacement": "Day 1 after fertilisation, about 2 weeks into pregnancy (the start of the third gestational week).",
+    "source": "Merck Manual, Stages of Development of the Fetus — https://www.merckmanuals.com/home/women-s-health-issues/normal-pregnancy/stages-of-development-of-the-fetus",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "d1.changes.Zona pellucida",
+    "quote": "The clear shell around the egg; it lets only one sperm in",
+    "problem": "The zona can bind multiple sperm before fertilisation. After sperm–egg fusion, changes in the zona help block further sperm entry.",
+    "replacement": "The clear coat around the egg. After one sperm fuses with the egg, changes in the coat help prevent other sperm entering.",
+    "source": "Moore, Persaud and Torchia, The Developing Human: Clinically Oriented Embryology, chapters 2–3 (first and second weeks of development).",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "d3.changes.Where",
+    "quote": "Travelling down the uterine tube towards the uterus",
+    "problem": "The embryo can have reached the uterine cavity by about day 3. The location is not invariably still in the tube at this stage.",
+    "replacement": "Near the end of the uterine tube or entering the uterus.",
+    "source": "Moore, Persaud and Torchia, The Developing Human: Clinically Oriented Embryology, chapters 2–3 (first and second weeks of development).",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "w12.summary",
+    "quote": "Every organ has formed. From here on the work is mostly growth and maturing.",
+    "problem": "The basic plan of the major organ systems is present, but organ formation and differentiation continue during the fetal period. The original implies organ formation is complete.",
+    "replacement": "The major organ systems have begun to form. They continue to develop as the fetus grows.",
+    "source": "Moore, Persaud and Torchia, The Developing Human: Clinically Oriented Embryology, chapters 4–5 (embryonic and fetal periods).",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "birth.age",
+    "quote": "About 38 weeks after fertilisation, week 40 of pregnancy",
+    "problem": "Forty weeks is the estimated due date. Full-term births span 39 weeks 0 days through 40 weeks 6 days, and birth can occur before or after that range.",
+    "replacement": "Shown at the estimated due date, 40 weeks of pregnancy or about 38 weeks after fertilisation. Birth can happen earlier or later.",
+    "source": "ACOG Committee Opinion No. 579, Definition of Term Pregnancy — https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/11/definition-of-term-pregnancy",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "birth.summary",
+    "quote": "The baby moves down through the mother's pelvis, turning as it goes so that the widest part of the head always meets the widest part of the passage.",
+    "problem": "The usual mechanism relies on flexion to present a smaller head diameter. Alignment changes during descent and varies with presentation, so the widest diameters do not always meet.",
+    "replacement": "In a typical head-first vaginal birth, the baby moves down through the pelvis, tucks its chin to present a smaller head diameter, and turns as it descends.",
+    "source": "Cunningham et al., Williams Obstetrics, 26th ed., Normal Labor, mechanism of labor; Merck Manual Professional, Management of Spontaneous Vaginal Delivery — https://www.merckmanuals.com/professional/gynecology-and-obstetrics/normal-labor-and-delivery/management-of-spontaneous-vaginal-delivery",
+    "severity": "serious"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "birth.changes.Labour",
+    "quote": "Usually 8 to 18 hours for a first baby, shorter for later ones",
+    "problem": "NICE gives 8 hours as the average and 18 hours as an uncommon upper duration for the established first stage of a first labour. The numbers do not describe a usual range for the whole labour.",
+    "replacement": "The established first stage averages about 8 hours for a first birth and about 5 hours for later births. The full length of labour varies.",
+    "source": "NICE NG235, Intrapartum care — https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "birth.steps.0.text",
+    "quote": "The baby lies head down with the chin on the chest. The head is entering the pelvis, usually facing one of the mother's sides. The cervix is closed.",
+    "problem": "The head can engage before or during labour, and the cervix can already be partly open before regular established contractions. This step depicts one starting position.",
+    "replacement": "In this example the baby is head down, with chin tucked and head facing one side as it enters the pelvis. The cervix may still be closed or may already have begun to open.",
+    "source": "Cunningham et al., Williams Obstetrics, 26th ed., Normal Labor, mechanism of labor; Merck Manual Professional, Management of Spontaneous Vaginal Delivery — https://www.merckmanuals.com/professional/gynecology-and-obstetrics/normal-labor-and-delivery/management-of-spontaneous-vaginal-delivery",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "birth.steps.2.text",
+    "quote": "The second stage begins. With each push the head moves down. When it meets the muscles of the pelvic floor it turns, so the baby now faces the mother's back.",
+    "problem": "Descent and internal rotation can begin before full dilation, and full dilation starts the second stage even if active pushing has not started. Facing the mother's back describes the common anterior rotation, not every birth.",
+    "replacement": "The second stage begins when the cervix is fully open. As the head descends, it often turns so the baby faces the mother's back. This turn can begin before the second stage, and pushing may start later.",
+    "source": "Cunningham et al., Williams Obstetrics, 26th ed., Normal Labor, mechanism of labor; Merck Manual Professional, Management of Spontaneous Vaginal Delivery — https://www.merckmanuals.com/professional/gynecology-and-obstetrics/normal-labor-and-delivery/management-of-spontaneous-vaginal-delivery NICE NG235, Intrapartum care — https://www.nice.org.uk/guidance/ng235/chapter/Recommendations",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "birth.steps.4.text",
+    "quote": "The head turns to the side again, in line with the shoulders. The shoulders turn inside the pelvis; the front one comes out under the pubic bone first, then the other.",
+    "problem": "The initial realignment of the head with the shoulders is restitution. A further visible turn of the head accompanies internal rotation of the shoulders. The text leaves out the second turn.",
+    "replacement": "After the head is born, it turns slightly to line up with the shoulders. It turns further as the shoulders rotate in the pelvis. The front shoulder usually comes out under the pubic bone, followed by the back shoulder.",
+    "source": "Cunningham et al., Williams Obstetrics, 26th ed., Normal Labor, mechanism of labor; Merck Manual Professional, Management of Spontaneous Vaginal Delivery — https://www.merckmanuals.com/professional/gynecology-and-obstetrics/normal-labor-and-delivery/management-of-spontaneous-vaginal-delivery",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "birth.steps.5.text",
+    "quote": "The rest of the body follows quickly. With the first breaths the lungs fill with air and blood begins to flow through them. The cord is clamped, often after a minute or more.",
+    "problem": "The fetal lungs already receive some blood. Inflation and falling pulmonary vascular resistance increase flow after birth.",
+    "replacement": "The rest of the body follows. As the first breaths fill the lungs with air, blood flow through them increases. The cord is often clamped after a minute or more.",
+    "source": "Merck Manual Professional, Overview of Congenital Cardiovascular Anomalies, Fetal circulation and normal circulatory transitions at birth — https://www.merckmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/overview-of-congenital-cardiovascular-anomalies",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "birth.steps.6.text",
+    "quote": "In the third stage the uterus shrinks and the placenta peels off its wall, usually within half an hour. The uterus stays tightly contracted, which stops the bleeding.",
+    "problem": "The 30-minute threshold applies with active management. NICE uses 60 minutes for physiological management. Uterine contraction reduces bleeding at the placental site, but some vaginal bleeding normally continues after birth.",
+    "replacement": "In the third stage, the uterus contracts and the placenta separates and is delivered. The third stage is considered prolonged after 30 minutes with active management or 60 minutes with physiological management. Uterine contractions help limit bleeding at the placental site.",
+    "source": "NICE NG235, Intrapartum care — https://www.nice.org.uk/guidance/ng235/chapter/Recommendations NHS, Your body after the birth — https://www.nhs.uk/pregnancy/labour-and-birth/after-the-birth/your-body/",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "newborn.changes.Wrists and kneecaps",
+    "quote": "Still cartilage, so they would not show on an X-ray",
+    "problem": "The carpal bones and kneecaps are still cartilage and have no visible bony centres on a routine X-ray. Other bones at the wrist, such as the shafts of the radius and ulna, are visible.",
+    "replacement": "The small carpal bones and the kneecaps are still cartilage, so their bony centres are not yet visible on a routine X-ray.",
+    "source": "Standring, Gray’s Anatomy, 42nd ed., Wrist and hand, and Knee.",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "newborn.changes.Teeth",
+    "quote": "Already forming inside the jaws, none through the gum",
+    "problem": "A small number of babies are born with a natal tooth.",
+    "replacement": "The teeth are forming inside the jaws. Most newborns have no teeth through the gums.",
+    "source": "American Academy of Pediatric Dentistry, Perinatal and Infant Oral Health Care, Natal and neonatal teeth — https://www.aapd.org/research/oral-health-policies--recommendations/perinatal-and-infant-oral-health-care/",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "5y.summary",
+    "quote": "The brain is close to adult size while the body is barely a quarter of its final weight.",
+    "problem": "An adult’s final weight cannot be inferred from age-five weight. The WHO standard gives a typical weight at age five, with no fixed fraction of eventual adult weight.",
+    "replacement": "The brain is close to adult size, while the rest of the body still has years of growth ahead.",
+    "source": "WHO Child Growth Standards, Weight-for-age — https://www.who.int/tools/child-growth-standards/standards/weight-for-age; Merck Manual Professional, Physical Growth of Infants and Children.",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "5y.changes.Teeth",
+    "quote": "All 20 milk teeth are in place, with the adult teeth waiting behind them",
+    "problem": "Most five-year-olds have their full primary set, but the first permanent teeth can already erupt at age five. Permanent successors develop in the jaws, and the permanent molars erupt behind the primary teeth without replacing one.",
+    "replacement": "Most five-year-olds have all 20 milk teeth. The permanent teeth are developing in the jaws, and the first can start to come through around this age.",
+    "source": "American Academy of Pediatric Dentistry, Dental Growth and Development — https://www.aapd.org/globalassets/media/policies_guidelines/r_dentalgrowth.pdf",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "10y.summary",
+    "quote": "The last calm years before puberty, with steady growth of about 5 to 6 cm a year.",
+    "problem": "Age 10 is within the normal age range for the start of puberty in both girls and boys, as the Puberty entry on this stage already shows.",
+    "replacement": "Many children are still growing steadily at about 5 to 6 cm a year. Some have already started puberty and may be approaching or entering their growth spurt.",
+    "source": "NHS, Early or delayed puberty — https://www.nhs.uk/conditions/early-or-delayed-puberty/",
+    "severity": "minor"
+  },
+  {
+    "file": "content/life-stages.json",
+    "where": "15y.changes.Growth plates",
+    "quote": "Closing from the elbow outwards, usually a year or two earlier in girls",
+    "problem": "Growth plates fuse at different ages depending on the bone. They do not follow a general sequence radiating out from the elbow.",
+    "replacement": "Growth plates close at different times in different bones as puberty progresses. They tend to close earlier in girls than in boys.",
+    "source": "Standring, Gray’s Anatomy, 42nd ed., regional ossification and skeletal maturation; Skeletal Maturity Assessment in Pediatric ACL-Reconstruction — https://pubmed.ncbi.nlm.nih.gov/41007051/",
+    "severity": "minor"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "kidney.structure",
+    "quote": "An outer cortex and an inner medulla shaped into pyramids. All the filtering units, the nephrons, are formed by about 36 weeks of pregnancy; none are added later.",
+    "problem": "The statement rules out any further nephron formation past about 36 weeks. Studies of very preterm infants show nephron formation continuing after birth.",
+    "replacement": "Each kidney has an outer cortex and an inner medulla arranged in pyramids. The filtering units, called nephrons, usually finish forming before a term birth, but formation can continue after very preterm birth.",
+    "source": "Human Nephrogenesis can Persist Beyond 40 Postnatal Days in Preterm Infants — https://pubmed.ncbi.nlm.nih.gov/38344733/",
+    "severity": "minor"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "amniotic-sac.clinical",
+    "quote": "If the waters break early there is a risk of infection and of an early birth, so medical advice is needed.",
+    "problem": "Only mentioning early rupture can imply that leaking fluid at term or before contractions needs no call. The NHS advises contacting the maternity team if the waters break before labour, including at term.",
+    "replacement": "If you think your waters have broken, call your midwife or maternity unit, even if contractions have not started. When this happens before 37 weeks, there is a risk of infection and preterm birth.",
+    "source": "NHS, Signs that labour has begun, What happens when my waters break — https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/",
+    "severity": "serious"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "body-of-the-baby.clinical",
+    "quote": "Feeling the baby move is a sign of well-being. Fewer movements than usual should be checked the same day.",
+    "problem": "Same-day advice can imply that several hours of waiting are acceptable. The NHS advises calling immediately for fewer or absent movements or a change in the usual pattern, even at night.",
+    "replacement": "If your baby moves less than usual, stops moving, or changes their usual pattern of movements, call your midwife or maternity unit immediately, even at night.",
+    "source": "NHS, Your baby's movements — https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
+    "severity": "serious"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "head-of-the-baby.location",
+    "quote": "At birth it enters the mother's pelvis first, chin tucked in.",
+    "problem": "The claim presents a tucked, head-first birth as universal. Breech or other presentations can occur, and even a head-first baby may present brow or face first.",
+    "replacement": "In a typical head-first birth, the head leads through the mother's pelvis with the chin tucked.",
+    "source": "Cunningham et al., Williams Obstetrics, 26th ed., Normal Labor, mechanism of labor; Merck Manual Professional, Management of Spontaneous Vaginal Delivery — https://www.merckmanuals.com/professional/gynecology-and-obstetrics/normal-labor-and-delivery/management-of-spontaneous-vaginal-delivery",
+    "severity": "minor"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "zygote.clinical",
+    "quote": "If two eggs are fertilised, non-identical twins form. Identical twins come from one zygote that splits later.",
+    "problem": "Two fertilised eggs do not invariably result in a twin pregnancy. Both embryos must continue developing and implant.",
+    "replacement": "Non-identical twins can develop when two separate eggs are fertilised and both embryos implant and grow. Identical twins develop when one early embryo divides into two.",
+    "source": "Merck Manual, Stages of Development of the Fetus — https://www.merckmanuals.com/home/women-s-health-issues/normal-pregnancy/stages-of-development-of-the-fetus",
+    "severity": "minor"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "blastomere.location",
+    "quote": "Packed with its sisters inside the zona pellucida, in the uterine tube.",
+    "problem": "Blastomeres are present from the first cleavage through the morula stage. The embryo reaches the uterus before this period ends.",
+    "replacement": "Packed together inside the zona pellucida as the embryo travels through the uterine tube and enters the uterus.",
+    "source": "Moore, Persaud and Torchia, The Developing Human: Clinically Oriented Embryology, chapters 2–3 (first and second weeks of development).",
+    "severity": "minor"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "epiblast.details.Week 3",
+    "quote": "Turns into three layers, a step called gastrulation",
+    "problem": "Gastrulation starts in the third week after fertilisation, roughly the fifth gestational week (about four completed weeks of pregnancy). An unqualified ‘Week 3’ is ambiguous on this pregnancy timeline.",
+    "replacement": "Label this ‘Week 3 after fertilisation’. The epiblast gives rise to the three germ layers in a process called gastrulation.",
+    "source": "Moore, Persaud and Torchia, The Developing Human: Clinically Oriented Embryology, chapters 4–5 (embryonic and fetal periods).",
+    "severity": "minor"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "lower-central-milk-incisor.details.Falls out",
+    "quote": "About 6 to 8 years",
+    "problem": "The ADA chart gives 6 to 7 years for shedding of the primary central incisor in this jaw. The 7-to-8-year band is used for the primary lateral incisors.",
+    "replacement": "About 6 to 7 years.",
+    "source": "American Dental Association, Primary Tooth Development chart — https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf American Academy of Pediatric Dentistry, Dental Growth and Development — https://www.aapd.org/globalassets/media/policies_guidelines/r_dentalgrowth.pdf",
+    "severity": "minor"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "lower-central-milk-incisor.details.Comes through",
+    "quote": "About 6 to 12 months",
+    "problem": "The site gives the same eruption range for the upper and lower central incisors. Both dental references show the lower central normally coming through earlier. The ADA chart gives 6 to 10 months for the lower central and 8 to 12 months for the upper.",
+    "replacement": "About 6 to 10 months.",
+    "source": "American Dental Association, Primary Tooth Development chart — https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf American Academy of Pediatric Dentistry, Dental Growth and Development — https://www.aapd.org/globalassets/media/policies_guidelines/r_dentalgrowth.pdf",
+    "severity": "minor"
+  },
+  {
+    "file": "pipeline/life_content.py",
+    "where": "upper-milk-canine.details.Falls out",
+    "quote": "About 9 to 12 years",
+    "problem": "The two jaws share a single shedding range. Both references put the usual upper canine shedding later than the lower canine. The ADA gives 10 to 12 years for the upper compared with 9 to 12 years for the lower.",
+    "replacement": "About 10 to 12 years.",
+    "source": "American Dental Association, Primary Tooth Development chart — https://www.mouthhealthy.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf American Academy of Pediatric Dentistry, Dental Growth and Development — https://www.aapd.org/globalassets/media/policies_guidelines/r_dentalgrowth.pdf",
+    "severity": "minor"
+  }
+]
