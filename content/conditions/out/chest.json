@@ -1,0 +1,448 @@
+{
+  "lungs": {
+    "parts": [
+      "inferior-lobe-of-left-lung",
+      "inferior-lobe-of-right-lung",
+      "middle-lobe-of-right-lung",
+      "superior-lobe-of-left-lung",
+      "superior-lobe-of-right-lung"
+    ],
+    "conditions": [
+      {
+        "id": "copd",
+        "name": "Chronic obstructive pulmonary disease (COPD)",
+        "summary": "A long-term lung disease that makes it hard to breathe out. It includes emphysema and chronic bronchitis.",
+        "change": "The small airways become swollen and full of mucus. The tiny air sacs lose their walls and merge into larger, floppy spaces. Air gets trapped and the lungs become over-full.",
+        "signs": [
+          "Breathlessness, especially when active",
+          "A cough that does not go away",
+          "Bringing up phlegm",
+          "Wheezing",
+          "Frequent chest infections"
+        ],
+        "doctor": "See a doctor about lasting breathlessness or cough, especially after years of smoking. Call an ambulance for severe difficulty breathing, blue, grey or very pale lips, or sudden confusion.",
+        "common": "One of the most common causes of death worldwide: about 3.4 million deaths in 2023.",
+        "risk": [
+          "Smoking",
+          "Air pollution, including smoke from indoor cooking fires",
+          "Dust and fumes at work",
+          "An inherited lack of a protein called alpha-1 antitrypsin"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
+          "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)"
+        ]
+      },
+      {
+        "id": "pneumonia",
+        "name": "Pneumonia",
+        "summary": "An infection that inflames the air sacs of one or both lungs.",
+        "change": "The air sacs in one area, sometimes a whole lobe, fill with fluid and pus instead of air. That part of the lung becomes solid and heavy and cannot pass oxygen into the blood.",
+        "signs": [
+          "Cough, often with yellow or green phlegm",
+          "High temperature",
+          "Breathlessness",
+          "Chest pain when breathing or coughing",
+          "Confusion in older people"
+        ],
+        "doctor": "See a doctor for a cough with fever that is getting worse. Call an ambulance for difficulty breathing, blue, grey or blotchy skin or lips, coughing up blood, sudden confusion, or a baby who is floppy or hard to wake.",
+        "common": "Common at all ages. It killed about 740,000 children under 5 worldwide in 2019.",
+        "risk": [
+          "Being very young or over 65",
+          "Smoking",
+          "A long-term illness of the lungs, heart or kidneys",
+          "A weakened immune system"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/pneumonia/",
+          "https://www.who.int/news-room/fact-sheets/detail/pneumonia",
+          "https://www.merckmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia"
+        ]
+      },
+      {
+        "id": "lung-cancer",
+        "name": "Lung cancer",
+        "summary": "Abnormal cells grow out of control in the lung or its airways.",
+        "change": "A solid lump forms in the lung, often near a large airway. It can narrow or block the airway so the lung beyond it collapses. It may spread to nearby lymph nodes and other organs.",
+        "signs": [
+          "A cough that lasts more than 3 weeks",
+          "Coughing up blood",
+          "Breathlessness",
+          "Chest or shoulder pain",
+          "Weight loss and tiredness"
+        ],
+        "doctor": "See a doctor soon about a cough that lasts over 3 weeks, coughing up blood, or weight loss without trying. Call an ambulance for severe difficulty breathing.",
+        "common": "The most common cancer worldwide: about 2.5 million new cases in 2022.",
+        "risk": [
+          "Smoking",
+          "Breathing other people's smoke",
+          "Air pollution",
+          "Radon gas",
+          "Asbestos and some other substances at work"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/lung-cancer/symptoms/",
+          "https://www.who.int/news-room/fact-sheets/detail/lung-cancer"
+        ]
+      },
+      {
+        "id": "pulmonary-embolism",
+        "name": "Pulmonary embolism",
+        "summary": "A blood clot blocks an artery in the lungs. It usually comes from a deep vein in the leg.",
+        "change": "The clot lodges where a lung artery branches. Air still reaches that part of the lung, but blood does not, so no oxygen is picked up there. A large clot strains the right side of the heart.",
+        "signs": [
+          "Sudden breathlessness",
+          "Chest pain that is worse when breathing in",
+          "Coughing up blood",
+          "Fast heartbeat",
+          "Pain and swelling in one leg"
+        ],
+        "doctor": "This is an emergency. Call an ambulance for sudden difficulty breathing, chest pain, a very fast heartbeat or collapse.",
+        "common": "Clots in the deep veins and lungs together cause up to 600,000 events a year in the United States.",
+        "risk": [
+          "A deep vein clot",
+          "A recent operation or long time in bed",
+          "Cancer",
+          "Pregnancy and the weeks after birth",
+          "Some hormone medicines"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/pulmonary-embolism/",
+          "https://www.merckmanuals.com/home/lung-and-airway-disorders/pulmonary-embolism/pulmonary-embolism-pe",
+          "https://www.nhlbi.nih.gov/health/venous-thromboembolism"
+        ]
+      }
+    ]
+  },
+  "trachea-bronchi": {
+    "parts": [
+      "trachea",
+      "anterior-basal-segmental-bronchus-of-left-lung-bviii",
+      "anterior-basal-segmental-bronchus-of-right-lung-bviii",
+      "anterior-segmental-bronchus-of-left-lung-biii",
+      "anterior-segmental-bronchus-of-right-lung-biii",
+      "anteromedial-basal-segmental-bronchus-of-left-lung",
+      "apical-segmental-bronchus-of-right-lung-bi",
+      "apicoposterior-segmental-bronchus-of-left-lung-bi-bii",
+      "inferior-lingular-segmental-bronchus-of-left-lung-bv",
+      "intermediate-bronchus",
+      "lateral-basal-segmental-bronchus-of-left-lung-bix",
+      "lateral-basal-segmental-bronchus-of-right-lung-bix",
+      "lateral-segmental-bronchus-of-right-lung-biv",
+      "left-inferior-lobar-bronchus",
+      "left-main-bronchus",
+      "left-superior-lobar-bronchus",
+      "medial-basal-segmental-bronchus-of-left-lung-bvii",
+      "medial-basal-segmental-bronchus-of-right-lung-bvii",
+      "medial-segmental-bronchus-of-right-lung-bv",
+      "middle-lobar-bronchus",
+      "posterior-basal-segmental-bronchus-of-left-lung-bx",
+      "posterior-basal-segmental-bronchus-of-right-lung-bx",
+      "posterior-segmental-bronchus-of-right-lung-bii",
+      "right-inferior-lobar-bronchus",
+      "right-main-bronchus",
+      "right-superior-lobar-bronchus",
+      "superior-lingular-segmental-bronchus-of-left-lung-biv",
+      "superior-segmental-bronchus-of-left-lung-bvi",
+      "superior-segmental-bronchus-of-right-lung-bvi"
+    ],
+    "conditions": [
+      {
+        "id": "asthma",
+        "name": "Asthma",
+        "summary": "A long-term condition in which the airways are sensitive and sometimes tighten and swell.",
+        "change": "The muscle around the bronchi squeezes, the lining swells and sticky mucus forms. The air passage becomes much narrower. Between attacks it can look almost normal.",
+        "signs": [
+          "Wheezing",
+          "Breathlessness",
+          "A tight chest",
+          "Coughing, often at night or early morning"
+        ],
+        "doctor": "See a doctor about repeated wheezing, coughing or breathlessness. Call an ambulance if an attack does not ease with a reliever inhaler, keeps getting worse, or makes it hard to speak.",
+        "common": "About 363 million people worldwide in 2023. It is the most common long-term disease in children.",
+        "risk": [
+          "A parent, brother or sister with asthma",
+          "Eczema, hay fever or other allergies",
+          "Tobacco smoke",
+          "Air pollution",
+          "Dust or chemicals at work"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/asthma/",
+          "https://www.who.int/news-room/fact-sheets/detail/asthma"
+        ]
+      },
+      {
+        "id": "acute-bronchitis",
+        "name": "Acute bronchitis",
+        "summary": "A short-term infection of the main airways, usually caused by a virus.",
+        "change": "The lining of the bronchi becomes red and swollen and makes extra mucus. The airways are a little narrower until the lining heals.",
+        "signs": [
+          "A cough, often with phlegm",
+          "Sore throat and runny nose",
+          "Mild fever and aches",
+          "Mild breathlessness or wheeze"
+        ],
+        "doctor": "It usually clears up without treatment in about 3 weeks. See a doctor if the cough lasts longer, there is a high fever or blood is coughed up. Call an ambulance for severe difficulty breathing or blue, grey or very pale lips.",
+        "common": "Common, especially in winter. The exact number is not known.",
+        "risk": [
+          "A recent cold or flu",
+          "Smoking or breathing smoke",
+          "Long-term lung disease"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/bronchitis/",
+          "https://www.merckmanuals.com/home/lung-and-airway-disorders/acute-bronchitis/acute-bronchitis"
+        ]
+      },
+      {
+        "id": "choking",
+        "name": "Choking",
+        "summary": "Food or an object blocks the throat or windpipe.",
+        "change": "The object gets stuck in the throat, at the voice box or in the windpipe. If it fills the passage, no air can reach the lungs. A smaller object may slip down, often into the right main bronchus, because it is wider and steeper.",
+        "signs": [
+          "Clutching the throat",
+          "Being unable to speak or cough",
+          "Noisy or high-pitched breathing",
+          "Blue lips or skin",
+          "Passing out"
+        ],
+        "doctor": "This is an emergency. If the person can cough, encourage them to keep coughing. If they cannot cough, speak or breathe, give back blows, then abdominal thrusts, and have someone call an ambulance. Babies need chest thrusts, not abdominal thrusts.",
+        "common": "Not known exactly. Young children and older people are most at risk.",
+        "risk": [
+          "Being a young child who puts small objects in the mouth",
+          "Swallowing problems, for example after a stroke",
+          "Eating fast or not chewing well",
+          "Drinking alcohol with food"
+        ],
+        "sources": [
+          "https://medlineplus.gov/ency/article/000049.htm",
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/first-aid/choking"
+        ]
+      }
+    ]
+  },
+  "pleura": {
+    "parts": [
+      "pleura"
+    ],
+    "conditions": [
+      {
+        "id": "pleural-effusion",
+        "name": "Fluid around the lung (pleural effusion)",
+        "summary": "Extra fluid collects in the thin space between the lung and the chest wall.",
+        "change": "The pleura normally holds only a thin film of fluid. In an effusion, fluid pools at the bottom of the chest and can reach a litre or more. It pushes the lung upwards and stops it filling.",
+        "signs": [
+          "Breathlessness",
+          "Sharp chest pain when breathing in",
+          "Dry cough",
+          "Sometimes no symptoms"
+        ],
+        "doctor": "See a doctor about new breathlessness or chest pain. Call an ambulance for severe difficulty breathing or sudden chest pain.",
+        "common": "Not known exactly. Heart failure is the most common cause.",
+        "risk": [
+          "Heart failure",
+          "Pneumonia",
+          "Cancer",
+          "Cirrhosis of the liver",
+          "Kidney disease"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/lung-and-airway-disorders/pleural-and-mediastinal-disorders/pleural-effusion",
+          "https://medlineplus.gov/ency/article/000086.htm"
+        ]
+      },
+      {
+        "id": "pneumothorax",
+        "name": "Collapsed lung (pneumothorax)",
+        "summary": "Air leaks into the space around the lung, and the lung shrinks away from the chest wall.",
+        "change": "Air enters through a burst blister on the lung or a chest injury. The lung pulls inwards and gets smaller. If air keeps entering and cannot leave, it pushes the heart and windpipe to the other side.",
+        "signs": [
+          "Sudden sharp pain on one side of the chest",
+          "Breathlessness",
+          "Fast heartbeat",
+          "Blue skin or lips when severe"
+        ],
+        "doctor": "Call an ambulance for sudden chest pain with breathlessness. After a chest injury, worsening breathlessness is an emergency.",
+        "common": "Not known exactly. When there is no lung disease, it is most common in tall men under 40, especially those who smoke.",
+        "risk": [
+          "Smoking",
+          "Being tall and thin",
+          "COPD or another lung disease",
+          "Chest injury",
+          "Having had one before"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/lung-and-airway-disorders/pleural-and-mediastinal-disorders/pneumothorax",
+          "https://medlineplus.gov/ency/article/000087.htm"
+        ]
+      },
+      {
+        "id": "mesothelioma",
+        "name": "Mesothelioma",
+        "summary": "A cancer of the pleura, nearly always linked to breathing in asbestos dust years earlier.",
+        "change": "The thin, smooth pleura becomes thick, stiff and lumpy. It can wrap around the lung like a rind so the lung cannot expand. Fluid often collects as well.",
+        "signs": [
+          "Chest pain that does not go away",
+          "Breathlessness",
+          "Weight loss",
+          "Tiredness"
+        ],
+        "doctor": "See a doctor about lasting chest pain or breathlessness, and mention any past contact with asbestos. Call an ambulance for severe difficulty breathing.",
+        "common": "Rare.",
+        "risk": [
+          "Working with asbestos, often 30 to 50 years earlier",
+          "Living with someone who brought asbestos dust home on their clothes"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/mesothelioma/",
+          "https://www.merckmanuals.com/home/lung-and-airway-disorders/environmental-and-occupational-lung-diseases/mesothelioma"
+        ]
+      }
+    ]
+  },
+  "oesophagus": {
+    "parts": [
+      "oesophagus"
+    ],
+    "conditions": [
+      {
+        "id": "acid-reflux",
+        "name": "Acid reflux (GORD)",
+        "summary": "Stomach acid flows back up into the food pipe. When it happens often it is called gastro-oesophageal reflux disease, or GORD.",
+        "change": "The ring of muscle at the lower end of the oesophagus does not stay shut. Acid makes the lining red and sore and can cause ulcers. Over years the lining near the stomach may change to a different type of cell, called Barrett's oesophagus.",
+        "signs": [
+          "A burning feeling in the chest (heartburn)",
+          "A sour taste in the mouth",
+          "Cough or hoarseness",
+          "Symptoms worse after eating or lying down"
+        ],
+        "doctor": "See a doctor if heartburn happens most days, or if there is trouble swallowing, vomiting or weight loss. Call an ambulance for crushing chest pain, chest pain spreading to the arm or jaw, or vomiting blood.",
+        "common": "About 13 in 100 people worldwide.",
+        "risk": [
+          "Being overweight",
+          "Pregnancy",
+          "Smoking",
+          "A hiatus hernia, where part of the stomach slides into the chest",
+          "Some foods, drinks and medicines"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+          "https://www.merckmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd",
+          "https://www.nhs.uk/conditions/oesophageal-cancer/causes/"
+        ]
+      },
+      {
+        "id": "oesophageal-cancer",
+        "name": "Oesophageal cancer",
+        "summary": "A cancer that starts in the lining of the food pipe.",
+        "change": "A growth forms on the inner wall and spreads around and through it. The channel becomes narrow and stiff, so solid food sticks first and later even liquids.",
+        "signs": [
+          "Difficulty swallowing that slowly gets worse",
+          "Food coming back up",
+          "Weight loss",
+          "Pain in the throat or behind the breastbone",
+          "Hoarse voice"
+        ],
+        "doctor": "See a doctor soon about trouble swallowing, or heartburn on most days for 3 weeks or more. Call an ambulance for vomiting blood.",
+        "common": "About 511,000 new cases worldwide in 2022.",
+        "risk": [
+          "Smoking",
+          "Drinking a lot of alcohol",
+          "Long-term acid reflux and Barrett's oesophagus",
+          "Being overweight",
+          "Older age",
+          "Being male"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/oesophageal-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/oesophageal-cancer/causes/",
+          "https://www.merckmanuals.com/home/cancer/tumors-of-the-digestive-system/esophageal-cancer"
+        ]
+      }
+    ]
+  },
+  "breast": {
+    "parts": [
+      "adipose-tissue-of-breast",
+      "lactiferous-ducts",
+      "lactiferous-sinuses",
+      "lobes-of-mammary-gland",
+      "suspensory-ligaments-of-breast"
+    ],
+    "conditions": [
+      {
+        "id": "fibroadenoma",
+        "name": "Fibroadenoma",
+        "summary": "A smooth, non-cancerous lump made of gland and fibrous tissue.",
+        "change": "A firm, rubbery, round lump with clear edges forms among the milk-making lobes. It slides easily under the fingers. It often shrinks after the menopause.",
+        "signs": [
+          "A painless lump that moves easily",
+          "Smooth or rubbery feel",
+          "Sometimes more than one lump"
+        ],
+        "doctor": "See a doctor about any new breast lump. Most lumps are not cancer, but each one needs to be checked.",
+        "common": "The most common breast lump in women under 30.",
+        "risk": [
+          "Being a teenager or young adult woman",
+          "No clear cause is known"
+        ],
+        "sources": [
+          "https://medlineplus.gov/ency/article/007216.htm",
+          "https://www.merckmanuals.com/home/women-s-health-issues/breast-disorders/fibroadenomas-of-the-breast"
+        ]
+      },
+      {
+        "id": "breast-cancer",
+        "name": "Breast cancer",
+        "summary": "A cancer that usually starts in the milk ducts or the milk-making lobes.",
+        "change": "Abnormal cells grow in the lining of a duct or lobe and then break through into the tissue around it. A hard, uneven lump may form. It can pull on the skin or nipple and spread to the lymph nodes in the armpit.",
+        "signs": [
+          "A new lump or thickening in the breast or armpit",
+          "Change in the size or shape of a breast",
+          "Dimpled or puckered skin",
+          "Nipple turning inwards or leaking fluid",
+          "A rash around the nipple"
+        ],
+        "doctor": "See a doctor soon about any lump or change in a breast or armpit. Men can get breast cancer too.",
+        "common": "The most common cancer in women in most countries: about 2.4 million women were diagnosed worldwide in 2024.",
+        "risk": [
+          "Being female",
+          "Older age",
+          "Close relatives with breast or ovarian cancer",
+          "Faulty BRCA genes",
+          "Alcohol",
+          "Obesity after the menopause"
+        ],
+        "sources": [
+          "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+          "https://www.nhs.uk/conditions/breast-cancer-in-women/"
+        ]
+      },
+      {
+        "id": "mastitis",
+        "name": "Mastitis",
+        "summary": "Painful inflammation of the breast, most often while breastfeeding.",
+        "change": "A milk duct drains poorly and milk builds up behind it. A wedge-shaped area becomes swollen, firm and hot. Bacteria may get in, and a pocket of pus (abscess) can form.",
+        "signs": [
+          "A hot, painful, swollen area on one breast",
+          "Red skin, which may be harder to see on brown or black skin",
+          "Fever and aches",
+          "Nipple discharge"
+        ],
+        "doctor": "See a doctor if it does not improve within 12 to 24 hours, or if it happens when not breastfeeding. Get urgent help for a high fever with confusion or a fast heartbeat.",
+        "common": "Common in women who are breastfeeding. The exact number is not known.",
+        "risk": [
+          "Breastfeeding, especially in the first weeks",
+          "Milk building up",
+          "Cracked nipples",
+          "Smoking"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/mastitis/",
+          "https://www.merckmanuals.com/home/women-s-health-issues/postpartum-care/mastitis"
+        ]
+      }
+    ]
+  }
+}

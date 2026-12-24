@@ -1,0 +1,12 @@
+[
+  {
+    "file": "content/conditions/out/chest.json",
+    "topic": "trachea-bronchi",
+    "condition_id": "choking",
+    "field": "doctor",
+    "severity": "serious",
+    "problem": "The instruction to give abdominal thrusts applies to everyone who cannot cough, speak or breathe. Abdominal thrusts should not be used on a pregnant person; chest thrusts are used instead. Omitting this exception can cause harm.",
+    "fix": "This is an emergency. If the person can cough, encourage them to keep coughing. If they cannot cough, speak or breathe, give back blows, then abdominal thrusts, and have someone call an ambulance. Use chest thrusts, not abdominal thrusts, for someone who is pregnant or too large for abdominal thrusts. Babies need back blows and chest thrusts, not abdominal thrusts.",
+    "source": "https://medlineplus.gov/ency/article/000049.htm"
+  }
+]

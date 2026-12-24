@@ -1,0 +1,1249 @@
+{
+  "cerebrum": {
+    "parts": [
+      "amygdaloid-body",
+      "angular-gyrus",
+      "anterior-commissure",
+      "anterior-occipital-sulcus",
+      "ascending-ramus-of-lateral-sulcus",
+      "calcarine-sulcus",
+      "caudate-nucleus",
+      "central-sulcus",
+      "cingulate-gyrus-and-sulcus-middle-anterior-part",
+      "cingulate-gyrus-and-sulcus-middle-posterior-part",
+      "cingulate-gyrus-and-sulcus-posterior-dorsal-part",
+      "cingulate-gyrus-posteroventral-part",
+      "cingulate-sulcus-marginal-part",
+      "circular-sulcus-of-insula",
+      "collateral-sulcus",
+      "corpus-callosum",
+      "cuneus",
+      "fornix",
+      "globus-pallidus",
+      "habenula",
+      "hippocampal-commissure",
+      "hippocampus",
+      "horizontal-ramus-of-lateral-sulcus",
+      "hypothalamus",
+      "inferior-frontal-sulcus",
+      "inferior-occipital-gyrus-and-sulcus",
+      "inferior-temporal-gyrus",
+      "inferior-temporal-sulcus",
+      "insula-subcentral-gyrus-and-ant-and-post-sulci",
+      "intermediate-sulcus-of-jensen",
+      "intraparietal-sulcus",
+      "lateral-geniculate-body",
+      "lateral-occipital-gyrus-middle-occipital-gyrus",
+      "lateral-occipitotemporal-gyrus",
+      "lentiform-nucleus",
+      "lingual-gyrus",
+      "lunate-sulcus",
+      "mamillary-body",
+      "medial-geniculate-body",
+      "medial-occipitotemporal-gyrus-parahippocampal",
+      "middle-frontal-gyrus",
+      "middle-temporal-gyrus",
+      "occipital-pole",
+      "occipitotemporal-sulcus-lateral-part",
+      "olfactory-sulcus",
+      "opercular-part-of-inferior-frontal-gyrus",
+      "orbital-gyri",
+      "orbital-gyri-frontomarginal-gyrus-and-sulcus",
+      "orbital-part-of-inferior-frontal-gyrus",
+      "orbital-sulci-lateral-orbital-sulcus",
+      "paracentral-gyrus-and-sulcus",
+      "paracentral-sulcus",
+      "parieto-occipital-sulcus",
+      "postcentral-gyrus",
+      "postcentral-sulcus",
+      "posterior-commissure",
+      "posterior-ramus-of-lateral-sulcus",
+      "posterior-transverse-collateral-sulcus",
+      "precentral-gyrus",
+      "precentral-sulcus-inferior-part",
+      "precentral-sulcus-superior-part",
+      "precuneus",
+      "putamen",
+      "septal-nuclei",
+      "septum-pellucidum",
+      "straight-gyrus-gyrus-rectus",
+      "stria-medullaris-thalami",
+      "stria-terminalis",
+      "subparietal-sulcus",
+      "superior-frontal-gyrus",
+      "superior-frontal-sulcus",
+      "superior-occipital-gyri",
+      "superior-parietal-lobule",
+      "superior-temporal-gyrus-lateral-part",
+      "superior-temporal-sulcus",
+      "supramarginal-gyrus",
+      "temporal-plane",
+      "temporal-pole",
+      "thalamus",
+      "transverse-frontopolar-gyrus-and-sulcus",
+      "transverse-occipital-sulcus",
+      "transverse-temporal-gyri",
+      "triangular-part-of-inferior-frontal-gyrus",
+      "white-matter-of-telencephalon"
+    ],
+    "conditions": [
+      {
+        "id": "alzheimers-disease",
+        "name": "Alzheimer's disease",
+        "summary": "The most common cause of dementia. It slowly damages memory and thinking.",
+        "change": "Abnormal proteins build up in and around brain cells, and the cells die. The brain shrinks. The folds become thinner and the grooves wider, early on around the hippocampus, which forms new memories.",
+        "signs": [
+          "Forgetting recent events",
+          "Repeating questions",
+          "Getting lost in familiar places",
+          "Trouble finding words",
+          "Changes in mood"
+        ],
+        "doctor": "See a doctor about memory problems that are getting worse. Sudden confusion over hours or days, or signs of a stroke, need emergency help.",
+        "common": "About 1 in 14 people over 65 and 1 in 6 people over 80 in the UK have dementia. Alzheimer's is the most common type.",
+        "risk": [
+          "Older age",
+          "Close relatives with it",
+          "Certain genes",
+          "High blood pressure, smoking and diabetes",
+          "Untreated hearing loss"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/alzheimers-disease/",
+          "https://www.who.int/news-room/fact-sheets/detail/dementia"
+        ]
+      },
+      {
+        "id": "epilepsy",
+        "name": "Epilepsy",
+        "summary": "A condition that causes repeated seizures, which are bursts of abnormal electrical activity in the brain.",
+        "change": "The brain often looks normal. In some people a scar, a tumour or an area that formed differently is the starting point. Groups of nerve cells fire together, in one area or across the whole brain.",
+        "signs": [
+          "Uncontrolled jerking",
+          "Losing awareness and staring",
+          "Becoming stiff and falling",
+          "Strange tastes, smells or tingling"
+        ],
+        "doctor": "See a doctor after any first seizure. Call an ambulance if it is a first seizure, lasts more than 5 minutes, repeats without recovery, or the person is badly hurt.",
+        "common": "About 50 million people worldwide.",
+        "risk": [
+          "Head injury",
+          "Stroke",
+          "Brain infection",
+          "Lack of oxygen at birth",
+          "Family history",
+          "Often no cause is found"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/epilepsy/",
+          "https://www.who.int/news-room/fact-sheets/detail/epilepsy"
+        ]
+      },
+      {
+        "id": "head-injury",
+        "name": "Head injury and concussion",
+        "summary": "A blow or jolt to the head shakes the brain. Concussion is a short-term upset in how the brain works.",
+        "change": "In concussion, scans usually look normal. In a more serious injury the brain is bruised, or a vein or artery tears and blood collects between the skull and the brain, pressing on it.",
+        "signs": [
+          "Headache",
+          "Dizziness or confusion",
+          "Feeling sick",
+          "Memory loss around the injury",
+          "Sensitivity to light"
+        ],
+        "doctor": "Call an ambulance after a head injury if the person does not wake fully, has a seizure, vomits repeatedly, is confused, has weakness or slurred speech, or has clear fluid or blood from the ears or nose. These signs can appear hours or days later.",
+        "common": "Very common. The exact number is not known.",
+        "risk": [
+          "Falls",
+          "Road crashes",
+          "Contact sports",
+          "Older age",
+          "Taking blood-thinning medicine, which makes bleeding more likely"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/head-injuries/concussion",
+          "https://www.nhs.uk/conditions/subdural-haematoma/"
+        ]
+      },
+      {
+        "id": "meningitis",
+        "name": "Meningitis",
+        "summary": "Infection of the thin layers that cover the brain and spinal cord. The type caused by bacteria can kill within a day.",
+        "change": "The coverings become swollen, and pus may fill the space over the folds of the brain. The brain swells and pressure in the skull rises.",
+        "signs": [
+          "High temperature",
+          "Severe headache",
+          "Stiff neck",
+          "Dislike of bright light",
+          "A rash that does not fade when pressed",
+          "Drowsiness, confusion or seizure"
+        ],
+        "doctor": "This is an emergency. Call an ambulance as soon as meningitis is suspected. Do not wait for the rash. Babies may be floppy, refuse feeds, have an unusual cry or a bulging soft spot on the head.",
+        "common": "Not known exactly for all types. About 1 in 6 people with bacterial meningitis die, and 1 in 5 have severe lasting problems.",
+        "risk": [
+          "Being a baby or young child",
+          "Being a teenager or young adult",
+          "Living in crowded places",
+          "A weak immune system",
+          "Missing vaccines"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/meningitis/",
+          "https://www.who.int/news-room/fact-sheets/detail/meningitis"
+        ]
+      }
+    ]
+  },
+  "cerebellum-brainstem": {
+    "parts": [
+      "midbrain",
+      "pons",
+      "medulla-oblongata",
+      "superior-cerebellar-peduncle",
+      "peduncle-of-flocculus",
+      "flocculus",
+      "culmen",
+      "declive",
+      "central-lobule",
+      "wing-of-central-lobule",
+      "lingula-of-cerebellum",
+      "anterior-quadrangular-lobule",
+      "posterior-quadrangular-lobule",
+      "superior-semilunar-lobule",
+      "inferior-semilunar-lobule",
+      "gracile-lobule",
+      "biventral-lobule",
+      "tonsil-of-cerebellum",
+      "folium-of-vermis",
+      "tuber-of-vermis",
+      "pyramis-of-vermis",
+      "uvula-of-vermis",
+      "nodule-of-vermis",
+      "base-of-peduncle",
+      "inferior-colliculus",
+      "superior-colliculus",
+      "olive",
+      "pyramid-of-medulla-oblongata",
+      "red-nucleus",
+      "interpeduncular-fossa",
+      "accessory-nucleus-of-oculomotor-nerve",
+      "anterior-cochlear-nucleus",
+      "inferior-salivatory-nucleus",
+      "motor-nucleus-of-facial-nerve",
+      "nucleus-ambiguus",
+      "nucleus-of-abducens-nerve",
+      "nucleus-of-accessory-nerve",
+      "nucleus-of-hypoglossal-nerve",
+      "nucleus-of-oculomotor-nerve",
+      "nucleus-of-solitary-tract",
+      "nucleus-of-trochlear-nerve",
+      "posterior-cochlear-nucleus",
+      "posterior-nucleus-of-vagus-nerve",
+      "superior-salivatory-nucleus",
+      "vestibular-nuclei"
+    ],
+    "conditions": [
+      {
+        "id": "parkinsons-disease",
+        "name": "Parkinson's disease",
+        "summary": "A brain condition that slowly makes movement harder. Nerve cells that make the chemical dopamine are lost.",
+        "change": "The cells are lost from a dark band in the midbrain, at the top of the brainstem. The band becomes pale. Less dopamine reaches the deep parts of the brain that control movement.",
+        "signs": [
+          "Shaking, often in one hand at rest",
+          "Slow movement",
+          "Stiff muscles",
+          "Small handwriting or a quiet voice",
+          "Loss of smell"
+        ],
+        "doctor": "See a doctor about a new tremor, stiffness or slow movement. Sudden weakness, a drooping face or slurred speech is a stroke warning: call an ambulance.",
+        "common": "More than 8.5 million people worldwide in 2019.",
+        "risk": [
+          "Older age",
+          "Being male",
+          "A close relative with it",
+          "Contact with some pesticides"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/parkinsons-disease/",
+          "https://www.who.int/news-room/fact-sheets/detail/parkinson-disease",
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/movement-disorders/parkinson-disease-pd"
+        ]
+      },
+      {
+        "id": "brainstem-cerebellar-stroke",
+        "name": "Stroke at the back of the brain",
+        "summary": "A blocked or bleeding artery damages the cerebellum or the brainstem.",
+        "change": "The arteries running up the back of the neck feed this area. Damaged cerebellum swells and can press on the brainstem, which controls breathing and wakefulness.",
+        "signs": [
+          "Sudden severe dizziness",
+          "Loss of balance or being unable to walk",
+          "Double vision",
+          "Slurred speech or trouble swallowing",
+          "Vomiting and headache"
+        ],
+        "doctor": "This is an emergency. Call an ambulance for sudden loss of balance, double vision, slurred speech or a severe headache. The face and arms may be normal, so FAST can miss it.",
+        "common": "Not known exactly. It is less common than stroke in the front part of the brain.",
+        "risk": [
+          "High blood pressure",
+          "Smoking",
+          "Diabetes",
+          "High cholesterol",
+          "Atrial fibrillation",
+          "A tear in a neck artery"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/ischemic-stroke",
+          "https://medlineplus.gov/ency/article/001423.htm"
+        ]
+      },
+      {
+        "id": "chiari-malformation",
+        "name": "Chiari malformation",
+        "summary": "The lowest part of the cerebellum sits too low and pushes down into the top of the spinal canal.",
+        "change": "The rounded lower lobes of the cerebellum (tonsils) become pointed and hang through the opening at the base of the skull. They can crowd the brainstem and slow the flow of brain fluid.",
+        "signs": [
+          "Often none",
+          "Headache at the back of the head when coughing or straining",
+          "Neck pain",
+          "Dizziness",
+          "Numb or weak arms"
+        ],
+        "doctor": "See a doctor about headaches brought on by coughing, or numbness and balance problems. Get emergency help for sudden trouble breathing or swallowing, or new loss of bladder control.",
+        "common": "Not known exactly. Many people never have symptoms, and it is found by chance on a scan.",
+        "risk": [
+          "Being born with a small space at the back of the skull",
+          "A build-up of fluid in the brain or a tethered spinal cord"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/chiari-malformation/"
+        ]
+      }
+    ]
+  },
+  "brain-ventricles": {
+    "parts": [
+      "lateral-ventricle",
+      "third-ventricle",
+      "fourth-ventricle",
+      "aqueduct-of-midbrain",
+      "choroid-plexus"
+    ],
+    "conditions": [
+      {
+        "id": "hydrocephalus",
+        "name": "Hydrocephalus",
+        "summary": "Too much fluid builds up in the ventricles, the hollow spaces inside the brain.",
+        "change": "The ventricles swell like balloons and press the brain against the skull. A blockage is often at a narrow point, such as the aqueduct of the midbrain. In babies the head itself grows, because the skull bones are not yet joined.",
+        "signs": [
+          "In babies: a fast-growing head and bulging soft spot",
+          "Headache and vomiting",
+          "Blurred or double vision",
+          "Trouble walking",
+          "Drowsiness"
+        ],
+        "doctor": "Call an ambulance for severe headache with vomiting, drowsiness, confusion or a seizure. This matters even more in someone who has a shunt, a tube that drains the fluid. Babies with a fast-growing head need urgent care.",
+        "common": "Not known exactly. Some babies are born with it. Another form mostly affects older people.",
+        "risk": [
+          "Being born very early",
+          "Spina bifida",
+          "Bleeding in or around the brain",
+          "Meningitis",
+          "Brain tumour",
+          "Head injury"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/hydrocephalus/",
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/delirium-and-dementia/normal-pressure-hydrocephalus"
+        ]
+      },
+      {
+        "id": "normal-pressure-hydrocephalus",
+        "name": "Normal pressure hydrocephalus",
+        "summary": "A slow build-up of fluid in the ventricles in older people. It can look like dementia.",
+        "change": "The ventricles are large, but the pressure measured in the fluid is normal or only a little high. The nerve fibres that wrap around them are stretched.",
+        "signs": [
+          "Walking as if the feet are stuck to the floor",
+          "Loss of bladder control",
+          "Slow thinking and forgetfulness"
+        ],
+        "doctor": "See a doctor about new problems with walking, bladder control and memory, because some people improve with treatment. A sudden change is an emergency.",
+        "common": "Uncommon. It mostly affects people over 60.",
+        "risk": [
+          "Older age",
+          "Past bleeding around the brain",
+          "Past meningitis or head injury",
+          "Often no cause is found"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/delirium-and-dementia/normal-pressure-hydrocephalus",
+          "https://www.nhs.uk/conditions/hydrocephalus/",
+          "https://medlineplus.gov/ency/article/000752.htm"
+        ]
+      }
+    ]
+  },
+  "spinal-cord": {
+    "parts": [
+      "anterior-corticospinal-tract",
+      "anterior-fasciculus-proprius",
+      "anterior-horn-of-spinal-cord",
+      "anterior-spinocerebellar-tract",
+      "anterior-spinothalamic-tract",
+      "cauda-equina",
+      "central-canal",
+      "cuneate-fasciculus",
+      "gracile-fasciculus",
+      "intermediolateral-nucleus",
+      "intermediomedial-nucleus",
+      "lateral-corticospinal-tract",
+      "lateral-fasciculus-proprius",
+      "lateral-intermediate-substance",
+      "lateral-reticulospinal-tract",
+      "lateral-spinothalamic-tract",
+      "lateral-vestibulospinal-tract",
+      "medial-reticulospinal-tract",
+      "medial-vestibulospinal-tract",
+      "nucleus-proprius",
+      "posterior-fasciculus-proprius",
+      "posterior-horn-of-spinal-cord",
+      "posterior-spinocerebellar-tract",
+      "posterolateral-tract",
+      "rubrospinal-tract",
+      "spinal-dura",
+      "spinotectal-tract",
+      "tectospinal-tract",
+      "white-matter-of-spinal-cord"
+    ],
+    "conditions": [
+      {
+        "id": "multiple-sclerosis",
+        "name": "Multiple sclerosis",
+        "summary": "The immune system attacks the coating of nerve fibres in the brain and spinal cord.",
+        "change": "The fatty coating (myelin) that speeds up nerve signals is stripped away in patches. The patches become hard scars. Signals slow down or do not get through.",
+        "signs": [
+          "Tiredness",
+          "Numbness or tingling",
+          "Blurred sight or pain in one eye",
+          "Muscle weakness or stiffness",
+          "Problems with balance and bladder"
+        ],
+        "doctor": "See a doctor about numbness, weakness or sight problems that last more than a day. Call an ambulance for sudden weakness, loss of sight or trouble speaking, because it may be a stroke.",
+        "common": "More than 1.8 million people worldwide.",
+        "risk": [
+          "Being aged 20 to 50",
+          "Being female",
+          "A close relative with it",
+          "Low vitamin D and little sunlight",
+          "Smoking",
+          "Past infection with Epstein-Barr virus"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/multiple-sclerosis/",
+          "https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis"
+        ]
+      },
+      {
+        "id": "spinal-cord-injury",
+        "name": "Spinal cord injury",
+        "summary": "Damage to the cord, usually from a crash or a fall, that affects movement and feeling below that level.",
+        "change": "A broken or slipped vertebra crushes, bruises or tears the cord. It swells at that point. Damage in the neck can affect the arms, legs and breathing. Damage lower down affects the legs.",
+        "signs": [
+          "Loss of movement in the arms or legs",
+          "Loss of feeling",
+          "Loss of bladder or bowel control",
+          "Neck or back pain",
+          "Trouble breathing"
+        ],
+        "doctor": "This is an emergency. Call an ambulance after any serious neck or back injury. Do not move the person unless they are in danger, and keep the head and neck still.",
+        "common": "About 15.4 million people worldwide were living with it in 2021.",
+        "risk": [
+          "Road crashes",
+          "Falls, especially in older people",
+          "Violence",
+          "Sports and diving into shallow water",
+          "Being male"
+        ],
+        "sources": [
+          "https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury",
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/spinal-injuries/injuries-of-the-spinal-cord-and-vertebrae"
+        ]
+      },
+      {
+        "id": "spinal-cord-compression",
+        "name": "Pressure on the spinal cord",
+        "summary": "Something in the spinal canal squeezes the cord. Causes include worn joints and discs, a broken bone, cancer or infection.",
+        "change": "The space around the cord becomes narrow and the cord is flattened at that level. If the pressure stays, the nerve fibres die and may not recover.",
+        "signs": [
+          "Back or neck pain",
+          "Weak, heavy or clumsy legs or hands",
+          "Numbness below a certain level",
+          "Trouble passing urine or stools"
+        ],
+        "doctor": "This can be an emergency. Call an ambulance or go to an emergency department for new leg weakness, numbness, or loss of bladder or bowel control, especially in someone with cancer.",
+        "common": "Not known exactly. Slow pressure from wear in the neck is more common in older people.",
+        "risk": [
+          "Older age and arthritis of the spine",
+          "Cancer that has spread to the bones",
+          "Osteoporosis",
+          "Injury",
+          "Infection near the spine"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/compression-of-the-spinal-cord",
+          "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/cervical-spinal-stenosis"
+        ]
+      }
+    ]
+  },
+  "sciatic-nerve": {
+    "parts": [
+      "sciatic-nerve"
+    ],
+    "conditions": [
+      {
+        "id": "sciatica",
+        "name": "Sciatica",
+        "summary": "Pain along the path of the sciatic nerve, from the lower back or buttock down the leg.",
+        "change": "The nerve itself usually looks normal. Its roots are pressed or irritated where they leave the lower spine, most often by a bulging disc.",
+        "signs": [
+          "Pain in the buttock and back of the leg",
+          "Tingling or numbness",
+          "Weakness in the foot",
+          "Pain worse when coughing or sitting"
+        ],
+        "doctor": "It usually gets better in a few weeks to a few months. See a doctor if it does not improve after a few weeks or gets worse. Go to an emergency department for pain down both legs, severe or worsening weakness, numbness around the genitals or bottom, or trouble passing urine or stools.",
+        "common": "Common. The exact number is not known.",
+        "risk": [
+          "A slipped disc",
+          "Narrowing of the spinal canal",
+          "Older age",
+          "Back injury",
+          "Heavy lifting"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/sciatica/",
+          "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/sciatica",
+          "https://medlineplus.gov/ency/article/000686.htm"
+        ]
+      },
+      {
+        "id": "piriformis-syndrome",
+        "name": "Piriformis syndrome",
+        "summary": "A muscle deep in the buttock presses on the sciatic nerve.",
+        "change": "The sciatic nerve passes under, or sometimes through, the piriformis muscle. A tight or swollen muscle squeezes the nerve against nearby tissue.",
+        "signs": [
+          "Deep ache in the buttock",
+          "Pain or tingling down the back of the leg",
+          "Worse when sitting, climbing stairs or running"
+        ],
+        "doctor": "See a doctor about buttock or leg pain that lasts. New numbness around the genitals or bottom, weak legs, or trouble passing urine is an emergency.",
+        "common": "Uncommon.",
+        "risk": [
+          "Long periods of sitting",
+          "Running, cycling and similar sports",
+          "A fall or blow to the buttock"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/injuries-and-poisoning/sports-injuries/piriformis-syndrome",
+          "https://medlineplus.gov/ency/article/000686.htm"
+        ]
+      }
+    ]
+  },
+  "median-nerve": {
+    "parts": [
+      "common-palmar-digital-branches-of-median-nerve",
+      "communicating-branch-of-median-nerve-with-ulnar-nerve",
+      "median-nerve",
+      "muscular-branches-of-median-nerve",
+      "palmar-branch-of-median-nerve",
+      "proper-palmar-digital-branches-of-median-nerve",
+      "anterior-interosseous-nerve-of-forearm"
+    ],
+    "conditions": [
+      {
+        "id": "carpal-tunnel-syndrome",
+        "name": "Carpal tunnel syndrome",
+        "summary": "The median nerve is squeezed as it passes through a narrow tunnel in the wrist.",
+        "change": "The tunnel has bones on three sides and a tight band across the palm side. Swelling inside flattens the nerve. In long-lasting cases the muscle at the base of the thumb wastes away.",
+        "signs": [
+          "Numbness or tingling in the thumb, index, middle and half of the ring finger",
+          "Pain at night",
+          "Weak grip or dropping things"
+        ],
+        "doctor": "See a doctor if it lasts, or if the thumb becomes weak or the hand stays numb. Sudden numbness with a drooping face or slurred speech is a stroke warning: call an ambulance.",
+        "common": "Very common, especially in women aged 40 to 59.",
+        "risk": [
+          "Being female",
+          "Pregnancy",
+          "Diabetes",
+          "Underactive thyroid",
+          "Rheumatoid arthritis",
+          "Repeated bending and gripping at work"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/",
+          "https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome",
+          "https://medlineplus.gov/ency/article/000433.htm"
+        ]
+      },
+      {
+        "id": "median-nerve-injury",
+        "name": "Cut or crushed median nerve",
+        "summary": "A deep cut, a broken bone or a crush damages the nerve.",
+        "change": "The nerve is partly or fully cut, or stretched inside its outer cover. Fibres beyond the injury die back. They can regrow slowly from the cut end, but may not reach the same skin and muscles.",
+        "signs": [
+          "Numb thumb, index and middle fingers",
+          "Weak pinch",
+          "Trouble bringing the thumb across the palm",
+          "Flattening at the base of the thumb"
+        ],
+        "doctor": "A deep cut to the wrist or hand with numbness or weakness needs emergency care, because a cut nerve often needs repair. Call an ambulance for bleeding that does not stop.",
+        "common": "Not known.",
+        "risk": [
+          "Cuts from glass or knives",
+          "Broken wrist or elbow",
+          "Crush injuries",
+          "Long pressure on the arm"
+        ],
+        "sources": [
+          "https://www.orthoinfo.org/bodypart/hand-wrist/nerve-injuries/",
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/peripheral-nerve-and-related-disorders/mononeuropathy"
+        ]
+      }
+    ]
+  },
+  "facial-nerve": {
+    "parts": [
+      "facial-nerve-vii"
+    ],
+    "conditions": [
+      {
+        "id": "bells-palsy",
+        "name": "Bell's palsy",
+        "summary": "Sudden weakness of the muscles on one side of the face. Most people get better.",
+        "change": "The facial nerve swells inside its narrow bony channel near the ear. The swelling presses on the nerve and blocks its signals, so the whole side of the face, including the forehead, goes slack.",
+        "signs": [
+          "One side of the face droops",
+          "Being unable to close one eye",
+          "Drooling",
+          "Loss of taste",
+          "Dry or watery eye"
+        ],
+        "doctor": "Get medical help the same day, because treatment works best early. Call an ambulance if there is also a weak arm or slurred speech, because this may be a stroke.",
+        "common": "About 20 to 30 in every 100,000 people each year.",
+        "risk": [
+          "Pregnancy",
+          "Diabetes",
+          "A recent virus infection, such as a cold sore virus"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/bells-palsy/",
+          "https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy",
+          "https://www.aafp.org/afp/2023/0400/bell-palsy"
+        ]
+      },
+      {
+        "id": "ramsay-hunt-syndrome",
+        "name": "Ramsay Hunt syndrome",
+        "summary": "Shingles of the facial nerve near the ear. It is caused by the chickenpox virus waking up again.",
+        "change": "The nerve becomes inflamed and swollen close to the inner ear. Blisters appear on the ear, in the ear canal or in the mouth. Nearby nerves for hearing and balance can also be affected.",
+        "signs": [
+          "Painful rash or blisters on the ear",
+          "Weakness on one side of the face",
+          "Hearing loss or ringing",
+          "Spinning dizziness"
+        ],
+        "doctor": "Get medical help the same day, because early treatment gives a better chance of recovery. Call an ambulance if there is a weak arm or slurred speech, because this may be a stroke.",
+        "common": "Rare.",
+        "risk": [
+          "Having had chickenpox",
+          "Older age",
+          "A weak immune system"
+        ],
+        "sources": [
+          "https://medlineplus.gov/ency/article/001647.htm",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/herpes-zoster-oticus",
+          "https://www.nhs.uk/conditions/shingles/"
+        ]
+      }
+    ]
+  },
+  "eye": {
+    "parts": [
+      "cornea",
+      "sclera",
+      "iris",
+      "lens",
+      "retina",
+      "vitreous-body",
+      "anterior-chamber-of-eyeball",
+      "anterior-segment-of-eyeball",
+      "posterior-segment-of-eyeball",
+      "zonular-fibres",
+      "suspensory-ligament-of-eyeball",
+      "optic-nerve-ii"
+    ],
+    "conditions": [
+      {
+        "id": "cataract",
+        "name": "Cataract",
+        "summary": "The clear lens of the eye becomes cloudy.",
+        "change": "The lens turns misty, then yellow, brown or white. Light is scattered or blocked before it reaches the retina. A very advanced cataract can make the pupil look white.",
+        "signs": [
+          "Blurred or misty sight",
+          "Glare from bright lights",
+          "Poor sight in dim light",
+          "Colours looking faded"
+        ],
+        "doctor": "See an optician or doctor about changes in sight. A sudden loss of sight or a painful red eye is an emergency. A white pupil in a child needs urgent checking.",
+        "common": "More than half of people in the United States aged 80 or over have a cataract or have had surgery for one.",
+        "risk": [
+          "Older age",
+          "Diabetes",
+          "Smoking",
+          "Long-term steroid medicines",
+          "Eye injury",
+          "Strong sunlight over many years"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/cataracts/",
+          "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts"
+        ]
+      },
+      {
+        "id": "glaucoma",
+        "name": "Glaucoma",
+        "summary": "Damage to the optic nerve, often linked to high pressure of the fluid in the eye.",
+        "change": "Fluid does not drain well at the edge of the iris, and pressure rises. Nerve fibres at the back of the eye die. The small cup in the head of the optic nerve becomes deeper and wider.",
+        "signs": [
+          "Usually none at first",
+          "Slow loss of side vision",
+          "In sudden glaucoma: severe eye pain, red eye, halos around lights, vomiting"
+        ],
+        "doctor": "Have regular eye tests, because early glaucoma has no symptoms. Go to an emergency department for a sudden painful red eye with blurred sight, headache or vomiting.",
+        "common": "About 70 million people worldwide. About half do not know they have it.",
+        "risk": [
+          "Older age",
+          "A parent, brother or sister with it",
+          "African, Caribbean or Asian background",
+          "High eye pressure",
+          "Diabetes"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/glaucoma/",
+          "https://www.merckmanuals.com/home/eye-disorders/glaucoma/glaucoma"
+        ]
+      },
+      {
+        "id": "macular-degeneration",
+        "name": "Age-related macular degeneration",
+        "summary": "Damage to the macula, the small central area of the retina used for reading and seeing faces.",
+        "change": "In the dry form, tiny yellow deposits form under the macula and it slowly thins. In the wet form, weak new blood vessels grow under it and leak, which scars it quickly.",
+        "signs": [
+          "Blurred or missing area in the centre of sight",
+          "Straight lines looking wavy",
+          "Trouble reading or seeing faces"
+        ],
+        "doctor": "See an optician soon about blurred or distorted central sight. Get urgent help the same day if it changes suddenly.",
+        "common": "About 11 million people in the United States. It is the most common cause of lasting loss of central sight in older people.",
+        "risk": [
+          "Being 55 or older",
+          "Smoking",
+          "Close relatives with it",
+          "High blood pressure",
+          "Being overweight"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/age-related-macular-degeneration-amd/symptoms/",
+          "https://www.merckmanuals.com/home/eye-disorders/retinal-disorders/age-related-macular-degeneration-amd-or-armd",
+          "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration"
+        ]
+      },
+      {
+        "id": "retinal-detachment",
+        "name": "Detached retina",
+        "summary": "The light-sensitive layer at the back of the eye comes away from the wall behind it.",
+        "change": "Fluid passes through a small tear and lifts the retina like wallpaper peeling off. The loose part folds forward and stops working because it has lost its blood supply.",
+        "signs": [
+          "Sudden new floaters",
+          "Flashes of light",
+          "A dark curtain or shadow moving across the sight",
+          "Sudden blurred sight"
+        ],
+        "doctor": "This needs emergency eye care the same day. Quick treatment can save sight.",
+        "common": "Not known exactly.",
+        "risk": [
+          "Being very short-sighted",
+          "Older age",
+          "Past eye surgery",
+          "Eye injury",
+          "Having had one before, or a close relative with one"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/detached-retina-retinal-detachment/",
+          "https://www.merckmanuals.com/home/eye-disorders/retinal-disorders/detachment-of-the-retina",
+          "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment"
+        ]
+      }
+    ]
+  },
+  "ear": {
+    "parts": [
+      "tympanic-membrane",
+      "auditory-tube",
+      "malleus",
+      "incus",
+      "stapes",
+      "cochlea",
+      "vestibule-of-inner-ear",
+      "anterior-semicircular-canal",
+      "lateral-semicircular-canal",
+      "posterior-semicircular-canal",
+      "vestibulocochlear-nerve-viii",
+      "cochlear-nerve",
+      "vestibular-nerve"
+    ],
+    "conditions": [
+      {
+        "id": "middle-ear-infection",
+        "name": "Middle ear infection",
+        "summary": "An infection in the small space behind the eardrum, most often in young children.",
+        "change": "The tube from the ear to the throat swells shut. Fluid and pus fill the middle ear. The eardrum turns red and bulges outwards, and may burst and leak.",
+        "signs": [
+          "Earache",
+          "High temperature",
+          "Muffled hearing",
+          "Fluid from the ear",
+          "In babies: crying, rubbing the ear and poor feeding"
+        ],
+        "doctor": "See a doctor if it does not improve after 3 days, or if fluid leaks from the ear. Get emergency help for swelling behind the ear, a stiff neck, confusion, or a drooping face.",
+        "common": "Very common in children, mostly under 4 years old.",
+        "risk": [
+          "Being a young child",
+          "Colds",
+          "Tobacco smoke at home",
+          "Nursery or day care",
+          "Family history"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/ear-infections/",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute"
+        ]
+      },
+      {
+        "id": "hearing-loss",
+        "name": "Hearing loss",
+        "summary": "Hearing becomes weaker, often slowly with age or after loud noise. It can also come from earwax, fluid or a damaged eardrum.",
+        "change": "Tiny hair cells in the coiled cochlea wear out and do not grow back. High sounds are usually lost first. When the cause is wax or fluid, the cochlea is normal but sound cannot reach it.",
+        "signs": [
+          "Trouble following speech, especially with background noise",
+          "Asking people to repeat",
+          "Turning the volume up",
+          "Ringing in the ears"
+        ],
+        "doctor": "See a doctor about hearing loss. Sudden loss in one or both ears needs medical help the same day. Call an ambulance if it comes with a drooping face, weakness or trouble speaking.",
+        "common": "About 430 million people worldwide have hearing loss that needs care.",
+        "risk": [
+          "Older age",
+          "Loud noise at work or through headphones",
+          "Repeated ear infections",
+          "Some medicines",
+          "Family history"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/hearing-loss/",
+          "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/sudden-hearing-loss"
+        ]
+      },
+      {
+        "id": "positional-vertigo",
+        "name": "Positional vertigo (BPPV)",
+        "summary": "Short bouts of spinning dizziness set off by moving the head.",
+        "change": "Tiny calcium crystals come loose and slip into one of the curved balance canals, usually the one at the back. When the head moves they drift and send a false signal of spinning.",
+        "signs": [
+          "Spinning for less than a minute",
+          "Set off by lying down, turning over or looking up",
+          "Feeling sick",
+          "Unsteadiness"
+        ],
+        "doctor": "See a doctor if it keeps coming back. Call an ambulance if vertigo comes with double vision, new hearing loss, trouble speaking, or weak or numb arms or legs, because this may be a stroke.",
+        "common": "Common, and more so with age. The exact number is not known.",
+        "risk": [
+          "Older age",
+          "Head injury",
+          "An inner ear infection",
+          "Long periods lying in bed"
+        ],
+        "sources": [
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo",
+          "https://www.nhs.uk/conditions/vertigo/"
+        ]
+      }
+    ]
+  },
+  "nose-sinuses": {
+    "parts": [
+      "mucosa-of-nasal-cavity",
+      "nasal-septal-cartilage",
+      "inferior-nasal-concha-bone",
+      "sinus-of-frontal-bone",
+      "sinus-of-sphenoid-bone",
+      "anterior-cells-of-ethmoid-bone",
+      "middle-cells-of-ethmoid-bone",
+      "posterior-cells-of-ethmoid-bone"
+    ],
+    "conditions": [
+      {
+        "id": "allergic-rhinitis",
+        "name": "Allergic rhinitis and hay fever",
+        "summary": "The nose reacts to something harmless, such as pollen, dust mites or animal fur.",
+        "change": "The lining of the nose becomes swollen, pale and wet. The shelves inside the nose (conchae) enlarge and leave less room for air.",
+        "signs": [
+          "Sneezing",
+          "Itchy, runny or blocked nose",
+          "Itchy, watery eyes",
+          "Poor sleep"
+        ],
+        "doctor": "See a doctor if it disturbs sleep, school or work. Call an ambulance for sudden swelling of the lips, mouth or throat, or difficulty breathing, which are signs of a severe allergic reaction.",
+        "common": "Very common. The exact number is not known.",
+        "risk": [
+          "Family history of allergies",
+          "Asthma or eczema",
+          "Contact with pollen, dust mites, mould or animals"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/allergic-rhinitis/",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/rhinitis"
+        ]
+      },
+      {
+        "id": "sinusitis",
+        "name": "Sinusitis",
+        "summary": "Swelling of the lining of the sinuses, usually after a cold.",
+        "change": "The narrow openings of the sinuses swell shut. Mucus is trapped, and the air-filled spaces fill with thick fluid.",
+        "signs": [
+          "Pain or pressure around the cheeks, eyes or forehead",
+          "Blocked nose",
+          "Green or yellow mucus",
+          "Reduced sense of smell"
+        ],
+        "doctor": "It usually clears within 4 weeks. See a doctor if it lasts longer or keeps coming back. Get emergency help for a swollen or red eye, double vision, a severe headache, a stiff neck or confusion.",
+        "common": "Common after colds. The long-lasting form affects about 9 in 100 people worldwide.",
+        "risk": [
+          "Colds and flu",
+          "Allergies",
+          "Nasal polyps",
+          "Smoking",
+          "An infected upper tooth"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis"
+        ]
+      },
+      {
+        "id": "nosebleed",
+        "name": "Nosebleed",
+        "summary": "Bleeding from small blood vessels in the lining of the nose. Most are not serious.",
+        "change": "The thin lining at the front of the wall between the nostrils dries, cracks and bleeds. Bleeding from the back of the nose is less common, but heavier and harder to stop.",
+        "signs": [
+          "Blood from one or both nostrils",
+          "Blood running down the throat"
+        ],
+        "doctor": "Sit up, lean forward and pinch the soft part of the nose for 10 to 15 minutes. Go to an emergency department if it lasts longer, is very heavy, follows a blow to the head, or comes with weakness or trouble breathing.",
+        "common": "Very common. The exact number is not known.",
+        "risk": [
+          "Nose picking or a knock",
+          "Dry air",
+          "Colds and allergies",
+          "Blood-thinning medicines",
+          "High blood pressure",
+          "Being a child or an older person"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/nosebleed/",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/nosebleeds"
+        ]
+      }
+    ]
+  },
+  "teeth-gums": {
+    "parts": [
+      "gingiva",
+      "lower-canine",
+      "lower-first-molar-tooth",
+      "lower-first-premolar",
+      "lower-lateral-incisor",
+      "lower-medial-incisor",
+      "lower-second-molar-tooth",
+      "lower-second-premolar",
+      "upper-canine",
+      "upper-first-molar-tooth",
+      "upper-first-premolar",
+      "upper-lateral-incisor",
+      "upper-medial-incisor",
+      "upper-second-molar-tooth",
+      "upper-second-premolar"
+    ],
+    "conditions": [
+      {
+        "id": "tooth-decay",
+        "name": "Tooth decay",
+        "summary": "Acid made by mouth bacteria from sugar makes holes in the teeth.",
+        "change": "A white spot on the hard outer enamel turns brown and then becomes a hole. The hole spreads faster in the softer layer beneath and can reach the living pulp in the centre.",
+        "signs": [
+          "Often none at first",
+          "Toothache",
+          "Pain with sweet, hot or cold food",
+          "White, brown or black spots",
+          "Bad breath"
+        ],
+        "doctor": "See a dentist about pain or a visible hole, and for regular check-ups. Get emergency help for swelling of the face or mouth with trouble breathing, speaking or swallowing.",
+        "common": "Untreated decay in adult teeth is the most common health condition in the world.",
+        "risk": [
+          "Sugary food and drinks, especially between meals",
+          "Not brushing with fluoride toothpaste",
+          "A dry mouth",
+          "Smoking"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/tooth-decay/",
+          "https://www.who.int/news-room/fact-sheets/detail/oral-health"
+        ]
+      },
+      {
+        "id": "gum-disease",
+        "name": "Gum disease",
+        "summary": "Swollen, sore gums caused by a build-up of bacteria (plaque) on the teeth. The severe form is called periodontitis.",
+        "change": "The gum becomes red, puffy and bleeds. Later it pulls away from the tooth and leaves a deep pocket. The bone that holds the tooth shrinks and the tooth becomes loose.",
+        "signs": [
+          "Bleeding when brushing",
+          "Swollen, red gums",
+          "Bad breath",
+          "Loose teeth",
+          "Gums that shrink back"
+        ],
+        "doctor": "See a dentist about bleeding or sore gums or a loose tooth. Get urgent dental help for severe pain, or for gum ulcers with fever.",
+        "common": "Severe gum disease affects more than 1 billion people worldwide.",
+        "risk": [
+          "Not cleaning the teeth well",
+          "Smoking",
+          "Diabetes",
+          "Pregnancy",
+          "A weak immune system"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/gum-disease/",
+          "https://www.who.int/news-room/fact-sheets/detail/oral-health"
+        ]
+      },
+      {
+        "id": "dental-abscess",
+        "name": "Dental abscess",
+        "summary": "A pocket of pus at the root of a tooth or in the gum.",
+        "change": "Bacteria pass through a decayed tooth to the tip of its root, or into a gum pocket. Pus eats away a small hole in the jawbone and may swell the gum, cheek or jaw.",
+        "signs": [
+          "Strong throbbing pain",
+          "Pain when biting",
+          "Swollen face or gum",
+          "Bad taste in the mouth",
+          "Fever"
+        ],
+        "doctor": "See a dentist urgently, because it does not go away on its own. Call an ambulance for trouble breathing, speaking or swallowing, a swollen eye, or a lot of swelling in the mouth.",
+        "common": "Not known exactly.",
+        "risk": [
+          "Untreated tooth decay",
+          "Gum disease",
+          "A cracked or injured tooth",
+          "A weak immune system"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/dental-abscess/",
+          "https://www.merckmanuals.com/home/mouth-and-dental-disorders/tooth-disorders/periapical-abscess"
+        ]
+      }
+    ]
+  },
+  "tongue-mouth": {
+    "parts": [
+      "tongue",
+      "soft-palate",
+      "uvula-of-palate"
+    ],
+    "conditions": [
+      {
+        "id": "mouth-ulcers",
+        "name": "Mouth ulcers",
+        "summary": "Small, painful sores on the tongue, cheeks or lips. Most heal in 1 to 2 weeks.",
+        "change": "A shallow round or oval spot opens in the lining. It has a pale yellow or grey centre and a red edge, and is usually a few millimetres across.",
+        "signs": [
+          "A painful sore",
+          "Stinging with salty, spicy or sour food",
+          "Sometimes several at once"
+        ],
+        "doctor": "See a doctor or dentist about an ulcer that lasts more than 3 weeks, keeps coming back, or is getting bigger. Get urgent help if swallowing or drinking becomes impossible.",
+        "common": "Very common. The exact number is not known.",
+        "risk": [
+          "Biting the cheek or a rough tooth",
+          "Stress and tiredness",
+          "Low iron or vitamin B12",
+          "Family history",
+          "Hormone changes"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/mouth-ulcers/",
+          "https://www.merckmanuals.com/home/mouth-and-dental-disorders/symptoms-of-oral-and-dental-disorders/recurrent-aphthous-stomatitis"
+        ]
+      },
+      {
+        "id": "oral-thrush",
+        "name": "Oral thrush",
+        "summary": "An overgrowth of a yeast called Candida in the mouth.",
+        "change": "Creamy white patches appear on the tongue, cheeks and roof of the mouth. They can often be wiped off and leave red, sore areas that may bleed a little.",
+        "signs": [
+          "White patches",
+          "Sore or burning mouth",
+          "Loss of taste",
+          "Cracks at the corners of the mouth"
+        ],
+        "doctor": "See a doctor or pharmacist about white patches, especially in an adult with no clear cause. Get urgent help if swallowing is very painful in someone with a weak immune system.",
+        "common": "Common in babies, older people and people with dentures. The exact number is not known.",
+        "risk": [
+          "Recent antibiotics",
+          "Steroid inhalers",
+          "Dentures",
+          "Diabetes",
+          "A weak immune system",
+          "Being a baby"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/",
+          "https://medlineplus.gov/ency/article/000626.htm"
+        ]
+      },
+      {
+        "id": "mouth-cancer",
+        "name": "Mouth cancer",
+        "summary": "A cancer of the tongue, gums, cheeks, lips or floor of the mouth.",
+        "change": "A sore with a hard, raised edge, or a red or white patch, forms on the lining and does not heal. It grows into the muscle beneath and can spread to lymph nodes in the neck.",
+        "signs": [
+          "An ulcer that lasts more than 3 weeks",
+          "A red or white patch",
+          "A lump in the mouth or neck",
+          "Pain or trouble swallowing",
+          "Changes in speech"
+        ],
+        "doctor": "See a doctor or dentist about any mouth ulcer, patch or lump that lasts more than 3 weeks. Call an ambulance for trouble breathing or heavy bleeding.",
+        "common": "Cancers of the lip, mouth and upper throat together are the 13th most common cancer worldwide.",
+        "risk": [
+          "Smoking or chewing tobacco",
+          "Chewing betel nut or paan",
+          "Drinking a lot of alcohol",
+          "HPV infection",
+          "Strong sun on the lips"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/mouth-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/mouth-cancer/causes/",
+          "https://www.who.int/news-room/fact-sheets/detail/oral-health"
+        ]
+      }
+    ]
+  },
+  "larynx-pharynx": {
+    "parts": [
+      "epiglottis",
+      "nasopharynx",
+      "oropharynx",
+      "laryngopharynx",
+      "thyroid-cartilage",
+      "cricoid-cartilage",
+      "arytenoid-cartilage",
+      "corniculate-cartilage",
+      "quadrangular-membrane"
+    ],
+    "conditions": [
+      {
+        "id": "sore-throat-laryngitis",
+        "name": "Sore throat and laryngitis",
+        "summary": "Swelling of the throat or the voice box, usually from a virus.",
+        "change": "The back of the throat becomes red and swollen. In laryngitis the vocal cords are puffy and cannot vibrate cleanly, so the voice is hoarse or lost.",
+        "signs": [
+          "Sore throat, worse when swallowing",
+          "Hoarse voice",
+          "Dry cough",
+          "Mild fever"
+        ],
+        "doctor": "It usually clears within 1 to 2 weeks. See a doctor if a sore throat is not better after a week or the voice is hoarse for more than 3 weeks. Call an ambulance for difficulty breathing, drooling, or a high-pitched sound when breathing in.",
+        "common": "Very common. The exact number is not known.",
+        "risk": [
+          "Colds and flu",
+          "Shouting or heavy use of the voice",
+          "Smoking",
+          "Acid reflux",
+          "Dry or dusty air"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/sore-throat/",
+          "https://www.nhs.uk/conditions/laryngitis/",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/laryngeal-disorders/laryngitis"
+        ]
+      },
+      {
+        "id": "epiglottitis",
+        "name": "Epiglottitis",
+        "summary": "Sudden swelling of the epiglottis, the flap that covers the windpipe when we swallow.",
+        "change": "The thin leaf-shaped flap becomes thick, round and red like a cherry. It can close over the top of the windpipe.",
+        "signs": [
+          "Severe sore throat",
+          "Pain and trouble swallowing",
+          "Drooling",
+          "High-pitched, noisy breathing",
+          "Fever",
+          "Leaning forward to breathe"
+        ],
+        "doctor": "This is an emergency. Call an ambulance straight away. Keep the person sitting upright and do not look in the throat or put anything in the mouth.",
+        "common": "Rare where children are vaccinated against the bacteria Hib.",
+        "risk": [
+          "Not having the Hib vaccine",
+          "A weak immune system",
+          "Injury to the throat, for example from very hot drinks"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/epiglottitis/",
+          "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/epiglottitis"
+        ]
+      },
+      {
+        "id": "laryngeal-cancer",
+        "name": "Cancer of the voice box",
+        "summary": "A cancer of the larynx, most often starting on a vocal cord.",
+        "change": "A rough, raised patch grows on a vocal cord and stops it closing smoothly. A larger growth can fix the cord in place and narrow the airway.",
+        "signs": [
+          "Hoarse voice that does not go away",
+          "Pain or trouble swallowing",
+          "A lump in the neck",
+          "Lasting earache",
+          "Breathlessness"
+        ],
+        "doctor": "See a doctor about a hoarse voice that lasts more than 3 weeks. Call an ambulance for severe difficulty breathing.",
+        "common": "About 1 in 330 people in the United States get it during their lifetime.",
+        "risk": [
+          "Smoking",
+          "Drinking a lot of alcohol",
+          "Being over 40",
+          "Being male",
+          "A close relative with it"
+        ],
+        "sources": [
+          "https://www.nhs.uk/conditions/laryngeal-cancer/symptoms/",
+          "https://www.nhs.uk/conditions/laryngeal-cancer/causes/",
+          "https://seer.cancer.gov/statfacts/html/laryn.html"
+        ]
+      }
+    ]
+  }
+}
